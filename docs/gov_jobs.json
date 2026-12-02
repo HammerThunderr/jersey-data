@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T11:08:44.962768+00:00",
+ "lastUpdated": "2026-12-02T11:41:08.424935+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 56,
+ "totalCount": 58,
  "jobs": [
+  {
+   "id": "1379362555",
+   "title": "Head of Religious Studies - JCG",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "JCG School",
+   "posted": "2026-12-02",
+   "url": "https://careers.gov.je/job/Head-of-Religious-Studies-JCG/1379362555/"
+  },
+  {
+   "id": "1379358755",
+   "title": "Invigilator - Zero Hours",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Victoria College School",
+   "posted": "2026-12-02",
+   "url": "https://careers.gov.je/job/Invigilator-Zero-Hours/1379358755/"
+  },
   {
    "id": "1379353255",
    "title": "Biomedical Science Assistant Infection Sciences",
