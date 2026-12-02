@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { telHref } from '../lib/format';
+
+const groups = [
+  { title: 'Health', items: [
+    { name: 'General Hospital', note: 'Gloucester Street, St Helier', phone: '01534 442000' },
+    { name: 'Out-of-hours GP (Jersey Doctors on Call)', note: 'Phone your own GP surgery out of hours and you will be put through. Weekdays from 6pm, Saturdays from 12pm, and all day on Sundays and bank holidays, through to 8am.', phone: '' },
+    { name: 'Samaritans', note: 'Free, 24 hours', phone: '116 123' },
+  ] },
+  { title: 'Police, fire and sea', items: [
+    { name: 'States of Jersey Police (non-emergency)', note: '', phone: '01534 612612' },
+    { name: 'Jersey Fire and Rescue (non-emergency)', note: '', phone: '01534 445906' },
+    { name: 'Jersey Coastguard', note: 'In an emergency at sea always call 999', phone: '01534 447705' },
+  ] },
+  { title: 'Power, gas and water', items: [
+    { name: 'Jersey Electricity', note: 'Power cuts and faults', phone: '01534 505460' },
+    { name: 'Island Energy (Jersey Gas)', note: 'Gas leaks and emergencies', phone: '01534 755500' },
+    { name: 'Jersey Water', note: 'Leaks and supply problems', phone: '01534 707300' },
+  ] },
+  { title: 'Getting about', items: [
+    { name: 'LibertyBus', note: 'Bus times and lost property', phone: '01534 828555' },
+  ] },
+];
+---
+<Layout title="Jersey Emergency and Useful Numbers" description="Emergency and useful phone numbers in Jersey: police, hospital, coastguard, out-of-hours doctor, electricity, gas and water." section="emergency">
+  <PageHead title="Emergency & useful numbers" sub="Who to call in Jersey" icon="emergency" />
+  <div class="wrap narrow">
+    <a class="sos" href="tel:999">
+      <Icon name="call" />
+      <div><strong>999 or 112</strong><span>Police, ambulance, fire and coastguard emergencies</span></div>
+    </a>
+    {groups.map((g) => (
+      <section class="section">
+        <h2>{g.title}</h2>
+        <div class="rows">
+          {g.items.map((i) => (
+            <div>
+              <div class="grow">
+                <div class="strong">{i.name}</div>
+                {i.note && <div class="small muted">{i.note}</div>}
+              </div>
+              {i.phone && <a class="btn ghost sm" href={telHref(i.phone)}><Icon name="call" /> {i.phone}</a>}
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    <div class="notice"><Icon name="local_pharmacy" /><p>Need medicine? See <a href="/pharmacy/">which pharmacies are open now</a>. Jersey has no 24-hour pharmacy.</p></div>
+    <p class="source">Numbers taken from the Government of Jersey and each organisation's own website. If you can't get through, call 999 in an emergency.</p>
+  </div>
+</Layout>
+<style>
+  .sos { display: flex; align-items: center; gap: 14px; background: #c62828; color: #fff; border-radius: 16px; padding: 18px 20px; margin-bottom: 8px; }
+  .sos:hover { text-decoration: none; filter: brightness(1.05); }
+  .sos :global(.ms) { font-size: 2.2rem; }
+  .sos strong { display: block; font-size: 1.6rem; line-height: 1.1; }
+  .sos span { font-size: .9rem; opacity: .92; }
+</style>

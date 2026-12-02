@@ -47,7 +47,7 @@ const jsonld = {
       <div>
         <p class="eyebrow">Jersey · Channel Islands</p>
         <h1>The whole island,<br /><span>in one place.</span></h1>
-        <p class="lead">Jersey's news, what's on, jobs and every home for sale or to rent we can find — gathered from local sources and kept up to date through the day. Live buses, flights, ferries and roadworks too.</p>
+        <p class="lead">Jersey's news, what's on, jobs and every home for sale or to rent we can find — gathered from local sources and kept up to date through the day. Live buses, flights, ferries, weather and tides, plus bin days, pharmacies and useful numbers.</p>
       </div>
       <div class="card stats">
         <a href="/jobs/"><strong>{allJobs.length}</strong><span>private sector jobs</span></a>
@@ -155,13 +155,13 @@ const jsonld = {
       </section>
     )}
 
-    <section class="section card pad-lg">
+    {COMING.length > 0 && <section class="section card pad-lg">
       <h2>Coming soon</h2>
       <p class="muted">We're adding the rest of island life, one section at a time.</p>
       <div class="chips">
         {COMING.map((c) => <span class="chip" aria-disabled="true"><Icon name={c.icon} /> {c.title}</span>)}
       </div>
-    </section>
+    </section>}
   </div>
 </Layout>
 

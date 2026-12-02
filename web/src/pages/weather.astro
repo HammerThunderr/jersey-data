@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDateTime } from '../lib/format';
+import { wxIcon } from '../lib/weather';
+
+const w = load<any>('weather.json');
+const days: any[] = w?.days ?? [];
+const today = days[0];
+---
+<Layout title="Jersey Weather and Tide Times" description="Jersey weather forecast from Jersey Met, weather warnings and high and low tide times for the next five days." section="weather">
+  <PageHead title="Weather & Tides" sub="Jersey Met forecast and tide times" icon="partly_cloudy_day">
+    <span slot="meta" id="wx-issued">{w?.now?.issued && `Forecast issued ${w.now.issued} · ${w.now.date}`}</span>
+  </PageHead>
+  <div class="wrap">
+    <div id="wx-warnings">
+    {(w?.warnings ?? []).map((x: any) => (
+      <div class={`notice ${/red|amber/i.test(x.colour) ? 'bad' : 'warn'}`}>
+        <Icon name="warning" />
+        <div><strong>{x.colour} warning: {x.type}</strong><p class="small mb0">{x.message}</p><p class="tiny muted mb0">{x.issued}</p></div>
+      </div>
+    ))}
+    </div>
+    {today && (
+      <div class="grid two section">
+        <div class="card pad-lg">
+          <span class="muted small strong">Today</span>
+          <div class="wx-now"><span class="ms wx-big" aria-hidden="true">{wxIcon(today.dayToolTip || today.summary)}</span>
+            <div><div class="wx-temp" id="wx-now">{w.now.temp || today.maxTemp}</div><div class="muted small">{w.now.temp && 'Now · '}High {today.maxTemp} · low {today.minTemp} · {today.dayToolTip}</div></div></div>
+          <p>{today.summary}</p>
+          <dl class="kv">
+            <dt>Morning</dt><dd>{today.morningDescripiton}{today.rainProbMorning && ` (rain ${today.rainProbMorning}%)`}</dd>
+            <dt>Afternoon</dt><dd>{today.afternoonDescripiton}{today.rainProbAfternoon && ` (rain ${today.rainProbAfternoon}%)`}</dd>
+            <dt>Tonight</dt><dd>{today.nightDescripiton}{today.rainProbEvening && ` (rain ${today.rainProbEvening}%)`}</dd>
+            <dt>Wind</dt><dd>{today.windDescription}</dd>
+            {today.uvIndex && <><dt>UV</dt><dd>{today.uvIndex}</dd></>}
+            <dt>Sun</dt><dd>Rises {today.sunRise} · sets {today.sunSet}</dd>
+          </dl>
+        </div>
+        <div class="card pad-lg">
+          <h2>Tides</h2>
+          <div class="stack">
+            {(w.tides ?? []).slice(0, 5).map((d: any) => (
+              <div>
+                <div class="small strong">{d.label}</div>
+                <div class="tide-row">
+                  {d.tides.map((t: any) => <span class={`tide ${t.type === 'HW' ? 'hw' : 'lw'}`}><b>{t.time}</b> {t.type === 'HW' ? 'High' : 'Low'} {t.height}m</span>)}
+                </div>
+              </div>
+            ))}
+          </div>
+          <p class="tiny muted mb0" style="margin-top:8px">St Helier tide times. Jersey has some of the biggest tides in the world — check before heading out on the beach.</p>
+        </div>
+      </div>
+    )}
+    <section class="section">
+      <h2>Next few days</h2>
+      <div class="grid">
+        {days.slice(1).map((d) => (
+          <div class="card">
+            <div class="flex between"><strong>{d.dayName}</strong><span class="ms" aria-hidden="true" style="font-size:2rem;color:var(--blue)">{wxIcon(d.dayToolTip || d.summary)}</span></div>
+            <div class="small"><strong>{d.maxTemp}</strong> <span class="muted">/ {d.minTemp}</span></div>
+            <p class="small mb0">{d.summary}</p>
+            <p class="tiny muted mb0">{d.windDescription}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+    <section class="section grid two">
+      <figure class="card"><img onerror="this.closest('figure').remove()" src="https://sojpublicdata.blob.core.windows.net/jerseymet/Radar10.JPG" alt="Jersey Met rain radar" loading="lazy" style="width:100%;border-radius:10px" /><figcaption class="small muted">Rain radar</figcaption></figure>
+      <figure class="card"><img onerror="this.closest('figure').remove()" src="https://sojpublicdata.blob.core.windows.net/jerseymet/Satellite10.JPG" alt="Jersey Met satellite picture" loading="lazy" style="width:100%;border-radius:10px" /><figcaption class="small muted">Satellite</figcaption></figure>
+    </section>
+    <p class="source">Source: <a href={w?.sourceUrl} target="_blank" rel="noopener">Jersey Met, Government of Jersey</a>{w?.lastUpdated && ` · checked ${fmtDateTime(w.lastUpdated)}`}.</p>
+  </div>
+</Layout>
+<style is:global>
+  .wx-now { display: flex; align-items: center; gap: 14px; margin: 10px 0; }
+  .wx-big { font-size: 3.4rem; color: var(--blue); }
+  .wx-temp { font-size: 2.4rem; font-weight: 800; line-height: 1; }
+  .tide-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .tide { font-size: .8rem; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); }
+  .tide.hw { background: color-mix(in srgb, var(--blue) 14%, var(--surface)); }
+</style>
+<script>
+  import { getData, esc } from '../lib/client';
+  // Warnings and the latest temperature change through the day, so fetch the latest copy.
+  getData('weather.json').then((w: any) => {
+    if (!w?.now) return;
+    const issued = document.getElementById('wx-issued');
+    if (issued && w.now.issued) issued.textContent = `Forecast issued ${w.now.issued} · ${w.now.date}`;
+    const now = document.getElementById('wx-now');
+    if (now && w.now.temp) now.textContent = w.now.temp;
+    const box = document.getElementById('wx-warnings');
+    if (box && Array.isArray(w.warnings)) {
+      box.innerHTML = w.warnings.map((x: any) => `<div class="notice ${/red|amber/i.test(x.colour) ? 'bad' : 'warn'}"><span class="ms" aria-hidden="true">warning</span><div><strong>${esc(x.colour)} warning: ${esc(x.type)}</strong><p class="small mb0">${esc(x.message)}</p><p class="tiny muted mb0">${esc(x.issued)}</p></div></div>`).join('');
+    }
+  }).catch(() => {});
+</script>

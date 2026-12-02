@@ -27,16 +27,16 @@ const ALL: Section[] = [
   { key: 'jobs', title: 'Jobs', subtitle: 'Private sector vacancies', icon: 'work', color: '#1E88E5', href: '/jobs/', group: 'work' },
   { key: 'govJobs', title: 'Gov Jobs', subtitle: 'Government of Jersey', icon: 'account_balance', color: '#3949AB', href: '/gov-jobs/', group: 'work' },
   { key: 'property', title: 'Property', subtitle: 'Buy & rent', icon: 'home_work', color: '#6D4C41', href: '/property/', group: 'work' },
+  { key: 'weather', title: 'Weather & Tides', subtitle: 'Jersey Met forecast', icon: 'partly_cloudy_day', color: '#0277BD', href: '/weather/', group: 'live' },
+  { key: 'webcams', title: 'Webcams', subtitle: "St Ouen's Bay live", icon: 'videocam', color: '#00838F', href: '/webcams/', group: 'live' },
+  { key: 'bins', title: 'Bin Day', subtitle: 'Collections by parish', icon: 'delete', color: '#2E7D32', href: '/bins/', group: 'info' },
+  { key: 'pharmacy', title: 'Pharmacies', subtitle: 'Who is open now', icon: 'local_pharmacy', color: '#00897B', href: '/pharmacy/', group: 'info' },
+  { key: 'emergency', title: 'Emergency', subtitle: 'Useful numbers', icon: 'emergency', color: '#C62828', href: '/emergency/', group: 'info' },
   { key: 'bookmarks', title: 'Saved', subtitle: 'Your saved jobs & homes', icon: 'bookmark', color: '#00897B', href: '/bookmarks/', group: 'work' },
 ];
 
 /** Sections still being built, shown on the home page as "coming soon". */
-export const COMING: { title: string; icon: string }[] = [
-  { title: 'Bin Day', icon: 'delete' },
-  { title: 'Pharmacies', icon: 'local_pharmacy' },
-  { title: 'Weather & Tides', icon: 'waves' },
-  { title: 'Webcams', icon: 'videocam' },
-];
+export const COMING: { title: string; icon: string }[] = [];
 
 export function sections(features: Record<string, { enabled: boolean }> = {}): Section[] {
   return ALL.filter((s) => {

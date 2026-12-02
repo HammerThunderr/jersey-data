@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { telHref } from '../lib/format';
+
+// Rubbish and recycling are collected by each parish, so each parish's page has the days.
+const PARISHES = [
+  { name: 'Grouville', phone: '01534 852225', url: 'https://grouville.je/refuse-and-glass-collection/' },
+  { name: 'St Brelade', phone: '01534 741141', url: 'https://stbrelade.je/refuse-collection/' },
+  { name: 'St Clement', phone: '01534 854724', url: 'https://stclement.je/refuse-collection/' },
+  { name: 'St Helier', phone: '01534 811811', url: 'https://sthelier.je/refuse-collection/' },
+  { name: 'St John', phone: '01534 861999', url: 'https://stjohn.je/refuse-collection/' },
+  { name: 'St Lawrence', phone: '01534 861672', url: 'https://stlawrence.je/refuse-and-recycling/' },
+  { name: 'St Martin', phone: '01534 853951', url: 'https://stmartin.je/refuse-collection/' },
+  { name: 'St Mary', phone: '01534 482700', url: 'https://stmary.je/refuse-and-recycling/' },
+  { name: 'St Ouen', phone: '01534 481619', url: 'https://stouen.je/refuse-collection/' },
+  { name: 'St Peter', phone: '01534 481236', url: 'https://stpeter.je/refuse-collection/' },
+  { name: 'St Saviour', phone: '01534 735864', url: 'https://stsaviour.je/refuse-and-recycling/' },
+  { name: 'Trinity', phone: '01534 865345', url: 'https://parishoftrinity.je/refuse-collection/' },
+];
+---
+<Layout title="Jersey Bin Collection Days by Parish" description="Find your rubbish, recycling and glass collection day in Jersey. Links and phone numbers for all 12 parishes." section="bins">
+  <PageHead title="Bin day" sub="Rubbish and recycling collections by parish" icon="delete" />
+  <div class="wrap">
+    <div class="notice"><Icon name="info" /><p>In Jersey your parish collects your rubbish and recycling, and each parish sets its own days. Pick your parish to see its collection page. We'll remember your choice.</p></div>
+    <div class="grid" id="parishes">
+      {PARISHES.map((p) => (
+        <div class="card" data-parish={p.name}>
+          <div class="flex between"><strong>{p.name}</strong><span class="tag ok" data-mine hidden>Your parish</span></div>
+          <div class="btn-row" style="margin-top:8px">
+            <a class="btn sm" href={p.url} target="_blank" rel="noopener"><Icon name="calendar_month" /> Collection days</a>
+            <a class="btn ghost sm" href={telHref(p.phone)}><Icon name="call" /> {p.phone}</a>
+          </div>
+          <button class="linkish tiny" type="button" data-set>Set as my parish</button>
+        </div>
+      ))}
+    </div>
+    <section class="section card pad-lg">
+      <h2>Glass, recycling and bigger items</h2>
+      <ul class="small">
+        <li><a href="https://www.gov.je/Environment/WasteReduceReuseRecycle/WhyRecycle/Pages/GlassCollection.aspx" target="_blank" rel="noopener">Glass collections</a> (Government of Jersey)</li>
+        <li><a href="https://www.gov.je/Environment/WasteReduceReuseRecycle/WhyRecycle/Pages/RubbishCollections.aspx" target="_blank" rel="noopener">Rubbish collections explained</a></li>
+        <li><a href="https://www.gov.je/Environment/WasteReduceReuseRecycle/WhyRecycle/Pages/ParishRecyclingFacilities.aspx" target="_blank" rel="noopener">Parish recycling facilities</a></li>
+      </ul>
+    </section>
+    <p class="source">Collection days come from each parish. Bank holiday collections can change, so check your parish page.</p>
+  </div>
+</Layout>
+<style>
+  .linkish { background: none; border: 0; padding: 0; margin-top: 8px; color: var(--link, var(--red)); cursor: pointer; }
+  .card[data-mine-on] { border-color: var(--red); }
+</style>
+<script>
+  import { store } from '../lib/client';
+  const cards = [...document.querySelectorAll<HTMLElement>('#parishes .card')];
+  const grid = document.getElementById('parishes')!;
+  const show = () => {
+    const mine = store.get<string>('parish', '');
+    for (const c of cards) {
+      const on = c.dataset.parish === mine;
+      c.toggleAttribute('data-mine-on', on);
+      c.querySelector<HTMLElement>('[data-mine]')!.hidden = !on;
+      c.querySelector<HTMLElement>('[data-set]')!.textContent = on ? 'Forget my parish' : 'Set as my parish';
+      if (on) grid.prepend(c);
+    }
+    if (!mine) cards.forEach((c) => grid.append(c));
+  };
+  cards.forEach((c) => c.querySelector('[data-set]')!.addEventListener('click', () => {
+    const mine = store.get<string>('parish', '');
+    store.set('parish', mine === c.dataset.parish ? '' : c.dataset.parish!);
+    show();
+  }));
+  show();
+</script>

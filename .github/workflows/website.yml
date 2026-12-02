@@ -14,7 +14,7 @@ name: Website (build & publish)
 
 on:
   workflow_run:
-    workflows: [Jobs, Property, Events, News, Roadworks]
+    workflows: [Jobs, Property, Events, News, Roadworks, Pharmacies]
     types: [completed]
   push:
     branches: [main]

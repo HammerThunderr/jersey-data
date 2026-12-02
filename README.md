@@ -10,7 +10,10 @@ behind **Jersey Now** (by Hammer Labs, makers of Manx One).
   - `events/visit_jersey.py` — what's on, from Visit Jersey's events listings
   - `news/news.py` — headlines from local publishers' RSS feeds
   - `roads/roadworks.py` — roadworks and closures from m.gov.je
+  - `daily/weather.py` — Jersey Met forecast, warnings and tide times (hourly)
+  - `daily/pharmacies.py` — pharmacy opening hours from gov.je (daily)
 - Live flights, sailings and buses are read by the browser straight from Ports of Jersey and the Government of Jersey's open bus data.
+- Bin days (parish websites), emergency numbers and the St Ouen's Bay webcam are fixed pages in `web/`.
 - `docs/` — the data files (also served by GitHub Pages)
 - `web/` — the website (Astro), published to Cloudflare Pages
 - `.github/workflows/` — runs the scrapers on a schedule and publishes the site

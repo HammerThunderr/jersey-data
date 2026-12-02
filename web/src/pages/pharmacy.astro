@@ -1,0 +1,82 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { telHref, mapsHref } from '../lib/format';
+
+const data = load<any>('pharmacies.json');
+const list: any[] = (data?.pharmacies ?? []).slice().sort((a: any, b: any) => a.name.localeCompare(b.name));
+const parishes = [...new Set(list.map((p) => p.parish).filter(Boolean))].sort();
+---
+<Layout title="Jersey Pharmacies – Opening Hours and Who's Open Now" description="Every community pharmacy in Jersey with opening hours, Sunday opening and which are open right now." section="pharmacy">
+  <PageHead title="Pharmacies" sub="Opening hours, and which are open now" icon="local_pharmacy" />
+  <div class="wrap narrow">
+    <div class="notice"><Icon name="info" /><p>Jersey has no 24-hour pharmacy. Out of hours, your GP's out-of-hours service (Jersey Doctors on Call) can help. In an emergency call <a href="tel:999">999</a>.</p></div>
+    <div class="chips" id="when">
+      <button class="chip" type="button" data-v="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-v="now" aria-pressed="false">Open now</button>
+      <button class="chip" type="button" data-v="sunday" aria-pressed="false">Open on Sunday</button>
+    </div>
+    <select class="input" id="parish" aria-label="Parish" style="margin-bottom:12px"><option value="">All parishes</option>{parishes.map((p) => <option>{p}</option>)}</select>
+    <div class="rows" id="list">
+      {list.map((p) => (
+        <div class="ph" data-hours={JSON.stringify(p.hours)} data-parish={p.parish || ''}>
+          <div class="grow">
+            <div class="flex between"><strong>{p.name}</strong><span class="tag" data-status></span></div>
+            <div class="small muted">{p.address}</div>
+            <div class="tiny" style="margin-top:4px">{p.hoursText.join(' · ')}</div>
+            <div class="btn-row" style="margin-top:6px">
+              {p.phone && <a class="btn ghost sm" href={telHref(p.phone)}><Icon name="call" /> {p.phone.replace('+44 (0) ', '0')}</a>}
+              <a class="btn ghost sm" href={mapsHref(`${p.name}, ${p.address}, Jersey`)} target="_blank" rel="noopener"><Icon name="map" /> Map</a>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>No pharmacies match.</p>
+    <p class="source">Source: <a href={data?.sourceUrl} target="_blank" rel="noopener">Government of Jersey pharmacy opening hours</a>. Bank holiday hours can differ — phone ahead.</p>
+  </div>
+</Layout>
+<script>
+  const DAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+  const rows = [...document.querySelectorAll<HTMLElement>('.ph')];
+  let mode = 'all';
+  const nowParts = () => {
+    const f = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'long', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    const g = (t: string) => f.find((x) => x.type === t)!.value;
+    return { day: g('weekday').toLowerCase(), hm: `${g('hour')}:${g('minute')}` };
+  };
+  const status = (h: any) => {
+    const { day, hm } = nowParts();
+    if (h[day] == null) return { open: false, text: 'Phone to check' };
+    const slots: string[][] = h[day];
+    const open = slots.find(([a, b]) => hm >= a && hm < b);
+    if (open) return { open: true, text: `Open until ${open[1]}` };
+    const next = slots.find(([a]) => hm < a);
+    return { open: false, text: next ? `Opens ${next[0]}` : 'Closed now' };
+  };
+  const run = () => {
+    const parish = (document.getElementById('parish') as HTMLSelectElement).value;
+    let n = 0;
+    for (const el of rows) {
+      const h = JSON.parse(el.dataset.hours!);
+      const s = status(h);
+      const tag = el.querySelector<HTMLElement>('[data-status]')!;
+      tag.textContent = s.text;
+      tag.className = `tag ${s.open ? 'ok' : ''}`;
+      const ok = (!parish || el.dataset.parish === parish) && (mode === 'all' || (mode === 'now' && s.open) || (mode === 'sunday' && (h.sunday || []).length > 0));
+      el.hidden = !ok;
+      if (ok) n++;
+    }
+    document.getElementById('empty')!.hidden = n > 0;
+  };
+  document.querySelectorAll<HTMLElement>('#when .chip').forEach((c) => c.addEventListener('click', () => {
+    mode = c.dataset.v!;
+    document.querySelectorAll('#when .chip').forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
+    run();
+  }));
+  document.getElementById('parish')!.addEventListener('change', run);
+  run();
+  setInterval(run, 60000);
+</script>
