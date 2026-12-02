@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-02T15:22:00+00:00",
+  "generated": "2026-12-02T15:43:25+00:00",
   "sources": [
    {
     "agent": "Quemard Estates",
@@ -2735,13 +2735,13 @@
    "price": 319000,
    "priceQualifier": "asking",
    "bedrooms": 2,
-   "bathrooms": 1,
+   "bathrooms": null,
    "propertyType": "apartment",
-   "address": "Kensington Place, St Helier",
+   "address": "St Helier",
    "locality": "St Helier",
    "parish": "St Helier",
-   "postcode": "JE2 3PA",
-   "qualification": "Entitled",
+   "postcode": null,
+   "qualification": null,
    "status": null,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
