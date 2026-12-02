@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T15:31:40.941738+00:00",
+ "lastUpdated": "2026-12-02T15:37:35.991462+00:00",
  "source": "Government of Jersey",
  "sourceUrl": "https://www.gov.je/Health/DoctorDentist/PharmacistsChemists/Pages/PharmacyOpeningHours.aspx",
  "pharmacies": [
@@ -261,7 +261,7 @@
    "name": "Carpathia Pharmacy",
    "address": "9 Charing Cross, St Helier, JE2 3RP",
    "parish": "St Helier",
-   "phone": "​+44 (0) 1534 887629",
+   "phone": "+44 (0) 1534 887629",
    "hoursText": [
     "Monday to Friday:",
     "8am to 7pm",
