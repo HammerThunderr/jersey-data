@@ -1,0 +1,47 @@
+name: Events
+
+# What's on, from Visit Jersey's events listings.
+
+on:
+  schedule:
+    - cron: '23 5,13 * * *'   # twice a day (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/events/**', '.github/workflows/events.yml']
+
+concurrency:
+  group: data-commit-events
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - name: What's on
+        run: python scripts/events/visit_jersey.py
+      - name: Commit (with retry)
+        # The new files replace whatever is on main; they're never merged
+        # line by line with another run's output.
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/out && cp docs/events.json /tmp/out/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in docs/events.json; do cp /tmp/out/$(basename $f) $f; done
+            git add docs/events.json
+            git diff --cached --quiet && { echo "No changes"; exit 0; }
+            git commit -q -m "events: update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

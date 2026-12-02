@@ -1,0 +1,123 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHead from '../../components/PageHead.astro';
+import Icon from '../../components/Icon.astro';
+import Off from '../../components/Off.astro';
+import { featureOff, load } from '../../lib/data';
+import { fmtDateTime, isoDay } from '../../lib/format';
+import { dateLabel, priceLabel, isLongRun, type JeEvent } from '../../lib/events';
+
+const off = featureOff('events');
+const data = load<any>('events.json');
+const today = isoDay();
+const list: JeEvent[] = (data?.events ?? []).filter((e: JeEvent) => e.end >= today);
+// one-off and short events first by date, long runs (exhibitions, trails) after
+const ordered = [...list.filter((e) => !isLongRun(e)), ...list.filter(isLongRun)].sort((a, b) => {
+  const na = a.dates.find((x) => x.date >= today)?.date ?? a.start;
+  const nb = b.dates.find((x) => x.date >= today)?.date ?? b.start;
+  return Number(isLongRun(a)) - Number(isLongRun(b)) || na.localeCompare(nb);
+});
+const cats = Object.entries(list.reduce<Record<string, number>>((m, e) => { e.categories.forEach((c) => (m[c] = (m[c] || 0) + 1)); return m; }, {}))
+  .sort((a, b) => b[1] - a[1]);
+---
+<Layout title="What's On in Jersey" description={`${list.length} upcoming events in Jersey: music, theatre, family days, markets, sport and festivals.`} section="events">
+  <PageHead title="What's On" sub={`${list.length} upcoming events across Jersey`} icon="event">
+    <span slot="meta">{data?.lastUpdated && `Updated ${fmtDateTime(data.lastUpdated)}`}</span>
+  </PageHead>
+  <div class="wrap">
+    {off ? <Off message={off} /> : (
+      <>
+        <div class="chips" id="when">
+          {[['all', 'Any time'], ['today', 'Today'], ['weekend', 'This weekend'], ['week', 'Next 7 days'], ['month', 'Next 30 days']].map(([v, l], i) => (
+            <button class="chip" type="button" data-value={v} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>
+          ))}
+        </div>
+        <div class="toolbar">
+          <div class="search"><Icon name="search" /><input id="q" type="search" placeholder="Event, venue or keyword" aria-label="Search events" /></div>
+          <select class="input" id="cat" aria-label="Type of event">
+            <option value="">All types</option>
+            {cats.map(([c, n]) => <option value={c}>{c} ({n})</option>)}
+          </select>
+          <label class="small flex"><input type="checkbox" id="free" /> Free only</label>
+        </div>
+        <p class="count-line"><span id="count">{list.length}</span> events</p>
+        <div class="grid" id="list">
+          {ordered.map((e) => (
+            <a class="card ev" href={`/events/${e.slug}/`} data-dates={e.dates.map((x) => x.date).join(',')} data-cats={e.categories.join('|')}
+              data-free={e.priceFrom === 0 ? '1' : '0'} data-search={`${e.title} ${e.venue} ${e.summary.slice(0, 200)} ${e.categories.join(' ')}`.toLowerCase()}>
+              {e.image && <img class="thumb" src={e.image} alt="" loading="lazy" referrerpolicy="no-referrer" />}
+              <div class="tiny strong ev-when">{dateLabel(e, today)}</div>
+              <div class="strong clamp-2">{e.title}</div>
+              <div class="small muted clamp-1">{e.venue}{e.parish && !e.venue.includes(e.parish) ? `, ${e.parish}` : ''}</div>
+              <div class="tags" style="margin-top:auto">
+                {priceLabel(e) && <span class="tag">{priceLabel(e)}</span>}
+                {e.categories.slice(0, 2).map((c) => <span class="tag info">{c}</span>)}
+              </div>
+            </a>
+          ))}
+        </div>
+        <p class="empty" id="empty" hidden><Icon name="search_off" />No events match. Try another day or type.</p>
+        <p class="source">Source: <a href={data?.sourceUrl} target="_blank" rel="noopener">Visit Jersey events listings</a>, where venues, parishes and organisers add their events. Check with the organiser before you go.</p>
+      </>
+    )}
+  </div>
+</Layout>
+
+<style is:global>
+  .ev { display: flex; flex-direction: column; gap: 4px; }
+  .ev .thumb { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-radius: 10px; margin-bottom: 6px; background: var(--surface-2); }
+  .ev .ev-when { color: var(--red); }
+  .clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+
+<script>
+  import { $$ } from '../../lib/client';
+  const list = document.getElementById('list');
+  if (list) {
+    const items = $$('#list > .ev');
+    const q = document.getElementById('q') as HTMLInputElement;
+    const cat = document.getElementById('cat') as HTMLSelectElement;
+    const free = document.getElementById('free') as HTMLInputElement;
+    const chips = $$('#when .chip');
+    let when = 'all';
+    const day = (n: number) => { const d = new Date(); d.setDate(d.getDate() + n); return d.toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); };
+    const range = (): [string, string] => {
+      const today = day(0);
+      if (when === 'today') return [today, today];
+      if (when === 'week') return [today, day(6)];
+      if (when === 'month') return [today, day(29)];
+      if (when === 'weekend') {
+        // Friday to Sunday; from today if the weekend has already started
+        const dow = new Date().getDay(); // 0 Sun … 6 Sat
+        const toSun = (7 - dow) % 7;
+        return [dow === 5 || dow === 6 || dow === 0 ? today : day(5 - dow), day(toSun)];
+      }
+      return [today, '9999'];
+    };
+    const params = new URLSearchParams(location.search);
+    if (params.get('cat')) cat.value = params.get('cat')!;
+    if (params.get('when')) when = params.get('when')!;
+    const run = () => {
+      const [from, to] = range();
+      const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const el of items) {
+        const dates = el.dataset.dates!.split(',');
+        const ok = dates.some((x) => x >= from && x <= to) &&
+          (!cat.value || el.dataset.cats!.split('|').includes(cat.value)) &&
+          (!free.checked || el.dataset.free === '1') &&
+          words.every((w) => el.dataset.search!.includes(w));
+        el.hidden = !ok;
+        if (ok) n++;
+      }
+      document.getElementById('count')!.textContent = String(n);
+      document.getElementById('empty')!.hidden = n > 0;
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.value === when)));
+    };
+    chips.forEach((c) => c.addEventListener('click', () => { when = c.dataset.value!; run(); }));
+    q.addEventListener('input', run);
+    cat.addEventListener('change', run);
+    free.addEventListener('change', run);
+    run();
+  }
+</script>

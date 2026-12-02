@@ -1,0 +1,69 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHead from '../../components/PageHead.astro';
+import Icon from '../../components/Icon.astro';
+import { load } from '../../lib/data';
+import { isoDay, excerpt, telHref, mapsHref } from '../../lib/format';
+import { dateLabel, priceLabel, shortDay, isLongRun, type JeEvent } from '../../lib/events';
+
+export function getStaticPaths() {
+  const all: JeEvent[] = load<any>('events.json')?.events ?? [];
+  return all.map((ev) => ({ params: { slug: ev.slug }, props: { ev } }));
+}
+const { ev } = Astro.props as { ev: JeEvent };
+const today = isoDay();
+const upcoming = ev.dates.filter((x) => x.date >= today);
+const price = priceLabel(ev);
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: ev.title,
+  description: ev.summary,
+  startDate: ev.dates[0].start ? `${ev.dates[0].date}T${ev.dates[0].start}` : ev.dates[0].date,
+  endDate: ev.end,
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  ...(ev.image ? { image: [ev.image] } : {}),
+  location: { '@type': 'Place', name: ev.venue || 'Jersey', address: { '@type': 'PostalAddress', streetAddress: ev.address, addressLocality: ev.parish || 'Jersey', addressCountry: 'JE' } },
+  ...(ev.priceFrom != null ? { offers: { '@type': 'Offer', price: ev.priceFrom, priceCurrency: 'GBP', url: ev.website || ev.url } } : {}),
+  ...(ev.organiser ? { organizer: { '@type': 'Organization', name: ev.organiser } } : {}),
+};
+---
+<Layout title={`${ev.title} – ${dateLabel(ev, today)}`} description={excerpt(`${dateLabel(ev, today)} at ${ev.venue}. ${ev.summary}`, 155)} section="events" image={ev.image || undefined} jsonld={jsonld}>
+  <PageHead title={ev.title} sub={`${dateLabel(ev, today)}${ev.venue ? ' · ' + ev.venue : ''}`} icon="event" crumbs={[{ href: '/events/', label: "What's On" }]} />
+  <div class="wrap">
+    <div class="split">
+      <article class="card pad-lg">
+        {ev.image && <img src={ev.image} alt="" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px" referrerpolicy="no-referrer" />}
+        <div class="tags">{ev.categories.map((c) => <span class="tag info">{c}</span>)}</div>
+        <p>{ev.summary}</p>
+        {!isLongRun(ev) && upcoming.length > 1 && (
+          <>
+            <h3>Dates</h3>
+            <ul class="plain-list">{upcoming.slice(0, 30).map((x) => <li>{shortDay(x.date)}{x.start && ` · ${x.start}${x.end ? `–${x.end}` : ''}`}</li>)}</ul>
+          </>
+        )}
+        {ev.facilities.length > 0 && <p class="small muted">{ev.facilities.join(' · ')}</p>}
+      </article>
+      <aside class="stack sticky">
+        <div class="card">
+          <dl class="kv">
+            <dt>When</dt><dd>{dateLabel(ev, today)}{upcoming[0]?.end && !isLongRun(ev) && upcoming.length === 1 ? `–${upcoming[0].end}` : ''}</dd>
+            {ev.venue && <><dt>Where</dt><dd>{ev.venue}{ev.address && <><br /><span class="small muted">{ev.address}</span></>}</dd></>}
+            {price && <><dt>Price</dt><dd>{price}</dd></>}
+            {ev.booking && <><dt>Booking</dt><dd>Booking needed</dd></>}
+            {ev.organiser && <><dt>Organiser</dt><dd>{ev.organiser}</dd></>}
+            {ev.phone && <><dt>Phone</dt><dd><a href={telHref(ev.phone)}>{ev.phone}</a></dd></>}
+            {ev.bus.length > 0 && <><dt>Buses</dt><dd>Routes {ev.bus.join(', ')}</dd></>}
+          </dl>
+          <div class="btn-row">
+            {ev.website && <a class="btn" href={ev.website} target="_blank" rel="noopener"><Icon name="open_in_new" /> Tickets & details</a>}
+            {ev.lat && ev.lng && <a class="btn ghost sm" href={mapsHref(`${ev.lat},${ev.lng}`)} target="_blank" rel="noopener"><Icon name="map" /> Map</a>}
+            <a class="btn ghost sm" href={ev.url} target="_blank" rel="noopener">Visit Jersey listing</a>
+          </div>
+          <p class="tiny muted mb0">Details from Visit Jersey. Check with the organiser before you go.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDateTime, fmtTime } from '../lib/format';
+import { news } from '../lib/news';
+
+const items = news();
+const sources = [...new Set(items.map((i) => i.source))];
+const updated = load<any>('news.json')?.lastUpdated;
+---
+<Layout title="Jersey News" description="The latest Jersey news headlines from local publishers and the Government of Jersey, in one place." section="news">
+  <PageHead title="News" sub="Latest Jersey headlines from local publishers" icon="newspaper">
+    <span slot="meta">{updated && `Updated ${fmtDateTime(updated)}`}</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div class="chips" id="src">
+      <button class="chip" type="button" data-value="" aria-pressed="true">All</button>
+      {sources.map((s) => <button class="chip" type="button" data-value={s} aria-pressed="false">{s}</button>)}
+    </div>
+    <div class="rows" id="list">
+      {items.map((n) => (
+        <a href={n.link} target="_blank" rel="noopener" data-src={n.source}>
+          {n.image ? <img class="news-thumb" src={n.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" /> : null}
+          <div class="grow">
+            <div class="strong">{n.title}</div>
+            {n.summary && <div class="small muted clamp-2">{n.summary}</div>}
+            <div class="tiny muted">{n.source} · <time datetime={n.published} data-ago>{fmtTime(n.published)}</time></div>
+          </div>
+        </a>
+      ))}
+    </div>
+    <p class="source">Headlines link to the original stories on {sources.join(', ')}. Jersey Now shows headlines only and isn't connected to these publishers.</p>
+  </div>
+</Layout>
+<style is:global>
+  .news-thumb { width: 96px; height: 64px; object-fit: cover; border-radius: 8px; flex-shrink: 0; background: var(--surface-2); }
+</style>
+<script>
+  import { $$, ago } from '../lib/client';
+  const rows = $$('#list > a');
+  const chips = $$('#src .chip');
+  chips.forEach((c) => c.addEventListener('click', () => {
+    chips.forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
+    rows.forEach((r) => (r.hidden = !!c.dataset.value && r.dataset.src !== c.dataset.value));
+  }));
+  document.querySelectorAll<HTMLTimeElement>('time[data-ago]').forEach((t) => (t.textContent = ago(t.dateTime)));
+</script>

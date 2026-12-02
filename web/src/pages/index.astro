@@ -5,6 +5,9 @@ import { sections, GROUPS, COMING } from '../lib/nav';
 import { features, load } from '../lib/data';
 import { jobs, govJobs } from '../lib/jobs';
 import { priceText, typeLabel, place, statusLabel, type Listing } from '../lib/property';
+import { news } from '../lib/news';
+import { dateLabel, isLongRun, type JeEvent } from '../lib/events';
+import { isoDay, fmtTime } from '../lib/format';
 
 const all = sections(features());
 const groups = Object.entries(GROUPS)
@@ -19,6 +22,14 @@ const props = allProps
   .filter((l) => !statusLabel(l.status) && l.category === 'residential')
   .sort((a, b) => String(b.firstSeen).localeCompare(String(a.firstSeen)) || (b.price ?? 0) - (a.price ?? 0))
   .slice(0, 6);
+const today = isoDay();
+const topNews = news().slice(0, 6);
+const soon = ((load<any>('events.json')?.events ?? []) as JeEvent[])
+  .filter((e) => !isLongRun(e) && e.end >= today)
+  .map((e) => ({ e, next: e.dates.find((x) => x.date >= today)!.date }))
+  .sort((a, b) => a.next.localeCompare(b.next))
+  .slice(0, 6)
+  .map((x) => x.e);
 const forSale = allProps.filter((l) => l.listingType === 'sale').length;
 const toRent = allProps.filter((l) => l.listingType === 'rent').length;
 
@@ -36,7 +47,7 @@ const jsonld = {
       <div>
         <p class="eyebrow">Jersey · Channel Islands</p>
         <h1>The whole island,<br /><span>in one place.</span></h1>
-        <p class="lead">Every job, home for sale and rental we can find in Jersey — gathered from gov.je and local estate agents, and checked every day. Buses, flights, what's on and more are on the way.</p>
+        <p class="lead">Jersey's news, what's on, jobs and every home for sale or to rent we can find — gathered from local sources and kept up to date through the day. Buses, flights and more are on the way.</p>
       </div>
       <div class="card stats">
         <a href="/jobs/"><strong>{allJobs.length}</strong><span>private sector jobs</span></a>
@@ -62,6 +73,37 @@ const jsonld = {
         </div>
       </section>
     ))}
+
+    <div class="grid two section">
+      <section>
+        <div class="section-title"><h2>Latest news</h2><a href="/news/">All news →</a></div>
+        <div class="rows">
+          {topNews.map((n) => (
+            <a href={n.link} target="_blank" rel="noopener">
+              {n.image ? <img class="news-thumb" src={n.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" /> : null}
+              <div class="grow">
+                <div class="strong clamp-2">{n.title}</div>
+                <div class="tiny muted">{n.source} · <time datetime={n.published} data-ago>{fmtTime(n.published)}</time></div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section>
+        <div class="section-title"><h2>Coming up</h2><a href="/events/">What's On →</a></div>
+        <div class="rows">
+          {soon.map((e) => (
+            <a href={`/events/${e.slug}/`}>
+              <span class="dot-ic" style="--c:#5E35B1"><Icon name="event" /></span>
+              <div class="grow">
+                <div class="strong clamp-2">{e.title}</div>
+                <div class="tiny muted">{dateLabel(e, today)}{e.venue && ` · ${e.venue}`}</div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
 
     <div class="grid two section">
       <section>
@@ -155,4 +197,9 @@ const jsonld = {
   .tile-s { font-size: 0.76rem; color: var(--text-2); line-height: 1.25; }
   .dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 14%, transparent); color: var(--c); flex-shrink: 0; }
   .chip[aria-disabled] { cursor: default; opacity: 0.8; }
+  .news-thumb { width: 64px; height: 48px; object-fit: cover; border-radius: 8px; flex-shrink: 0; background: var(--surface-2); }
 </style>
+<script>
+  import { ago } from '../lib/client';
+  document.querySelectorAll<HTMLTimeElement>('time[data-ago]').forEach((t) => (t.textContent = ago(t.dateTime)));
+</script>

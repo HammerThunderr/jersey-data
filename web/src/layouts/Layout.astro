@@ -23,7 +23,7 @@ const fullTitle = title === 'Jersey Now' ? 'Jersey Now — Jersey in one place' 
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const ogImage = image || new URL('/icon-512.png', Astro.site).toString();
 const iconUrl = `https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0&icon_names=${[...ICONS].sort().join(',')}&display=block`;
-const quick = ['jobs', 'govJobs', 'property'].map(sectionByKey).filter((s) => all.includes(s));
+const quick = ['news', 'jobs', 'property', 'events'].map(sectionByKey).filter((s) => all.includes(s));
 const groups = Object.entries(GROUPS).map(([g, label]) => ({ label, items: all.filter((s) => s.group === g) })).filter((g) => g.items.length);
 ---
 <!doctype html>
