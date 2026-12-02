@@ -13,6 +13,9 @@ name: Website (build & publish)
 # canonical links and the sitemap (default https://jersey-now.pages.dev).
 
 on:
+  workflow_run:
+    workflows: [Jobs, Property]
+    types: [completed]
   push:
     branches: [main]
     paths:

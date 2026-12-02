@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import common  # noqa: E402
 import acquaint  # noqa: E402
+import generic  # noqa: E402
 
 DISCLAIMER = (
     "Listings collected from Jersey estate agents' websites. Always confirm price, "
@@ -26,7 +27,7 @@ DISCLAIMER = (
     "not an estate agent and is not affiliated with any agency listed."
 )
 
-SYSTEMS = [acquaint]
+SYSTEMS = [acquaint, generic]
 
 
 def main():
@@ -63,9 +64,13 @@ def main():
     seen = set()
     out = []
     for l in listings:
-        if l["id"] in seen:
+        # Same agent, address, price and beds listed twice (some sites repeat a
+        # listing under a second link).
+        twin = (l["agent"], (l.get("address") or "").lower(), l.get("price"), l.get("bedrooms"), l["listingType"])
+        if l["id"] in seen or twin in seen:
             continue
         seen.add(l["id"])
+        seen.add(twin)
         prev = old.get(l["id"])
         l["firstSeen"] = (prev or {}).get("firstSeen") or today
         l["lastSeen"] = today
