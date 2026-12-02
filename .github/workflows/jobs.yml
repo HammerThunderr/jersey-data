@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/jobs/**']
+    paths: ['scripts/jobs/**', '.github/workflows/jobs.yml']
 
 concurrency:
   group: data-commit-jobs
@@ -33,14 +33,19 @@ jobs:
         run: python scripts/jobs/gov_jobs.py
         continue-on-error: true
       - name: Commit (with retry)
+        # The new files replace whatever is on main; they're never merged
+        # line by line with another run's output.
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/jobs.json docs/gov_jobs.json
-          git diff --cached --quiet && { echo "No changes"; exit 0; }
-          git commit -m "jobs: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          mkdir -p /tmp/out && cp docs/jobs.json docs/gov_jobs.json /tmp/out/
           for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in docs/jobs.json docs/gov_jobs.json; do cp /tmp/out/$(basename $f) $f; done
+            git add docs/jobs.json docs/gov_jobs.json
+            git diff --cached --quiet && { echo "No changes"; exit 0; }
+            git commit -q -m "jobs: update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
             sleep $((i * 7))
           done
           exit 1
