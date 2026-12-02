@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T11:41:08.424935+00:00",
+ "lastUpdated": "2026-12-02T14:29:00.781742+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 58,
+ "totalCount": 60,
  "jobs": [
+  {
+   "id": "1379370155",
+   "title": "Teacher of Mathematics and Computer Science - JCG",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "JCG School",
+   "posted": "2026-12-02",
+   "url": "https://careers.gov.je/job/Teacher-of-Mathematics-and-Computer-Science-JCG/1379370155/"
+  },
+  {
+   "id": "1379368555",
+   "title": "Site Advisor",
+   "department": "Infrastructure and Environment",
+   "area": "Energy Recovery Facility",
+   "posted": "2026-12-02",
+   "url": "https://careers.gov.je/job/Site-Advisor/1379368555/"
+  },
   {
    "id": "1379362555",
    "title": "Head of Religious Studies - JCG",
