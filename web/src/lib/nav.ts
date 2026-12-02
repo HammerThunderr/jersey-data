@@ -21,7 +21,7 @@ const ALL: Section[] = [
   { key: 'news', title: 'News', subtitle: 'Latest headlines', icon: 'newspaper', color: '#673AB7', href: '/news/', group: 'live' },
   { key: 'events', title: "What's On", subtitle: 'Events', icon: 'event', color: '#5E35B1', href: '/events/', group: 'out' },
   { key: 'roadworks', title: 'Roadworks', subtitle: 'Closures & delays', icon: 'remove_road', color: '#C62828', href: '/roadworks/', group: 'live' },
-  { key: 'bus', title: 'Buses', subtitle: 'Live bus map', icon: 'directions_bus', color: '#00695C', href: '/bus/', group: 'travel' },
+  { key: 'bus', title: 'Buses', subtitle: 'Live map & buses to your stop', icon: 'directions_bus', color: '#00695C', href: '/bus/', group: 'travel' },
   { key: 'flights', title: 'Flights', subtitle: 'Live arrivals & departures', icon: 'flight_takeoff', color: '#0097A7', href: '/flights/', group: 'travel' },
   { key: 'ferries', title: 'Ferries', subtitle: 'Live sailings', icon: 'directions_boat', color: '#3949AB', href: '/ferries/', group: 'travel' },
   { key: 'jobs', title: 'Jobs', subtitle: 'Private sector vacancies', icon: 'work', color: '#1E88E5', href: '/jobs/', group: 'work' },

@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
 import Icon from '../components/Icon.astro';
 ---
-<Layout title="Live Jersey Bus Tracker" description="See every LibertyBus bus in Jersey on a live map, find bus stops near you, and get to the timetables." section="bus">
-  <PageHead title="Buses" sub="Every LibertyBus bus on a live map" icon="directions_bus">
+<Layout title="Live Jersey Bus Tracker" description="See every LibertyBus bus in Jersey on a live map, find any bus stop and see which buses are on their way to it." section="bus">
+  <PageHead title="Buses" sub="Live bus map, and buses on their way to your stop" icon="directions_bus">
     <span slot="meta" id="updated">Loading…</span>
   </PageHead>
   <div class="wrap">
@@ -14,6 +14,11 @@ import Icon from '../components/Icon.astro';
       <a class="btn ghost sm" href="https://libertybus.je/timetables" target="_blank" rel="noopener"><Icon name="schedule" /> Timetables</a>
       <a class="btn ghost sm" href="https://libertybus.je/" target="_blank" rel="noopener"><Icon name="route" /> Plan a journey</a>
     </div>
+    <div class="stop-find">
+      <input class="input" id="stop-q" type="search" placeholder="Find a bus stop by name or number" aria-label="Find a bus stop" autocomplete="off" />
+      <div class="rows" id="stop-results" hidden></div>
+    </div>
+    <div id="stop-panel" hidden></div>
     <div id="map" class="bus-map" role="region" aria-label="Map of buses"></div>
     <p class="small muted" id="count"></p>
     <div id="stops"></div>
@@ -33,12 +38,17 @@ import Icon from '../components/Icon.astro';
   .route-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px; }
   .route-grid button { display: flex; gap: 10px; align-items: center; text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 8px 10px; color: var(--text); cursor: pointer; font: inherit; }
   .route-grid button[aria-pressed='true'] { border-color: var(--red); box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 25%, transparent); }
+  .stop-find { position: relative; margin-bottom: 12px; }
+  .stop-find .rows { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 5; box-shadow: var(--shadow-lg); max-height: 320px; overflow: auto; }
+  .stop-find button, #stops button { all: unset; box-sizing: border-box; display: flex; gap: 10px; align-items: center; width: 100%; cursor: pointer; }
+  #stop-panel { margin-bottom: 12px; }
+  .eta { font-weight: 800; white-space: nowrap; }
   .rbadge { min-width: 38px; padding: 4px 6px; border-radius: 8px; color: #fff; font-weight: 800; text-align: center; text-shadow: 0 0 2px rgba(0,0,0,.5); }
 </style>
 
 <script>
   import { createMap, busIcon, L } from '../lib/map';
-  import { esc, ic } from '../lib/client';
+  import { esc, ic, store } from '../lib/client';
   const API = 'https://sojbuslivetimespublic.azurewebsites.net/api/Values/v1/';
   const map = createMap(document.getElementById('map')!);
   const layer = L.layerGroup().addTo(map);
@@ -82,8 +92,12 @@ import Icon from '../components/Icon.astro';
 
   const load = async () => {
     try {
-      const j = await (await fetch(`${API}GetMin/180/49.21/-2.13/40000/500`)).json();
-      const buses: Bus[] = (j.minimumInfoUpdates || []).filter((b: Bus) => b.cat === 'Public Bus' && (!routeSel.value || b.line.toUpperCase() === routeSel.value.toUpperCase()));
+      const first = !allStops.length;
+      const j = await (await fetch(`${API}GetMin/180/49.21/-2.13/${first ? '30000/3000' : '1/1'}`)).json();
+      if (first && j.stops?.length) { allStops = j.stops; paintAllStops(); }
+      lastBuses = (j.minimumInfoUpdates || []).filter((b: Bus) => b.cat === 'Public Bus');
+      paintStop();
+      const buses = lastBuses.filter((b) => !routeSel.value || b.line.toUpperCase() === routeSel.value.toUpperCase());
       layer.clearLayers();
       for (const b of buses) {
         L.marker([b.lat, b.lon], { icon: busIcon(colour(b.line), b.line, b.bearing), title: `Route ${b.line}` })
@@ -97,6 +111,88 @@ import Icon from '../components/Icon.astro';
     }
   };
 
+  // ---- Bus stops and buses on their way ----
+  type Stop = { StopNumber: number; StopName: string; Latitude: number; Longitude: number; DistanceAwayInMetres?: number };
+  let allStops: Stop[] = [];
+  let lastBuses: Bus[] = [];
+  let chosen: Stop | null = null;
+  const allStopsLayer = L.layerGroup();
+  const toRad = (d: number) => (d * Math.PI) / 180;
+  const km = (a: number, b: number, c: number, d: number) => {
+    const x = toRad(d - b) * Math.cos(toRad((a + c) / 2)), y = toRad(c - a);
+    return Math.sqrt(x * x + y * y) * 6371;
+  };
+  const bearingTo = (a: number, b: number, c: number, d: number) => {
+    const y = Math.sin(toRad(d - b)) * Math.cos(toRad(c));
+    const x = Math.cos(toRad(a)) * Math.sin(toRad(c)) - Math.sin(toRad(a)) * Math.cos(toRad(c)) * Math.cos(toRad(d - b));
+    return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
+  };
+
+  /** Buses that are near the stop and pointing towards it, with a rough
+   *  arrival estimate from straight-line distance (roads wind, so x1.4) at
+   *  an average 22 km/h. It's a guide, not a timetable. */
+  const coming = (s: Stop) => lastBuses
+    .map((b) => {
+      const d = km(b.lat, b.lon, s.Latitude, s.Longitude);
+      const diff = Math.abs(((bearingTo(b.lat, b.lon, s.Latitude, s.Longitude) - b.bearing + 540) % 360) - 180);
+      return { b, d, ok: d < 0.15 || (d <= 6 && diff <= 60), mins: Math.max(1, Math.round(((d * 1.4) / 22) * 60)) };
+    })
+    .filter((x) => x.ok)
+    .sort((a, b) => a.d - b.d)
+    .slice(0, 8);
+
+  const paintStop = () => {
+    const box = document.getElementById('stop-panel')!;
+    if (!chosen) { box.hidden = true; return; }
+    const list = coming(chosen);
+    box.hidden = false;
+    box.innerHTML = `<div class="card">
+      <div class="flex between"><div><h2 class="mb0">${esc(chosen.StopName)}</h2><div class="tiny muted">Stop ${chosen.StopNumber}</div></div>
+      <button class="btn ghost sm" type="button" id="stop-close">${ic('close')} Close</button></div>
+      <h3 class="small strong" style="margin-top:10px">Buses on their way</h3>
+      ${list.length ? `<div class="rows">${list.map(({ b, d, mins }) => `<div><span class="rbadge" style="background:${colour(b.line)}">${esc(b.line)}</span><div class="grow"><div class="strong">${esc(routeNames.get(b.line) || routeNames.get(b.line.toUpperCase()) || 'Route ' + b.line)}</div><div class="tiny muted">${d < 0.15 ? 'At or next to the stop' : `${d.toFixed(1)} km away · ${esc(b.direction)}`}</div></div><span class="eta">${d < 0.15 ? 'Here' : `~${mins} min`}</span></div>`).join('')}</div>`
+        : '<p class="small muted">No buses are heading this way right now.</p>'}
+      <p class="tiny muted mb0" style="margin-top:8px">Worked out from where each bus is now, so times are a rough guide. Not every bus shown will stop here — check the <a href="https://libertybus.je/timetables" target="_blank" rel="noopener">timetable</a>.</p>
+    </div>`;
+    box.querySelector('#stop-close')!.addEventListener('click', () => { chosen = null; store.set('bus:stop', null); paintStop(); });
+  };
+
+  const choose = (s: Stop, fly = true) => {
+    chosen = s;
+    store.set('bus:stop', s);
+    paintStop();
+    if (fly) map.setView([s.Latitude, s.Longitude], 15);
+    document.getElementById('stop-panel')!.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  const stopRow = (s: Stop, extra = '') => `<button type="button" data-stop="${s.StopNumber}"><span class="dot-ic">${ic('signpost')}</span><span class="grow"><span class="strong" style="display:block">${esc(s.StopName)}</span><span class="tiny muted">Stop ${s.StopNumber}${extra}</span></span></button>`;
+  const wire = (root: HTMLElement, list: Stop[]) => root.querySelectorAll<HTMLButtonElement>('[data-stop]').forEach((el) =>
+    el.addEventListener('click', () => { const s = list.find((x) => String(x.StopNumber) === el.dataset.stop); if (s) choose(s); }));
+
+  const paintAllStops = () => {
+    allStopsLayer.clearLayers();
+    for (const s of allStops) {
+      L.circleMarker([s.Latitude, s.Longitude], { radius: 5, color: '#0b6e79', fillColor: '#fff', fillOpacity: 1, weight: 2 })
+        .bindTooltip(esc(s.StopName)).on('click', () => choose(s, false)).addTo(allStopsLayer);
+    }
+    const show = () => (map.getZoom() >= 15 ? allStopsLayer.addTo(map) : allStopsLayer.remove());
+    map.on('zoomend', show);
+    show();
+  };
+
+  const q = document.getElementById('stop-q') as HTMLInputElement;
+  const results = document.getElementById('stop-results')!;
+  q.addEventListener('input', () => {
+    const t = q.value.trim().toLowerCase();
+    if (!t) { results.hidden = true; return; }
+    const hits = allStops.filter((s) => s.StopName.toLowerCase().includes(t) || String(s.StopNumber).startsWith(t)).slice(0, 12);
+    results.hidden = false;
+    results.innerHTML = hits.length ? hits.map((s) => `<div>${stopRow(s)}</div>`).join('') : '<p class="small muted" style="padding:8px">No stop found.</p>';
+    wire(results, hits);
+    results.querySelectorAll('[data-stop]').forEach((el) => el.addEventListener('click', () => { results.hidden = true; q.value = ''; }));
+  });
+  document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.stop-find')) results.hidden = true; });
+
   document.getElementById('near')!.addEventListener('click', () => {
     const box = document.getElementById('stops')!;
     if (!navigator.geolocation) { box.innerHTML = '<p class="notice">Your browser can\'t share your location.</p>'; return; }
@@ -105,14 +201,14 @@ import Icon from '../components/Icon.astro';
       const { latitude: lat, longitude: lon } = pos.coords;
       try {
         const j = await (await fetch(`${API}0/${lat.toFixed(5)}/${lon.toFixed(5)}/600/12`)).json();
-        const stops = j.stops || [];
+        const stops: Stop[] = j.stops || [];
         stopLayer.clearLayers();
         L.circleMarker([lat, lon], { radius: 7, color: '#1565c0', fillOpacity: 0.9 }).addTo(stopLayer).bindPopup('You are here');
-        stops.forEach((s: any) => L.circleMarker([s.Latitude, s.Longitude], { radius: 6, color: '#0b6e79', fillColor: '#fff', fillOpacity: 1, weight: 3 }).addTo(stopLayer).bindPopup(`<strong>${esc(s.StopName)}</strong><br>Stop ${s.StopNumber}`));
-        map.setView([lat, lon], 15);
+        map.setView([lat, lon], 16);
         box.innerHTML = stops.length
-          ? `<h2>Bus stops near you</h2><div class="rows">${stops.map((s: any) => `<div><span class="dot-ic">${ic('signpost')}</span><div class="grow"><div class="strong">${esc(s.StopName)}</div><div class="tiny muted">Stop ${s.StopNumber} · ${s.DistanceAwayInMetres} m away</div></div></div>`).join('')}</div>`
+          ? `<h2>Bus stops near you</h2><p class="small muted">Pick a stop to see buses on their way.</p><div class="rows">${stops.map((s) => `<div>${stopRow(s, ` · ${s.DistanceAwayInMetres} m away`)}</div>`).join('')}</div>`
           : '<p class="notice">No bus stops within 600 m. Try zooming the map out.</p>';
+        wire(box, stops);
       } catch {
         box.innerHTML = '<p class="notice">Nearby stops couldn\'t be loaded just now.</p>';
       }
@@ -120,6 +216,7 @@ import Icon from '../components/Icon.astro';
   });
 
   routeSel.addEventListener('change', () => { load(); paintRoutes(); });
+  chosen = store.get<Stop | null>('bus:stop', null);
   loadRoutes().then(load);
   setInterval(() => document.visibilityState === 'visible' && load(), 15000);
 </script>
