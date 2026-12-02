@@ -25,8 +25,8 @@ AGENTS = [
      "link": r"^https://indigo\.je/property/[^/?#]+/?$"},
     {"name": "Hunt Estates", "url": "https://huntestates.com", "code": "hunt",
      # rentals first: the main list mixes both, and the first kind seen wins
-     "index": [("https://huntestates.com/properties/type/rent/page/{n}/", "rent"),
-               ("https://huntestates.com/properties/page/{n}/", "sale")],
+     "index": [("https://huntestates.com/properties/type/rent/{pg}", "rent"),
+               ("https://huntestates.com/properties/{pg}", "sale")],
      "link": r"^https://huntestates\.com/property/[^/?#]+/?$"},
     {"name": "Slomans", "url": "https://slomans.co.uk", "code": "slomans",
      "index": [("https://slomans.co.uk/buy?page={n}", "sale"), ("https://slomans.co.uk/rent?page={n}", "rent")],
@@ -61,7 +61,43 @@ AGENTS = [
     {"name": "Pinnacle Estates", "url": "https://www.pinnacle.je", "code": "pinnacle",
      "index": [("https://www.pinnacle.je/property-listings", "sale")],
      "link": r"^https://www\.pinnacle\.je/property-listings/property-\d+$"},
+    {"name": "Broadlands", "url": "https://broadlandsjersey.com", "code": "broadlands",
+     "index": [("https://broadlandsjersey.com/lettings/property-to-rent?page={n}", "rent"),
+               ("https://broadlandsjersey.com/sales/property-for-sale?page={n}", "sale")],
+     "link": r"^https://broadlandsjersey\.com/properties/(?!property/)[^/?#]+/\d+$"},
+    {"name": "Le Rossignol Estates", "url": "https://www.lerestates.com", "code": "lerossignol",
+     "index": [("https://www.lerestates.com/rent", "rent"), ("https://www.lerestates.com/sale", "sale")],
+     "link": r"^https://www\.lerestates\.com/(?:sale|rent)/[^/?#]+$"},
+    {"name": "Property Store", "url": "https://propertystorejersey.com", "code": "propertystore",
+     "index": [("https://propertystorejersey.com/properties/to-let/?prop_page={n}", "rent"),
+               ("https://propertystorejersey.com/properties/for-sale/?prop_page={n}", "sale")],
+     "link": r"^https://propertystorejersey\.com/(?:property|rentals)/[^/?#]+/\d+/?$"},
+    {"name": "Fine & Country Jersey", "url": "https://www.fineandcountry.je", "code": "fineandcountry",
+     "index": [("https://www.fineandcountry.je/lettings/property-to-rent/jersey&page={n}", "rent"),
+               ("https://www.fineandcountry.je/sales/property-for-sale/jersey&page={n}", "sale")],
+     "link": r"^https://www\.fineandcountry\.je/property-(?:sale|letting)/[^/?#]+/\d+$"},
+    {"name": "Spiffy", "url": "https://spiffy.je", "code": "spiffy",
+     "index": [("https://spiffy.je/property/{pg}?department=residential-lettings", "rent"),
+               ("https://spiffy.je/property/{pg}?department=residential-sales", "sale")],
+     # skip "property wanted" adverts
+     "link": r"^https://spiffy\.je/property/(?!page/|feed/)(?![^/]*(?:wanted|required))[^/?#]+/?$"},
+    {"name": "Advance Property Management", "url": "https://www.apm.je", "code": "apm",
+     # listing links on these pages are relative to the site root
+     "index": [("https://www.apm.je/lettings/", "rent"), ("https://www.apm.je/sales/", "sale")],
+     "link": r"^https://www\.apm\.je/(?:(?:sales|lettings)/)?property/\d+/[^/?#]+/?$"},
+    {"name": "Select Property", "url": "https://www.selectpropertyjersey.com", "code": "select",
+     "index": [("https://www.selectpropertyjersey.com/index.php/search-results/", "rent")],
+     "link": r"^https://www\.selectpropertyjersey\.com/index\.php/property/[^/?#]+/?$"},
+    {"name": "Solo Property", "url": "https://solo.je", "code": "solo",
+     "index": [("https://solo.je/rentals", "rent")],
+     "link": r"^https://solo\.je/rentals/[^/?#]+$"},
+    {"name": "Clyde-Smith Property Services", "url": "https://csps.je", "code": "csps",
+     "index": [("https://csps.je/property-list/", "rent")],
+     "link": r"^https://csps\.je/property/[^/?#]+/?$"},
 ]
+ONLY = [c for c in os.environ.get("AGENT_ONLY", "").split(",") if c]
+if ONLY:
+    AGENTS = [a for a in AGENTS if a["code"] in ONLY]
 
 PROPERTY_TYPES = ["detached bungalow", "semi-detached", "semi detached", "terraced", "townhouse",
                   "town house", "penthouse", "apartment", "flat", "bungalow", "cottage", "farmhouse",
@@ -82,6 +118,8 @@ def _abs(base, href):
 
 
 def _pages(url):
+    if "{pg}" in url:  # WordPress style: /list/, /list/page/2/, ...
+        return [url.replace("{pg}", "")] + [url.replace("{pg}", f"page/{n}/") for n in range(2, 31)]
     if "{n}" in url:
         return [url.format(n=n) for n in range(1, 31)]
     if "{o20}" in url:
@@ -188,7 +226,7 @@ def _main_text(html):
     return common.clean(html)
 
 
-BAD_ADDRESS = re.compile(r"^(£|\d[\d,]*$|key details|sold by|property (details|search)|home$|mortgage)|\b(for sale|to rent|to let)\b", re.I)
+BAD_ADDRESS = re.compile(r"^(£|\d[\d,]*$|key details|sold by|property (details|search)|home$|mortgage)|\b(for sale|to rent|to let|for rent)\b", re.I)
 
 
 def _address(street, h1, title, url, agent=""):
@@ -198,7 +236,7 @@ def _address(street, h1, title, url, agent=""):
     for c in cands:
         c = re.sub(r"\s*\n\s*", ", ", (c or "").strip())
         c = re.split(r",\s*(?:Asking|Per month|£|Guide|Offers)", c)[0]
-        m = re.search(r"\b(?:for sale|to rent|to let)\s+in\s+(.+)$", c, re.I)
+        m = re.search(r"\b(?:for sale|to rent|to let)\s+(?:in|with\s+\d+\s+bedrooms?,)\s+(.+)$", c, re.I)
         if m:
             c = m.group(1)
         c = re.sub(r"\s*[|–-]\s*[^|–-]*(estates?|properties|homes|agents?|& co)\s*$", "", c, flags=re.I).strip(" ,")
