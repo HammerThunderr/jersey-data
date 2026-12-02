@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-02T14:33:47+00:00",
+  "generated": "2026-12-02T15:22:00+00:00",
   "sources": [
    {
     "agent": "Quemard Estates",
@@ -75,8 +75,8 @@
    {
     "agent": "Gaudin & Co",
     "url": "https://www.gaudin.je",
-    "count": 209,
-    "withPrice": 208,
+    "count": 211,
+    "withPrice": 210,
     "status": "ok"
    },
    {
@@ -7334,7 +7334,7 @@
    "listingType": "sale",
    "priceQualifier": "asking",
    "price": 3150000,
-   "bedrooms": 6,
+   "bedrooms": 2,
    "bathrooms": 3,
    "propertyType": "apartment",
    "address": "St Martin, Jersey",
@@ -8362,7 +8362,7 @@
    "parish": "St Helier",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -9022,7 +9022,7 @@
    "parish": "St Helier",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -9308,6 +9308,26 @@
    "lastSeen": "2026-12-02"
   },
   {
+   "id": "gaudin-1369",
+   "agent": "Gaudin & Co",
+   "url": "https://www.gaudin.je/property/2-bed-apartment-for-sale-in-st-john/1369/",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 1095000,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "propertyType": "apartment",
+   "address": "St. John",
+   "locality": "St John",
+   "parish": "St John",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
    "id": "gaudin-1650",
    "agent": "Gaudin & Co",
    "url": "https://www.gaudin.je/property/2-bed-apartment-for-sale-in-st-lawrence/1650/",
@@ -9443,6 +9463,26 @@
    "postcode": null,
    "qualification": null,
    "status": "Sold STC",
+   "category": "residential",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "id": "gaudin-1913",
+   "agent": "Gaudin & Co",
+   "url": "https://www.gaudin.je/property/2-bed-apartment-for-sale-in-st-saviour/1913/",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 239000,
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "propertyType": "apartment",
+   "address": "St. Saviour",
+   "locality": "St Saviour",
+   "parish": "St Saviour",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -9682,7 +9722,7 @@
    "parish": "St Brelade",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -9822,7 +9862,7 @@
    "parish": "St Saviour",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -10722,7 +10762,7 @@
    "parish": "St John",
    "postcode": null,
    "qualification": null,
-   "status": null,
+   "status": "Under Offer",
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -10922,7 +10962,7 @@
    "parish": "St Saviour",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -10982,7 +11022,7 @@
    "parish": "St Helier",
    "postcode": null,
    "qualification": null,
-   "status": null,
+   "status": "Under Offer",
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
@@ -11228,26 +11268,6 @@
    "lastSeen": "2026-12-02"
   },
   {
-   "id": "gaudin-1556",
-   "agent": "Gaudin & Co",
-   "url": "https://www.gaudin.je/property/5-bed-detached-house-for-sale-in-st-helier/1556/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 1095000,
-   "bedrooms": 5,
-   "bathrooms": 3,
-   "propertyType": "detached",
-   "address": "St. Helier",
-   "locality": "St Helier",
-   "parish": "St Helier",
-   "postcode": null,
-   "qualification": null,
-   "status": null,
-   "category": "residential",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
-  },
-  {
    "id": "gaudin-1104",
    "agent": "Gaudin & Co",
    "url": "https://www.gaudin.je/property/5-bed-detached-house-for-sale-in-st-john/1104/",
@@ -11440,6 +11460,26 @@
    "address": "St. Mary",
    "locality": "St Mary",
    "parish": "St Mary",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "id": "gaudin-1797",
+   "agent": "Gaudin & Co",
+   "url": "https://www.gaudin.je/property/5-bed-detached-house-for-sale-in-st-peter/1797/",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 2750000,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "propertyType": "detached",
+   "address": "St. Peter",
+   "locality": "St Peter",
+   "parish": "St Peter",
    "postcode": null,
    "qualification": null,
    "status": null,
@@ -15213,7 +15253,7 @@
    "url": "https://dandararentals.com/property-to-rent/jersey-new-market-yard-apartment-c45/",
    "listingType": "rent",
    "priceQualifier": "pcm",
-   "price": 1900,
+   "price": 1950,
    "bedrooms": 2,
    "bathrooms": 1,
    "propertyType": "apartment",
@@ -15225,7 +15265,8 @@
    "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-02",
+   "previousPrice": 1900
   },
   {
    "id": "dandara-jersey-new-market-yard-apartment-c56",
@@ -15253,7 +15294,7 @@
    "url": "https://dandararentals.com/property-to-rent/jersey-new-market-yard-apartment-c58/",
    "listingType": "rent",
    "priceQualifier": "pcm",
-   "price": 1850,
+   "price": 1900,
    "bedrooms": 2,
    "bathrooms": 1,
    "propertyType": "apartment",
@@ -15265,7 +15306,8 @@
    "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-02",
+   "previousPrice": 1850
   },
   {
    "id": "dandara-jersey-new-market-yard-apartment-c59",
