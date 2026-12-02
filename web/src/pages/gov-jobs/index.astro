@@ -1,0 +1,77 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHead from '../../components/PageHead.astro';
+import Icon from '../../components/Icon.astro';
+import Off from '../../components/Off.astro';
+import SaveButton from '../../components/SaveButton.astro';
+import { govJobs } from '../../lib/jobs';
+import { featureOff, load } from '../../lib/data';
+import { fmtDateTime } from '../../lib/format';
+
+const off = featureOff('govJobs');
+const list = govJobs().sort((a, b) => b.posted.localeCompare(a.posted));
+const depts = [...new Set(list.map((j) => j.department).filter(Boolean))].sort();
+const updated = load<any>('gov_jobs.json')?.lastUpdated;
+const short = (d: string) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '');
+---
+<Layout title="Government of Jersey Jobs" description={`${list.length} Government of Jersey and public service vacancies from careers.gov.je.`} section="govJobs">
+  <PageHead title="Government jobs" sub={`${list.length} Government of Jersey vacancies`} icon="account_balance">
+    <span slot="meta">{updated && `Updated ${fmtDateTime(updated)}`}</span>
+    <span slot="meta"><a href="/jobs/">Private sector jobs →</a></span>
+  </PageHead>
+  <div class="wrap">
+    {off ? <Off message={off} /> : (
+      <>
+        <div class="toolbar">
+          <div class="search"><Icon name="search" /><input id="q" type="search" placeholder="Role, department or keyword" aria-label="Search government jobs" /></div>
+          <select class="input" id="dept" aria-label="Department">
+            <option value="all">All departments</option>
+            {depts.map((d) => <option value={d}>{d}</option>)}
+          </select>
+        </div>
+        <p class="count-line"><span id="count">{list.length}</span> vacancies, newest first</p>
+        <div class="rows" id="list">
+          {list.map((j) => (
+            <div class="item" data-dept={j.department} data-search={`${j.title} ${j.department} ${j.area}`.toLowerCase()}>
+              <a class="grow" href={j.url} target="_blank" rel="noopener">
+                <div class="strong">{j.title} <Icon name="open_in_new" /></div>
+                <div class="small muted">{j.department}</div>
+                <div class="meta-line">
+                  {j.area && <span><Icon name="apartment" />{j.area}</span>}
+                  {j.posted && <span><Icon name="calendar_today" />Posted {short(j.posted)}</span>}
+                </div>
+              </a>
+              <SaveButton kind="gov" id={j.id} title={j.title} sub={j.department} href={j.url} />
+            </div>
+          ))}
+        </div>
+        <p class="empty" id="empty" hidden><Icon name="search_off" />No vacancies match.</p>
+        <p class="source">Source: <a href="https://careers.gov.je/" target="_blank" rel="noopener">Jersey Public Service careers (careers.gov.je)</a>. Each job opens the official advert, where you apply.</p>
+      </>
+    )}
+  </div>
+</Layout>
+<script>
+  import { $$ } from '../../lib/client';
+  import { wireSaveButtons } from '../../lib/saved';
+  if (document.getElementById('list')) {
+    wireSaveButtons();
+    const q = document.getElementById('q') as HTMLInputElement;
+    const dept = document.getElementById('dept') as HTMLSelectElement;
+    const items = $$('#list > .item');
+    const run = () => {
+      const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const el of items) {
+        const ok = words.every((w) => el.dataset.search!.includes(w)) && (dept.value === 'all' || el.dataset.dept === dept.value);
+        el.hidden = !ok;
+        if (ok) n++;
+      }
+      document.getElementById('count')!.textContent = String(n);
+      document.getElementById('empty')!.hidden = n > 0;
+    };
+    q.addEventListener('input', run);
+    dept.addEventListener('change', run);
+    run();
+  }
+</script>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14919B"/>
+      <stop offset="1" stop-color="#074B53"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <!-- a simple island outline on the sea -->
+  <path d="M250 560c40-70 120-110 210-112 60-1 95-38 160-40 90-3 160 52 170 120 6 44-22 80-70 96-60 20-120 8-180 22-70 16-130 52-200 40-70-12-125-60-90-126z" fill="#FFFFFF" opacity=".95"/>
+  <path d="M170 720c90 40 170 40 260 0s170-40 260 0 170 40 170 0" fill="none" stroke="#9FE3E8" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="742" cy="300" r="70" fill="#FFC857"/>
+</svg>

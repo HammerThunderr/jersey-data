@@ -1,0 +1,158 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import { sections, GROUPS, COMING } from '../lib/nav';
+import { features, load } from '../lib/data';
+import { jobs, govJobs } from '../lib/jobs';
+import { priceText, typeLabel, place, statusLabel, type Listing } from '../lib/property';
+
+const all = sections(features());
+const groups = Object.entries(GROUPS)
+  .map(([g, label]) => ({ key: g, label, items: all.filter((s) => s.group === g) }))
+  .filter((g) => g.items.length);
+
+const allJobs = jobs();
+const latestJobs = [...allJobs].sort((a, b) => b.posted.localeCompare(a.posted) || Number(b.id) - Number(a.id)).slice(0, 6);
+const gov = [...govJobs()].sort((a, b) => b.posted.localeCompare(a.posted)).slice(0, 6);
+const allProps: Listing[] = load<any>('property.json')?.listings ?? [];
+const props = allProps
+  .filter((l) => !statusLabel(l.status) && l.category === 'residential')
+  .sort((a, b) => String(b.firstSeen).localeCompare(String(a.firstSeen)) || (b.price ?? 0) - (a.price ?? 0))
+  .slice(0, 6);
+const forSale = allProps.filter((l) => l.listingType === 'sale').length;
+const toRent = allProps.filter((l) => l.listingType === 'rent').length;
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Jersey Now',
+  url: Astro.site?.toString(),
+  description: 'Jersey jobs, property and local services in one place.',
+};
+---
+<Layout title="Jersey Now" jsonld={jsonld}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Jersey · Channel Islands</p>
+        <h1>The whole island,<br /><span>in one place.</span></h1>
+        <p class="lead">Every job, home for sale and rental we can find in Jersey — gathered from gov.je and local estate agents, and checked every day. Buses, flights, what's on and more are on the way.</p>
+      </div>
+      <div class="card stats">
+        <a href="/jobs/"><strong>{allJobs.length}</strong><span>private sector jobs</span></a>
+        <a href="/gov-jobs/"><strong>{govJobs().length}</strong><span>government jobs</span></a>
+        <a href="/property/"><strong>{forSale}</strong><span>properties for sale</span></a>
+        <a href="/property/?type=rent"><strong>{toRent}</strong><span>to rent</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    {groups.map((g) => (
+      <section class="section">
+        <h2 class="group-title">{g.label}</h2>
+        <div class="tiles">
+          {g.items.map((s) => (
+            <a class="tile" href={s.href} style={`--c:${s.color}`}>
+              <span class="tile-ic"><Icon name={s.icon} /></span>
+              <span class="tile-t">{s.title}</span>
+              <span class="tile-s">{s.subtitle}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <div class="grid two section">
+      <section>
+        <div class="section-title"><h2>New jobs</h2><a href="/jobs/">All {allJobs.length} jobs →</a></div>
+        <div class="rows">
+          {latestJobs.map((j) => (
+            <a href={`/jobs/${j.slug}/`}>
+              <span class="dot-ic" style="--c:#1E88E5"><Icon name="work" /></span>
+              <div class="grow">
+                <div class="strong clamp-2">{j.title}</div>
+                <div class="tiny muted">{j.employer}{j.contract && ` · ${j.contract}`}</div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section>
+        <div class="section-title"><h2>Government jobs</h2><a href="/gov-jobs/">All →</a></div>
+        <div class="rows">
+          {gov.map((j) => (
+            <a href={j.url} target="_blank" rel="noopener">
+              <span class="dot-ic" style="--c:#3949AB"><Icon name="account_balance" /></span>
+              <div class="grow">
+                <div class="strong clamp-2">{j.title}</div>
+                <div class="tiny muted">{j.department}</div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
+
+    {props.length > 0 && (
+      <section class="section">
+        <div class="section-title"><h2>Just listed</h2><a href="/property/">All property →</a></div>
+        <div class="grid">
+          {props.map((l) => {
+            const p = priceText(l);
+            return (
+              <a class="card" href={l.url} target="_blank" rel="noopener">
+                <div class="strong" style="font-size:1.2rem">{p.main}</div>
+                <div class="small" style="text-transform:capitalize">{typeLabel(l)}{place(l) && ` · ${place(l)}`}</div>
+                <div class="tiny muted clamp-2">{l.address}</div>
+                <div class="tiny muted" style="margin-top:6px">{l.agent}</div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    <section class="section card pad-lg">
+      <h2>Coming soon</h2>
+      <p class="muted">We're adding the rest of island life, one section at a time.</p>
+      <div class="chips">
+        {COMING.map((c) => <span class="chip" aria-disabled="true"><Icon name={c.icon} /> {c.title}</span>)}
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .hero {
+    background:
+      radial-gradient(1200px 400px at 85% -10%, color-mix(in srgb, var(--gold) 26%, transparent), transparent 60%),
+      linear-gradient(160deg, color-mix(in srgb, var(--red) 14%, var(--bg)), var(--bg) 65%);
+    border-bottom: 1px solid var(--border);
+    padding: 40px 0 34px;
+  }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; align-items: center; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: minmax(0, 1fr); } }
+  .eyebrow { font-weight: 700; color: var(--red); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; margin-bottom: 8px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 14px; }
+  .hero h1 span { color: var(--red); }
+  .lead { font-size: 1.08rem; color: var(--text-2); max-width: 600px; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stats a { display: flex; flex-direction: column; color: var(--text); padding: 6px 4px; border-radius: 10px; }
+  .stats a:hover { text-decoration: none; background: var(--surface-2); }
+  .stats strong { font-size: 2rem; font-weight: 800; color: var(--red); line-height: 1.1; }
+  .stats span { font-size: 0.85rem; color: var(--text-2); }
+  .group-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-2); margin-bottom: 10px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+  .tile {
+    display: grid; grid-template-columns: 40px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px; color: var(--text);
+    transition: transform .15s, box-shadow .15s, border-color .15s;
+  }
+  .tile:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-lg); border-color: color-mix(in srgb, var(--c) 45%, var(--border)); }
+  .tile-ic { grid-row: 1 / 3; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; background: var(--c); font-size: 1.1rem; }
+  .tile-t { font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
+  .tile-s { font-size: 0.76rem; color: var(--text-2); line-height: 1.25; }
+  .dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 14%, transparent); color: var(--c); flex-shrink: 0; }
+  .chip[aria-disabled] { cursor: default; opacity: 0.8; }
+</style>

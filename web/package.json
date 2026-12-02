@@ -1,0 +1,19 @@
+{
+  "name": "jersey-now-web",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "copy-data": "node scripts/copy-data.mjs && node scripts/icons.mjs",
+    "dev": "npm run copy-data && astro dev",
+    "build": "npm run copy-data && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "5.18.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.7.3"
+  }
+}
