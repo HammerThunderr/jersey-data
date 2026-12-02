@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDateTime } from '../lib/format';
+
+const w = load<any>('weather.json');
+const days: any[] = w?.tides ?? [];
+const heights = days.flatMap((d) => d.tides.map((t: any) => Number(t.height))).filter((n) => !isNaN(n));
+const max = Math.max(12, ...heights);
+---
+<Layout title="Jersey Tide Times – High and Low Water, St Helier" description="High and low tide times and heights for St Helier, Jersey, for the next five days, from Jersey Met." section="tides">
+  <PageHead title="Tides" sub="High and low water at St Helier" icon="waves" />
+  <div class="wrap narrow">
+    <div class="card pad-lg" id="nexttide" hidden></div>
+    {days.map((d) => (
+      <section class="section">
+        <h2>{d.label}</h2>
+        <div class="rows">
+          {d.tides.map((t: any) => (
+            <div class="tide-row" data-date={d.date} data-time={t.time} data-type={t.type} data-h={t.height}>
+              <span class="dot-ic" style={`--c:${t.type === 'HW' ? '#0277BD' : '#80A6B8'}`}><Icon name={t.type === 'HW' ? 'arrow_upward' : 'arrow_downward'} /></span>
+              <div class="grow"><div class="strong">{t.type === 'HW' ? 'High tide' : 'Low tide'} · {t.time}</div>
+                <div class="bar"><span style={`width:${Math.round((Number(t.height) / max) * 100)}%`}></span></div></div>
+              <span class="strong">{t.height} m</span>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    {!days.length && <p class="empty">Tide times aren't available just now.</p>}
+    <div class="notice warn"><Icon name="warning" /><p>Jersey has one of the largest tidal ranges in the world — over 12 metres on big spring tides. The sea comes in fast across the flat beaches on the south and east coasts. Check the times before you walk out, and know your way back.</p></div>
+    <p class="source">Source: <a href="https://www.gov.je/weather/" target="_blank" rel="noopener">Jersey Met, Government of Jersey</a>{w?.lastUpdated && ` · checked ${fmtDateTime(w.lastUpdated)}`}. Times are for St Helier, in local time. See also the <a href="/weather/">weather forecast</a>.</p>
+  </div>
+</Layout>
+<style>
+  .dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); flex-shrink: 0; }
+  .bar { height: 6px; border-radius: 3px; background: var(--surface-2); margin-top: 6px; max-width: 260px; }
+  .bar span { display: block; height: 100%; border-radius: 3px; background: #0277BD; }
+  .tide-row.past { opacity: .5; }
+</style>
+<script>
+  const now = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/London', dateStyle: 'short', timeStyle: 'short' }).format(new Date()).replace(' ', 'T');
+  const rows = [...document.querySelectorAll<HTMLElement>('.tide-row')];
+  let next: HTMLElement | undefined;
+  for (const r of rows) {
+    const at = `${r.dataset.date}T${r.dataset.time}`;
+    if (at < now) r.classList.add('past'); else if (!next) next = r;
+  }
+  if (next) {
+    const box = document.getElementById('nexttide')!;
+    const [h, m] = next.dataset.time!.split(':').map(Number);
+    const [nh, nm] = now.slice(11, 16).split(':').map(Number);
+    const sameDay = next.dataset.date === now.slice(0, 10);
+    const mins = sameDay ? h * 60 + m - (nh * 60 + nm) : null;
+    box.innerHTML = `<span class="small muted">Next</span><h2 class="mb0">${next.dataset.type === 'HW' ? 'High' : 'Low'} tide at ${next.dataset.time}</h2><p class="mb0">${next.dataset.h} m${mins != null ? ` · in ${mins >= 60 ? `${Math.floor(mins / 60)} h ` : ''}${mins % 60} min` : ' · tomorrow'}</p>`;
+    box.hidden = false;
+  }
+</script>

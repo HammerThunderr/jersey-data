@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import { load } from '../lib/data';
+import { fmtDate, isoDay } from '../lib/format';
+
+const d = load<any>('bank_holidays.json');
+const today = isoDay();
+const hols: any[] = d?.holidays ?? [];
+const years = [...new Set(hols.map((h) => h.date.slice(0, 4)))].filter((y) => y >= today.slice(0, 4));
+const next = hols.find((h) => h.date >= today);
+---
+<Layout title="Jersey Bank Holidays 2026 and 2027" description="Jersey's public and bank holidays for 2026 and 2027, including Liberation Day, from the Government of Jersey." section="bank_holidays">
+  <PageHead title="Bank holidays" sub="Public and bank holidays in Jersey" icon="flag" />
+  <div class="wrap narrow">
+    {next && <div class="card pad-lg"><span class="small muted">Next bank holiday</span><h2 class="mb0">{next.name}</h2><p class="mb0">{fmtDate(next.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} · <span id="countdown" data-date={next.date}></span></p></div>}
+    {years.map((y) => (
+      <section class="section">
+        <h2>{y}</h2>
+        <div class="rows">
+          {hols.filter((h) => h.date.startsWith(y)).map((h) => (
+            <div class={h.date < today ? 'past' : ''}>
+              <div class="grow"><div class="strong">{h.name}</div>{h.note && <div class="tiny muted">{h.note}</div>}</div>
+              <span class="small" style="white-space:nowrap">{fmtDate(h.date, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    <p class="source">Source: <a href={d?.sourceUrl} target="_blank" rel="noopener">{d?.source}</a>. Liberation Day, 9 May, marks the end of the German Occupation in 1945.</p>
+  </div>
+</Layout>
+<style>.past { opacity: .55; }</style>
+<script>
+  import { isoDay } from '../lib/client';
+  const el = document.getElementById('countdown');
+  if (el) { const n = Math.round((Date.parse(el.dataset.date!) - Date.parse(isoDay())) / 86400000); el.textContent = n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`; }
+</script>

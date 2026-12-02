@@ -1,0 +1,147 @@
+{
+ "success": true,
+ "lastChecked": "2026-12-02",
+ "source": "Government of Jersey \u2013 School term dates and holidays",
+ "sourceUrl": "https://www.gov.je/Education/Schools/SchoolLife/Pages/TermDates.aspx",
+ "note": "Dates for government schools. Each school also has its own inset (training) days when it is closed \u2014 check with your school or the gov.je page.",
+ "terms": [
+  {
+   "name": "Spring term 2026",
+   "start": "2026-01-05",
+   "end": "2026-04-01",
+   "halfTerm": [
+    "2026-02-16",
+    "2026-02-20"
+   ],
+   "other": []
+  },
+  {
+   "name": "Summer term 2026",
+   "start": "2026-04-20",
+   "end": "2026-07-17",
+   "halfTerm": [
+    "2026-05-26",
+    "2026-05-29"
+   ],
+   "other": [
+    {
+     "label": "Public holidays",
+     "dates": [
+      "2026-05-04",
+      "2026-05-25"
+     ]
+    },
+    {
+     "label": "Transition days",
+     "dates": [
+      "2026-07-02",
+      "2026-07-03"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Autumn term 2026",
+   "start": "2026-09-07",
+   "end": "2026-12-18",
+   "halfTerm": [
+    "2026-10-26",
+    "2026-10-30"
+   ],
+   "other": [
+    {
+     "label": "Inset day (Jersey International Air Display)",
+     "dates": [
+      "2026-09-10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spring term 2027",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "halfTerm": [
+    "2027-02-08",
+    "2027-02-12"
+   ],
+   "other": []
+  },
+  {
+   "name": "Summer term 2027",
+   "start": "2027-04-12",
+   "end": "2027-07-20",
+   "halfTerm": [
+    "2027-06-01",
+    "2027-06-04"
+   ],
+   "other": [
+    {
+     "label": "Public holidays",
+     "dates": [
+      "2027-05-03",
+      "2027-05-31"
+     ]
+    },
+    {
+     "label": "Transition days",
+     "dates": [
+      "2027-07-01",
+      "2027-07-02"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Autumn term 2027",
+   "start": "2027-09-06",
+   "end": "2027-12-17",
+   "halfTerm": [
+    "2027-10-25",
+    "2027-10-29"
+   ],
+   "other": [
+    {
+     "label": "Inset day (Jersey International Air Display)",
+     "dates": [
+      "2027-09-09"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spring term 2028",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "halfTerm": [
+    "2028-02-14",
+    "2028-02-18"
+   ],
+   "other": []
+  },
+  {
+   "name": "Summer term 2028",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "halfTerm": [
+    "2028-05-29",
+    "2028-06-02"
+   ],
+   "other": [
+    {
+     "label": "Public holiday",
+     "dates": [
+      "2028-05-09"
+     ]
+    },
+    {
+     "label": "Transition days",
+     "dates": [
+      "2028-07-06",
+      "2028-07-07"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+
+const d = load<any>('toilets.json');
+const list: any[] = d?.toilets ?? [];
+const parishes = [...new Set(list.map((t) => t.parish))].sort();
+const feats = (t: any) => [t.accessible && 'Accessible', t.babyChange && 'Baby changing', t.neutral && 'Gender neutral', t.shower && 'Beach shower'].filter(Boolean) as string[];
+---
+<Layout title="Public Toilets in Jersey – Map and List" description="Map of public toilets in Jersey with accessible toilets, baby changing and beach showers, from the Government of Jersey." section="toilets">
+  <PageHead title="Public toilets" sub="Where to find one, on a map" icon="wc" />
+  <div class="wrap">
+    <div class="toolbar">
+      <select class="input" id="parish" aria-label="Parish"><option value="">All parishes</option>{parishes.map((p) => <option>{p}</option>)}</select>
+      <label class="small"><input type="checkbox" id="acc" /> Accessible</label>
+      <label class="small"><input type="checkbox" id="baby" /> Baby changing</label>
+      <button class="btn ghost sm" type="button" id="near"><Icon name="my_location" /> Nearest to me</button>
+    </div>
+    <div id="map" class="tmap" role="region" aria-label="Map of public toilets"></div>
+    <div class="rows" id="list">
+      {list.map((t) => (
+        <div data-parish={t.parish} data-acc={String(t.accessible)} data-baby={String(t.babyChange)} data-lat={t.lat} data-lng={t.lng} data-name={t.name}>
+          <span class="dot-ic"><Icon name="wc" /></span>
+          <div class="grow">
+            <div class="strong">{t.name}</div>
+            <div class="tiny muted">{[t.address, t.parish].filter(Boolean).join(', ')}<span data-dist></span></div>
+            {feats(t).length > 0 && <div class="tags" style="margin-top:4px">{feats(t).map((f) => <span class="tag">{f}</span>)}</div>}
+          </div>
+          <a class="btn ghost sm" href={`https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lng}`} target="_blank" rel="noopener"><Icon name="directions" /></a>
+        </div>
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>No toilets match.</p>
+    <p class="source">Source: <a href={d?.sourceUrl} target="_blank" rel="noopener">Government of Jersey public toilet list</a> (June 2024). Parish-run toilets and those in shops and cafés aren't on it, and opening times vary by season.</p>
+  </div>
+</Layout>
+<style is:global>
+  .tmap { height: min(55vh, 460px); border-radius: var(--radius); border: 1px solid var(--border); margin-bottom: 12px; z-index: 0; }
+  .dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--surface-2); flex-shrink: 0; }
+</style>
+<script>
+  import { createMap, L } from '../lib/map';
+  import { esc } from '../lib/client';
+  const rows = [...document.querySelectorAll<HTMLElement>('#list > div')];
+  const map = createMap(document.getElementById('map')!);
+  const markers = new Map<HTMLElement, any>();
+  for (const r of rows) {
+    const m = L.circleMarker([+r.dataset.lat!, +r.dataset.lng!], { radius: 7, color: '#0b6e79', fillColor: '#0b6e79', fillOpacity: 0.85, weight: 2 })
+      .bindPopup(`<strong>${esc(r.dataset.name)}</strong>`).addTo(map);
+    markers.set(r, m);
+  }
+  const parish = document.getElementById('parish') as HTMLSelectElement;
+  const acc = document.getElementById('acc') as HTMLInputElement;
+  const baby = document.getElementById('baby') as HTMLInputElement;
+  const run = () => {
+    let n = 0;
+    for (const r of rows) {
+      const ok = (!parish.value || r.dataset.parish === parish.value) && (!acc.checked || r.dataset.acc === 'true') && (!baby.checked || r.dataset.baby === 'true');
+      r.hidden = !ok;
+      const m = markers.get(r);
+      ok ? m.addTo(map) : m.remove();
+      if (ok) n++;
+    }
+    document.getElementById('empty')!.hidden = n > 0;
+  };
+  [parish, acc, baby].forEach((el) => el.addEventListener('change', run));
+  document.getElementById('near')!.addEventListener('click', () => navigator.geolocation?.getCurrentPosition((p) => {
+    const { latitude: la, longitude: lo } = p.coords;
+    const km = (r: HTMLElement) => Math.hypot((+r.dataset.lat! - la) * 111, (+r.dataset.lng! - lo) * 111 * Math.cos((la * Math.PI) / 180));
+    rows.sort((a, b) => km(a) - km(b)).forEach((r) => { r.querySelector('[data-dist]')!.textContent = ` · ${km(r).toFixed(1)} km`; r.parentElement!.append(r); });
+    L.circleMarker([la, lo], { radius: 7, color: '#1565c0', fillOpacity: 0.9 }).addTo(map).bindPopup('You are here');
+    map.setView([la, lo], 14);
+  }));
+  run();
+</script>

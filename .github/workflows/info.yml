@@ -1,0 +1,57 @@
+name: Info
+
+# Driving instructors, gov forms, volunteering and public toilets (official lists that change slowly).
+
+on:
+  schedule:
+    - cron: '13 5 * * 1'   # Mondays (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/info/**', '.github/workflows/info.yml']
+
+concurrency:
+  group: data-commit-info
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3 pdfplumber==0.11.4
+      - name: Driving instructors
+        continue-on-error: true
+        run: python scripts/info/driving.py
+      - name: Gov forms
+        continue-on-error: true
+        run: python scripts/info/forms.py
+      - name: Volunteering
+        continue-on-error: true
+        run: python scripts/info/volunteer.py
+      - name: Public toilets
+        continue-on-error: true
+        run: python scripts/info/toilets.py
+      - name: Commit (with retry)
+        # The new files replace whatever is on main; they're never merged
+        # line by line with another run's output.
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/out && for f in docs/driving.json docs/forms.json docs/volunteer.json docs/toilets.json; do if [ -f $f ]; then cp $f /tmp/out/; fi; done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in docs/driving.json docs/forms.json docs/volunteer.json docs/toilets.json; do if [ -f /tmp/out/$(basename $f) ]; then cp /tmp/out/$(basename $f) $f; fi; done
+            for f in docs/driving.json docs/forms.json docs/volunteer.json docs/toilets.json; do if [ -f $f ]; then git add $f; fi; done
+            git diff --cached --quiet && { echo "No changes"; exit 0; }
+            git commit -q -m "info: update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

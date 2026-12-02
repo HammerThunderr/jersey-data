@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+
+const stations = [
+  { name: 'BBC Radio Jersey', about: "The BBC's local station for Jersey: news, travel, weather and island life.", url: 'https://www.bbc.co.uk/sounds/play/live/bbc_radio_jersey', color: '#C62828', where: 'BBC Sounds' },
+  { name: 'Channel 103', about: "Jersey's commercial station: music, local news and travel through the day.", url: 'https://www.channel103.com/radio/listen/', color: '#1565C0', where: 'Channel 103' },
+];
+---
+<Layout title="Jersey Radio Stations – Listen Live" description="Listen live to Jersey's local radio: BBC Radio Jersey and Channel 103." section="radio">
+  <PageHead title="Radio" sub="Listen to Jersey's local stations" icon="radio" />
+  <div class="wrap narrow">
+    <div class="grid two">
+      {stations.map((s) => (
+        <article class="card pad-lg">
+          <span class="dot-ic" style={`background:${s.color};color:#fff`}><Icon name="radio" /></span>
+          <h2 style="margin-top:10px">{s.name}</h2>
+          <p class="small">{s.about}</p>
+          <a class="btn" href={s.url} target="_blank" rel="noopener"><Icon name="play_arrow" /> Listen on {s.where}</a>
+        </article>
+      ))}
+    </div>
+    <p class="source">Both stations play through their own official players, which open in a new tab. You can also listen on DAB, FM and smart speakers — see each station's website.</p>
+  </div>
+</Layout>
+<style>.dot-ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; }</style>

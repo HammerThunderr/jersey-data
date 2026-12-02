@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+
+const d = load<any>('volunteer.json');
+const orgs: string[] = (d?.organisations ?? []).filter((n: string) => n !== 'Volunteer.je');
+const ways = [
+  { name: 'Volunteer.je', about: 'Register once and get matched with roles at local charities, events, sports clubs and green projects.', url: d?.register || 'https://www.volunteer.je/', icon: 'how_to_reg' },
+  { name: 'Health and Care Jersey', about: 'Volunteer at the hospital and in community health services.', url: 'https://www.gov.je/Health/Hospitals/AboutHospitals/Pages/VolunteerHCJ.aspx', icon: 'local_hospital' },
+  { name: 'Association of Jersey Charities', about: 'More than 300 member charities, with volunteer and paid roles on its jobs board.', url: 'https://www.jerseycharities.org/', icon: 'volunteer_activism' },
+  { name: 'National Trust for Jersey', about: 'Help look after the countryside, coast and historic buildings.', url: 'https://www.nationaltrust.je/', icon: 'park' },
+  { name: 'Jersey Heritage', about: 'Volunteer at castles, museums and archives around the island.', url: 'https://www.jerseyheritage.org/', icon: 'castle' },
+  { name: 'Durrell Wildlife', about: 'The wildlife park and conservation charity in Trinity.', url: 'https://www.durrell.org/', icon: 'pets' },
+  { name: 'Jersey Hospice Care', about: 'Shops, events and support roles for the island hospice.', url: 'https://www.jerseyhospicecare.com/', icon: 'favorite' },
+  { name: 'Citizens Advice Jersey', about: 'Train as an adviser and help islanders with free, independent advice.', url: 'https://www.citizensadvice.je/', icon: 'support_agent' },
+];
+---
+<Layout title="Volunteering in Jersey" description="Ways to volunteer in Jersey: Volunteer.je, the hospital, charities, heritage and wildlife, and over 200 local organisations looking for help." section="volunteer">
+  <PageHead title="Volunteer" sub="Give some time to island causes" icon="volunteer_activism" />
+  <div class="wrap">
+    <div class="grid">
+      {ways.map((w) => (
+        <a class="card" href={w.url} target="_blank" rel="noopener">
+          <Icon name={w.icon} />
+          <h3 style="margin-top:6px">{w.name}</h3>
+          <p class="small mb0">{w.about}</p>
+        </a>
+      ))}
+    </div>
+    {orgs.length > 0 && (
+      <section class="section">
+        <h2>Organisations on Volunteer.je ({orgs.length})</h2>
+        <p class="small muted">These groups take volunteers through Volunteer.je. Register there to be matched with them.</p>
+        <input class="input" id="q" type="search" placeholder="Search organisations" aria-label="Search organisations" />
+        <div class="chips" id="orgs" style="margin-top:10px">{orgs.map((o) => <span class="chip">{o}</span>)}</div>
+      </section>
+    )}
+    <p class="source">Sources: <a href={d?.sourceUrl} target="_blank" rel="noopener">Volunteer.je partner organisations</a> and each organisation's website.</p>
+  </div>
+</Layout>
+<script>
+  import { wireFilter, $$ } from '../lib/client';
+  wireFilter({ input: document.getElementById('q') as HTMLInputElement, items: $$('#orgs .chip') });
+</script>

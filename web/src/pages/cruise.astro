@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Cruise Ships Visiting Jersey" description="Cruise ships due in St Helier, Jersey, from the Ports of Jersey live harbour movements." section="cruise">
+  <PageHead title="Cruise ships" sub="Who's due in St Helier" icon="sailing">
+    <span slot="meta" id="updated">Loading…</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div id="list"><p class="loading">Checking harbour movements…</p></div>
+    <div class="notice"><Icon name="info" /><p>Cruise ships visit Jersey mainly between April and October. Most anchor in St Aubin's Bay and bring passengers ashore by tender to the Albert Pier.</p></div>
+    <p class="source">Live from <a href="https://www.ports.je/jerseyharbours/cruise" target="_blank" rel="noopener">Ports of Jersey</a> harbour movements, which list the next few days only.</p>
+  </div>
+</Layout>
+<script>
+  import { esc } from '../lib/client';
+  const box = document.getElementById('list')!;
+  const title = (s: string) => (s || '').trim().toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+  fetch(`https://cdn.ports.je/data/GetHarbourLive.json?t=${Math.floor(Date.now() / 60000)}`)
+    .then((r) => r.json())
+    .then((j) => {
+      document.getElementById('updated')!.textContent = `Live · updated ${String(j.Updated || '').slice(11, 16)}`;
+      const ships = (j.HarbourData || []).filter((s: any) => /cruise/i.test(`${s.VisitReason} ${s.Remark}`) && s.MoveType === 'ARRIVAL');
+      box.innerHTML = ships.length
+        ? `<div class="rows">${ships.map((s: any) => `<div><span class="dot-ic">⚓</span><div class="grow"><div class="strong">${esc(title(s.Vessel))}</div><div class="tiny muted">From ${esc(title(s.FromPort))}</div></div><span class="small">${new Date(s.Scheduled).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span></div>`).join('')}</div>`
+        : '<p class="empty">No cruise ships are listed for the next few days.</p>';
+    })
+    .catch(() => (box.innerHTML = '<p class="notice">Harbour movements couldn\'t be loaded just now.</p>'));
+</script>

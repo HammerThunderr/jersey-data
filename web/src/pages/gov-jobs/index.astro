@@ -1,4 +1,5 @@
 ---
+import AlertCta from '../../components/AlertCta.astro';
 import Layout from '../../layouts/Layout.astro';
 import PageHead from '../../components/PageHead.astro';
 import Icon from '../../components/Icon.astro';
@@ -20,6 +21,7 @@ const short = (d: string) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString(
     <span slot="meta"><a href="/jobs/">Private sector jobs →</a></span>
   </PageHead>
   <div class="wrap">
+    <AlertCta kind="gov" title="Get new government jobs by email" text="One email each evening when the Government of Jersey posts new jobs." />
     {off ? <Off message={off} /> : (
       <>
         <div class="toolbar">

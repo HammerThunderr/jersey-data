@@ -1,0 +1,55 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { dateLabel, type JeEvent } from '../lib/events';
+import { fmtDate, isoDay } from '../lib/format';
+
+const today = isoDay();
+const y = Number(today.slice(0, 4)) - (today.slice(5, 7) === '01' ? 1 : 0);
+const rx = /christmas|xmas|festive|santa|carol|nativity|panto|advent|new year|hogmanay|winter wonder|mince pie|yule|boxing day/i;
+const events = ((load<any>('events.json')?.events ?? []) as JeEvent[])
+  .filter((e) => e.end >= today && rx.test(`${e.title} ${e.summary} ${(e.categories || []).join(' ')}`))
+  .slice(0, 40);
+const hols = (load<any>('bank_holidays.json')?.holidays ?? []).filter((h: any) => h.date >= `${y}-12-01` && h.date <= `${y + 1}-01-31`);
+---
+<Layout title={`Christmas in Jersey ${y} – Events, Opening Hours and Holidays`} description="Christmas in Jersey: festive events, bank holidays, and what's open over Christmas and New Year — buses, bins, pharmacies and doctors." section="christmas">
+  <PageHead title="Christmas" sub={`Christmas and New Year in Jersey, ${y}`} icon="celebration" />
+  <div class="wrap">
+    <div class="grid two">
+      <section class="card pad-lg">
+        <h2>Bank holidays</h2>
+        <div class="rows">
+          {hols.map((h: any) => <div><div class="grow strong">{h.name}</div><span class="small">{fmtDate(h.date, { weekday: 'short', day: 'numeric', month: 'short' })}</span></div>)}
+        </div>
+      </section>
+      <section class="card pad-lg">
+        <h2>What's open</h2>
+        <ul class="small stack" style="padding-left:18px">
+          <li><strong>Bins:</strong> collection days often move over Christmas — <a href="/bins/">check your parish</a>.</li>
+          <li><strong>Buses:</strong> LibertyBus runs special timetables on the bank holidays — <a href="https://libertybus.je/" target="_blank" rel="noopener">see LibertyBus</a>.</li>
+          <li><strong>Pharmacies:</strong> few open on bank holidays — <a href="/pharmacy/">see who's open</a> and phone ahead.</li>
+          <li><strong>Doctor:</strong> out of hours, phone your own GP surgery and you'll be put through to Jersey Doctors on Call. Emergencies: <a href="tel:999">999</a>.</li>
+          <li><strong>Travel:</strong> check <a href="/flights/">flights</a> and <a href="/ferries/">ferries</a> — winter weather can bring delays.</li>
+        </ul>
+      </section>
+    </div>
+    <section class="section">
+      <div class="section-title"><h2>Festive events</h2><a href="/events/">All events →</a></div>
+      {events.length ? (
+        <div class="rows">
+          {events.map((e) => (
+            <a href={`/events/${e.slug}/`}>
+              <span class="dot-ic"><Icon name="celebration" /></span>
+              <div class="grow"><div class="strong">{e.title}</div><div class="tiny muted">{dateLabel(e, today)}{e.venue && ` · ${e.venue}`}</div></div>
+            </a>
+          ))}
+        </div>
+      ) : <p class="empty">No festive events listed yet. See <a href="/events/">What's On</a>.</p>}
+    </section>
+    <a class="card" href="https://www.jersey.com/holidays/winter/christmas-in-jersey/" target="_blank" rel="noopener"><strong>Christmas in Jersey</strong><p class="small mb0">Visit Jersey's festive guide: markets, lights, shopping and places to eat.</p></a>
+    <p class="source">Events from Visit Jersey; bank holidays from the Government of Jersey.</p>
+  </div>
+</Layout>
+<style>.dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, #B71C1C 14%, transparent); color: #B71C1C; flex-shrink: 0; }</style>

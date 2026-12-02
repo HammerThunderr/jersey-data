@@ -1,0 +1,88 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { telHref, fmtDateTime } from '../lib/format';
+
+const d = load<any>('places.json');
+const all: any[] = d?.places ?? [];
+const food = all.filter((p) => p.kind === 'food');
+const stay = all.filter((p) => p.kind === 'stay');
+const count = (list: any[], key: string) => {
+  const m = new Map<string, number>();
+  list.forEach((p) => (p[key] || []).forEach((t: string) => m.set(t, (m.get(t) || 0) + 1)));
+  return [...m.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).map(([t]) => t);
+};
+const foodTypes = count(food, 'types');
+const stayTypes = count(stay, 'types');
+const parishes = [...new Set(all.map((p) => p.parish).filter(Boolean))].sort();
+---
+<Layout title="Places to Eat, Drink and Stay in Jersey" description="Restaurants, cafés, pubs, hotels, guest houses and self-catering in Jersey, from Visit Jersey's listings." section="places">
+  <PageHead title="Places" sub="Eat, drink and stay" icon="restaurant" />
+  <div class="wrap">
+    <div class="chips" id="kind">
+      <button class="chip" type="button" data-v="food" aria-pressed="true"><Icon name="restaurant" /> Eat & drink ({food.length})</button>
+      <button class="chip" type="button" data-v="stay" aria-pressed="false"><Icon name="hotel" /> Stay ({stay.length})</button>
+    </div>
+    <div class="toolbar">
+      <input class="input" id="q" type="search" placeholder="Search by name, food or area" aria-label="Search places" />
+      <select class="input" id="type" aria-label="Type">
+        <option value="">Any type</option>
+        <optgroup label="Eat & drink" data-kind="food">{foodTypes.map((t) => <option value={t}>{t}</option>)}</optgroup>
+        <optgroup label="Stay" data-kind="stay">{stayTypes.map((t) => <option value={t}>{t}</option>)}</optgroup>
+      </select>
+      <select class="input" id="parish" aria-label="Parish"><option value="">All parishes</option>{parishes.map((p) => <option>{p}</option>)}</select>
+    </div>
+    <p class="small muted"><span id="count"></span> places</p>
+    <div class="grid" id="list">
+      {all.map((p) => (
+        <article class="card place" data-kind={p.kind} data-types={(p.types || []).join('|')} data-parish={p.parish || ''}
+          data-search={[p.name, p.summary, ...(p.types || []), ...(p.cuisine || []), ...(p.style || []), p.parish, p.address].join(' ')}>
+          {p.image && <img src={p.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
+          <div class="tags">{(p.types || []).slice(0, 2).map((t: string) => <span class="tag">{t}</span>)}{p.rating && <span class="tag info">{p.rating}</span>}</div>
+          <h3>{p.name}</h3>
+          <p class="tiny muted">{[p.address, p.parish && !(p.address || '').includes(p.parish) ? p.parish : null].filter(Boolean).join(', ')}</p>
+          <p class="small clamp-3">{p.summary}</p>
+          {p.kind === 'stay' && p.priceFrom && <p class="small strong">From £{Math.round(p.priceFrom)} a night</p>}
+          <div class="btn-row">
+            <a class="btn ghost sm" href={p.url} target="_blank" rel="noopener">More</a>
+            {p.website && <a class="btn ghost sm" href={p.website} target="_blank" rel="noopener"><Icon name="language" /></a>}
+            {p.phone && <a class="btn ghost sm" href={telHref(p.phone.replace('+44 (0) ', '0'))} aria-label="Call"><Icon name="call" /></a>}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>Nothing matches. Try fewer filters.</p>
+    <p class="source">Source: <a href="https://www.jersey.com/" target="_blank" rel="noopener">Visit Jersey</a> listings{d?.lastUpdated && ` · checked ${fmtDateTime(d.lastUpdated)}`}. Places add and update their own listings with Visit Jersey.</p>
+  </div>
+</Layout>
+<style is:global>
+  .place img { width: calc(100% + 2 * var(--pad, 16px)); margin: calc(-1 * var(--pad, 16px)) calc(-1 * var(--pad, 16px)) 10px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; max-width: none; }
+  .clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+<script>
+  import { store } from '../lib/client';
+  const cards = [...document.querySelectorAll<HTMLElement>('#list > article')];
+  const q = document.getElementById('q') as HTMLInputElement;
+  const type = document.getElementById('type') as HTMLSelectElement;
+  const parish = document.getElementById('parish') as HTMLSelectElement;
+  let kind = new URLSearchParams(location.search).get('kind') || store.get<string>('places:kind', 'food');
+  const run = () => {
+    const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const c of cards) {
+      const hay = c.dataset.search!.toLowerCase();
+      const ok = c.dataset.kind === kind && (!type.value || c.dataset.types!.split('|').includes(type.value)) && (!parish.value || c.dataset.parish === parish.value) && words.every((w) => hay.includes(w));
+      c.hidden = !ok;
+      if (ok) n++;
+    }
+    document.getElementById('count')!.textContent = String(n);
+    document.getElementById('empty')!.hidden = n > 0;
+    document.querySelectorAll<HTMLElement>('#kind .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.v === kind)));
+    type.querySelectorAll<HTMLOptGroupElement>('optgroup').forEach((g) => (g.hidden = g.dataset.kind !== kind));
+  };
+  document.querySelectorAll<HTMLElement>('#kind .chip').forEach((c) => c.addEventListener('click', () => { kind = c.dataset.v!; type.value = ''; store.set('places:kind', kind); run(); }));
+  [q, type, parish].forEach((el) => el.addEventListener(el === q ? 'input' : 'change', run));
+  run();
+</script>

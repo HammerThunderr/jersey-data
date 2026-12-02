@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDate, isoDay } from '../lib/format';
+
+const d = load<any>('school_terms.json');
+const today = isoDay();
+const terms: any[] = (d?.terms ?? []).filter((t: any) => t.end >= today);
+const long = (s: string) => fmtDate(s, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+const range = (a: string, b: string) => `${fmtDate(a, { weekday: 'short', day: 'numeric', month: 'short' })} to ${long(b)}`;
+---
+<Layout title="Jersey School Term Dates and Holidays" description="Jersey school term dates, half terms and holidays for government schools, from the Government of Jersey." section="school_terms">
+  <PageHead title="School terms" sub="Term dates and holidays for Jersey schools" icon="school" />
+  <div class="wrap narrow">
+    <div class="card pad-lg" id="next" hidden></div>
+    <div class="notice"><Icon name="info" /><p>{d?.note}</p></div>
+    <div class="stack">
+      {terms.map((t) => (
+        <article class="card term" data-start={t.start} data-end={t.end}>
+          <div class="flex between"><h2 class="mb0">{t.name}</h2><span class="tag" data-now hidden>Now</span></div>
+          <dl class="kv">
+            <dt>Term</dt><dd>{range(t.start, t.end)}</dd>
+            <dt>Half term</dt><dd>{range(t.halfTerm[0], t.halfTerm[1])}</dd>
+            {t.other.map((o: any) => <><dt>{o.label}</dt><dd>{o.dates.map(long).join(' and ')}</dd></>)}
+          </dl>
+        </article>
+      ))}
+    </div>
+    <p class="source">Source: <a href={d?.sourceUrl} target="_blank" rel="noopener">{d?.source}</a>. Private and fee-paying schools set their own dates. Checked {fmtDate(d?.lastChecked)}.</p>
+  </div>
+</Layout>
+<script>
+  import { isoDay } from '../lib/client';
+  const today = isoDay();
+  const cards = [...document.querySelectorAll<HTMLElement>('.term')];
+  const days = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+  const cur = cards.find((c) => c.dataset.start! <= today && c.dataset.end! >= today);
+  const next = document.getElementById('next')!;
+  if (cur) {
+    cur.querySelector<HTMLElement>('[data-now]')!.hidden = false;
+    cur.classList.add('now');
+    const n = days(today, cur.dataset.end!);
+    next.innerHTML = `<strong style="font-size:1.4rem">${n === 0 ? 'Last day of term today' : `${n} day${n === 1 ? '' : 's'} until the end of term`}</strong>`;
+  } else {
+    const up = cards.find((c) => c.dataset.start! > today);
+    if (up) { const n = days(today, up.dataset.start!); next.innerHTML = `<strong style="font-size:1.4rem">School holidays</strong><p class="mb0">Back to school in ${n} day${n === 1 ? '' : 's'}.</p>`; }
+  }
+  next.hidden = !next.innerHTML;
+</script>
+<style>
+  .term.now { border-color: var(--red); }
+</style>

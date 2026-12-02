@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { telHref, fmtDateTime } from '../lib/format';
+
+const d = load<any>('visitor.json');
+const items: any[] = d?.items ?? [];
+const has = (i: any, rx: RegExp) => [...(i.types || []), ...(i.subTypes || [])].some((t: string) => rx.test(t));
+const groups = [
+  { v: 'beach', label: 'Beaches & bays', icon: 'beach_access', test: (i: any) => has(i, /beach/i) },
+  { v: 'heritage', label: 'History & heritage', icon: 'castle', test: (i: any) => has(i, /histor|heritage|museum/i) },
+  { v: 'family', label: 'Family days out', icon: 'family_restroom', test: (i: any) => has(i, /family/i) || (i.facilities || []).includes('Family friendly') },
+  { v: 'outdoor', label: 'Outdoors & active', icon: 'hiking', test: (i: any) => has(i, /outdoor|active|walk|water|sport|nature|wildlife/i) },
+  { v: 'nature', label: 'Nature & wildlife', icon: 'forest', test: (i: any) => has(i, /nature|wildlife|garden|park/i) },
+  { v: 'indoor', label: 'Rainy day', icon: 'umbrella', test: (i: any) => (i.facilities || []).includes('Indoor') },
+  { v: 'free', label: 'Free', icon: 'money_off', test: (i: any) => i.freeEntry },
+];
+const tags = (i: any) => groups.filter((g) => g.test(i)).map((g) => g.v).join('|');
+const price = (i: any) => (i.freeEntry ? 'Free entry' : i.priceFrom ? `From £${i.priceFrom % 1 ? i.priceFrom.toFixed(2) : i.priceFrom}` : '');
+---
+<Layout title="Things to Do in Jersey – Visitor Guide" description="Jersey's beaches, castles, museums, wildlife and days out: attractions, activities and places to explore, from Visit Jersey." section="visitor">
+  <PageHead title="Visitor guide" sub="Beaches, attractions and things to do" icon="explore" />
+  <div class="wrap">
+    <input class="input" id="q" type="search" placeholder={`Search ${items.length} places and activities`} aria-label="Search" />
+    <div class="chips" id="cats" style="margin-top:10px">
+      <button class="chip" type="button" data-value="all" aria-pressed="true">All</button>
+      {groups.map((g) => <button class="chip" type="button" data-value={g.v} aria-pressed="false"><Icon name={g.icon} /> {g.label}</button>)}
+    </div>
+    <div class="grid" id="list">
+      {items.map((i) => (
+        <article class="card place" data-tags={tags(i)} data-search={[i.name, i.summary, ...(i.types || []), ...(i.subTypes || []), i.parish].join(' ')}>
+          {i.image && <img src={i.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
+          <div class="tags">{(i.types || []).slice(0, 2).map((t: string) => <span class="tag">{t}</span>)}</div>
+          <h3>{i.name}</h3>
+          {i.parish && <p class="tiny muted">{i.parish}</p>}
+          <p class="small clamp-3">{i.summary}</p>
+          {price(i) && <p class="small strong">{price(i)}</p>}
+          <div class="btn-row">
+            <a class="btn ghost sm" href={i.url} target="_blank" rel="noopener">More</a>
+            {i.lat && <a class="btn ghost sm" href={`https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lng}`} target="_blank" rel="noopener" aria-label="Directions"><Icon name="directions" /></a>}
+            {i.website && <a class="btn ghost sm" href={i.website} target="_blank" rel="noopener" aria-label="Website"><Icon name="language" /></a>}
+            {i.phone && <a class="btn ghost sm" href={telHref(i.phone.replace('+44 (0) ', '0'))} aria-label="Call"><Icon name="call" /></a>}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>Nothing matches.</p>
+    <p class="source">Source: <a href="https://www.jersey.com/things-to-do/" target="_blank" rel="noopener">Visit Jersey</a>{d?.lastUpdated && ` · checked ${fmtDateTime(d.lastUpdated)}`}. Check opening times before you go — many attractions are seasonal. See also <a href="/events/">What's On</a> and <a href="/tides/">tide times</a>.</p>
+  </div>
+</Layout>
+<style is:global>
+  .place img { width: calc(100% + 2 * var(--pad, 16px)); margin: calc(-1 * var(--pad, 16px)) calc(-1 * var(--pad, 16px)) 10px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; max-width: none; }
+  .clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+<script>
+  import { wireFilter, $$ } from '../lib/client';
+  wireFilter({ input: document.getElementById('q') as HTMLInputElement, items: $$('#list > article'), chips: $$('#cats .chip'), chipAttr: 'data-tags', empty: document.getElementById('empty') });
+</script>

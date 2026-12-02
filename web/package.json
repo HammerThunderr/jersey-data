@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "astro": "5.18.2",
+    "astronomy-engine": "^2.1.19",
+    "firebase": "^11.10.0",
     "leaflet": "^1.9.4"
   },
   "devDependencies": {

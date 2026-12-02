@@ -1,4 +1,5 @@
 ---
+import AlertCta from '../../components/AlertCta.astro';
 import Layout from '../../layouts/Layout.astro';
 import PageHead from '../../components/PageHead.astro';
 import Icon from '../../components/Icon.astro';
@@ -25,6 +26,7 @@ const cats = Object.entries(list.reduce<Record<string, number>>((m, e) => { e.ca
     <span slot="meta">{data?.lastUpdated && `Updated ${fmtDateTime(data.lastUpdated)}`}</span>
   </PageHead>
   <div class="wrap">
+    <AlertCta kind="events" title="Never miss an event" text="One email each evening with newly listed events you might like." />
     {off ? <Off message={off} /> : (
       <>
         <div class="chips" id="when">

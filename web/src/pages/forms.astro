@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDateTime } from '../lib/format';
+
+const d = load<any>('forms.json');
+const forms: any[] = d?.forms ?? [];
+const cats = [...new Set(forms.map((f) => f.category))].sort((a, b) => (a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b)));
+---
+<Layout title="Jersey Government Forms and Online Services" description="Every Government of Jersey form and online service in one searchable list: apply, pay, book and report online." section="forms">
+  <PageHead title="Gov forms" sub="Apply, pay, book and report online" icon="description" />
+  <div class="wrap narrow">
+    <input class="input" id="q" type="search" placeholder={`Search ${forms.length} forms and services`} aria-label="Search forms" />
+    <div class="chips" id="cats" style="margin-top:10px">
+      <button class="chip" type="button" data-value="all" aria-pressed="true">All</button>
+      {cats.map((c) => <button class="chip" type="button" data-value={c} aria-pressed="false">{c}</button>)}
+    </div>
+    <div class="rows" id="list">
+      {forms.map((f) => (
+        <a href={f.url} target="_blank" rel="noopener" data-cat={f.category}>
+          <span class="dot-ic"><Icon name={f.pdf ? 'picture_as_pdf' : 'open_in_new'} /></span>
+          <span class="grow"><span class="strong">{f.name}</span><span class="tiny muted" style="display:block">{f.category}{f.pdf ? ' · PDF form' : ''}</span></span>
+        </a>
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>Nothing matches. Try another word.</p>
+    <p class="source">Source: <a href={d?.sourceUrl} target="_blank" rel="noopener">Government of Jersey A to Z of forms and online services</a>{d?.lastUpdated && ` · checked ${fmtDateTime(d.lastUpdated)}`}. Many services need a free JerseyMe or Yoti digital ID.</p>
+  </div>
+</Layout>
+<style>.dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--surface-2); flex-shrink: 0; }</style>
+<script>
+  import { wireFilter, $$ } from '../lib/client';
+  wireFilter({ input: document.getElementById('q') as HTMLInputElement, items: $$('#list > a'), chips: $$('#cats .chip'), chipAttr: 'data-cat', empty: document.getElementById('empty') });
+</script>

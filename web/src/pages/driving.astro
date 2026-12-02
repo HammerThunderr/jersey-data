@@ -1,0 +1,59 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { telHref, fmtDateTime } from '../lib/format';
+
+const d = load<any>('driving.json');
+const list: any[] = d?.instructors ?? [];
+const dvs = d?.dvs ?? {};
+---
+<Layout title="Learn to Drive in Jersey – Approved Driving Instructors" description="Every approved driving instructor in Jersey, plus how to book your theory and practical driving tests with DVS." section="driving">
+  <PageHead title="Learn to drive" sub="Approved instructors and driving tests" icon="directions_car" />
+  <div class="wrap narrow">
+    <div class="card pad-lg">
+      <h2>Driving tests</h2>
+      <p class="small">Tests are run by Driver and Vehicle Standards (DVS) at La Collette. Book your theory and practical tests online.</p>
+      <div class="btn-row">
+        <a class="btn" href={dvs.bookTest} target="_blank" rel="noopener"><Icon name="event_available" /> Book a test</a>
+        <a class="btn ghost" href={dvs.learnToDrive} target="_blank" rel="noopener"><Icon name="menu_book" /> Learning to drive</a>
+        {dvs.phone && <a class="btn ghost" href={telHref(dvs.phone)}><Icon name="call" /> {dvs.phone}</a>}
+      </div>
+      <p class="tiny muted mb0" style="margin-top:8px">{dvs.address} · {dvs.hours}</p>
+    </div>
+    <section class="section">
+      <h2>Approved driving instructors ({list.length})</h2>
+      <p class="small muted">Only an Approved Driving Instructor (ADI) can charge for lessons, and they must show their ADI badge.</p>
+      <div class="chips" id="type">
+        <button class="chip" type="button" data-value="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-value="car" aria-pressed="false">Cars</button>
+        <button class="chip" type="button" data-value="motorcycle" aria-pressed="false">Motorcycles</button>
+        <button class="chip" type="button" data-value="lorry" aria-pressed="false">Lorries & minibuses</button>
+      </div>
+      <div class="grid" id="list">
+        {list.map((i) => {
+          const v = i.vehicles.toLowerCase();
+          const kinds = [/car/.test(v) && 'car', /motorcycle/.test(v) && 'motorcycle', /lorr|minibus/.test(v) && 'lorry'].filter(Boolean).join('|');
+          return (
+            <article class="card" data-kind={kinds}>
+              <h3>{i.name}</h3>
+              <p class="small muted">{i.vehicles}</p>
+              <div class="stack small">
+                {i.phones.slice(0, 3).map((p: any) => <a href={telHref(p.number)}><Icon name="call" /> {p.number}{p.name && ` (${p.name})`}</a>)}
+                {i.phones.length > 3 && <span class="tiny muted">+{i.phones.length - 3} more instructors</span>}
+                {i.emails.slice(0, 1).map((e: string) => <a href={`mailto:${e}`}><Icon name="mail" /> {e}</a>)}
+                {i.website && <a href={i.website} target="_blank" rel="noopener"><Icon name="language" /> Website</a>}
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+    <p class="source">Source: <a href={d?.sourceUrl} target="_blank" rel="noopener">Government of Jersey list of approved driving instructors</a>{d?.lastUpdated && ` · checked ${fmtDateTime(d.lastUpdated)}`}.</p>
+  </div>
+</Layout>
+<script>
+  import { wireFilter, $$ } from '../lib/client';
+  wireFilter({ items: $$('#list > article'), chips: $$('#type .chip'), chipAttr: 'data-kind' });
+</script>

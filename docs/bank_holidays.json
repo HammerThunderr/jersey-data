@@ -1,0 +1,82 @@
+{
+ "success": true,
+ "lastChecked": "2026-12-02",
+ "source": "Government of Jersey \u2013 Bank holiday dates",
+ "sourceUrl": "https://www.gov.je/Leisure/Events/WhatsOn/Pages/BankHolidayDates.aspx",
+ "holidays": [
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2026-04-06",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2026-05-04",
+   "name": "Early May bank holiday"
+  },
+  {
+   "date": "2026-05-09",
+   "name": "Liberation Day",
+   "note": "Falls on a Saturday with no substitute day \u2014 Friday 8 and Monday 11 May are normal working days."
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Spring bank holiday"
+  },
+  {
+   "date": "2026-08-31",
+   "name": "Summer bank holiday"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Boxing Day (substitute day)"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2027-05-03",
+   "name": "Early May bank holiday"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Liberation Day",
+   "note": "Falls on a Sunday with no substitute day \u2014 Friday 7 and Monday 10 May are normal working days."
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Spring bank holiday"
+  },
+  {
+   "date": "2027-08-30",
+   "name": "Summer bank holiday"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Christmas Day (substitute day)"
+  },
+  {
+   "date": "2027-12-28",
+   "name": "Boxing Day (substitute day)"
+  }
+ ]
+}
