@@ -14,7 +14,7 @@ HEADERS = {"User-Agent": USER_AGENT, "Accept-Language": "en-GB,en;q=0.9"}
 TIMEOUT = 30
 RETRY_WAITS = (10, 30)
 
-DOCS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs")
+DOCS = os.environ.get("DOCS_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs")
 
 PARISHES = [
     "St Helier", "St Saviour", "St Brelade", "St Clement", "Grouville", "St Martin",
