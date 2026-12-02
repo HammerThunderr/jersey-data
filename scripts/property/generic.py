@@ -112,7 +112,7 @@ def discover(agent):
                 found.setdefault(l, kind)
             if LIMIT and len(found) >= LIMIT * 2:
                 break
-        print(f"  {kind}: {len(seen_here)} from {index.split('?')[0]}")
+        print(f"  {agent['name']} {kind}: {len(seen_here)} from {index.split('?')[0]}")
     return found
 
 
