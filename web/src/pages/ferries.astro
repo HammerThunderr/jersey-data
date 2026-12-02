@@ -1,0 +1,89 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Jersey Ferry Arrivals and Departures" description="Live Jersey harbour arrivals and departures: Condor and French ferries, delays and cancellations." section="ferries">
+  <PageHead title="Ferries" sub="Live sailings at St Helier Harbour" icon="directions_boat">
+    <span slot="meta" id="updated">Loading…</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div class="chips" id="tabs">
+      <button class="chip" type="button" data-tab="DEPARTURE" aria-pressed="true">Departures</button>
+      <button class="chip" type="button" data-tab="ARRIVAL" aria-pressed="false">Arrivals</button>
+    </div>
+    <label class="small flex" style="margin-bottom:10px"><input type="checkbox" id="all" /> Include freight and other ships</label>
+    <div id="list"><p class="loading">Loading sailings…</p></div>
+    <p class="source">Source: <a href="https://www.ports.je/jerseyharbours/arrivals-departures/" target="_blank" rel="noopener">Ports of Jersey harbour arrivals and departures</a>. Always check with your ferry operator before you travel — for Condor, see <a href="https://www.condorferries.co.uk/sailing-updates" target="_blank" rel="noopener">Condor sailing updates</a>.</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .sail { display: grid; grid-template-columns: 58px 1fr auto; gap: 12px; align-items: center; }
+  .sail .t { font-weight: 800; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+  .sail .st { text-align: right; font-size: .85rem; font-weight: 600; }
+  .sail .st.bad { color: var(--bad); } .sail .st.warn { color: var(--warn); } .sail .st.muted { color: var(--text-2); font-weight: 500; }
+  .sail.past { opacity: .6; }
+  .fl-day { margin: 18px 0 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-2); }
+</style>
+
+<script>
+  import { esc } from '../lib/client';
+  const FEED = 'https://cdn.ports.je/data/GetHarbourLive.json';
+  type S = { MoveType: string; MovementStatus: string; Scheduled: string; Vessel: string; FromPort: string; ToPort: string; VisitReason: string; Status: string; DelayReason: string; Estimated: string | null; Remark: string };
+  let tab = 'DEPARTURE';
+  let rows: S[] = [];
+  const box = document.getElementById('list')!;
+  const all = document.getElementById('all') as HTMLInputElement;
+  const title = (s: string) => s.trim().toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+  const port = (s: string) => title(s).replace(/^Saint /, 'St ').replace(/^St Peter Port$/, 'St Peter Port, Guernsey');
+  const isPassenger = (s: S) => /pax|passenger|hsc/i.test(s.VisitReason);
+  const hm = (iso: string) => iso.slice(11, 16);
+  const dayName = (iso: string) => {
+    const d = new Date(iso.slice(0, 10) + 'T12:00:00');
+    const t = new Date(); t.setHours(12, 0, 0, 0);
+    const diff = Math.round((d.getTime() - t.getTime()) / 86400000);
+    return diff === 0 ? 'Today' : diff === 1 ? 'Tomorrow' : diff === -1 ? 'Yesterday' : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'short' });
+  };
+  const status = (s: S) => {
+    const st = (s.Status || '').toLowerCase();
+    if (st.includes('cancel') || s.MovementStatus === 'CANCELLED' || /cancel/i.test(s.Remark)) return ['Cancelled', 'bad'];
+    if (st === 'departed' || st === 'arrived') return [`${title(st)}${s.Estimated ? ' ' + s.Estimated.slice(11, 16) : ''}`, 'muted'];
+    if (s.Estimated && s.Estimated.slice(11, 16) !== hm(s.Scheduled)) return [`Expected ${s.Estimated.slice(11, 16)}`, s.Estimated > s.Scheduled.replace('T', ' ') ? 'warn' : ''];
+    return [st === 'delayed' || s.DelayReason ? 'Delayed' : 'On time', st === 'delayed' || s.DelayReason ? 'warn' : ''];
+  };
+  const paint = () => {
+    const now = Date.now();
+    const list = rows
+      .filter((s) => s.MoveType === tab && (all.checked || isPassenger(s)))
+      .filter((s) => new Date(s.Scheduled).getTime() > now - 12 * 3600000)
+      .sort((a, b) => a.Scheduled.localeCompare(b.Scheduled));
+    let html = '', last = '';
+    for (const s of list) {
+      const day = dayName(s.Scheduled);
+      if (day !== last) { html += `${last ? '</div>' : ''}<h2 class="fl-day">${esc(day)}</h2><div class="rows">`; last = day; }
+      const [st, k] = status(s);
+      const place = tab === 'DEPARTURE' ? s.ToPort : s.FromPort;
+      const done = k === 'muted';
+      html += `<div class="sail${done ? ' past' : ''}"><span class="t">${esc(hm(s.Scheduled))}</span>
+        <div><div class="strong">${tab === 'DEPARTURE' ? 'To' : 'From'} ${esc(port(place))}</div><div class="tiny muted">${esc(title(s.Vessel))}${all.checked && !isPassenger(s) ? ' · ' + esc(title(s.VisitReason)) : ''}${s.DelayReason ? ' · ' + esc(s.DelayReason) : ''}</div></div>
+        <span class="st ${k}">${esc(st)}</span></div>`;
+    }
+    box.innerHTML = list.length ? html + '</div>' : '<p class="empty">No sailings listed. Tick "Include freight and other ships" to see everything in the harbour.</p>';
+    document.querySelectorAll<HTMLElement>('#tabs .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.tab === tab)));
+  };
+  const load = async () => {
+    try {
+      const j = await (await fetch(`${FEED}?t=${Math.floor(Date.now() / 60000)}`)).json();
+      rows = j.HarbourData || [];
+      document.getElementById('updated')!.textContent = `Live · updated ${String(j.Updated || '').slice(11, 16)}`;
+      paint();
+    } catch {
+      box.innerHTML = '<p class="notice">Sailing information couldn\'t be loaded just now. Please try again in a minute.</p>';
+    }
+  };
+  document.querySelectorAll<HTMLElement>('#tabs .chip').forEach((c) => c.addEventListener('click', () => { tab = c.dataset.tab!; paint(); }));
+  all.addEventListener('change', paint);
+  load();
+  setInterval(() => document.visibilityState === 'visible' && load(), 60000);
+</script>

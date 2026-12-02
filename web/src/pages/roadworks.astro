@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { load } from '../lib/data';
+import { fmtDateTime, fmtDate, isoDay } from '../lib/format';
+
+type RW = { title: string; parish: string | null; road: string; where: string; type: string; when: string; start: string; end: string; traffic: string; promoter: string; contractor: string; description: string };
+const data = load<any>('roadworks.json');
+const today = isoDay();
+const items: RW[] = (data?.items ?? []).filter((r: RW) => !r.end || r.end >= today);
+const now = items.filter((r) => r.when !== 'future' && (!r.start || r.start <= today));
+const soon = items.filter((r) => !now.includes(r));
+const d = (s: string) => (s ? fmtDate(s + 'T12:00:00Z', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
+---
+<Layout title="Jersey Roadworks and Road Closures" description="Current and upcoming roadworks, road closures and delays in Jersey, from the Government of Jersey." section="roadworks">
+  <PageHead title="Roadworks" sub={`${now.length} now · ${soon.length} starting soon`} icon="remove_road">
+    <span slot="meta">{data?.lastUpdated && `Updated ${fmtDateTime(data.lastUpdated)}`}</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div class="search" style="margin-bottom:14px"><Icon name="search" /><input id="q" type="search" placeholder="Road or parish" aria-label="Search roadworks" /></div>
+    {[['Happening now', now], ['Starting in the next 7 days', soon]].map(([label, list]) => (
+      (list as RW[]).length > 0 && (
+        <section class="section">
+          <h2>{label}</h2>
+          <div class="stack">
+            {(list as RW[]).map((r) => (
+              <article class="card rw" data-search={`${r.title} ${r.description}`.toLowerCase()}>
+                <div class="flex between">
+                  <h3 class="mb0">{r.road}</h3>
+                  <span class={`tag ${/closure/i.test(r.type + r.traffic) ? 'bad' : 'warn'}`}>{/closure/i.test(r.traffic) ? 'Road closed' : r.traffic.split(' (')[0] || r.type}</span>
+                </div>
+                <p class="small muted mb0">{[r.parish, r.where].filter(Boolean).join(' · ')}</p>
+                <p class="small" style="margin:6px 0"><strong>{d(r.start)}{r.end && ` – ${d(r.end)}`}</strong>{r.traffic && ` · ${r.traffic}`}</p>
+                {r.description && <p class="small mb0">{r.description}</p>}
+                {(r.promoter || r.contractor) && <p class="tiny muted mb0" style="margin-top:6px">{[r.promoter, r.contractor && `Contractor: ${r.contractor}`].filter(Boolean).join(' · ')}</p>}
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    ))}
+    {!items.length && <p class="empty">No roadworks listed right now.</p>}
+    <p class="source">Source: <a href={data?.sourceUrl} target="_blank" rel="noopener">Government of Jersey roadworks list</a>. Parish roads and emergency works may not be listed.</p>
+  </div>
+</Layout>
+<script>
+  const q = document.getElementById('q') as HTMLInputElement;
+  q?.addEventListener('input', () => {
+    const w = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    document.querySelectorAll<HTMLElement>('.rw').forEach((el) => (el.hidden = !w.every((x) => el.dataset.search!.includes(x))));
+  });
+</script>

@@ -1,0 +1,125 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Live Jersey Bus Tracker" description="See every LibertyBus bus in Jersey on a live map, find bus stops near you, and get to the timetables." section="bus">
+  <PageHead title="Buses" sub="Every LibertyBus bus on a live map" icon="directions_bus">
+    <span slot="meta" id="updated">Loading…</span>
+  </PageHead>
+  <div class="wrap">
+    <div class="toolbar">
+      <select class="input" id="route" aria-label="Route"><option value="">All routes</option></select>
+      <button class="btn ghost sm" type="button" id="near"><Icon name="my_location" /> Stops near me</button>
+      <a class="btn ghost sm" href="https://libertybus.je/timetables" target="_blank" rel="noopener"><Icon name="schedule" /> Timetables</a>
+      <a class="btn ghost sm" href="https://libertybus.je/" target="_blank" rel="noopener"><Icon name="route" /> Plan a journey</a>
+    </div>
+    <div id="map" class="bus-map" role="region" aria-label="Map of buses"></div>
+    <p class="small muted" id="count"></p>
+    <div id="stops"></div>
+    <section class="section">
+      <h2>Routes</h2>
+      <div class="route-grid" id="routes"></div>
+    </section>
+    <p class="source">Live positions from the Government of Jersey's bus tracking open data (Open Government Licence – Jersey). Timetables and journey planning are on <a href="https://libertybus.je/" target="_blank" rel="noopener">LibertyBus</a>. Positions are from the buses' GPS and can be a minute behind.</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .bus-map { height: min(65vh, 560px); border-radius: var(--radius); border: 1px solid var(--border); z-index: 0; }
+  .je-bus span { position: relative; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--c); color: #fff; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.4); font: 800 11px/1 system-ui, sans-serif; text-shadow: 0 0 2px rgba(0,0,0,.6); }
+  .je-bus i { position: absolute; inset: -9px; pointer-events: none; }
+  .je-bus i::before { content: ''; position: absolute; left: 50%; top: 0; transform: translateX(-50%); border: 6px solid transparent; border-bottom: 8px solid var(--c); border-top: 0; }
+  .route-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px; }
+  .route-grid button { display: flex; gap: 10px; align-items: center; text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 8px 10px; color: var(--text); cursor: pointer; font: inherit; }
+  .route-grid button[aria-pressed='true'] { border-color: var(--red); box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 25%, transparent); }
+  .rbadge { min-width: 38px; padding: 4px 6px; border-radius: 8px; color: #fff; font-weight: 800; text-align: center; text-shadow: 0 0 2px rgba(0,0,0,.5); }
+</style>
+
+<script>
+  import { createMap, busIcon, L } from '../lib/map';
+  import { esc, ic } from '../lib/client';
+  const API = 'https://sojbuslivetimespublic.azurewebsites.net/api/Values/v1/';
+  const map = createMap(document.getElementById('map')!);
+  const layer = L.layerGroup().addTo(map);
+  const stopLayer = L.layerGroup().addTo(map);
+  const routeSel = document.getElementById('route') as HTMLSelectElement;
+  const colours = new Map<string, string>();
+  let routeNames = new Map<string, string>();
+  const colour = (r: string) => colours.get(r.toUpperCase()) || '#455A64';
+
+  type Bus = { bus: string; line: string; cat: string; lat: number; lon: number; bearing: number; direction: string; time: string; age: number };
+
+  const paintRoutes = () => {
+    const box = document.getElementById('routes')!;
+    box.innerHTML = [...routeNames.entries()]
+      .sort((a, b) => a[0].localeCompare(b[0], 'en', { numeric: true }))
+      .map(([n, name]) => `<button type="button" data-r="${esc(n)}" aria-pressed="${routeSel.value === n}"><span class="rbadge" style="background:${colour(n)}">${esc(n)}</span><span class="small">${esc(name)}</span></button>`)
+      .join('');
+    box.querySelectorAll<HTMLButtonElement>('button').forEach((b) =>
+      b.addEventListener('click', () => {
+        routeSel.value = routeSel.value === b.dataset.r ? '' : b.dataset.r!;
+        load();
+        paintRoutes();
+        document.getElementById('map')!.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }),
+    );
+  };
+
+  const loadRoutes = async () => {
+    try {
+      const j = await (await fetch(API + 'GetRoutes')).json();
+      for (const r of j.routes || []) {
+        colours.set(String(r.Number).toUpperCase(), r.Colour);
+        routeNames.set(String(r.Number), String(r.Name || '').trim());
+      }
+      routeSel.innerHTML = '<option value="">All routes</option>' + [...routeNames.entries()]
+        .sort((a, b) => a[0].localeCompare(b[0], 'en', { numeric: true }))
+        .map(([n, name]) => `<option value="${esc(n)}">${esc(n)} · ${esc(name)}</option>`).join('');
+      paintRoutes();
+    } catch { /* routes list is optional */ }
+  };
+
+  const load = async () => {
+    try {
+      const j = await (await fetch(`${API}GetMin/180/49.21/-2.13/40000/500`)).json();
+      const buses: Bus[] = (j.minimumInfoUpdates || []).filter((b: Bus) => b.cat === 'Public Bus' && (!routeSel.value || b.line.toUpperCase() === routeSel.value.toUpperCase()));
+      layer.clearLayers();
+      for (const b of buses) {
+        L.marker([b.lat, b.lon], { icon: busIcon(colour(b.line), b.line, b.bearing), title: `Route ${b.line}` })
+          .bindPopup(`<strong>Route ${esc(b.line)}</strong>${routeNames.get(b.line) ? ` · ${esc(routeNames.get(b.line)!)}` : ''}<br><span class="tiny">${esc(b.direction)} · seen ${b.age}s ago</span>`)
+          .addTo(layer);
+      }
+      document.getElementById('count')!.textContent = `${buses.length} bus${buses.length === 1 ? '' : 'es'} on the road${routeSel.value ? ` on route ${routeSel.value}` : ''}.`;
+      document.getElementById('updated')!.textContent = `Live · ${new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}`;
+    } catch {
+      document.getElementById('count')!.textContent = 'Live bus positions couldn\'t be loaded just now.';
+    }
+  };
+
+  document.getElementById('near')!.addEventListener('click', () => {
+    const box = document.getElementById('stops')!;
+    if (!navigator.geolocation) { box.innerHTML = '<p class="notice">Your browser can\'t share your location.</p>'; return; }
+    box.innerHTML = '<p class="loading">Finding your location…</p>';
+    navigator.geolocation.getCurrentPosition(async (pos) => {
+      const { latitude: lat, longitude: lon } = pos.coords;
+      try {
+        const j = await (await fetch(`${API}0/${lat.toFixed(5)}/${lon.toFixed(5)}/600/12`)).json();
+        const stops = j.stops || [];
+        stopLayer.clearLayers();
+        L.circleMarker([lat, lon], { radius: 7, color: '#1565c0', fillOpacity: 0.9 }).addTo(stopLayer).bindPopup('You are here');
+        stops.forEach((s: any) => L.circleMarker([s.Latitude, s.Longitude], { radius: 6, color: '#0b6e79', fillColor: '#fff', fillOpacity: 1, weight: 3 }).addTo(stopLayer).bindPopup(`<strong>${esc(s.StopName)}</strong><br>Stop ${s.StopNumber}`));
+        map.setView([lat, lon], 15);
+        box.innerHTML = stops.length
+          ? `<h2>Bus stops near you</h2><div class="rows">${stops.map((s: any) => `<div><span class="dot-ic">${ic('signpost')}</span><div class="grow"><div class="strong">${esc(s.StopName)}</div><div class="tiny muted">Stop ${s.StopNumber} · ${s.DistanceAwayInMetres} m away</div></div></div>`).join('')}</div>`
+          : '<p class="notice">No bus stops within 600 m. Try zooming the map out.</p>';
+      } catch {
+        box.innerHTML = '<p class="notice">Nearby stops couldn\'t be loaded just now.</p>';
+      }
+    }, () => (box.innerHTML = '<p class="notice">Location wasn\'t shared, so we can\'t find stops near you.</p>'), { enableHighAccuracy: true, timeout: 10000 });
+  });
+
+  routeSel.addEventListener('change', () => { load(); paintRoutes(); });
+  loadRoutes().then(load);
+  setInterval(() => document.visibilityState === 'visible' && load(), 15000);
+</script>

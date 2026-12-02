@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Jersey Airport Arrivals and Departures" description="Live Jersey Airport arrivals and departures: times, delays and cancellations, updated every minute." section="flights">
+  <PageHead title="Flights" sub="Live Jersey Airport arrivals and departures" icon="flight_takeoff">
+    <span slot="meta" id="updated">Loading…</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div class="chips" id="tabs">
+      <button class="chip" type="button" data-tab="dep" aria-pressed="true"><Icon name="flight_takeoff" /> Departures</button>
+      <button class="chip" type="button" data-tab="arr" aria-pressed="false"><Icon name="flight_land" /> Arrivals</button>
+    </div>
+    <div class="toolbar">
+      <div class="search"><Icon name="search" /><input id="q" type="search" placeholder="Flight number, airline or airport" aria-label="Search flights" /></div>
+      <label class="small flex"><input type="checkbox" id="earlier" /> Show earlier flights today</label>
+    </div>
+    <div id="list"><p class="loading">Loading flights…</p></div>
+    <p class="source">Source: <a href="https://www.jerseyairport.com/flight/departures" target="_blank" rel="noopener">Jersey Airport (Ports of Jersey)</a>. Times are local. Always check with your airline before you travel.</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .fl-day { margin: 18px 0 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-2); }
+  .fl { display: grid; grid-template-columns: 58px 1fr auto; gap: 12px; align-items: center; }
+  .fl .t { font-weight: 800; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+  .fl .st { text-align: right; font-size: .85rem; font-weight: 600; }
+  .fl .st.bad { color: var(--bad); } .fl .st.warn { color: var(--warn); } .fl .st.ok { color: var(--ok); } .fl .st.muted { color: var(--text-2); font-weight: 500; }
+  .fl.past { opacity: .6; }
+</style>
+
+<script>
+  import { esc } from '../lib/client';
+  const FEED = 'https://cdn.ports.je/data/airportArrivals48h.json';
+  type F = { Flightnumber: string; From: string | null; To: string | null; Scheduled: string; Status: string; Airline: string; Date: string };
+  let tab: 'dep' | 'arr' = new URLSearchParams(location.search).get('tab') === 'arr' ? 'arr' : 'dep';
+  let data: { dep: F[]; arr: F[] } = { dep: [], arr: [] };
+  const box = document.getElementById('list')!;
+  const q = document.getElementById('q') as HTMLInputElement;
+  const earlier = document.getElementById('earlier') as HTMLInputElement;
+
+  const kind = (s: string) => /cancel/i.test(s) ? 'bad' : /delay|diverted/i.test(s) ? 'warn' : /landed|airborne|departed/i.test(s) ? 'muted' : /board|gate|final|estimated|expected/i.test(s) ? 'ok' : '';
+  const dayName = (iso: string) => {
+    const d = new Date(iso.replace(' ', 'T'));
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const diff = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() - today.getTime()) / 86400000);
+    return diff === 0 ? 'Today' : diff === 1 ? 'Tomorrow' : diff === -1 ? 'Yesterday' : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'short' });
+  };
+
+  const paint = () => {
+    const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const now = Date.now();
+    // codeshares: one row per real flight (same time, place and status)
+    const groups = new Map<string, F[]>();
+    for (const f of data[tab]) {
+      const k = `${f.Date}|${f.From}|${f.To}|${f.Status}`;
+      groups.set(k, [...(groups.get(k) || []), f]);
+    }
+    let lastDay = '';
+    let html = '';
+    let n = 0;
+    for (const fs of [...groups.values()].sort((a, b) => a[0].Date.localeCompare(b[0].Date))) {
+      const f = fs[0];
+      const when = new Date(f.Date.replace(' ', 'T')).getTime();
+      const done = /landed|airborne|departed|cancel/i.test(f.Status);
+      if (!earlier.checked && done && when < now - 45 * 60000) continue;
+      const place = (tab === 'dep' ? f.To : f.From) || '';
+      const hay = `${fs.map((x) => x.Flightnumber + ' ' + x.Airline).join(' ')} ${place}`.toLowerCase();
+      if (!words.every((w) => hay.includes(w))) continue;
+      const day = dayName(f.Date);
+      if (day !== lastDay) { html += `${n ? '</div>' : ''}<h2 class="fl-day">${esc(day)}</h2><div class="rows">`; lastDay = day; }
+      n++;
+      const others = fs.slice(1).map((x) => x.Flightnumber).join(', ');
+      html += `<div class="fl${done && when < now ? ' past' : ''}">
+        <span class="t">${esc(f.Scheduled)}</span>
+        <div><div class="strong">${esc(place)}</div><div class="tiny muted">${esc(f.Airline)} ${esc(f.Flightnumber)}${others ? ` · also ${esc(others)}` : ''}</div></div>
+        <span class="st ${kind(f.Status)}">${esc(f.Status || 'Scheduled')}</span></div>`;
+    }
+    box.innerHTML = n ? html + '</div>' : '<p class="empty">No flights match.</p>';
+    document.querySelectorAll<HTMLElement>('#tabs .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.tab === tab)));
+  };
+
+  const load = async () => {
+    try {
+      const r = await fetch(`${FEED}?t=${Math.floor(Date.now() / 60000)}`);
+      const j = await r.json();
+      data = { dep: j.FlightDepartureDetails || [], arr: j.FlightArrivalDetails || [] };
+      document.getElementById('updated')!.textContent = `Live · updated ${j.Updated?.split(' ').pop() || ''}`;
+      paint();
+    } catch {
+      box.innerHTML = '<p class="notice">Flight information couldn\'t be loaded just now. Please try again in a minute.</p>';
+    }
+  };
+  document.querySelectorAll<HTMLElement>('#tabs .chip').forEach((c) => c.addEventListener('click', () => { tab = c.dataset.tab as any; paint(); }));
+  q.addEventListener('input', paint);
+  earlier.addEventListener('change', paint);
+  load();
+  setInterval(() => document.visibilityState === 'visible' && load(), 60000);
+</script>
