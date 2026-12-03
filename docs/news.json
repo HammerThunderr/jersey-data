@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T14:47:16.701082+00:00",
+ "lastUpdated": "2026-12-03T18:09:02.747938+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 2
+   "count": 1
   },
   {
    "source": "Channel 103",
-   "count": 71
+   "count": 68
   },
   {
    "source": "Government of Jersey",
@@ -24,6 +24,166 @@
   }
  ],
  "items": [
+  {
+   "title": "Tribunal concludes government 'acted reasonably' in dismissing social worker",
+   "summary": "A Jersey social worker who claims she was dismissed for whistleblowing about child safeguarding concerns has lost her tribunal case.",
+   "link": "https://www.channel103.com/news/jersey/tribunal-concludes-government-acted-reasonably-in-dismissing-social-worker/",
+   "source": "Channel 103",
+   "published": "2026-12-03T17:42:37+00:00",
+   "image": "https://mmo.aiircdn.com/277/623cae8db0c2a.jpg"
+  },
+  {
+   "title": "Social worker loses unfair dismissal tribunal",
+   "summary": "Alison Renouf claims the States Employment Board fired her for whistleblowing.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l0zmm2rmno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T17:08:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff1/live/c5e11fd0-ef30-11f1-be88-69bb4f9f977b.jpg"
+  },
+  {
+   "title": "Jersey Zoo given £1.3m to support on-island work",
+   "summary": "The minister responsible says the zoo is a major local employer with a global reputation.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly5z080140o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T16:07:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb76/live/7a973fb0-ef2f-11f1-be88-69bb4f9f977b.jpg"
+  },
+  {
+   "title": "Protecting essential services from cyber attacks ‘has never been more critical’",
+   "summary": "ENSURING essential services are protected from cyber threats “has never been more critical”, according to the director of the Jersey Cyber Security Centre – after new legislation was implemented to help defend the Island from digital attacks. Matt Palmer made the comments followi",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/protecting-essential-services-from-cyber-attacks-has-never-been-more-critical/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T15:01:57+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/Matt-PAlmer-picture-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Telecoms prices competitive, watchdog says",
+   "summary": "Peter Hetherington says the findings of a review into prices was positive.",
+   "link": "https://www.bbc.co.uk/news/articles/c6gre1p7150jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T11:58:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6308/live/493816c0-ee6b-11f1-b90e-97940d1d4fba.jpg"
+  },
+  {
+   "title": "More than £785m of frozen Russian assets reported",
+   "summary": "Sanctions require financial organisations in Jersey to report assets they hold.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0nd1k7r7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T11:35:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33eb/live/e32d2b30-ef01-11f1-bad7-0745fecd5ac2.jpg"
+  },
+  {
+   "title": "Durrell to receive £1.3m in public funding",
+   "summary": "Durrell is set to receive £1.3 million in unspent taxpayers’ money to help pay staff and suppliers in Jersey. The government said that the one-off grant, which will come from unspent Economy Department funds, will all be used in Jersey. It comes after the Durrell Wildlife Conserv",
+   "link": "https://www.bailiwickexpress.com/news/durrell-to-receive-1-3m-in-public-funding/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-03T11:02:24+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2021/09/durrell-wildlife-park-flamingos.jpg"
+  },
+  {
+   "title": "Culinary mastermind to bring Jersey-inspired restaurant to London",
+   "summary": "ONE of the world’s most exciting and forward-thinking young chefs is set to pay homage to his Island roots with a new London restaurant inspired by the flavours of Jersey. For the last four years, Jerseyman Christian Faulkner has worked as head chef at Ikoyi, a two-Michelin-star ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/culinary-mastermind-to-bring-jersey-inspired-restaurant-to-london/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T10:00:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/IMG_5783-e1785777479922-scaled.jpeg?fit=1024%2C1024&ssl=1"
+  },
+  {
+   "title": "Jersey Sport celebrates athletes' 2026 achievements",
+   "summary": "Swimmer Filip Nowacki is named Outstanding Performance athlete for a second year running, while Jersey Basketball Association is Organisation of the Year.",
+   "link": "https://www.channel103.com/news/jersey/jersey-sport-celebrates-athletes-2026-achievements/",
+   "source": "Channel 103",
+   "published": "2026-12-03T09:16:19+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b112a02de33efe9686.jpg"
+  },
+  {
+   "title": "Ministers tie £600,000 for new 3G pitch to charity funding",
+   "summary": "MINISTERS have backed a bid to set aside £600,000 for a new all-weather football pitch in Jersey – but say the money should only be released once a Premier League-funded football facilities charity commits to covering the rest of the cost. The Council of Ministers lodged a change",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/ministers-tie-600000-for-new-3g-pitch-to-charity-funding/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T08:38:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42618741-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "New campaign asks Islanders to see the person behind mental illness",
+   "summary": "TWO Islanders have spoken openly about living with mental illness as part of a new campaign designed to challenge stigma and encourage greater understanding across Jersey. Holly and Tom are at the centre of What I Wish You Knew, a campaign launched by five local organisations whi",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/new-campaign-asks-islanders-to-see-the-person-behind-mental-illness/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T07:49:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Antonia-Covers-66.jpg?fit=1024%2C602&ssl=1"
+  },
+  {
+   "title": "Durrell to get £1.3m Jersey taxpayer grant",
+   "summary": "The government is giving £1.3 million to Jersey Zoo and Durrell Wildlife Conservation Trust.",
+   "link": "https://www.channel103.com/news/jersey/durrell-to-get-1-3m-taxpayer-grant/",
+   "source": "Channel 103",
+   "published": "2026-12-03T07:30:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6af06c8b7b428282f84.jpg"
+  },
+  {
+   "title": "Jersey closer than ever to earning ODI status",
+   "summary": "Jersey prepare for the penultimate round of Cricket World Cup qualifying aiming to secure One Day International status",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T06:50:51+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff89/live/44aa0850-e977-11f1-acd8-af22a7ebb474.jpg"
+  },
+  {
+   "title": "Arts sector warns funding under pressure",
+   "summary": "Arts groups warn more funding is needed ahead of a debate on the government's proposed budget.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyk43w1pe1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T06:15:23+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e044/live/9b7dea00-ed6b-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Islanders who might spend Christmas Day alone invited to enjoy free festive meal",
+   "summary": "Islanders who might otherwise spend Christmas Day alone are being invited to enjoy a free festive meal as part of a new community initiative. Randalls has joined forces with St John Ambulance Jersey to bring Islanders together this Christmas, with special festive tables being org",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/islanders-who-might-spend-christmas-day-alone-invited-to-enjoy-free-festive-meal/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T05:38:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/01M8B90AHB0SEJXD74CM5Z0MJE-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Durrell to get £1.3m government grant after fourth year of losses",
+   "summary": "JERSEY Zoo’s operator is to receive £1.3 million in government funding after posting its fourth consecutive annual loss and drawing down reserves below its own minimum target. The one-off grant to Durrell Wildlife Conservation Trust will come from unspent money in the Economy Dep",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/durrell-to-get-1-3m-government-grant-after-fourth-year-of-losses/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T05:28:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/04/Gorilla-House-Credit-Robbie-Dark-Photo5-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Pharmacy cuts staff and ends free deliveries as longer prescriptions squeeze income",
+   "summary": "A JERSEY pharmacy has cut staff and ended free home deliveries after a move to longer prescriptions reduced its dispensing income. Stephen Orme, of Le Quesne’s Pharmacy, said 90-day prescriptions accounted for a quarter of those his pharmacy dispensed over the past two months. He",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/pharmacy-cuts-staff-and-ends-free-deliveries-as-longer-prescriptions-squeeze-income/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T05:23:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/07/5777568-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Four appointed to oversee delivery of Jersey's Assisted Dying Service",
+   "summary": "Four people have been appointed to a committee that will supervise the implementation of Jersey’s Assisted Dying Service.",
+   "link": "https://www.gov.je/News/2026/Pages/AssistedDyingCommittee.aspx",
+   "source": "Government of Jersey",
+   "published": "2026-12-03T00:00:00+00:00",
+   "image": ""
+  },
+  {
+   "title": "Threats of child sexual abuse now carry up to ten years in prison",
+   "summary": "THREATS to sexually abuse a child or carry out female genital mutilation now carry a maximum ten-year prison sentence after the first of five laws aimed at tackling violence against women and girls came into force yesterday. The Crime (Public Order) (Jersey) Amendment Law 2026, w",
+   "link": "https://jerseyeveningpost.com/news/2026/12/02/threats-of-child-sexual-abuse-now-carry-up-to-ten-years-in-prison/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-02T15:06:17+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/Helen-Miles-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Rew & Tribe 'will be better' for difficult debuts - McCullum",
+   "summary": "Coach Brendon McCullum insists Thomas Rew and Asa Tribe will be \"better for the experience\" after their difficult debuts against Australia.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T14:06:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3e2/live/adfad0d0-ee56-11f1-b874-cd6f22e3a956.jpg"
+  },
   {
    "title": "Police officer numbers at 88% of agreed minimum",
    "summary": "JERSEY’S police force currently has around 190 officers – about 88% of the minimum agreed by States Members, according to the chair of the force’s independent oversight body. Jersey Police Authority chair Simon Harman told the JEP that officer numbers were “hovering around the 19",
@@ -49,36 +209,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/507e/live/0656cc70-d90d-11f1-94c6-3f8050561bf5.jpg"
   },
   {
-   "title": "Jersey's Tribe makes England debut in Australia loss",
-   "summary": "Australia seal a consolation victory in the fifth T20 against England in a match dominated by two spectacular batting collapses.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T12:48:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3e8/live/1dfe9ab0-ee52-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
    "title": "Chief Minister: Inward migration “will continue to play an important role” in maintaining workforce",
    "summary": "THE contribution made by workers coming to the Island towards maintaining Jersey’s economy has been highlighted by the Chief Minister in response to questions over the government’s approach to inward migration. Senator Lyndon Farnham said that a “skilled and productive workforce”",
    "link": "https://jerseyeveningpost.com/news/2026/12/02/chief-minister-inward-migration-will-continue-to-play-an-important-role-in-maintaining-workforce/",
    "source": "Jersey Evening Post",
    "published": "2026-12-02T12:30:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/05/Img35887795-scaled.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Silver Fiesta missing after last sighting near French Harbour",
-   "summary": "A SILVER Ford Fiesta last seen near French Harbour is believed to have been stolen. Police said the 2015 Ford Fiesta Style Climate, registration J129290, was last seen in the La Route de Veulle area on 5 November. The force was only recently alerted to its disappearance. Officers",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/silver-fiesta-missing-after-last-sighting-near-french-harbour/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T11:45:40+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-08.35.43.png?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "Van driver sought after rider hurt in collision near Rouge Bouillon roundabout",
-   "summary": "POLICE want to speak to a van driver who may have stopped to let a car out of a junction shortly before it collided with a motorcycle in St Helier. The rider of the green Kawasaki was knocked off the motorcycle and needed hospital treatment after the collision with a white Ford F",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/van-driver-sought-after-rider-hurt-in-collision-near-rouge-bouillon-roundabout/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T11:42:47+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/police-picture.jpg?fit=1024%2C716&ssl=1"
   },
   {
    "title": "'Significant milestone' as cyber law takes effect",
@@ -89,46 +225,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1d7/live/53df1d30-ee3e-11f1-83a2-e1dbe21ba024.jpg"
   },
   {
-   "title": "More than 1,100 former gas connections await decision on disconnection",
-   "summary": "More than 1,100 former domestic gas connections in Jersey are still awaiting confirmation of whether they will be disconnected or kept, it has emerged. Island Energy has surveyed 5,633 of the 5,895 former connections identified across the Island, leaving 262 still to be checked. ",
-   "link": "https://www.bailiwickexpress.com/news/more-than-1100-former-gas-connections-await-decision-on-disconnection/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-02T11:29:58+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/10/MFH02255-1024x683.jpg"
-  },
-  {
-   "title": "Latest additions to Jersey’s free prescription list",
-   "summary": "TWO medicines and five new versions of existing treatments have been added to the list of drugs available for free through the Health Insurance Fund. Dienogest 2mg tablets have been added for the treatment of endometriosis, while alprostadil cream has been added to treat erectile",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/latest-additions-to-jerseys-free-prescription-list/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T11:24:11+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/10/Img39149454-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Jersey named Best International Finance Centre at MENA Awards for second consecutive year",
-   "summary": "The chief executive of Jersey Finance has highlighted the island’s “deep relationships across the Gulf” after Jersey was named Best International Finance Centre for the second consecutive year at the recent WealthBriefing MENA Awards 2026 in Dubai. It is also the ninth time that ",
-   "link": "https://www.bailiwickexpress.com/business/jersey-named-best-international-finance-centre-at-mena-awards-for-second-consecutive-year/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-02T10:58:46+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/WealthBriefing-MENA_Awards_Acceptance-2026-1024x683.jpg"
-  },
-  {
-   "title": "22 on social housing waiting list face ‘imminent homelessness’",
-   "summary": "TWENTY-TWO applicants on Jersey’s social housing waiting list are facing imminent homelessness, while another 15 are staying with friends or family, sofa surfing or living in temporary accommodation. The latest figures, published by Housing Minister Malcolm Ferey, show there were",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/22-on-social-housing-waiting-list-face-imminent-homelessness/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T09:58:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/10/Img34432240-scaled.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "‘No immediate changes’ to curriculum in light of English reforms",
-   "summary": "THERE will be “no immediate changes” to school curriculums in Jersey after England announced an overhaul of what is taught in schools and how it is assessed. The major overhaul of the national curriculum and school assessments was unveiled in England this week, with teaching set ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/no-immediate-changes-to-curriculum-in-light-of-english-reforms/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T09:40:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2689570661-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Nowacki did not expect Young Sports Personality nomination",
    "summary": "Jersey's Filip Nowacki says he did not expect to be nominated for the BBC Young Sports Personality of the Year award.",
    "link": "https://www.bbc.co.uk/sport/swimming/articles/cj3vg1np4wygo?at_medium=RSS&at_campaign=rss",
@@ -137,36 +233,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/352a/live/6abfe4f0-ee19-11f1-83d7-ad6ae28802fd.jpg"
   },
   {
-   "title": "Jersey artist unveils two new designs for annual Christmas card collection",
-   "summary": "ISLANDERS looking for Christmas cards with a touch of Jersey joy can turn to local artist Theo Jenner, who has unveiled two new designs as part of his annual festive collection. Having initially picked up illustration as a hobby, Mr Jenner now works as an artist full-time. He ret",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/jersey-artist-unveils-two-new-designs-for-annual-christmas-card-collection/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T08:32:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/Le-Don-Hilton-Christmas-scaled.jpg?fit=1024%2C724&ssl=1"
-  },
-  {
    "title": "Jersey man takes on December running challenge in memory of brother",
    "summary": "The brother of Jayson Lee, who collapsed and died during a football match, is running a half marathon everyday in December for a Jersey heart charity.",
    "link": "https://www.channel103.com/news/jersey/jersey-man-takes-on-december-running-challenge-in-memory-of-brother/",
    "source": "Channel 103",
    "published": "2026-12-02T08:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b0eff308858ccdb253.jpeg"
-  },
-  {
-   "title": "Pair jailed in France for cannabis plot linked to Jersey",
-   "summary": "TWO men have been jailed for two years in France after more than 28kg of cannabis believed to be destined for Jersey was seized in a Normandy port. Jersey resident Dan Crespel (40) and his accomplice Aaron Palla (43) were convicted of transporting and possessing drugs by the crim",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/pair-jailed-in-france-for-cannabis-plot-linked-to-jersey/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T07:47:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2162661357-scaled.jpg?fit=1024%2C576&ssl=1"
-  },
-  {
-   "title": "Extra £100,000 earmarked for Opera House after disrepair warning",
-   "summary": "AN extra £100,000 has been earmarked for Jersey Opera House maintenance next year after the theatre warned that its Grade 2 listed building could fall into disrepair within 10 to 20 years without investment in its upkeep. Senator Serena Kersten, who is an assistant economic devel",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/extra-100000-earmarked-for-opera-house-after-disrepair-warning/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T07:46:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/01/Img39728671.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Free calculator to estimate higher education costs",
@@ -183,38 +255,6 @@
    "source": "BBC News",
    "published": "2026-12-02T06:14:32+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6225/live/358b60d0-e9c2-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Jersey Bulls impress in 5-0 Hartley Wintney win",
-   "summary": "Jersey Bulls return to winning ways with four late goals as they beat Hartley Wintney 5-0 in Isthmian League South Central.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d9y66z0ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T21:48:53+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbe0/live/8374cd10-edcb-11f1-a750-ab88967d5025.jpg"
-  },
-  {
-   "title": "Testing continuing on redundant gas connections",
-   "summary": "Island Energy has completed checks of more than 5,000 former domestic gas connections.",
-   "link": "https://www.bbc.co.uk/news/articles/c6p3e9nl881yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T16:29:14+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38c9/live/7658acc0-ed9c-11f1-ab94-57f965707d21.jpg"
-  },
-  {
-   "title": "Low foster carer numbers despite recruitment efforts",
-   "summary": "Constable Richard Vibert says \"numerous recruitment campaigns\" have been undertaken to boost numbers.",
-   "link": "https://www.bbc.co.uk/news/articles/cj7524wvgl3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T16:21:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13a/live/491178d0-eda3-11f1-b42b-bf3e2a1d8570.jpg"
-  },
-  {
-   "title": "Hundreds of employers owe income tax deductions",
-   "summary": "Figures show the States is missing £25m in revenue from income tax deductions.",
-   "link": "https://www.bbc.co.uk/news/articles/cv1j69l2n0d2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T14:05:26+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9661/live/1d8db4b0-ed87-11f1-bf9c-c38b45a8293b.jpg"
   },
   {
    "title": "Randalls offers free Christmas dinner to islanders facing a lonely day",
@@ -247,22 +287,6 @@
    "source": "Channel 103",
    "published": "2026-12-01T07:38:41+00:00",
    "image": "https://mmo.aiircdn.com/277/6ae097c2725007cd509.png"
-  },
-  {
-   "title": "Jersey finance sector faces 'existential threats'",
-   "summary": "A review says \"urgent intervention\" is needed to protect Jersey's finance sector and the economy.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy45vnpj03o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T06:25:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/bd7c15f0-ecf3-11f1-acab-11ae6ecdc5c2.jpg"
-  },
-  {
-   "title": "Jersey beats Guernsey in first Music Muratti",
-   "summary": "The event allowed young bands from the islands to play on the same stage for the first time.",
-   "link": "https://www.bbc.co.uk/news/articles/crpdw262z6v1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T06:20:02+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6159/live/0aa9e200-ecd9-11f1-9bde-a990e3a760d4.jpg"
   },
   {
    "title": "Jersey Cricket to host five teams in T20 World Cup Europe Qualifier",
@@ -455,54 +479,6 @@
    "source": "Channel 103",
    "published": "2026-11-24T07:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b053606237fe7d3900.jpg"
-  },
-  {
-   "title": "Feedback wanted on JFRS four-year safety plan",
-   "summary": "The fire service wants islanders to have their say on its priorities to keep Jersey safe over the next four years.",
-   "link": "https://www.channel103.com/news/jersey/feedback-wanted-on-jfrs-four-year-safety-plan/",
-   "source": "Channel 103",
-   "published": "2026-11-23T15:08:42+00:00",
-   "image": "https://mmo.aiircdn.com/277/6a4f65b164aad37c473.jpg"
-  },
-  {
-   "title": "Nine years in jail for man who raped woman he met on dating app",
-   "summary": "31-year-old Ian Michael Agostini has been jailed for nine years by Jersey's Royal Court, after he invited a woman he met on a dating app to his home and raped her.",
-   "link": "https://www.channel103.com/news/jersey/nine-years-in-jail-for-man-who-raped-woman-he-met-on-dating-app/",
-   "source": "Channel 103",
-   "published": "2026-11-23T12:10:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6a9195b2614aea914de.jpg"
-  },
-  {
-   "title": "From drought to deluge: Channel Islands receive a month's rain in a week",
-   "summary": "The Channel Islands have had more than a month's worth of rain in the past week.",
-   "link": "https://www.channel103.com/news/guernsey/from-drought-to-deluge-channel-islands-receive-a-months-rain-in-a-week/",
-   "source": "Channel 103",
-   "published": "2026-11-23T11:18:18+00:00",
-   "image": "https://mmo.aiircdn.com/277/66dea579c8b67.jpg"
-  },
-  {
-   "title": "Free clubs and food provision amongst children's asks of government",
-   "summary": "Children in Jersey have made recommendations to the government on how to improve the island, after talking to researchers about growing up with money worries.",
-   "link": "https://www.channel103.com/news/jersey/free-clubs-and-food-provision-amongst-childrens-asks-of-government/",
-   "source": "Channel 103",
-   "published": "2026-11-23T08:20:00+00:00",
-   "image": "https://mm.aiircdn.com/622/5de0eb0b7e4c4.jpg"
-  },
-  {
-   "title": "Film telling the story of Jersey shared with secondary schools",
-   "summary": "An educational video telling the story of Jersey across 630 million years has been shared with the island's secondary schools.",
-   "link": "https://www.channel103.com/news/jersey/film-telling-the-story-of-jersey-shared-with-secondary-schools/",
-   "source": "Channel 103",
-   "published": "2026-11-23T08:03:22+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b0026ac6db8cc92113.jpg"
-  },
-  {
-   "title": "Fire and Rescue Service launches consultation on community risks",
-   "summary": "The States of Jersey Fire & Rescue Service, SJFRS, is inviting Islanders to have their say on its priorities for keeping Jersey safe over the next four years",
-   "link": "https://www.gov.je/News/2026/Pages/CommunityRisksConsultation.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-11-23T00:00:00+00:00",
-   "image": ""
   }
  ]
 }
