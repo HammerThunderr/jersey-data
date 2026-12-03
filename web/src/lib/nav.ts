@@ -21,7 +21,7 @@ const ALL: Section[] = [
   { key: 'christmas', title: 'Christmas', subtitle: 'Festive guide', icon: 'celebration', color: '#B71C1C', href: '/christmas/', group: 'out' },
   { key: 'news', title: 'News', subtitle: 'Latest headlines', icon: 'newspaper', color: '#673AB7', href: '/news/', group: 'live' },
   { key: 'weather', title: 'Weather', subtitle: 'Jersey Met forecast', icon: 'partly_cloudy_day', color: '#0277BD', href: '/weather/', group: 'live' },
-  { key: 'webcams', title: 'Webcams', subtitle: "St Ouen's Bay live", icon: 'videocam', color: '#00838F', href: '/webcams/', group: 'live' },
+  { key: 'webcams', title: 'Webcams', subtitle: "St Aubin's Bay live", icon: 'videocam', color: '#00838F', href: '/webcams/', group: 'live' },
   { key: 'radio', title: 'Radio', subtitle: 'Local stations', icon: 'radio', color: '#8E24AA', href: '/radio/', group: 'live' },
   { key: 'roadworks', title: 'Roadworks', subtitle: 'Closures & delays', icon: 'remove_road', color: '#C62828', href: '/roadworks/', group: 'live' },
   { key: 'jobs', title: 'Jobs', subtitle: 'Private sector vacancies', icon: 'work', color: '#1E88E5', href: '/jobs/', group: 'work' },

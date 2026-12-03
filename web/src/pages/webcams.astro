@@ -1,19 +1,44 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
 ---
-<Layout title="Jersey Webcams – Live Beach Cam" description="Live webcam of St Ouen's Bay in Jersey, with links to the rain radar and weather." section="webcams">
+<Layout title="Jersey Webcams – Live Beach Cams" description="Live webcam of St Aubin's Bay in Jersey, and a link to the St Ouen's Bay beach cam, with the weather and tides." section="webcams">
   <PageHead title="Webcams" sub="See what it's like out there" icon="videocam" />
   <div class="wrap narrow">
     <div class="card">
-      <h2>St Ouen's Bay</h2>
-      <div class="cam"><iframe src="https://portal.hdontap.com/s/embed?stream=watersplash_visitjersey-CUST&ratio=16:9" title="Live webcam of St Ouen's Bay, Jersey" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-      <p class="small muted mb0">Live from the Watersplash, St Ouen's Bay. Camera by <a href="https://www.jersey.com/" target="_blank" rel="noopener">Visit Jersey</a> and <a href="https://hdontap.com/stream/216480/" target="_blank" rel="noopener">HDOnTap</a>.</p>
+      <h2>St Aubin's Bay</h2>
+      <div class="cam">
+        <img class="cam-still" id="still" src="https://g2.ipcamlive.com/player/snapshot.php?alias=5cd3eb0ba2d30" alt="Latest picture of St Aubin's Bay" />
+        <iframe id="live" title="Live webcam of St Aubin's Bay, Jersey" allow="autoplay; fullscreen" allowfullscreen loading="lazy" hidden></iframe>
+        <button class="btn cam-play" type="button" id="play"><Icon name="play_arrow" /> Watch live</button>
+      </div>
+      <p class="small muted mb0">Looking across St Aubin's Bay towards Elizabeth Castle and St Helier, from The Panorama in St Aubin. Camera shared by <a href="https://www.jersey.com/plan-your-break/before-you-visit/st-aubin-bay-cam/" target="_blank" rel="noopener">Visit Jersey</a>.</p>
     </div>
-    <p class="section">Planning a beach trip? Check the <a href="/weather/">forecast, rain radar and tide times</a>.</p>
+    <a class="card section" href="https://www.jersey.com/jersey-beach-cam" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center">
+      <Icon name="videocam" />
+      <div class="grow"><strong>St Ouen's Bay beach cam</strong><p class="small mb0">The west-coast surf cam over the Watersplash. Its owner only lets it play on Visit Jersey's website, so it opens there.</p></div>
+      <Icon name="open_in_new" />
+    </a>
+    <p class="section">Planning a beach trip? Check the <a href="/weather/">forecast and rain radar</a> and <a href="/tides/">tide times</a>.</p>
   </div>
 </Layout>
 <style>
   .cam { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; margin: 8px 0; }
-  .cam iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .cam iframe, .cam img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .cam-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 </style>
+<script>
+  const still = document.getElementById('still') as HTMLImageElement;
+  const live = document.getElementById('live') as HTMLIFrameElement;
+  const play = document.getElementById('play')!;
+  // Keep the still picture fresh until someone presses play.
+  const timer = setInterval(() => (still.src = `https://g2.ipcamlive.com/player/snapshot.php?alias=5cd3eb0ba2d30&t=${Date.now()}`), 60000);
+  play.addEventListener('click', () => {
+    clearInterval(timer);
+    live.src = 'https://g2.ipcamlive.com/player/player.php?alias=5cd3eb0ba2d30&autoplay=1';
+    live.hidden = false;
+    still.remove();
+    play.remove();
+  });
+</script>
