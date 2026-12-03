@@ -1,10 +1,42 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T14:29:00.781742+00:00",
+ "lastUpdated": "2026-12-03T16:40:47.558935+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 60,
+ "totalCount": 61,
  "jobs": [
+  {
+   "id": "1379522955",
+   "title": "Director Public Health",
+   "department": "Health and Care Jersey",
+   "area": "Medical Officer of Health",
+   "posted": "2026-12-03",
+   "url": "https://careers.gov.je/job/Director-Public-Health/1379522955/"
+  },
+  {
+   "id": "1379486355",
+   "title": "School Administrator",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "St Martin School",
+   "posted": "2026-12-03",
+   "url": "https://careers.gov.je/job/School-Administrator/1379486355/"
+  },
+  {
+   "id": "1371397655",
+   "title": "Medical Secretary - Medical Secretaries",
+   "department": "Health and Care Jersey",
+   "area": "Medical Secretaries",
+   "posted": "2026-12-03",
+   "url": "https://careers.gov.je/job/Medical-Secretary-Medical-Secretaries/1371397655/"
+  },
+  {
+   "id": "1379419355",
+   "title": "Zero Hours - Exam Invigilator",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2026-12-02",
+   "url": "https://careers.gov.je/job/Zero-Hours-Exam-Invigilator/1379419355/"
+  },
   {
    "id": "1379370155",
    "title": "Teacher of Mathematics and Computer Science - JCG",
@@ -68,14 +100,6 @@
    "area": "Mental Health",
    "posted": "2026-12-02",
    "url": "https://careers.gov.je/job/Senior-Health-Care-Assistant/1360646855/"
-  },
-  {
-   "id": "1379240855",
-   "title": "Patient Safety Officer",
-   "department": "Health and Care Jersey",
-   "area": "Clinical Governance",
-   "posted": "2026-12-01",
-   "url": "https://careers.gov.je/job/Patient-Safety-Officer/1379240855/"
   },
   {
    "id": "1379215855",
@@ -398,14 +422,6 @@
    "url": "https://careers.gov.je/job/Housekeeping-Assistant-ZH/1369272255/"
   },
   {
-   "id": "1377508155",
-   "title": "Judicial Systems Product Owner",
-   "department": "Non-executives and legislature",
-   "area": "Judicial Greffe",
-   "posted": "2026-11-18",
-   "url": "https://careers.gov.je/job/Judicial-Systems-Product-Owner/1377508155/"
-  },
-  {
    "id": "1377480255",
    "title": "Specialist Nurse Practitioner - CAMHS",
    "department": "Children, Young People, Edu & Skills",
@@ -420,14 +436,6 @@
    "area": "Probation Service",
    "posted": "2026-11-14",
    "url": "https://careers.gov.je/job/ZH-Community-Service-Supervisor/1340393055/"
-  },
-  {
-   "id": "1376556855",
-   "title": "Key Supplier Services Portfolio Manager",
-   "department": "Infrastructure and Environment",
-   "area": "Waste Management Exec",
-   "posted": "2026-11-11",
-   "url": "https://careers.gov.je/job/Key-Supplier-Services-Portfolio-Manager/1376556855/"
   },
   {
    "id": "1371418055",
