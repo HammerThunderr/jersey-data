@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T15:31:42.777221+00:00",
+ "lastUpdated": "2026-12-03T17:27:35.669689+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -17,6 +17,20 @@
    "promoter": "GoJ Engineering and Development",
    "contractor": "Brenwal",
    "description": "Traffic will be restricted One-Way Westbound during works to change the entrance layout for busses entering the Liberation Station. Eastbound traffic diverted via La Route de la Liberation. Liberation Station will remain operational as usual."
+  },
+  {
+   "title": "St.Martin - Le Mont de la Mare St Catherine between La Rue de la Genestiere and La Rue de la Cote Au Palier",
+   "parish": "St Martin",
+   "road": "Le Mont de la Mare St Catherine between La Rue de la Genestiere and La Rue de la Cote Au Palier",
+   "where": "",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-12-01",
+   "end": "2026-12-04",
+   "traffic": "Road Closure Between AM and PM Peaks",
+   "promoter": "GoJ Road Patching",
+   "contractor": "Jsy Rd Driveway Repairs",
+   "description": "Road closed for essential carriageway repairs. Diversion routes posted. Please allow extra time for your journey."
   },
   {
    "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
@@ -47,18 +61,18 @@
    "description": "Northern Sewer Network Upgrades project - Works area 8"
   },
   {
-   "title": "St.Martin - Le Mont de la Mare St Catherine between La Rue de la Genestiere and La Rue de la Cote Au Palier",
-   "parish": "St Martin",
-   "road": "Le Mont de la Mare St Catherine between La Rue de la Genestiere and La Rue de la Cote Au Palier",
-   "where": "",
-   "type": "Road closures",
+   "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
+   "parish": "St Peter",
+   "road": "La Grande Route de St Pierre",
+   "where": "Between La Verte Rue and La Route du Manoir",
+   "type": "Delays",
    "when": "current",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "traffic": "Road Closure Between AM and PM Peaks",
-   "promoter": "GoJ Road Patching",
-   "contractor": "Jsy Rd Driveway Repairs",
-   "description": "Road closed for essential carriageway repairs. Diversion routes posted. Please allow extra time for your journey."
+   "start": "2026-11-16",
+   "end": "2026-12-18",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Hacquoil and Cook",
+   "contractor": "PSP Asphalt",
+   "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
   },
   {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
@@ -73,20 +87,6 @@
    "promoter": "Private Individual",
    "contractor": "Brenwal",
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
-  },
-  {
-   "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
-   "parish": "St Peter",
-   "road": "La Grande Route de St Pierre",
-   "where": "Between La Verte Rue and La Route du Manoir",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-16",
-   "end": "2026-12-18",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Hacquoil and Cook",
-   "contractor": "PSP Asphalt",
-   "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
   },
   {
    "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
@@ -115,6 +115,20 @@
    "promoter": "GoJ Road Patching",
    "contractor": "Jsy Rd Driveway Repairs",
    "description": "Road closed for essential carriageway repairs. Diversion routes posted. Please allow extra time for your journey."
+  },
+  {
+   "title": "St. Martin - Le Mont de Gouray - Between La Chevre Rue and Le Mont Gabard",
+   "parish": "St Martin",
+   "road": "Le Mont de Gouray",
+   "where": "Between La Chevre Rue and Le Mont Gabard",
+   "type": "Road closures",
+   "when": "future",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "traffic": "Road Closure Between AM and PM Peaks",
+   "promoter": "Fetch and Karry",
+   "contractor": "Fetch and Karry",
+   "description": "Road closed for a Hiab to lift glass over property. Diversion routes posted. Please allow extra time for your journey."
   },
   {
    "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between La Route de Beaumont and La Rue des Vignes",
