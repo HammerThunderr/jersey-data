@@ -1,29 +1,197 @@
 {
  "success": true,
- "lastUpdated": "2026-12-03T16:40:40.990494+00:00",
+ "lastUpdated": "2026-12-04T09:12:34.393167+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
  "totalCount": 306,
  "categories": {
-  "Agriculture & Fisheries": 9,
-  "Apprentices & Trainees": 14,
+  "Agriculture & Fisheries": 8,
+  "Apprentices & Trainees": 13,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 77,
-  "Building & Construction": 27,
+  "Banking, Finance Legal & Insurance": 73,
+  "Building & Construction": 26,
   "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 10,
-  "Education & Childcare": 10,
-  "Engineering, Manufacturing & Motor Trades": 10,
+  "Domestic & Security": 9,
+  "Education & Childcare": 12,
+  "Engineering, Manufacturing & Motor Trades": 9,
   "Hair, Beauty & Fitness": 10,
-  "Health & Social Care": 50,
-  "Hospitality & Catering": 39,
+  "Health & Social Care": 52,
+  "Hospitality & Catering": 41,
   "IT & Communication": 10,
   "Marketing, Advertising & Media": 2,
-  "Retail, Sales, Warehouse & Fulfilment": 22,
+  "Retail, Sales, Warehouse & Fulfilment": 25,
   "Secretarial & Administrative": 8,
   "Transport, Driving & Deliveries": 3
  },
  "jobs": [
+  {
+   "jobId": "150614",
+   "title": "Community Engagement Co-ordinator",
+   "employer": "Beresford Street Kitchen",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150614",
+   "description": "At BSK, we provide life-changing opportunities through structured education, training, and employment for people with learning disabilities and autistic people. This is an exciting opportunity for a passionate person to help us expand our mission, secure sustainable income, and continue our impact. You’ll play a key role in engaging donors, partners, and the public, helping us grow our programmes and supporting the crew in reaching their potential.\nContract: Permanent. Reports to: Community Engagement Lead.\nDownload the full job description https://bsk.je/careers/community-engagement-coordinator/\nApplicants must be Entitled or Entitled to Work. DBS and 2 references required.\nApply by email to recruitment@bsk.je with a cv and covering email."
+  },
+  {
+   "jobId": "150612",
+   "title": "Customer Experience Representative",
+   "employer": "HSBC Bank",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150612",
+   "description": "If you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\nWe are looking for people who are passionate about delivering an outstanding customer experience to join our branches in the role of Customer Experience Representative. If you are ambitious with a helpful personality, we want to hear from you!\nRole Purpose\nWorking as a Customer Experience Representative you will be the first point of contact for our customers, delivering a personalised and friendly service. Primary responsibility is to service customers with a variety of needs, this can range from educating customers to use our digital platforms."
+  },
+  {
+   "jobId": "150611",
+   "title": "Director - Digital Risk Officer",
+   "employer": "JTC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150611",
+   "description": "The Digital Risk Officer will establish and lead JTC’s digital risk capability, providing independent, second-line oversight of the technology, data and Artificial Intelligence (AI) risks arising from the Group’s Genesis Strategy and wider digital transformation agenda. The role provides independent assurance and challenge alongside their programmes, not in place of them, so that innovation and technology-enabled change are delivered at pace and within a robust risk and control framework appropriate to JTC’s regulated, multi-jurisdictional operating environment.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3037?c=jtcgroup"
+  },
+  {
+   "jobId": "150610",
+   "title": "Chef De Partie",
+   "employer": "Dandy Coffee Shop (Jam & Feather Ltd)",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£15.00 p/h",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150610",
+   "description": "Chef de Partie – Savoury Kitchen | Dandy, Jersey\nFull-time, 48 hours per week at £15 per hour.\nStandard shift 4am–1.30pm. January 2027 start.\n31 days’ holiday per year, including time off over Christmas and New Year.\nJoin our savoury kitchen and work alongside our Head Chef to make the sandwiches, salads and seasonal specials we serve across our Jersey shops, including our salt beef Reuben.\nYou’ll run your section, organise prep and make fillings, sauces and salads to a consistent standard. You’ll also help develop specials and keep on top of stock rotation, allergens and kitchen hygiene.\nWe’re looking for an experienced Chef de Partie or a confident Commis Chef ready to step up, with strong prep skills, an eye for detail and the ability to work well in a busy team.\nInterested? Email your CV and a short note about your experience to info@dandycoffeeshop.com."
+  },
+  {
+   "jobId": "150609",
+   "title": "Customer Service Assistant",
+   "employer": "William Hill",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£15.19 p/h",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150609",
+   "description": "Join us as a Customer Service Assistant and we’ll train you up from day one so you’re fully ready to speak the language of betting to every customer that walks through the door.\nHappy working in a team or on your own you’ll show pride in your work, making sure the shop always looks the part, and be open to taking on more and more responsibility.\nThere’s a whole pack of benefits. An extra day off on your birthday (on the top of 29 days of holidays plus extra holiday provided with length of service) and subsidized travel. We’ve also got access to a whole load of other discounts so you can save plenty of money on high street favourites, and holiday providers. We are paying overtimes while on annual leave. Annual pay review.\nRate of pay start £15.19 will go up to £16.50 after training when open and closing the shops with overtimes available."
+  },
+  {
+   "jobId": "150608",
+   "title": "Assistant Portfolio Manager",
+   "employer": "Standard Bank Offshore",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150608",
+   "description": "We are looking for an enthusiastic and detail-oriented Assistant Portfolio Manager to join our Investment Services International team in Jersey.\nThis is an excellent opportunity for someone with experience in investment administration who is looking to develop their career within portfolio management and investment services. Working alongside experienced Portfolio Managers, you will support the management of client investment portfolios while delivering a high standard of service to both internal and external stakeholders.\nSupport the day-to-day management and monitoring of client investment portfolios, including equities, bonds and funds, while assisting with discretionary, advisory and other investment accounts.\nProduce portfolio valuations, performance reports and investment proposals, supporting portfolio rebalancing activities and wider portfolio management"
+  },
+  {
+   "jobId": "150607",
+   "title": "Senior Manager - Private Client",
+   "employer": "JTC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150607",
+   "description": "Oversee the effective management of a team/division, ensuring a professional and comprehensive administration service is provided to existing and prospective clients and in line with strategic objectives set by the Group Board.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3140?c=jtcgroup"
+  },
+  {
+   "jobId": "150606",
+   "title": "Customer Assistant",
+   "employer": "Roberts Garages Ltd",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£14.68 p/h",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150606",
+   "description": "Roberts Garages Greve D'azette is currently recruiting a Customer Assistant. As our Customer Assistant you are the face of the company delivering excellent customer service, greeting customers with a smile, assisting with a wide range of duties, promoting brand standards, and actively encouraging sales.\nWhat do you need, to be a customer assistant at Roberts Garages?\n• Passion about working in a team\n• Flexibility to adapt to the fast-paced environment\n• Good communication skills\n• Self-motivation, enthusiasm, and professionalism\nBenefits for joining us:\n- Health Cash Plan\n- Staff Discount\n- Life Insurance\n- Fuel Discount\n- In-store training and development"
+  },
+  {
+   "jobId": "150605",
+   "title": "Customer Assistant",
+   "employer": "Roberts Garages Ltd",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "£13.59 p/h",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150605",
+   "description": "Roberts Garages is hiring Customer Assistants to work in any of our Roberts Garages locations.\nAre you passionate about delivering excellent customer service? Join our team as a Customer\nAssistant and help us provide a friendly, efficient, and welcoming experience for every customer.\nKey Responsibilities\n- Be the face of the company, greeting customers with a smile\n- Assist with a wide range of duties\n- Promote brand standards\n- Actively encourage sales\nRequirements\n- Fully flexible to work on a rota basis\n- Willingness to work across different Roberts Garages sites\nBenefits for joining us\nCompetitive Pay\nHealth Cash Plan\nStaff Discount\nLife Insurance\nFuel Discount\nIn-store training and development"
+  },
+  {
+   "jobId": "150604",
+   "title": "CHEF / EXPERIENCED COOK",
+   "employer": "Fresh Dough Company Limited",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150604",
+   "description": "Bean Café, Quennevais Parade, St Brelade\nWe’re looking for a reliable, experienced chef or café cook to prepare tasty breakfasts, lunches, early dinners and family favourites for our local regulars, families and tradespeople.\nYou’ll prepare and cook food, keep the kitchen clean and organised, maintain food hygiene standards, and help manage stock, ordering and waste. You’ll take pride in consistent portions, good presentation and the food you serve.\nExperience in a café, pub or similar kitchen is essential. You should be confident working independently, keeping service moving at busy times and working well with others. We’d welcome your ideas for simple specials and improvements to our menu.\nWeekend availability is essential.\nDays: Thursday–Sunday.\nCafé opening hours: 10am–5pm. Working hours, including preparation and closing duties, to be agreed."
+  },
+  {
+   "jobId": "150603",
+   "title": "Catering Assistant",
+   "employer": "Beaulieu Convent School",
+   "category": "Education & Childcare",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150603",
+   "description": "Beaulieu Convent School is a looking for a Catering Assistant to support the daily operation in Cafe Beau by carrying out food preparation, cleaning, restocking, customer service and delivery support duties. The postholder plays a key role in maintaining excellent hygiene standards and ensuring a smooth, efficient service for students, staff and visitors."
+  },
+  {
+   "jobId": "150602",
+   "title": "Science Assistant (Fixed-Term)",
+   "employer": "Beaulieu Convent School",
+   "category": "Education & Childcare",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150602",
+   "description": "Beaulieu Convent School are looking for an organised, practical Science Assistant to join our Science department on a fixed-term contract covering parental leave from February 2027 until July 2027, preparing and supporting the practical work that brings science to life for our students from Year 7 to Year 13.\nThe Science Assistant provides technical and practical support to teachers across Biology, Chemistry and Physics. This is an entry-level role and full training will be given. You will prepare equipment and materials for lessons, keep laboratories and prep rooms safe and well stocked, and help the department run smoothly day to day."
+  },
+  {
+   "jobId": "150601",
+   "title": "Sous Chef - Full time permanent",
+   "employer": "Dolan Hotels",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150601",
+   "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. This is a permanent all year round position. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
+  },
+  {
+   "jobId": "150600",
+   "title": "Dental Receptionist",
+   "employer": "The Dental Spa",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150600",
+   "description": "We are looking for a friendly, enthusiastic and highly organised Dental Receptionist to join our busy, modern private dental practice.\nThe successful candidate will be the first point of contact for our patients, providing a warm, professional welcome while managing appointments, telephone enquiries, patient correspondence and general administrative duties. You will need excellent communication skills, a positive and proactive attitude, good organisational skills and the ability to multitask in a fast-paced environment. Previous dental or medical reception experience would be an advantage but is not essential, as full training will be provided.\nAn exciting opportunity for career progression is available, with the potential for the right candidate to undertake further training and professional development, working towards a future Practice Manager role."
+  },
   {
    "jobId": "150599",
    "title": "Qualified Hairstylist",
@@ -1930,7 +2098,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150436",
-   "description": "Are you an experienced IT professional who enjoys solving complex technical challenges and improving IT services? We're looking for a Service Desk and 2nd Line Lead to play a key role in delivering outstanding support across Jersey Post and our network of Sub Post Offices.\nThis hands-on role combines technical expertise with service leadership. You'll lead the day-to-day Service Desk, resolve complex 2nd line issues, manage our Active Directory environment, and help drive a proactive, automated approach to IT support. Working within a small, collaborative IT team, you'll contribute to a wide range of projects, support colleagues across the business, and help shape the future of IT services at Jersey Post. No two days are the same, making this an exciting opportunity to make a real impact."
+   "description": ""
   },
   {
    "jobId": "150435",
@@ -2050,7 +2218,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150426",
-   "description": "We're on the lookout for a Consumer Sales Representative to join the team on a 12-month fixed-term contract. If you enjoy helping customers, building great relationships and finding the right solutions, this could be a fantastic opportunity. You'll be the first point of contact for consumer customers, delivering excellent service across mobile, broadband and fixed-line products while supporting customers to get the most from their JT services."
+   "description": ""
   },
   {
    "jobId": "150425",
@@ -2146,7 +2314,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150418",
-   "description": "We are looking for a commercially minded (Senor) HR Advisor to join HR Now on a full-time basis.\nJob Purpose:\nTo provide confident, practical and commercially focused HR advice and support to HR Now clients across the employee lifecycle. The (Senior) HR Advisor will manage straightforward employee relations matters with appropriate autonomy, support Consultants on more complex cases and deliver accurate HR documentation, projects and client administration.\nThe role will build trusted client relationships and uphold HR Now's values of being Compliant, Commercial and Creative.\nPaired with structured support and development, the role offers a clear pathway towards CIPD Level 5 and future progression to HR Consultant.\nTo request further information or submit your application, please contact hello@hrnow.je"
+   "description": ""
   },
   {
    "jobId": "150417",
@@ -2218,7 +2386,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150412",
-   "description": "We are looking for an experienced and commercially minded HR Consultant to join HR Now.\nThis role is ideal for someone who enjoys diverse HR work, building trusted client relationships and providing practical, tailored advice that helps businesses manage their people confidently and compliantly.\nYou will provide hands-on support, guidance and challenge to clients across a variety of sectors, delivering clear and usable HR solutions that reflect HR Now’s values of being Compliant, Commercial and Creative. A key focus will be taking ownership of employee relations (ER) cases from start to finish, including complex and sensitive matters, and guiding clients confidently through each stage.\nTo request further information or submit your application, please contact hello@hrnow.je"
+   "description": ""
   },
   {
    "jobId": "150411",
@@ -2279,18 +2447,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150407",
    "description": "To work as part of our Charity Shop team at Jersey Zoo, supporting the Charity Shop Manager and delivering excellent service to all Charity Shop visitors and Durrell supporters.\nThe right person will be a strong communicator and administrator who is enthusiastic in supporting and developing team members, with a passion for customer care and the ability to remain calm, professional, and adaptable in a fast-paced environment."
-  },
-  {
-   "jobId": "150406",
-   "title": "Part time cleaning Operative",
-   "employer": "Q3 Services (CI) Limited",
-   "category": "Domestic & Security",
-   "contract": ",",
-   "hours": "",
-   "salary": "£16.00 p/h",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150406",
-   "description": ""
   },
   {
    "jobId": "150405",
@@ -2410,7 +2566,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150394",
-   "description": "Following the opening of its new Cat Clinic and Dental Suite, All Pets Veterinary Centre is seeking a compassionate and experienced Registered Veterinary Nurse to join its growing clinical team.\nThe role includes providing high-quality care to in-patients, monitoring anaesthesia and recovery, supporting surgical and diagnostic procedures, running nurse-led clinics, keeping accurate clinical records and advising clients clearly. You will also support Saturday morning and on-call rotas.\nApplicants must hold a recognised veterinary nursing qualification, maintain appropriate current professional registration.\nTo apply or find out more about the role, please send your CV and a short cover letter outlining your availability and current notice period to amanda@allpets.je\nHours: Full-time, 34 hours per week over four days\nSalary: Competitive, based on experience"
+   "description": ""
   },
   {
    "jobId": "150393",
@@ -2422,7 +2578,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150393",
-   "description": "Following an exciting period of growth, including the opening of our new Cat Clinic and Dental Suite, All Pets Veterinary Centre is expanding its clinical team.\nWe are looking for a compassionate and experienced Veterinary Surgeon to provide high-quality clinical care to patients. The role includes consultations, diagnostics, medical and surgical treatment, preventative healthcare, emergency care and providing clear, compassionate guidance to clients.\nApplicants must hold a recognised veterinary qualification, be recognised or eligible for recognition to practise as a Veterinary Surgeon in Jersey.\nTo apply or find out more, please send your CV and a short cover letter outlining your availability and current notice period to amanda@allpets.je\nHours: Full-time, 34 hours per week on a rota\nSalary: Competitive, based on experience"
+   "description": ""
   },
   {
    "jobId": "150392",
@@ -2434,7 +2590,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150392",
-   "description": "All Pets Veterinary Centre is growing!\nWith the opening of our new Cat Clinic and Dental Suite, we’re looking for a friendly and organised Veterinary Receptionist to join our team.\nYou’ll provide a warm and professional service to our clients and their pets, while managing appointments, enquiries, payments, client records and general administration.\nTo apply or to find out more about the role, please send your CV and a short cover letter outlining your preferred hours and availability to hello@hrnow.je\nHours: 20–35 hours per week, across a minimum of 4 days, plus 1 in 3 Saturdays on a rota with time off in lieu. Working patterns will be agreed at interview.\nSalary: Competitive, depending on experience\nApplicants must be entitled to work in Jersey."
+   "description": ""
   },
   {
    "jobId": "150391",
@@ -2518,7 +2674,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150385",
-   "description": "Orchid Care Services are looking for Support Workers, specialising in Learning Disabilities and Autism, to join the Orchid Team. The role involves supporting individuals by adapting to their unique needs, delivering holistic care that supports wellbeing, safety and independence within their own homes and respite services. Empathy, a caring nature, dedication and a sense of humour are requirements for this role, along with a minimum of 3 years experience working with individuals with a LD and Autism in Jersey\nWhat we offer\n-Work mobile\n-Paid travel time\n-Paid mileage\n-Excellent training opportunities\n-Open-door policy\n-Paid GP visits (in line with company policy)\n-Paid Dental visits (in line with company policy)\n-Recognition of great care\n-Wellbeing support\n-Paid holiday\nBe valued, supported, and rewarded"
+   "description": ""
   },
   {
    "jobId": "150384",
@@ -2542,7 +2698,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150383",
-   "description": "Are you passionate about creating outstanding customer experiences? We are seeking an experienced Customer Journey Lead - Savings to own and improve the end-to-end savings journey across retail and corporate customers.\nWorking across Operations, Commercial, Technology, Risk and Compliance, you will use customer insight, operational data and service design techniques to identify improvements, drive transformation and enhance customer outcomes. You'll simplify processes, shape customer communications and influence change across the business while balancing customer, commercial and regulatory requirements.\nBased in Guernsey or Jersey, this is an exciting opportunity to shape the future savings experience and make a tangible difference for customers and colleagues."
+   "description": ""
   },
   {
    "jobId": "150382",
@@ -2554,7 +2710,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150382",
-   "description": "Are you passionate about delivering exceptional customer experiences? We are seeking an experienced Customer Journey Lead - Mortgages to shape and improve the end-to-end mortgage journey, from initial enquiry through to completion and ongoing servicing.\nWorking closely with Operations, Commercial, Technology, Risk and Compliance teams, you will use customer insight, performance data and service design techniques to identify improvements, drive transformation and enhance customer outcomes. You'll balance customer needs with commercial, operational and regulatory requirements while influencing change across the business.\nBased in Guernsey or Jersey, this is an exciting opportunity to play a key role in transforming the mortgage experience and shaping future customer journeys."
+   "description": ""
   },
   {
    "jobId": "150381",
@@ -2566,7 +2722,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150381",
-   "description": "This is an exciting opportunity to play a key role in shaping the future of Jersey Post. As Head of Operational Change and Transformation Support, you will work closely with the Chief Operating Officer (COO) to help deliver our ambitious transformation programme and long-term business strategy.\nYou will explore new opportunities, analyse complex challenges, and turn innovative ideas into practical plans that deliver measurable results. Working across the organisation, you will build strong relationships with leaders and teams to manage dependencies, challenge assumptions, and support informed decision-making. Using data, insight, and strategic thinking, you will help drive change, improve operational performance, and ensure successful delivery of our Delivering for Tomorrow plans while supporting day-to-day business priorities."
+   "description": ""
   },
   {
    "jobId": "150380",
@@ -2578,7 +2734,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150380",
-   "description": "People Advisor \\- Recruitment Operations\nJoin our People Services team and help deliver an efficient, compliant and positive recruitment and onboarding experience. You'll support hiring managers and candidates throughout the recruitment journey, coordinating recruitment administration, pre\\-employment screening, onboarding and probation activities.\nWe're looking for an organised and proactive recruitment professional with excellent communication skills, strong attention to detail and a customer\\-focused approach. You'll provide advice and guidance, maintain accurate records, support compliance activities and help identify improvements to recruitment and onboarding processes.\nA Level 3 Recruitment Practice, CIPD or equivalent qualification and proven recruitment experience are essential."
+   "description": ""
   },
   {
    "jobId": "150379",
@@ -2590,7 +2746,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150379",
-   "description": "Fresh Dough Group is looking for a reliable and enthusiastic Part-Time Delivery Driver to join our team at Island’s Choice Bakery in First Tower.\nYou will play an important role in ensuring our freshly baked products are delivered safely, efficiently and on time to our customers.\nWe are looking for someone who is punctual, dependable and takes pride in their work. Applicants must hold a full, clean driving licence and be comfortable working independently during early morning hours.\nWorking Hours:\nDays: Monday, Thursday and Sunday\nHours: 5:30am - 9:30am\nTotal: 12 hours per week\nAdditional hours: Opportunities for extra shifts will be available to cover holidays and other drivers’ absences.\nThis is an ideal opportunity for someone looking for regular part-time morning work, with the flexibility to take on additional hours when available."
+   "description": ""
   },
   {
    "jobId": "150378",
@@ -2602,7 +2758,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150378",
-   "description": "The Associate Director, Investment Manager plays an integral part in our investment offering to clients and internal stakeholders, providing ongoing investment services and managing predominantly discretionary portfolios in close collaboration with Relationship Managers' teams."
+   "description": ""
   },
   {
    "jobId": "150377",
@@ -2614,7 +2770,7 @@
    "salary": "£15.00 p/h",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150377",
-   "description": "This Varied role involves supporting patients throughout their eyewear journey. managing appointments , conducting health checks , Frame repairs and glazing of spectacle's. Ordering and receiving of contact lenses and spectacle"
+   "description": ""
   },
   {
    "jobId": "150376",
@@ -2626,7 +2782,7 @@
    "salary": "£14.50 p/h",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150376",
-   "description": "Animal Kingdom seeking full-time, van delivery driver and storeman.\nMonday – Friday 10am to 5.30pm with possibly occasional weekend work.\nYou will be part of a small, friendly team working in the store and delivering island wide.\nPhysically fit with a good local knowledge and Jersey driving licence Category B required with a minimum of 5 years driving experience.\nIf interested, please send your CV and cover letter to admin@akj.je."
+   "description": ""
   },
   {
    "jobId": "150375",
@@ -2686,7 +2842,7 @@
    "salary": "£35,100 p/a",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150370",
-   "description": "Island Medical Centre is at an exciting time of change, with a programme of modernisation and service improvement underway. We are seeking a caring, reliable and professional Phlebotomist to join our team and be part of this positive journey. You will undertake venepuncture, manage blood samples and work closely with our clinical team to deliver safe, compassionate care and an excellent patient experience.\nWorking hours are Monday to Friday, on a shift pattern between 08:00 and 18:00, dependent on service needs. Not a qualified phlebotomist? Training can be provided for the right candidate with previous experience in a healthcare environment. If you are a confident communicator who values teamwork, patient safety and continuous improvement, we would love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150369",
@@ -2698,7 +2854,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150369",
-   "description": "We’re looking for a friendly, organised person to join the team at TAF Tyres and help keep our busy garage running smoothly.\nYou’ll be a key point of contact for our customers, handling enquiries by phone and in person and working closely with the workshop team to keep everything moving. As you learn the business, there will be an opportunity to take on more responsibility and provide cover for our manager, Ben, in the day-to-day running of the garage.\nPlease contact Ben: contact@taftyres.com 07797851777"
+   "description": ""
   },
   {
    "jobId": "150368",
@@ -2711,18 +2867,6 @@
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150368",
    "description": "Are you an inspiring Store Manager looking for your next challenge? Join Vision Express, part of the global EssilorLuxottica group, and lead a team delivering exceptional customer experiences while working with leading brands including Ray-Ban, Meta, Oakley, Prada and Nuance.\nWhat You’ll Do\n• Lead, coach and develop a high-performing retail team\n• Deliver outstanding customer service and create memorable experiences\n• Drive store performance, sales growth and key business objectives\n• Support the delivery of eye care services using the latest optical technology\n• Ensure your store is operationally excellent, compliant and customer focused\nEarn More at Vision Express\nAs a Store Manager, you'll benefit from a competitive bonus scheme that rewards strong store performance. Your leadership has a direct impact on results, customer experience and earnings."
-  },
-  {
-   "jobId": "150367",
-   "title": "Tyre Fitter – Full Time",
-   "employer": "Taf Tyres Ltd",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150367",
-   "description": ""
   },
   {
    "jobId": "150365",
@@ -2845,18 +2989,6 @@
    "description": "SEIVA is looking for an experienced Nail Tech to join our team in St Brelade.\nWe are looking for someone who takes real pride in their work, understands the importance of detail and consistency, and knows how to deliver an excellent client experience from consultation through to finish.\nYou will be working within a busy, professional salon environment alongside an established team.\nThe role\n• Deliver high quality manicures and pedicures, Gel polish application and removal BIAB gel services.\n• Maintain excellent hygiene and treatment standards to build strong, long term relationships with clients\nWhat we offer\n• Competitive salary, Ongoing training, Salon benefits, Established clientele, Career progression,Supportive team.\nJoin a salon that values excellence and supports your success.\nEmail a short intro plus your CV to jess@seiva.je\n@seiva_jersey"
   },
   {
-   "jobId": "150350",
-   "title": "Part-time Cleaners",
-   "employer": "Prospero Facilities Services Ltd",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150350",
-   "description": ""
-  },
-  {
    "jobId": "150340",
    "title": "Domestic Cleaner",
    "employer": "Clean and Shine Limited",
@@ -2951,18 +3083,6 @@
    "posted": "2026-11-15",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150319",
    "description": "Bellpumps and Drains is looking for a reliable\nand hardworking HGV Driver and Drainage and Sewage Operative to join our team.\nThis is a varied, hands-on role involving HGV tanker driving, drainage and sewage work, drain\njetting, CCTV surveys, excavation and general site duties.\nYou will work alongside our experienced drainage engineers on residential, commercial and\nindustrial sites across Jersey."
-  },
-  {
-   "jobId": "150318",
-   "title": "Senior Client Accountant (6 month contract)",
-   "employer": "CSC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-15",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150318",
-   "description": ""
   },
   {
    "jobId": "150311",
@@ -3106,7 +3226,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-12",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150256",
-   "description": "Administrator, Capital Market Operations\nLocation: Jersey\nDepartment: Global Capital Markets/Operations\nVacancy type: Permanent, 35 hours per week\nThe position:\nJoin our Capital Markets Operations and Data Management team, supporting client administration, systems and data processes. You’ll gain exposure to capital markets, SPVs, data management and the technology supporting client services.\nYour responsibilities:\nSupport onboarding, CDD/KYC, billing and client records.\nMaintain accurate data and documentation across systems.\nAssist with data uploads, regulatory filings and operational tasks.\nWork with colleagues to resolve data issues and improve processes.\nWhat you need:\nStrong attention to detail and organisation.\nGood communication and teamwork skills.\nConfident using Microsoft Office and learning new systems.\nA proactive approach and willingness to learn."
+   "description": ""
   },
   {
    "jobId": "150254",
@@ -3226,7 +3346,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-07",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150207",
-   "description": "A great opportunity for a role in a fast moving, growing local trading business. You will manage and produce the monthly payroll and maintain all HR administration documents. You will report to and have a close working relationship with the Finance Director.\nThis Part-Time role requires a high level of integrity and accuracy, and is perfect for someone with experience of an admin role. Experience of HR issues is not a requirement; however, any experience will be viewed as a benefit as you will be expected to facilitate any HR admin.\nMercury use OCERLI Payroll, and you should have a working knowledge of Excel and Word"
+   "description": ""
   },
   {
    "jobId": "150203",
@@ -3238,7 +3358,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150203",
-   "description": "The role is based in Jersey and reports into Jersey based Senior Director, Business Development in Employer Solutions. You will provide day to day deal enablement support to the Employer Solutions business development function, assisting with the progression of in-flight opportunities and pipeline activity. The role is enablement focused. It supports origination activity but does not carry individual new business origination or revenue targets.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3067?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150202",
@@ -3250,7 +3370,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150202",
-   "description": "- Supporting in the accounting of a portfolio of entities on day-to-day activity and correspondence.\n- Assist with the daily, weekly, and monthly accounting including bookkeeping, assistance in the preparation of accounting reports and Annual Accounts.\n- Reconcile cash, assets, investment and share capital positions records.\n- Maintain accounting records in accordance with internal controls and procedures.\n- Work with senior accountants and administrators to resolve discrepancies.\n- Assist with audit preparation and respond to auditor queries.\n- Help prepare reports and statements.\n- Ensure adherence to accounting policies and regulatory standards."
+   "description": ""
   },
   {
    "jobId": "150201",
@@ -3262,7 +3382,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150201",
-   "description": "- Own and lead a portfolio of high-profile and complex clients, ensuring consistently exceptional service delivery.\n- Act as the senior technical authority, resolving complex accounting, regulatory, and operational issues.\n- Provide leadership, mentoring, and performance management for Managers, Assistant Managers, and broader teams.\n- Perform final-level review and sign-off of financial statements, reports, and deliverables across multiple engagements.\n- Lead and influence client strategy, including onboarding, service expansion, and long-term relationship development.\n- Represent the firm at senior client meetings, audits, board/investor discussions, and regulatory interactions.\n- Drive and participate in business development initiatives, including proposals, pitching, and identifying growth opportunities."
+   "description": ""
   },
   {
    "jobId": "150200",
@@ -3274,7 +3394,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150200",
-   "description": "- Administer a portfolio of entities in accordance with policies and procedures, taking the lead on day-to-day activity and correspondence.\n- Maintain statutory registers and company records in compliance with legal and regulatory requirements.\n- Maintain the client’s document management platform, ensuring that records are up to date at all times.\n- Handle end to end onboarding of new business and undertake AML, Know Your Customer and Client Due Diligence processes, including drafting documents to support submissions to the Business Risk Committee.\n- Undertake set up processes, such as setting up internal records, drafting contracts, incorporating Jersey companies and co-ordination of Jersey/local bank accounts.\n- Review and finalise statutory filings.\n-Act as a primary contact for clients on operational matters, including taking part in and leading client calls"
+   "description": ""
   },
   {
    "jobId": "150199",
@@ -3286,7 +3406,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150199",
-   "description": "- Supporting in the administration of a portfolio of entities in accordance with policies and procedures, on day-to-day activity and correspondence.\n- Maintain statutory registers and company records in compliance with legal and regulatory requirements.\n- Process onboarding documents and undertake AML, Know Your Customer (KYC) and Client Due Diligence (CDD) processes.\n- Undertake set up processes, such as setting up internal files records and incorporating Jersey companies.\n- Assist with the preparation and filing of statutory documents with Jersey Registry and other regulatory bodies.\n- Support the organisation and documentation of board and shareholder meetings, including preparing agendas, minutes, and board packs.\n- Conduct research on governance, regulator, and compliance matters to support senior team members."
+   "description": ""
   },
   {
    "jobId": "150198",
@@ -3298,7 +3418,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150198",
-   "description": "Your mission\n- We are seeking a motivated and detail-oriented Accountant/Senior Accountant to join our accounting team. This role is ideal for a driven finance professional looking to further develop their expertise within the financial services industry.\n- As an Accountant, you will take ownership of the preparation of financial reporting for a portfolio of corporate vehicles, ensuring accuracy, compliance, and timely delivery to clients.\n- This is an office-based role in Jersey, offering the opportunity to play an active part in AVEGA’s growth and help shape our culture, processes and ways of working.\nApply here: https://avega.jobs.personio.de/job/2874133?_pc=3418750#apply"
+   "description": ""
   },
   {
    "jobId": "150191",
@@ -3310,7 +3430,7 @@
    "salary": "£17.25 p/h",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150191",
-   "description": "About the role\nChef\nFull Time - 40 hours per week\n£17.25 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nWe are looking for highly skilled chefs to create fresh nutritious meals for our residents by way of using the best fresh ingredients available. We are looking for a passionate Chef that will lead by example and have the creative flair to showcase high level hospitality. The role consists of straight shifts and no evenings! There will be a fully supported induction showcasing the technical skills required in healthcare and an opportunity to mentor our teams to progress in our own Chef academy.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and"
+   "description": ""
   },
   {
    "jobId": "150187",
@@ -3322,7 +3442,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150187",
-   "description": "Job Summary:\nPwC Channel Islands is expanding a real estate centre of excellence of Chartered Surveyors, RICS Registered Valuers and real estate industry specialists, who, working in conjunction with our network of PwC member firms, support a wide range of local and international clients on a range of real estate matters. Our clients include property companies, institutional investors and real estate fund managers, government offices, private equity houses and family offices. The breadth and diversity of our clients' real estate exposure, across sectors, geographies and investment strategies, in an ever-changing market environment, requires us to be agile, commercially minded and forward looking as we help them navigate complexity and make informed decisions."
+   "description": ""
   },
   {
    "jobId": "150186",
@@ -3334,126 +3454,6 @@
    "salary": "Negotiable",
    "posted": "2026-11-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150186",
-   "description": "Job Summary:\nPwC Channel Islands is expanding a real estate centre of excellence of Chartered Surveyors, RICS Registered Valuers and real estate industry specialists, who, working in conjunction with our network of PwC member firms, support a wide range of local and international clients on a range of real estate matters. Our clients include property companies, institutional investors and real estate fund managers, government offices, private equity houses and family offices. The breadth and diversity of our clients' real estate exposure, across sectors, geographies and investment strategies, in an ever-changing market environment, requires us to be agile, commercially minded and forward looking as we help them navigate complexity and make informed decisions."
-  },
-  {
-   "jobId": "150178",
-   "title": "Sous Chef",
-   "employer": "Bohemia Restaurant",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150178",
-   "description": ""
-  },
-  {
-   "jobId": "150175",
-   "title": "Electrical Network Resource Manager",
-   "employer": "Jersey Electricity PLC",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150175",
-   "description": ""
-  },
-  {
-   "jobId": "150174",
-   "title": "Apprentice Cable Jointer",
-   "employer": "Jersey Electricity PLC",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150174",
-   "description": ""
-  },
-  {
-   "jobId": "150172",
-   "title": "Higher Apprentice, Tax",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150172",
-   "description": ""
-  },
-  {
-   "jobId": "150170",
-   "title": "Graduate, Tax",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150170",
-   "description": ""
-  },
-  {
-   "jobId": "150168",
-   "title": "Digital Degree Apprenticeship, Risk Assurance",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150168",
-   "description": ""
-  },
-  {
-   "jobId": "150167",
-   "title": "Graduate, Risk Assurance",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150167",
-   "description": ""
-  },
-  {
-   "jobId": "150165",
-   "title": "Business Placement, External Audit",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150165",
-   "description": ""
-  },
-  {
-   "jobId": "150164",
-   "title": "Higher Apprentice, External Audit",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150164",
-   "description": ""
-  },
-  {
-   "jobId": "150163",
-   "title": "Graduate, External Audit",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150163",
    "description": ""
   },
   {
@@ -3466,7 +3466,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149508",
-   "description": "The role holder will be required to assist in the administration duties and activities that are required to support the successful delivery of administration for a client portfolio. This will be under the supervision of the Senior Administrator / Assistant Manager and Manager.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3019?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "149507",
@@ -3478,7 +3478,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149507",
-   "description": "The purpose of the role is primarily to ensure the efficient and effective on-boarding and formation of structures for new and existing clients that have been approved at Business Acceptance Meetings. The primary focus of the role relates to private clients.\nThe post holder will have responsibility of liaising with the Sales and Service teams to ensure that all client matters, in relation to the review, preparation of documentation for approval of new business and the formation of structures for new business, are dealt with promptly and any issues are referred to line management immediately.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/2950?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150144",
