@@ -1,26 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-04T09:12:34.393167+00:00",
+ "lastUpdated": "2026-12-04T19:46:35.889367+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 306,
+ "totalCount": 275,
  "categories": {
   "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 13,
+  "Apprentices & Trainees": 12,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 73,
+  "Banking, Finance Legal & Insurance": 58,
   "Building & Construction": 26,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 9,
   "Education & Childcare": 12,
-  "Engineering, Manufacturing & Motor Trades": 9,
+  "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 10,
-  "Health & Social Care": 52,
-  "Hospitality & Catering": 41,
-  "IT & Communication": 10,
+  "Health & Social Care": 46,
+  "Hospitality & Catering": 40,
+  "IT & Communication": 8,
   "Marketing, Advertising & Media": 2,
-  "Retail, Sales, Warehouse & Fulfilment": 25,
-  "Secretarial & Administrative": 8,
+  "Retail, Sales, Warehouse & Fulfilment": 24,
+  "Secretarial & Administrative": 4,
   "Transport, Driving & Deliveries": 3
  },
  "jobs": [
@@ -2089,18 +2089,6 @@
    "description": "Le Petit Bosquet Nursing and Residential Home is looking for an Activities Coordinator to join the team to lead and encourage residents (some with Dementia) to join in meaningful activities whilst maintaining their independence, choice and dignity, to enable them to lead as full and active life as possible.\nThe Activities Coordinator will create a stimulating and varied programme of leisure activities and social events, inside and outside of the home, for residents to enjoy. They will work with each new resident to understand their likes/dislikes, abilities and needs to put together an individual social care plan and to evaluate regularly."
   },
   {
-   "jobId": "150436",
-   "title": "Service Desk & 2nd Line Lead",
-   "employer": "Jersey Post",
-   "category": "IT & Communication",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150436",
-   "description": ""
-  },
-  {
    "jobId": "150435",
    "title": "Technical Lead - Data",
    "employer": "JT Global",
@@ -2209,18 +2197,6 @@
    "description": "Family Nursing and Home Care is a Jersey charity. We have the courage to do things differently and strive to provide innovation and new levels of care to the community.\nThe Facilities Manager is responsible for a wide range of tasks for premises and asset related activities and functions of the organisation. These include associated health and safety issues (in conjunction with appointed Health and Safety consultants and Governance team) and projects. You will be facilitating the ordering, distribution/replacement and testing (in accordance with safety requirements) of clinical equipment.\nWe are looking for an exceptional person who can adapt to an ever changing environment with integrity and a common sense attitude.\nFor an informal discussion contact Paul Woodman, Financial Director on 01534 497687\nTo apply go to www.fnhc.org.je/careers/facilities-manager/"
   },
   {
-   "jobId": "150426",
-   "title": "Consumer Sales Representative (12 month Contract)",
-   "employer": "JT Global",
-   "category": "IT & Communication",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150426",
-   "description": ""
-  },
-  {
    "jobId": "150425",
    "title": "Campaign Associate – Corporate & Intermediary",
    "employer": "Skipton International",
@@ -2305,18 +2281,6 @@
    "description": "We are seeking experienced fund accounting professionals at Senior Accountant to Manager level to support a client project within our BSO team. Successful candidates will contribute to the delivery of key implementation and change programmes, while ensuring high standards of financial reporting, data integrity, operational controls and client service.\nPrevious hands-on eFront experience is essential for all positions. Candidates are not expected to have experience across all four workstreams; the specific workstream and level of responsibility will be aligned to individual experience and expertise\nWe are ideally looking for candidates who are immediately available. Please note that these opportunities are offered on a fixed-term contract basis."
   },
   {
-   "jobId": "150418",
-   "title": "(Senior) HR Advisor",
-   "employer": "HR Now",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150418",
-   "description": ""
-  },
-  {
    "jobId": "150417",
    "title": "Support Worker",
    "employer": "LIFELINE CARE GROUP (JERSEY) LTD",
@@ -2375,18 +2339,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150413",
    "description": "Your clients trust you to see the full picture. As an Associate Director, you'll understand their goals, spot what they need, and give advice they can rely on, year after year. You will provide an integrated wealth management service for clients identifying their needs and providing valued and trusted advice whilst protecting and retaining NIAT/Revenue for Wealth Management."
-  },
-  {
-   "jobId": "150412",
-   "title": "Human Resources Consultant",
-   "employer": "HR Now",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150412",
-   "description": ""
   },
   {
    "jobId": "150411",
@@ -2557,42 +2509,6 @@
    "description": "Seeking a friendly individual to join our Fashion Team at St Peters Garden Centre, on a 6 month contract.\nWednesday - Friday 1.30-5.30 Saturday 2.00-6.00\nYou will need to be comfortable working as part of a team, showing a positive attitude and\nenergetic personality. You will need to be approachable, friendly and efficient in your day-to-day\nwork. A confident communicator who can interact with customers.\nAs the ideal candidate you will have a passion for excellent customer service along with a\ngenuine enjoyment of working in a fast-paced fashion retail environment. You will be professional\nand friendly, as well as having a good eye for detail.\nOur customers are our main priority therefore you will be someone who is passionate about\ncustomer service, polite and outgoing, and who would always put our customers first.\nPersonality more important than experience."
   },
   {
-   "jobId": "150394",
-   "title": "Registered Veterinary Nurse",
-   "employer": "All Pets Veterinary Centre",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150394",
-   "description": ""
-  },
-  {
-   "jobId": "150393",
-   "title": "Veterinary Surgeon",
-   "employer": "All Pets Veterinary Centre",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150393",
-   "description": ""
-  },
-  {
-   "jobId": "150392",
-   "title": "Veterinary Receptionist",
-   "employer": "All Pets Veterinary Centre",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150392",
-   "description": ""
-  },
-  {
    "jobId": "150391",
    "title": "Senior Data Engineer",
    "employer": "Jersey Post",
@@ -2665,18 +2581,6 @@
    "description": "Awabi is a small Pan-Asian restaurant in Jersey, in the Michelin Guide. We’re casual, not a chain, and we care a lot about getting things right. We need someone on the floor who’s good with people and actually enjoys the job. Part-time or full-time, whatever suits you.\nYou’ll get to know the regulars, chat to people naturally rather than off a script, and work with a small team that helps each other out on busy nights.\nWe’re after good spoken English, someone who spots what needs doing without being told, and who’s easy to work with. Experience helps but isn’t essential - attitude counts more.\nTrial shift first, competitive pay, staff meals, and a real path to more responsibility if you’re good.\nSend us a CV and a couple of lines about yourself at hello@awabi.je."
   },
   {
-   "jobId": "150385",
-   "title": "Support Worker",
-   "employer": "Orchid Care Services Ltd",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150385",
-   "description": ""
-  },
-  {
    "jobId": "150384",
    "title": "Restaurant Manager",
    "employer": "Awabi",
@@ -2687,102 +2591,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150384",
    "description": "We’re looking for an experienced restaurant manager who genuinely loves hospitality and wants to help make Awabi the best restaurant in Jersey.\nYou’ll be highly organised, obsessive about detail and a self-confessed clean freak. You dine out yourself, so you know what great service feels like from the guest’s side of the table.\nYou’ll lead from the front, set high standards and hold people to them – doing it right matters more to you than being liked. You’re a doer, not just an ideas person: you build SOPs, make them stick and own the day-to-day running of the restaurant.\nSolid hospitality experience, professionalism and a real feel for the Awabi brand and vision are essential.\nYou must live in Jersey with the correct licence. Overseas applicants: exceptional only.\nSound like you? Send us your CV and a little about yourself."
-  },
-  {
-   "jobId": "150383",
-   "title": "Customer Journey Lead - Savings",
-   "employer": "Skipton International",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150383",
-   "description": ""
-  },
-  {
-   "jobId": "150382",
-   "title": "Customer Journey Lead - Mortgages",
-   "employer": "Skipton International",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150382",
-   "description": ""
-  },
-  {
-   "jobId": "150381",
-   "title": "Head of Operational Change & Transformation Sup",
-   "employer": "Jersey Post",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150381",
-   "description": ""
-  },
-  {
-   "jobId": "150380",
-   "title": "People Advisor - Recruitment Operations (FTC)",
-   "employer": "Skipton International",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150380",
-   "description": ""
-  },
-  {
-   "jobId": "150379",
-   "title": "Delivery Driver",
-   "employer": "Fresh Dough Company Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150379",
-   "description": ""
-  },
-  {
-   "jobId": "150378",
-   "title": "Associate Director, Investment Manager",
-   "employer": "RBC Wealth Management",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150378",
-   "description": ""
-  },
-  {
-   "jobId": "150377",
-   "title": "Optical Assistant / Lab Technician",
-   "employer": "Alan E Duchemin Optometrist Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£15.00 p/h",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150377",
-   "description": ""
-  },
-  {
-   "jobId": "150376",
-   "title": "Delivery Driver/Storeman",
-   "employer": "Animal Kingdom Ltd.",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£14.50 p/h",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150376",
-   "description": ""
   },
   {
    "jobId": "150375",
@@ -2831,30 +2639,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150371",
    "description": "Sonnic Support Solutions is a commercial cleaning company based in Jersey. We clean schools, colleges, retail stores, offices and other sites across the island, and we’ve been doing it for 30 years.\nWhat we’re looking for\nExperience in cleaning is helpful, but we’ll train the right person\nYou’re reliable, on time and take pride in your work\nYou can work on your own and as part of a team\nYou can work in Jersey\nThe role\nWe need a reliable, hardworking cleaner to join our team full-time. You’ll keep the sites you’re given clean, safe and tidy, and you’ll do it to the same standard every day."
-  },
-  {
-   "jobId": "150370",
-   "title": "Phlebotomist",
-   "employer": "Island Medical Centre",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£35,100 p/a",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150370",
-   "description": ""
-  },
-  {
-   "jobId": "150369",
-   "title": "Office and Customer Service Administrator",
-   "employer": "Taf Tyres Ltd",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150369",
-   "description": ""
   },
   {
    "jobId": "150368",
@@ -3217,18 +3001,6 @@
    "description": "We're looking for a creative and commercially minded Visual Merchandiser to bring our department store to life. You'll be responsible for creating inspiring displays that engage customers, showcase our products, and drive sales across our departments and window displays. Working closely with store management and department teams, you'll ensure our visual standards are consistently high while delivering seasonal campaigns and promotional activity creating an exceptional shopping experience. Relocation support may be available in addition to subsidised accommodation.\nYou'll ideally have:\n- Previous experience in visual merchandising/retail display\n- Experience working across multiple product categories.\n- Strong design and styling skills\n- Good understanding of retail trends and customer behaviours\nRelocation support may be available in addition to subsidised accommodation"
   },
   {
-   "jobId": "150256",
-   "title": "Administrator, Capital Markets Operations",
-   "employer": "CSC",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-12",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150256",
-   "description": ""
-  },
-  {
    "jobId": "150254",
    "title": "Restaurant Manager April - October 2027",
    "employer": "Dolan Hotels",
@@ -3335,150 +3107,6 @@
    "posted": "2026-11-08",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150225",
    "description": "The role holder will be required to assist in the administration duties and activities that are required to support the successful delivery of administration for a client portfolio. This will be under the supervision of the Senior Administrator / Assistant Manager and Manager.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/2231?c=jtcgroup"
-  },
-  {
-   "jobId": "150207",
-   "title": "HR & Payroll Administrator",
-   "employer": "Mercury Distribution Ltd",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-07",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150207",
-   "description": ""
-  },
-  {
-   "jobId": "150203",
-   "title": "Senior Administrator - Deal Enablement",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150203",
-   "description": ""
-  },
-  {
-   "jobId": "150202",
-   "title": "Trainee Accountant",
-   "employer": "Avega Jersey Services Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150202",
-   "description": ""
-  },
-  {
-   "jobId": "150201",
-   "title": "Manager/Senior Manager Accounting",
-   "employer": "Avega Jersey Services Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150201",
-   "description": ""
-  },
-  {
-   "jobId": "150200",
-   "title": "CoSec Administrator/Senior Administrator",
-   "employer": "Avega Jersey Services Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150200",
-   "description": ""
-  },
-  {
-   "jobId": "150199",
-   "title": "Company Secretarial - Trainee Administrator",
-   "employer": "Avega Jersey Services Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150199",
-   "description": ""
-  },
-  {
-   "jobId": "150198",
-   "title": "Accountant/Senior Accountant",
-   "employer": "Avega Jersey Services Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150198",
-   "description": ""
-  },
-  {
-   "jobId": "150191",
-   "title": "Chef",
-   "employer": "L'Hermitage Care Centre",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£17.25 p/h",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150191",
-   "description": ""
-  },
-  {
-   "jobId": "150187",
-   "title": "Manager/Senior Manager - Real Estate Value",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150187",
-   "description": ""
-  },
-  {
-   "jobId": "150186",
-   "title": "Senior Associate - Real Estate Value Advisory",
-   "employer": "PwC CI LLP",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150186",
-   "description": ""
-  },
-  {
-   "jobId": "149508",
-   "title": "Assistant Administrator - Private Clients",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149508",
-   "description": ""
-  },
-  {
-   "jobId": "149507",
-   "title": "Senior Administrator - New Business Team",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149507",
-   "description": ""
   },
   {
    "jobId": "150144",

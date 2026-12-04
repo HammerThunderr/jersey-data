@@ -1,17 +1,33 @@
 {
  "success": true,
- "lastUpdated": "2026-12-04T09:12:40.618646+00:00",
+ "lastUpdated": "2026-12-04T19:46:41.706502+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 61,
+ "totalCount": 63,
  "jobs": [
   {
-   "id": "1379522955",
-   "title": "Director Public Health",
+   "id": "1379733255",
+   "title": "Supervisory Ward/Department Manager",
    "department": "Health and Care Jersey",
-   "area": "Medical Officer of Health",
-   "posted": "2026-12-03",
-   "url": "https://careers.gov.je/job/Director-Public-Health/1379522955/"
+   "area": "Orchard Ward",
+   "posted": "2026-12-04",
+   "url": "https://careers.gov.je/job/Supervisory-WardDepartment-Manager/1379733255/"
+  },
+  {
+   "id": "1379691955",
+   "title": "Permanent - Team Leader / Senior Learning Support Assistant",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2026-12-04",
+   "url": "https://careers.gov.je/job/Permanent-Team-Leader-Senior-Learning-Support-Assistant/1379691955/"
+  },
+  {
+   "id": "1379691855",
+   "title": "Fixed Term - Team Leader / Senior Learning Support Assistant",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2026-12-04",
+   "url": "https://careers.gov.je/job/Fixed-Term-Team-Leader-Senior-Learning-Support-Assistant/1379691855/"
   },
   {
    "id": "1379486355",
