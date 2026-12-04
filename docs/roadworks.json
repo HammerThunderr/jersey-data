@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-04T09:16:06.652183+00:00",
+ "lastUpdated": "2026-12-04T18:18:10.778235+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -19,20 +19,6 @@
    "description": "Traffic will be restricted One-Way Westbound during works to change the entrance layout for busses entering the Liberation Station. Eastbound traffic diverted via La Route de la Liberation. Liberation Station will remain operational as usual."
   },
   {
-   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
-   "parish": "St Helier",
-   "road": "La Grande Route de St Jean",
-   "where": "Between Le Vert Chemin and La Fredee Lane",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-05-22",
-   "end": "2027-03-09",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Drainage Capital Works",
-   "contractor": "Geomarine",
-   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
-  },
-  {
    "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
    "parish": "Trinity",
    "road": "La Grande Route de St Jean",
@@ -45,6 +31,20 @@
    "promoter": "GoJ Drainage Capital Works",
    "contractor": "Techno Groundworks",
    "description": "Northern Sewer Network Upgrades project - Works area 8"
+  },
+  {
+   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
+   "parish": "St Helier",
+   "road": "La Grande Route de St Jean",
+   "where": "Between Le Vert Chemin and La Fredee Lane",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-05-22",
+   "end": "2027-03-09",
+   "traffic": "Road Closure All Day",
+   "promoter": "GoJ Drainage Capital Works",
+   "contractor": "Geomarine",
+   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
    "title": "St.Martin - Le Mont de la Mare St Catherine between La Rue de la Genestiere and La Rue de la Cote Au Palier",
@@ -75,6 +75,20 @@
    "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
   },
   {
+   "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
+   "parish": "St Clement",
+   "road": "La Greve d`Azette",
+   "where": "Between Green Road and Plat Douet Road",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-23",
+   "end": "2026-12-22",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Private Individual",
+   "contractor": "Brenwal",
+   "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
+  },
+  {
    "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
    "parish": "St Peter",
    "road": "La Grande Route de St Pierre",
@@ -89,18 +103,18 @@
    "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
   },
   {
-   "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
-   "parish": "St Clement",
-   "road": "La Greve d`Azette",
-   "where": "Between Green Road and Plat Douet Road",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-23",
-   "end": "2026-12-22",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Private Individual",
-   "contractor": "Brenwal",
-   "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
+   "title": "St.Helier - La Route de la Trinite - Between Rossmore and Stafford Lane",
+   "parish": "St Helier",
+   "road": "La Route de la Trinite",
+   "where": "Between Rossmore and Stafford Lane",
+   "type": "Road closures",
+   "when": "future",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "traffic": "Road Closure Between AM and PM Peaks",
+   "promoter": "Tree Matters",
+   "contractor": "Tree Matters",
+   "description": "Urgent road closure, near oak Tree Gardens, to facilitate the safe removal of fractured oak limbs that are over the road. The road will be closed between 9am and 4pm. Diversion routes will be signposted. Please use alternative routes where possible and allow extra time for your journey."
   },
   {
    "title": "St.Martin - La Rue de la Genestiere - Between La Grande Route de Faldouet and La Verte Rue",
