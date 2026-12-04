@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-02T14:47:21.189578+00:00",
+ "lastUpdated": "2026-12-04T06:08:34.492161+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 124,
+ "totalCount": 126,
  "events": [
   {
    "id": "76390",
@@ -2142,7 +2142,7 @@
    "id": "43440",
    "slug": "jersey-on-ice",
    "title": "Jersey on Ice",
-   "summary": "Join us at Weighbridge Place, St Helier, this half term. The rink will be open daily from Sunday 25 October 2026 until Sunday 10 January 2027.\n​\nIce Rink enquiries: call (01534) 754318 (Mon-Fri 9am-5pm)\n​\nEmail: jerseyonice@jerseydevelopment.je",
+   "summary": "Join us at Weighbridge Place, St Helier, this half term. The rink will be open daily from Sunday 25 October 2026 until Sunday 10 January 2027.\nIce Rink enquiries: call (01534) 754318 (Mon-Fri 9am-5pm)\nEmail: jerseyonice@jerseydevelopment.je",
    "categories": [
     "Family friendly",
     "Food & drink",
@@ -17421,47 +17421,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/the-ultimate-festive-menu-guide/"
   },
   {
-   "id": "78952",
-   "slug": "gilbert-osullivan-celebrating-60-years-of-music",
-   "title": "Gilbert O'Sullivan: Celebrating 60 Years of Music",
-   "summary": "Don’t miss this special Jersey show – celebrating 60 years of music with one of Britain’s most enduring and celebrated singer-songwriters.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-03",
-     "start": "19:30",
-     "end": "22:00"
-    }
-   ],
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "venue": "Jersey Opera House",
-   "address": "Gloucester Street, JE2 3QR",
-   "parish": "St Helier",
-   "lat": 49.18671,
-   "lng": -2.1127646,
-   "priceFrom": 40.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://jerseyoperahouse.ticketsolve.com/ticketbooth/shows/1173668548",
-   "organiser": "Jersey Opera House",
-   "phone": "+44 (0) 1534 511115",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Wheelchair access",
-    "Hearing loop"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1789371634/Listings/Jersey%20Opera%20House%20Limited/145026145023_gilbert-landscape-jersey.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/gilbert-osullivan-celebrating-60-years-of-music/"
-  },
-  {
    "id": "74310",
    "slug": "you-and-eye-by-eyecan",
    "title": "You and EYE: by EYECAN",
@@ -18442,7 +18401,7 @@
    "end": "2026-12-19",
    "venue": "Georgian House",
    "address": "16 New Street, JE3 2RA",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 12.5,
@@ -24274,7 +24233,7 @@
    "end": "2027-04-01",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 29.0,
@@ -24394,7 +24353,7 @@
    "end": "2027-04-22",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 27.0,
@@ -24433,7 +24392,7 @@
    "end": "2027-04-23",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 25.0,
@@ -24628,6 +24587,47 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/love-through-the-seasons/"
   },
   {
+   "id": "79785",
+   "slug": "liberation-gala-dame-evelyn-glennie-jco",
+   "title": "Liberation Gala: Dame Evelyn Glennie & JCO",
+   "summary": "An extraordinary evening with the Jersey Chamber Orchestra and Dame Evelyn Glennie, the world’s premier solo percussionist, double GRAMMY Award winner and one of the most remarkable artists of our time. With over 100 international awards, including the King’s Companion of Honour, Evelyn has transformed how audiences experience rhythm and sound.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Festivals",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-05-08",
+     "start": "19:30",
+     "end": "21:15"
+    }
+   ],
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "venue": "Jersey Opera House",
+   "address": "Gloucester Street",
+   "parish": "St Helier",
+   "lat": 49.18671,
+   "lng": -2.1127646,
+   "priceFrom": 15.0,
+   "priceTo": 45.0,
+   "booking": true,
+   "website": "https://www.musicjersey.com/whats-on/limf2027-jco-liberationgala",
+   "organiser": "Music in Action",
+   "phone": "+44 (0) 1534 767044",
+   "bus": [],
+   "facilities": [
+    "Indoor",
+    "Family friendly",
+    "Couples",
+    "Wheelchair access"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796312958/Listings/Music%20In%20Action/149995149992_joh-8th-may-miniature.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/liberation-gala-dame-evelyn-glennie-jco/"
+  },
+  {
    "id": "72749",
    "slug": "liberation-day-2",
    "title": "Liberation Day",
@@ -24705,6 +24705,46 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1738668673/Listings/The%20Jersey%20Duchess/105758105771_jersey-duchess.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/special-liberation-80-boat-tour/"
+  },
+  {
+   "id": "79787",
+   "slug": "liberation-party-with-clare-teal",
+   "title": "Liberation Party with Clare Teal",
+   "summary": "Celebrate Jersey’s Liberation Day in style with an uplifting evening of world-class jazz, swing and much-loved classics, performed by award-winning jazz singer and BBC broadcaster Clare Teal.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Festivals",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-05-09",
+     "start": "19:30",
+     "end": "21:15"
+    }
+   ],
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "venue": "Jersey Opera House",
+   "address": "Gloucester Street",
+   "parish": "St Helier",
+   "lat": 49.18671,
+   "lng": -2.1127646,
+   "priceFrom": 15.0,
+   "priceTo": 45.0,
+   "booking": true,
+   "website": "https://www.musicjersey.com/whats-on/limf2027-jco-liberationparty-clareteal",
+   "organiser": "Music in Action",
+   "phone": "+44 (0) 1534 767044",
+   "bus": [],
+   "facilities": [
+    "Indoor",
+    "Family friendly",
+    "Couples"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796313079/Listings/Music%20In%20Action/150004150001_joh-9th-may-lowres.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/liberation-party-with-clare-teal/"
   },
   {
    "id": "78341",
@@ -24885,7 +24925,7 @@
    "end": "2027-05-29",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 26.0,
@@ -24926,7 +24966,7 @@
    "end": "2027-05-29",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 12.0,
@@ -25046,6 +25086,57 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/jersey-half-marathon/"
   },
   {
+   "id": "79789",
+   "slug": "phantom-of-the-opera-and-west-end-classics-2",
+   "title": "Phantom of The Opera and West End Classics",
+   "summary": "West End stars Georgi Mottram and Daniel Whitehead bring songs from The Phantom of the Opera and other musical theatre favourites to Jersey Opera House.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Festivals",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-06-16",
+     "start": "19:30",
+     "end": "21:15"
+    },
+    {
+     "date": "2027-06-17",
+     "start": "19:30",
+     "end": "21:15"
+    },
+    {
+     "date": "2027-06-18",
+     "start": "19:30",
+     "end": "21:15"
+    }
+   ],
+   "start": "2027-06-16",
+   "end": "2027-06-18",
+   "venue": "Jersey Opera House",
+   "address": "Gloucester Street",
+   "parish": "St Helier",
+   "lat": 49.18671,
+   "lng": -2.1127646,
+   "priceFrom": 15.0,
+   "priceTo": 45.0,
+   "booking": true,
+   "website": "https://www.jerseyoperahouse.co.uk/events/music-in-action-presents-phantom-of-the-opera-and-west-end-classics/",
+   "organiser": "Music in Action",
+   "phone": "+44 (0) 1534 767044",
+   "bus": [],
+   "facilities": [
+    "Indoor",
+    "Family friendly",
+    "Couples",
+    "Wheelchair access"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796313592/Listings/Music%20In%20Action/150014150011_phantom-west-end-classics-1.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/phantom-of-the-opera-and-west-end-classics-2/"
+  },
+  {
    "id": "78225",
    "slug": "al-murray-all-you-need-is-guv",
    "title": "Al Murray – All You Need Is Guv",
@@ -25064,7 +25155,7 @@
    "end": "2027-06-19",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 32.5,
@@ -26185,7 +26276,7 @@
    "id": "72783",
    "slug": "accuro-jersey-triathlon-6",
    "title": "Accuro Jersey Triathlon",
-   "summary": "Join athletes from around the world for one of the most scenic and challenging triathlon events in the British Isles! Set against the stunning Jersey coastline and centred on the vibrant waterfront in St Helier, this event offers distances for all abilities — from juniors and beginners to experienced triathletes 🏊‍♂️🚴‍♀️🏃‍♂️",
+   "summary": "Join athletes from around the world for one of the most scenic and challenging triathlon events in the British Isles! Set against the stunning Jersey coastline and centred on the vibrant waterfront in St Helier, this event offers distances for all abilities — from juniors and beginners to experienced triathletes 🏊♂️🚴♀️🏃♂️",
    "categories": [
     "Sports"
    ],
@@ -26241,7 +26332,7 @@
    "end": "2027-07-10",
    "venue": "Jersey Opera House",
    "address": "Gloucester Street, JE2 3QR",
-   "parish": null,
+   "parish": "St Helier",
    "lat": null,
    "lng": null,
    "priceFrom": 35.0,
