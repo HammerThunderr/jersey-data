@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-04T06:08:34.492161+00:00",
+ "lastUpdated": "2026-12-04T21:31:37.180335+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 126,
+ "totalCount": 124,
  "events": [
   {
    "id": "76390",
@@ -17419,83 +17419,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1790670182/Listings/124365124369_christmas.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/the-ultimate-festive-menu-guide/"
-  },
-  {
-   "id": "74310",
-   "slug": "you-and-eye-by-eyecan",
-   "title": "You and EYE: by EYECAN",
-   "summary": "Join us for a welcoming and supportive social gathering designed for people living with sight loss. Hosted by EYECAN, the You and EYE events take place on the first Friday of every month from 12:00–1:15pm at Windward House, Route de la Libération, St. Helier.",
-   "categories": [
-    "Health & wellbeing"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-04",
-     "start": "12:00",
-     "end": "13:15"
-    }
-   ],
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "Windward House",
-   "address": "La Route de la Libération, JE2",
-   "parish": "St Helier",
-   "lat": 49.1833993,
-   "lng": -2.1112851,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://eyecan.je/",
-   "organiser": "EYECAN",
-   "phone": "+44 (0) 1534 864689",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1774263223/Listings/Eyecan/134768134757_img_2987-1024x683.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/you-and-eye-by-eyecan/"
-  },
-  {
-   "id": "79423",
-   "slug": "a-classical-choral-christmas",
-   "title": "A Classical Choral Christmas",
-   "summary": "Celebrate the festive season with an enchanting evening of choral music at St Helier’s historic Town Church. Set within one of Jersey’s most atmospheric churches, this promises to be a memorable evening for lovers of classical music and anyone looking to embrace the magic of Christmas.",
-   "categories": [
-    "Arts & cultural",
-    "Music",
-    "Seasonal",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-04",
-     "start": "19:30",
-     "end": "21:00"
-    }
-   ],
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "St. Helier Mother Church",
-   "address": "Church Street, JE2 3NN",
-   "parish": "St Peter",
-   "lat": 49.4546767,
-   "lng": -2.5362769,
-   "priceFrom": 6.13,
-   "priceTo": 16.96,
-   "booking": true,
-   "website": "https://www.eventbrite.co.uk/e/a-classical-choral-christmas-tickets-2001090127439",
-   "organiser": "Holmchase Singers",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793879461/Listings/148287148291_choral.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/a-classical-choral-christmas/"
   },
   {
    "id": "69254",
