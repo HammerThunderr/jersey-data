@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-03T18:09:02.747938+00:00",
+ "lastUpdated": "2026-12-04T09:42:33.549752+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 1
+   "count": 2
   },
   {
    "source": "Channel 103",
@@ -20,17 +20,65 @@
   },
   {
    "source": "Government of Jersey",
-   "count": 20
+   "count": 16
   }
  ],
  "items": [
   {
+   "title": "Tribunal ruling highlights Jersey’s lack of whistleblower protections",
+   "summary": "An employment tribunal judgment has highlighted Jersey’s lack of legal protections for whistleblowers after a social worker who raised concerns about the Island’s safeguarding system lost her unfair dismissal case against the government. The ruling comes weeks after politicians v",
+   "link": "https://www.bailiwickexpress.com/news/tribunal-ruling-highlights-jerseys-lack-of-whistleblower-protections/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-04T09:37:29+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Img35586265-scaled-1-1024x593.webp"
+  },
+  {
+   "title": "Tribe aiming for more England games after debut",
+   "summary": "Asa Tribe hopes his England debut is the first of many appearances across all three formats for his new country.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T08:42:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b71/live/57d4fb40-efb9-11f1-a716-1bf9cf1a0445.jpg"
+  },
+  {
+   "title": "Charity launches street support scheme for women and girls in St Helier",
+   "summary": "A new initiative starts in St Helier tonight (4 December) to help women and girls feel safer on nights out this festive season.",
+   "link": "https://www.channel103.com/news/jersey/charity-launches-street-support-scheme-for-women-and-girls-in-st-helier/",
+   "source": "Channel 103",
+   "published": "2026-12-04T08:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b119cdbf344b4f2f80.jpg"
+  },
+  {
+   "title": "Four people recruited for assisted dying committee",
+   "summary": "The recruits are Rachael Smith, Tim Crowley, Prof Richard Huxtable and Christine Blackwood.",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy5rqpvvr3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T06:30:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74d8/live/1b9c3110-ef4c-11f1-8981-7532b4bad465.jpg"
+  },
+  {
+   "title": "Youth assembly vote against life skill lesson idea",
+   "summary": "Teenagers vote against mandated life skill lessons and question ministers.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y12vv2wjlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T06:29:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a38/live/f563f640-ef05-11f1-bd44-5519a705eaf5.jpg"
+  },
+  {
    "title": "Tribunal concludes government 'acted reasonably' in dismissing social worker",
-   "summary": "A Jersey social worker who claims she was dismissed for whistleblowing about child safeguarding concerns has lost her tribunal case.",
+   "summary": "A Jersey social worker who claims she was sacked for whistleblowing about child safeguarding concerns has lost her claim of unfair dismissal.",
    "link": "https://www.channel103.com/news/jersey/tribunal-concludes-government-acted-reasonably-in-dismissing-social-worker/",
    "source": "Channel 103",
    "published": "2026-12-03T17:42:37+00:00",
    "image": "https://mmo.aiircdn.com/277/623cae8db0c2a.jpg"
+  },
+  {
+   "title": "Safeguarding whistleblower loses unfair dismissal case against government",
+   "summary": "A WHISTLEBLOWER who exposed controversial discussions among some of Jersey’s most senior public officials has lost her unfair dismissal case against the government – despite it being accepted that she had acted in good faith and without personal gain. Former safeguarding partners",
+   "link": "https://jerseyeveningpost.com/news/2026/12/03/safeguarding-whistleblower-loses-unfair-dismissal-case-against-government/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-03T17:16:34+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42568965-e1794585959310.jpg?fit=1024%2C617&ssl=1"
   },
   {
    "title": "Social worker loses unfair dismissal tribunal",
@@ -177,14 +225,6 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/Helen-Miles-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Rew & Tribe 'will be better' for difficult debuts - McCullum",
-   "summary": "Coach Brendon McCullum insists Thomas Rew and Asa Tribe will be \"better for the experience\" after their difficult debuts against Australia.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T14:06:10+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3e2/live/adfad0d0-ee56-11f1-b874-cd6f22e3a956.jpg"
-  },
-  {
    "title": "Police officer numbers at 88% of agreed minimum",
    "summary": "JERSEY’S police force currently has around 190 officers – about 88% of the minimum agreed by States Members, according to the chair of the force’s independent oversight body. Jersey Police Authority chair Simon Harman told the JEP that officer numbers were “hovering around the 19",
    "link": "https://jerseyeveningpost.com/news/2026/12/02/police-officer-numbers-at-88-of-agreed-minimum/",
@@ -199,22 +239,6 @@
    "source": "Channel 103",
    "published": "2026-12-02T13:33:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b101d23e9a0cf89f77.jpg"
-  },
-  {
-   "title": "Jersey can cope with loss of Tribe for qualifiers",
-   "summary": "Jersey's Zak Tribe says the team will cope with not having his brother Asa in the team for this month's ICC Cricket World Cup Qualifier Play-off.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7gljrnnrgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T13:10:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/507e/live/0656cc70-d90d-11f1-94c6-3f8050561bf5.jpg"
-  },
-  {
-   "title": "Chief Minister: Inward migration “will continue to play an important role” in maintaining workforce",
-   "summary": "THE contribution made by workers coming to the Island towards maintaining Jersey’s economy has been highlighted by the Chief Minister in response to questions over the government’s approach to inward migration. Senator Lyndon Farnham said that a “skilled and productive workforce”",
-   "link": "https://jerseyeveningpost.com/news/2026/12/02/chief-minister-inward-migration-will-continue-to-play-an-important-role-in-maintaining-workforce/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-02T12:30:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/05/Img35887795-scaled.jpg?fit=1024%2C682&ssl=1"
   },
   {
    "title": "'Significant milestone' as cyber law takes effect",
@@ -239,14 +263,6 @@
    "source": "Channel 103",
    "published": "2026-12-02T08:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b0eff308858ccdb253.jpeg"
-  },
-  {
-   "title": "Free calculator to estimate higher education costs",
-   "summary": "The new tool was designed to help people plan before submitting an application for Student Finance.",
-   "link": "https://www.bbc.co.uk/news/articles/cmj4rq9n7q1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T06:15:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f61b/live/62c1dfe0-edc1-11f1-841d-a532edfc37e5.jpg"
   },
   {
    "title": "Abuse survivor says husband 'turned into monster'",
@@ -455,30 +471,6 @@
    "source": "Channel 103",
    "published": "2026-11-24T11:32:32+00:00",
    "image": "https://mmo.aiircdn.com/277/6925f0f962460.jpg"
-  },
-  {
-   "title": "Technical issue delays return to service of Portsmouth ferry",
-   "summary": "The planned return of the Corbiere Seaways to Jersey has been delayed due to a technical issue with the vessel.",
-   "link": "https://www.channel103.com/news/jersey/technical-issue-delays-return-to-service-of-portsmouth-ferry/",
-   "source": "Channel 103",
-   "published": "2026-11-24T09:11:11+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b0554a979c1fc7801c.png"
-  },
-  {
-   "title": "'Arson attempt' forces closure of showers at Havre des Pas pool",
-   "summary": "Vandals have reportedly tried to set fire to the ladies changing rooms at the Havre des Pas Lido.",
-   "link": "https://www.channel103.com/news/jersey/attempted-arson-forces-closure-of-showers-at-havre-des-pas-pool/",
-   "source": "Channel 103",
-   "published": "2026-11-24T08:03:32+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b056a84d61b37d2908.jpg"
-  },
-  {
-   "title": "Jersey Electricity announces smart meter rollout",
-   "summary": "Jersey Electricity has launched a new programme to upgrade every island home and business with next-generation smart meters.",
-   "link": "https://www.channel103.com/news/jersey/jersey-electricity-announces-smart-meter-rollout/",
-   "source": "Channel 103",
-   "published": "2026-11-24T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b053606237fe7d3900.jpg"
   }
  ]
 }
