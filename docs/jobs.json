@@ -1,25 +1,25 @@
 {
  "success": true,
- "lastUpdated": "2026-12-05T14:27:59.687482+00:00",
+ "lastUpdated": "2026-12-05T23:18:14.093015+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 295,
+ "totalCount": 279,
  "categories": {
-  "Agriculture & Fisheries": 9,
+  "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 12,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 60,
-  "Building & Construction": 33,
+  "Banking, Finance Legal & Insurance": 55,
+  "Building & Construction": 32,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 9,
   "Education & Childcare": 14,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 10,
   "Health & Social Care": 48,
-  "Hospitality & Catering": 45,
-  "IT & Communication": 8,
+  "Hospitality & Catering": 42,
+  "IT & Communication": 7,
   "Marketing, Advertising & Media": 2,
-  "Retail, Sales, Warehouse & Fulfilment": 24,
+  "Retail, Sales, Warehouse & Fulfilment": 19,
   "Secretarial & Administrative": 4,
   "Transport, Driving & Deliveries": 4
  },
@@ -1465,18 +1465,6 @@
    "description": "To work within the primary catering areas of Jersey Zoo – Café Firefly and Café Dodo – managing the preparation of hot and cold food, ensuring high levels of service, customer satisfaction, and compliance with Food Safety regulations."
   },
   {
-   "jobId": "150512",
-   "title": "Farm Manager",
-   "employer": "Jersey Royal Company",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150512",
-   "description": ""
-  },
-  {
    "jobId": "150511",
    "title": "Power Station Electrician",
    "employer": "Jersey Electricity PLC",
@@ -2329,18 +2317,6 @@
    "description": "Le Petit Bosquet Nursing and Residential Home is looking for an Activities Coordinator to join the team to lead and encourage residents (some with Dementia) to join in meaningful activities whilst maintaining their independence, choice and dignity, to enable them to lead as full and active life as possible.\nThe Activities Coordinator will create a stimulating and varied programme of leisure activities and social events, inside and outside of the home, for residents to enjoy. They will work with each new resident to understand their likes/dislikes, abilities and needs to put together an individual social care plan and to evaluate regularly."
   },
   {
-   "jobId": "150435",
-   "title": "Technical Lead - Data",
-   "employer": "JT Global",
-   "category": "IT & Communication",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150435",
-   "description": ""
-  },
-  {
    "jobId": "150434",
    "title": "Head Spa Therapist",
    "employer": "Grand Jersey Hotel and Spa",
@@ -2435,18 +2411,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150427",
    "description": "Family Nursing and Home Care is a Jersey charity. We have the courage to do things differently and strive to provide innovation and new levels of care to the community.\nThe Facilities Manager is responsible for a wide range of tasks for premises and asset related activities and functions of the organisation. These include associated health and safety issues (in conjunction with appointed Health and Safety consultants and Governance team) and projects. You will be facilitating the ordering, distribution/replacement and testing (in accordance with safety requirements) of clinical equipment.\nWe are looking for an exceptional person who can adapt to an ever changing environment with integrity and a common sense attitude.\nFor an informal discussion contact Paul Woodman, Financial Director on 01534 497687\nTo apply go to www.fnhc.org.je/careers/facilities-manager/"
-  },
-  {
-   "jobId": "150425",
-   "title": "Campaign Associate – Corporate & Intermediary",
-   "employer": "Skipton International",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150425",
-   "description": ""
   },
   {
    "jobId": "150424",
@@ -2569,30 +2533,6 @@
    "description": "Sales Executive – Jersey Inspired\nIs sales your passion? Do you love jewellery and have a great eye for detail? Do you thrive in a busy, fast-paced environment?\nThen come and join our team at Jersey Inspired! We’re looking for a motivated Sales Executive to bring energy and sparkle to our jewellery store.\nYou’ll be a confident, forward-thinking person who loves working with people, with at least two years’ customer service experience. Whether you’re welcoming customers or closing a sale, you’ll do it with warmth and ease. You’ll be fully computer literate and, once trained, able to work on your own initiative.\nIn return, we offer a basic wage plus a rewarding bonus scheme, so the more you achieve, the more you earn. Hours can be flexible for the right candidate.\nIf this sounds like you, we’d love to hear from you!"
   },
   {
-   "jobId": "150413",
-   "title": "Associate Director, Relationship Management",
-   "employer": "RBC Wealth Management",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150413",
-   "description": ""
-  },
-  {
-   "jobId": "150411",
-   "title": "Sales Assistant 39 hours (PMs) M&S St John",
-   "employer": "SandpiperCI Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150411",
-   "description": ""
-  },
-  {
    "jobId": "150410",
    "title": "Assistant Manager - Private Equity",
    "employer": "Apex Group",
@@ -2641,18 +2581,6 @@
    "description": "To work as part of our Charity Shop team at Jersey Zoo, supporting the Charity Shop Manager and delivering excellent service to all Charity Shop visitors and Durrell supporters.\nThe right person will be a strong communicator and administrator who is enthusiastic in supporting and developing team members, with a passion for customer care and the ability to remain calm, professional, and adaptable in a fast-paced environment."
   },
   {
-   "jobId": "150405",
-   "title": "Sales Asssistant (39 hrs,afternoons) M&S St Peter",
-   "employer": "SandpiperCI Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150405",
-   "description": ""
-  },
-  {
    "jobId": "150404",
    "title": "Sous Chef",
    "employer": "Hotel Savoy Ltd",
@@ -2663,30 +2591,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150404",
    "description": "The Savoy Hotel is seeking an experienced, passionate and highly motivated Sous Chef to take a leading role in the day-to-day management of our kitchen. We are looking for a confident, hands-on professional with strong leadership skills, excellent culinary knowledge and the ability to independently manage a busy kitchen while maintaining consistently high standards.\nEssential Requirements:\n-Proven professional experience as a Chef is essential\n-Ability to work independently, lead a team and perform under pressure\n-Ensure full compliance with HACCP, food hygiene and health and safety standards.\n-Must already have the legal right to live and work in Jersey without requiring visa or work permit sponsorship.\nWhat We Offer:\n-Competitive salary based on experience.\n-A key leadership role within an established hotel.\n-A supportive and professional working environment."
-  },
-  {
-   "jobId": "150403",
-   "title": "Lending Specialist",
-   "employer": "Standard Bank Offshore",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150403",
-   "description": ""
-  },
-  {
-   "jobId": "150402",
-   "title": "Driver/Labourer",
-   "employer": "Heritage Joinery",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150402",
-   "description": ""
   },
   {
    "jobId": "150401",
@@ -2711,42 +2615,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150400",
    "description": "SunWorks is looking for an Energy Solutions Specialist to help customers find the right energy solutions.\nResponsibilities include managing sales opportunities, building customer relationships, conducting site surveys, recommending solar PV, battery storage, EV charging and roofing solutions, preparing proposals, maintaining CRM records and achieving sales targets. You will also coordinate handovers to Delivery teams and develop ongoing customer relationships, maintenance opportunities and referrals.\nThe ideal candidate will have knowledge of renewable energy, electrical systems or construction, with strong sales, communication and organisational skills. CRM and Microsoft 365 experience is desirable.\nTo apply: Email your CV and a short introduction to mark@sunworks.je\nFull job description here: https://sunworks.je/join-our-team-as-an-energy-solutions-specialist/"
-  },
-  {
-   "jobId": "150397",
-   "title": "Kitchen Porter",
-   "employer": "Hotel De Normandie",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150397",
-   "description": ""
-  },
-  {
-   "jobId": "150396",
-   "title": "Seasonal Part Time 16 Hour Sale Advisor",
-   "employer": "St Peter's Garden Centre",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Seasonal, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150396",
-   "description": ""
-  },
-  {
-   "jobId": "150395",
-   "title": "6 Month Fixed Contract 16 Hour Sales Advisor",
-   "employer": "St Peter's Garden Centre",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": ", Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150395",
-   "description": ""
   },
   {
    "jobId": "150391",
@@ -3181,18 +3049,6 @@
    "description": "Experienced decorator with an eye for detail wanted to join busy team. Price work and bonuses available as well as 3 weeks paid holiday."
   },
   {
-   "jobId": "150294",
-   "title": "Retail Assistant",
-   "employer": "Holland & Barrett Europe Ltd",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "£13.70 p/h",
-   "posted": "2026-11-14",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150294",
-   "description": ""
-  },
-  {
    "jobId": "150293",
    "title": "Senior Architectural Technician / Technologist",
    "employer": "Socrates Architects",
@@ -3241,18 +3097,6 @@
    "description": "We're looking for a creative and commercially minded Visual Merchandiser to bring our department store to life. You'll be responsible for creating inspiring displays that engage customers, showcase our products, and drive sales across our departments and window displays. Working closely with store management and department teams, you'll ensure our visual standards are consistently high while delivering seasonal campaigns and promotional activity creating an exceptional shopping experience. Relocation support may be available in addition to subsidised accommodation.\nYou'll ideally have:\n- Previous experience in visual merchandising/retail display\n- Experience working across multiple product categories.\n- Strong design and styling skills\n- Good understanding of retail trends and customer behaviours\nRelocation support may be available in addition to subsidised accommodation"
   },
   {
-   "jobId": "150254",
-   "title": "Restaurant Manager April - October 2027",
-   "employer": "Dolan Hotels",
-   "category": "Hospitality & Catering",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150254",
-   "description": ""
-  },
-  {
    "jobId": "150250",
    "title": "Sous Chef - 2027 season February - November",
    "employer": "Dolan Hotels",
@@ -3263,18 +3107,6 @@
    "posted": "2026-11-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150250",
    "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
-  },
-  {
-   "jobId": "150249",
-   "title": "Food & Beverage Assistant 2027 Season",
-   "employer": "Dolan Hotels",
-   "category": "Hospitality & Catering",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150249",
-   "description": ""
   },
   {
    "jobId": "150248",
@@ -3299,30 +3131,6 @@
    "posted": "2026-11-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150245",
    "description": "We feel understood, cared for and rewarded.\nWe want the best from you – so we do our best for you. You’ll be part of a supportive, open culture where colleagues are cared for and share in our success. We’ll give you a fair reward package, including heavily discounted cars, and our innovative approach to work will make for a more flexible working life for you. We’ll also champion you and your career from day one. From our thorough induction to our strong emphasis on growing and retaining, this is a great place to develop and thrive.\nWe have a great opportunity for an Assistant Bodyshop Manager to join us. You will be responsible for the Assisting in running the daily operational side of our Bodyshop Department at Rue Des Pres, Jersey, ensuring that volume and profit targets are met, and maximise the use of all available resources to ensure the department is run"
-  },
-  {
-   "jobId": "150235",
-   "title": "Senior Administrator - Customer Relations",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-08",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150235",
-   "description": ""
-  },
-  {
-   "jobId": "150234",
-   "title": "Administrator - Control Team",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-08",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150234",
-   "description": ""
   },
   {
    "jobId": "150231",
