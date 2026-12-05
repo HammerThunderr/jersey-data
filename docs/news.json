@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-05T02:26:20.117239+00:00",
+ "lastUpdated": "2026-12-05T13:17:52.101523+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 68
+   "count": 70
   },
   {
    "source": "Government of Jersey",
@@ -24,6 +24,110 @@
   }
  ],
  "items": [
+  {
+   "title": "Memorial to honour those who've lost their lives in crashes",
+   "summary": "People's Park is hosting a special event to honour those who have lost their lives in crashes.",
+   "link": "https://www.channel103.com/news/jersey/memorial-to-honour-those-whove-lost-their-lives-in-crashes/",
+   "source": "Channel 103",
+   "published": "2026-12-05T12:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b129d99edbf0e58b84.jpeg"
+  },
+  {
+   "title": "No dedicated funding for drug and alcohol strategy",
+   "summary": "The chief minister says money has been expected from \"more effective use\" of departmental resources.",
+   "link": "https://www.bbc.co.uk/news/articles/c6m2l188z2mzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T11:18:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0088/live/90334bc0-e1bf-11f1-a339-49d4d3ed4c86.png"
+  },
+  {
+   "title": "Thousands expected for Christmas tree festival",
+   "summary": "About 100 groups, charities, organisations and families have decorated their own trees.",
+   "link": "https://www.bbc.co.uk/news/articles/cq702ld1117no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T11:16:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c99e/live/bd17cd10-efec-11f1-94e8-f5fc2bd6120d.jpg"
+  },
+  {
+   "title": "Abuse survivors told to downplay their experiences in Jersey’s family courts, review finds",
+   "summary": "ISLANDERS who reported domestic abuse told an independent review that their own lawyers had advised them to play it down in Jersey’s family courts, amid fears they would not be believed or that judges would see it as irrelevant to their case. A government-commissioned review into",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/abuse-survivors-told-to-downplay-their-experiences-in-jerseys-family-courts-review-finds/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T11:14:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/06/woman_sad_homelessness.jpeg?fit=1024%2C678&ssl=1"
+  },
+  {
+   "title": "Whistleblower warns of impact on children’s safety after losing tribunal case",
+   "summary": "A WHISTLEBLOWER who lost her unfair dismissal case against the government has raised concerns that the outcome risks deterring others from speaking out about safeguarding concerns – potentially leaving children in Jersey less safe. Former safeguarding partnership manager Alison R",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/whistleblower-warns-of-impact-on-childrens-safety-after-losing-tribunal-case/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T10:27:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42568969-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Charities supporting abuse survivors see funding cuts despite new law on sexual threats",
+   "summary": "TWO Jersey charities supporting survivors of abuse have seen their funding fall despite rising demand and increasingly complex cases, the chair of the violence against women taskforce has warned – as the first of five new laws came into force. Kate Wright welcomed the law change,",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/charities-supporting-abuse-survivors-see-funding-cuts-despite-new-law-on-sexual-threats/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T10:00:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/kate-4.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Minister defends £1.3m Durrell grant after concerns over former trustee role at charity",
+   "summary": "THE Economic Development Minister has defended a £1.3m government grant to Durrell after questions were raised about his former role as a trustee of the charity. Reform Jersey is seeking assurances that Deputy Gerald Voisin’s ties to the wildlife conservation trust had no bearing",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/minister-defends-1-3m-durrell-grant-after-concerns-over-former-trustee-role-at-charity/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T08:44:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/gerald-voisin-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey suffer big UAE loss in opening qualifier",
+   "summary": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T08:08:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab5f/live/3e0a8e90-f082-11f1-9b2c-21ae2dafa001.jpg"
+  },
+  {
+   "title": "Durrell government grant questioned by Reform Jersey",
+   "summary": "Jersey's Economic Development Minister has rejected suggestions that his former association with Durrell had any bearing on the decision to give the charity a £1.3M grant.",
+   "link": "https://www.channel103.com/news/jersey/durrell-government-grant-questioned-by-reform-jersey/",
+   "source": "Channel 103",
+   "published": "2026-12-05T08:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6af06c8b7b4281812a3.jpg"
+  },
+  {
+   "title": "Christmas Day meals for people facing loneliness",
+   "summary": "Islanders can nominate someone for a place for a free Christmas Day meal.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrez2l9jnjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T07:15:53+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed83/live/442eb630-eefb-11f1-a5b4-fff2d6983830.png"
+  },
+  {
+   "title": "New domestic abuse law hailed as step forward",
+   "summary": "Changes to expand the definition of domestic abuse will help survivors, says a campaigner.",
+   "link": "https://www.bbc.co.uk/news/articles/cjn50lg1y55go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T07:15:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d85/live/d0356e40-ee46-11f1-95b3-bff07e36c896.jpg"
+  },
+  {
+   "title": "Telecoms prices in Jersey compare favourably with UK, review finds",
+   "summary": "THE average cost of telecoms services such as fixed broadband and mobile data packages are lower in Jersey than they are in the UK, a new review has revealed. A review by the Organisation for Economic Co-operation and Development (OECD) found that consumers in Jersey have benefit",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/telecoms-prices-in-jersey-compare-favourably-with-uk-review-finds/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T05:44:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/06/shutterstock_2372082703-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Memorial to honour lives lost on roads",
+   "summary": "A MEMORIAL for victims of road collisions is due to bring together bereaved families and friends – and organisers are looking for owners of red vehicles to help create a giant heart. Anna Pitt is organising the Red Heart Memorial Tribute on Sunday after losing her mother Natalie ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/05/memorial-to-honour-lives-lost-on-roads/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-05T05:17:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/IMG_3583-683x1024-1-e1796307960984.jpeg?fit=683%2C645&ssl=1"
+  },
   {
    "title": "Reform deputy calls for transparency after zoo award",
    "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
@@ -145,22 +249,6 @@
    "image": "https://mm.aiircdn.com/621/5ddfe0d38b090.jpg"
   },
   {
-   "title": "Police appeal after teen injured in crash",
-   "summary": "POLICE are appealing for witnesses after a teen motorbike rider was seriously injured in a collision with a car. The teenage boy and the woman driving the car were taken to hospital. Both have since been discharged. The collision happened at around 8.30pm on Monday 9 November at ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/police-appeal-after-teen-injured-in-crash/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T10:08:47+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/05/EMERGENCY-SERVICES.States-of-Jersey-Police.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Durrell will get no further public funding after ‘one-off’ £1.3m grant, minister says",
-   "summary": "THE “answer will be no” if the Durrell asks for more government funding beyond the £1.3m “one-off” taxpayer-funded grant announced this week, the Economic Development Minister has insisted. Deputy Gerald Voisin said officials had scrutinised the charity’s business plan before app",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/durrell-will-get-no-further-public-funding-after-one-off-1-3m-grant-minister-says/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T09:02:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/06/42172868-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Tribe aiming for more England games after debut",
    "summary": "Asa Tribe hopes his England debut is the first of many appearances across all three formats for his new country.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o?at_medium=RSS&at_campaign=rss",
@@ -169,36 +257,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b71/live/57d4fb40-efb9-11f1-a716-1bf9cf1a0445.jpg"
   },
   {
-   "title": "Free water tests urged after PFAS found in St Clement borehole",
-   "summary": "PFAS detected in a St Clement borehole several miles outside the known area of contamination around Jersey Airport has prompted calls for free annual testing of private drinking-water supplies across all 12 parishes. Paul Le Claire, chairman of Water Awareness Jersey, says a land",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/free-water-tests-urged-after-pfas-found-in-st-clement-borehole/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T08:11:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/02/shutterstock_2444195567-scaled-1.jpg?fit=1024%2C677&ssl=1"
-  },
-  {
    "title": "Charity launches street support scheme for women and girls in St Helier",
    "summary": "A new initiative starts in St Helier tonight (4 December) to help women and girls feel safer on nights out this festive season.",
    "link": "https://www.channel103.com/news/jersey/charity-launches-street-support-scheme-for-women-and-girls-in-st-helier/",
    "source": "Channel 103",
    "published": "2026-12-04T08:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b119cdbf344b4f2f80.jpg"
-  },
-  {
-   "title": "From sandwiches with the Chief Minister to shepherding for a day… The top lots in this year’s Christmas charity auction",
-   "summary": "ISLANDERS can bid to spend the day as a shepherd or enjoy a sandwich with the Chief Minister as part of a charity Christmas auction. The Jersey Christmas Appeal charity auction returns this weekend, offering four diners the chance to join Senator Lyndon Farnham and two other mini",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/from-sandwiches-with-the-chief-minister-to-shepherding-for-a-day-the-top-lots-in-this-years-christmas-charity-auction/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T07:04:52+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/lyndon-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Health staff report witnessing incidents of violence, aggression and discrimination",
-   "summary": "MORE than half of respondents to a survey of Health staff conducted earlier this year reported witnessing an incident of violence, aggression or discrimination in the previous 12 months. Health managing director Andy Weir said the survey was completed by over 350 colleagues and p",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/health-staff-report-witnessing-incidents-of-violence-aggression-and-discrimination/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T06:57:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Weir-scaled.jpg?fit=1024%2C695&ssl=1"
   },
   {
    "title": "Four people recruited for assisted dying committee",
@@ -215,14 +279,6 @@
    "source": "BBC News",
    "published": "2026-12-04T06:29:15+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a38/live/f563f640-ef05-11f1-bd44-5519a705eaf5.jpg"
-  },
-  {
-   "title": "Fire service warns of higher risk of house fires on Christmas Day",
-   "summary": "CHRISTMAS Day carries a “significantly higher risk” of accidental house fires than most days of the year, the Jersey Fire and Rescue Service has warned. The service said accidental fires in the home increase in December and urged Islanders to test smoke alarms on every floor befo",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/fire-service-warns-of-higher-risk-of-house-fires-on-christmas-day/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T06:20:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2402280089-scaled.jpg?fit=1024%2C670&ssl=1"
   },
   {
    "title": "Acute Hospital main construction under way",
@@ -257,38 +313,6 @@
    "image": "https://mmo.aiircdn.com/277/623cae8db0c2a.jpg"
   },
   {
-   "title": "Social worker loses unfair dismissal tribunal",
-   "summary": "Alison Renouf claims the States Employment Board fired her for whistleblowing.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l0zmm2rmno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T17:08:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff1/live/c5e11fd0-ef30-11f1-be88-69bb4f9f977b.jpg"
-  },
-  {
-   "title": "Jersey Zoo given £1.3m to support on-island work",
-   "summary": "The minister responsible says the zoo is a major local employer with a global reputation.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly5z080140o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T16:07:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb76/live/7a973fb0-ef2f-11f1-be88-69bb4f9f977b.jpg"
-  },
-  {
-   "title": "Telecoms prices competitive, watchdog says",
-   "summary": "Peter Hetherington says the findings of a review into prices was positive.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gre1p7150jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T11:58:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6308/live/493816c0-ee6b-11f1-b90e-97940d1d4fba.jpg"
-  },
-  {
-   "title": "More than £785m of frozen Russian assets reported",
-   "summary": "Sanctions require financial organisations in Jersey to report assets they hold.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0nd1k7r7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T11:35:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33eb/live/e32d2b30-ef01-11f1-bad7-0745fecd5ac2.jpg"
-  },
-  {
    "title": "Jersey Sport celebrates athletes' 2026 achievements",
    "summary": "Swimmer Filip Nowacki is named Outstanding Performance athlete for a second year running, while Jersey Basketball Association is Organisation of the Year.",
    "link": "https://www.channel103.com/news/jersey/jersey-sport-celebrates-athletes-2026-achievements/",
@@ -303,14 +327,6 @@
    "source": "Channel 103",
    "published": "2026-12-03T07:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6af06c8b7b428282f84.jpg"
-  },
-  {
-   "title": "Arts sector warns funding under pressure",
-   "summary": "Arts groups warn more funding is needed ahead of a debate on the government's proposed budget.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyk43w1pe1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T06:15:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e044/live/9b7dea00-ed6b-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "title": "Four appointed to oversee delivery of Jersey's Assisted Dying Service",
@@ -503,22 +519,6 @@
    "source": "Channel 103",
    "published": "2026-11-25T14:23:26+00:00",
    "image": "https://mmo.aiircdn.com/277/619bb8fc9ae3c.jpg"
-  },
-  {
-   "title": "Developer appointed for La Folie waterfront hotel project",
-   "summary": "Ports of Jersey has chosen Legendre has preferred development partner to transform the former La Folie Inn site into a waterfront destination complete with spa hotel.",
-   "link": "https://www.channel103.com/news/jersey/developer-appointed-for-la-folie-waterfront-hotel-project/",
-   "source": "Channel 103",
-   "published": "2026-11-25T12:30:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b06c828e284861bcd0.png"
-  },
-  {
-   "title": "'Shop around' for broadband and mobile plans",
-   "summary": "Jersey's competition watchdog says islanders should shop around for broadband and mobile deals to save money.",
-   "link": "https://www.channel103.com/news/jersey/shop-around-for-broadband-and-mobile-plans/",
-   "source": "Channel 103",
-   "published": "2026-11-25T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b058a6ca1122f0310b.jpg"
   }
  ]
 }
