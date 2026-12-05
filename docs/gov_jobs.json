@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-04T19:46:41.706502+00:00",
+ "lastUpdated": "2026-12-05T02:30:39.061119+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 63,
+ "totalCount": 62,
  "jobs": [
+  {
+   "id": "1374164755",
+   "title": "Team Manager / Specialist Learning Support Assistant - Mont a L'Abbe",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Mont a L'Abbe",
+   "posted": "2026-12-05",
+   "url": "https://careers.gov.je/job/Team-Manager-Specialist-Learning-Support-Assistant-Mont-a-L&amp;apos;Abbe/1374164755/"
+  },
+  {
+   "id": "1168841355",
+   "title": "Customer Service Advisor | Income Support",
+   "department": "Employment, Social Security and Housing",
+   "area": "Employment, Social Security and Housing",
+   "posted": "2026-12-05",
+   "url": "https://careers.gov.je/job/St-Helier-Customer-Service-Advisor-Income-Support-JE/1168841355/"
+  },
   {
    "id": "1379733255",
    "title": "Supervisory Ward/Department Manager",
@@ -398,14 +414,6 @@
    "url": "https://careers.gov.je/job/Consultant-in-Cardiology/1377832755/"
   },
   {
-   "id": "1377817655",
-   "title": "Specialist Doctor - Oral and Maxillofacial",
-   "department": "Health and Care Jersey",
-   "area": "Oral Surgery",
-   "posted": "2026-11-21",
-   "url": "https://careers.gov.je/job/Specialist-Doctor-Oral-and-Maxillofacial/1377817655/"
-  },
-  {
    "id": "1377774455",
    "title": "Teacher - SEMH",
    "department": "Children, Young People, Edu & Skills",
@@ -492,22 +500,6 @@
    "area": "Law Officers' Department",
    "posted": "2026-11-10",
    "url": "https://careers.gov.je/job/Legal-Adviser-1-Economic-Crime-and-Confiscation-Unit/1376422755/"
-  },
-  {
-   "id": "1168841355",
-   "title": "Customer Service Advisor | Income Support",
-   "department": "Employment, Social Security and Housing",
-   "area": "Employment, Social Security and Housing",
-   "posted": "2026-11-06",
-   "url": "https://careers.gov.je/job/St-Helier-Customer-Service-Advisor-Income-Support-JE/1168841355/"
-  },
-  {
-   "id": "1374164755",
-   "title": "Team Manager / Specialist Learning Support Assistant - Mont a L'Abbe",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Mont a L'Abbe",
-   "posted": "2026-10-23",
-   "url": "https://careers.gov.je/job/Team-Manager-Specialist-Learning-Support-Assistant-Mont-a-L&amp;apos;Abbe/1374164755/"
   }
  ]
 }
