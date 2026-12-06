@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-05T22:27:15.577878+00:00",
+ "lastUpdated": "2026-12-06T14:38:55.077120+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -47,32 +47,18 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
-   "parish": "St Lawrence",
-   "road": "La Grande Route de St Laurent",
-   "where": "Between La Verte Rue and La Rue de Bas",
-   "type": "Delays",
+   "title": "St.Helier - La Route de la Trinite - Between Rossmore and Stafford Lane",
+   "parish": "St Helier",
+   "road": "La Route de la Trinite",
+   "where": "Between Rossmore and Stafford Lane",
+   "type": "Road closures",
    "when": "current",
-   "start": "2026-11-04",
-   "end": "2026-12-23",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Jersey Water",
-   "contractor": "Jayen",
-   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
-  },
-  {
-   "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
-   "parish": "St Peter",
-   "road": "La Grande Route de St Pierre",
-   "where": "Between La Verte Rue and La Route du Manoir",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-16",
-   "end": "2026-12-18",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Hacquoil and Cook",
-   "contractor": "PSP Asphalt",
-   "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "traffic": "Road Closure Between AM and PM Peaks",
+   "promoter": "Tree Matters",
+   "contractor": "Tree Matters",
+   "description": "Urgent road closure, near oak Tree Gardens, to facilitate the safe removal of fractured oak limbs that are over the road. The road will be closed between 9am and 4pm. Diversion routes will be signposted. Please use alternative routes where possible and allow extra time for your journey."
   },
   {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
@@ -89,18 +75,32 @@
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
-   "title": "St.Helier - La Route de la Trinite - Between Rossmore and Stafford Lane",
-   "parish": "St Helier",
-   "road": "La Route de la Trinite",
-   "where": "Between Rossmore and Stafford Lane",
-   "type": "Road closures",
-   "when": "future",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "traffic": "Road Closure Between AM and PM Peaks",
-   "promoter": "Tree Matters",
-   "contractor": "Tree Matters",
-   "description": "Urgent road closure, near oak Tree Gardens, to facilitate the safe removal of fractured oak limbs that are over the road. The road will be closed between 9am and 4pm. Diversion routes will be signposted. Please use alternative routes where possible and allow extra time for your journey."
+   "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
+   "parish": "St Peter",
+   "road": "La Grande Route de St Pierre",
+   "where": "Between La Verte Rue and La Route du Manoir",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-16",
+   "end": "2026-12-18",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Hacquoil and Cook",
+   "contractor": "PSP Asphalt",
+   "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
+  },
+  {
+   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
+   "parish": "St Lawrence",
+   "road": "La Grande Route de St Laurent",
+   "where": "Between La Verte Rue and La Rue de Bas",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-04",
+   "end": "2026-12-23",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Jersey Water",
+   "contractor": "Jayen",
+   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
   },
   {
    "title": "St.Martin - La Rue de la Genestiere - Between La Grande Route de Faldouet and La Verte Rue",
