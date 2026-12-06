@@ -1,29 +1,221 @@
 {
  "success": true,
- "lastUpdated": "2026-12-05T23:18:14.093015+00:00",
+ "lastUpdated": "2026-12-06T14:29:31.829315+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 279,
+ "totalCount": 295,
  "categories": {
   "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 12,
-  "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 55,
-  "Building & Construction": 32,
+  "Apprentices & Trainees": 13,
+  "Architecture & Design": 4,
+  "Banking, Finance Legal & Insurance": 62,
+  "Building & Construction": 35,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 9,
   "Education & Childcare": 14,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 10,
-  "Health & Social Care": 48,
-  "Hospitality & Catering": 42,
+  "Health & Social Care": 50,
+  "Hospitality & Catering": 43,
   "IT & Communication": 7,
-  "Marketing, Advertising & Media": 2,
+  "Marketing, Advertising & Media": 3,
   "Retail, Sales, Warehouse & Fulfilment": 19,
   "Secretarial & Administrative": 4,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
+  {
+   "jobId": "150650",
+   "title": "Senior Fund Administrator",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150650",
+   "description": "• Progressing towards or holding ICSA (or equivalent) qualification\n• Minimum of three years’ relevant experience\n• Strong communication skills, with the ability to provide clear direction on delivery and delegate effectively\n• Collaborative working style, building strong partnerships to achieve shared objectives\n• Proactive, responsive, and able to take initiative\n• Strong analytical skills, with the ability to assess complex information and resolve issues effectively\n• Sound judgement and confident decision-making skills."
+  },
+  {
+   "jobId": "150649",
+   "title": "Manager Fund Accountant - Jersey",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150649",
+   "description": "Bachelor’s degree in accounting, Finance, Economics or Business Administration.\nMinimum of 8+ years’ experience within fund accounting or fund administration in a financial services environment, including at least 2 years in a supervisory or managerial capacity.\nProven experience of end-to-end fund accounting processes, including preparation and review of NAVs, financial statements and investor reporting.\nStrong working knowledge of relevant accounting standards, including IFRS and/or UK GAAP, and an understanding of regulatory and compliance requirements applicable to investment funds.\nHands-on experience with fund accounting platforms and financial reporting systems.\nStrong client-facing and stakeholder management skills, with the ability to communicate clearly and professionally at all levels.\nExcellent organizational and time-management skills"
+  },
+  {
+   "jobId": "150648",
+   "title": "Assistant Manager Compliance Jersey",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150648",
+   "description": "Education: Bachelor’s or Master’s degree in Law, Business Administration, Finance, or a related field.\nExperience: 5+ years of experience in compliance, risk management, or legal fields, with at least 2 years in a managerial or leadership role.\nExperience in compliance roles within financial services, auditing, or consulting firms.\nSkills:\nStrong understanding of regulatory compliance requirements (local and international) and risk management processes.\nFamiliarity with industry regulations and laws (e.g., AML, KYC, GDPR, etc.).\nExcellent communication and interpersonal skills to liaise with stakeholders and report to senior management.\nStrong analytical skills, attention to detail, and the ability to identify and mitigate risks.\nAbility to create and implement policies, procedures, and training programs effectively.\nExperience with compliance management software"
+  },
+  {
+   "jobId": "150647",
+   "title": "Head of Development & Fundraising",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Marketing, Advertising & Media",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150647",
+   "description": "The Head of Development and Fundraising is a senior leadership position responsible for the strategic development, operational delivery and financial performance of Corporate Partnerships, Membership and Individual Giving, Legacies and Fundraising Events.\nReporting to the Director of Fundraising and Communications, the postholder will deliver ambitious income plans, diversify funding, develop high-value relationships and lead a multi-disciplinary team with a culture of collaboration, innovation and accountability.\nPlease see the full description and apply via our website: https://api.occupop.com/job/application/head-of-development-fundraising-ce070"
+  },
+  {
+   "jobId": "150646",
+   "title": "Part Time Bar Staff",
+   "employer": "Saint Lawrence Pub",
+   "category": "Hospitality & Catering",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150646",
+   "description": "Enjoy meeting people and working as part of a team? We’re looking for friendly, reliable people to join us behind the bar at our local Jersey pub. You’ll help make everyone feel welcome, from regulars popping in for a pint to first-time visitors.\nThe role entails\no Welcoming customers, taking orders and serving drinks.\no Handling cash and card payments.\no Opening and closing duties, cleaning, getting the bar ready for service and tidying up at the end of the shift.\no Keeping the bar clean and stocked.\nWe’re looking for someone reliable and approachable who stays calm, professional, and efficient when the bar gets busy. If you’ve worked in a pub, café, or another customer-facing role, we’d love to hear about it—though experience isn’t essential, and full training will be provided."
+  },
+  {
+   "jobId": "150645",
+   "title": "Senior Manager Jersey",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150645",
+   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n+9?years of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+  },
+  {
+   "jobId": "150644",
+   "title": "Community Carer - complex physical care team",
+   "employer": "The Care Hub Jersey Ltd",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150644",
+   "description": "Complex Care Support Worker – Complex Physical Care\nLove a challenge and want to make a real difference? Join our Complex Care team supporting young adults with complex physical needs to live their best lives possible.\nThis is a responsible, varied role where you'll carry out delegated nursing tasks (full training given) and spend your days out and about, driving modified vans to activities and appointments.\nYou'll need:\nGood physical fitness\nWillingness to learn new things\nA full driving licence (essential)\nYou'll get:\nGreat pay PLUS a monthly bonus\nRolling rota for an excellent work-life balance\n5 weeks' paid holiday\nPension\nHealthcare cashback scheme\nPaid travel and mileage\nExtensive training\n24-hour nurse support\nLots of wellbeing activities\nFriendly, supportive team\nApply now!"
+  },
+  {
+   "jobId": "150643",
+   "title": "Senior Health Care Assistant",
+   "employer": "Lakeside Manor",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£18.38 p/h",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150643",
+   "description": "As a Senior Carer you will provide high quality, safe, appropriate care to residents. You will promote Barchester’s ‘Whole Home Approach’ to care delivery within our Care and Life Enrichment framework. In addition, you will focus on delivering good and outstanding care to residents and contributing to continuous improvement of services."
+  },
+  {
+   "jobId": "150642",
+   "title": "Quantity Surveyor",
+   "employer": "Bell Holdings Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150642",
+   "description": "Quantity Surveyor – Domestic and Commercial Construction\nLocation: Jersey, Channel Islands\nPosition: Full-Time, Permanent\nSalary: Competitive, dependent on experience and qualifications\nAbout the Role\nWe are looking for an experienced, organised and commercially minded Quantity Surveyor to join our team in Jersey, working across a varied portfolio of domestic and commercial construction projects.\nThe successful candidate will play an important role in managing the financial and contractual aspects of construction projects, ensuring that costs are controlled, budgets are maintained and projects are delivered efficiently and profitably.\nThis is an excellent opportunity for a motivated Quantity Surveyor with strong commercial awareness, excellent attention to detail and the ability to manage multiple projects simultaneously."
+  },
+  {
+   "jobId": "150641",
+   "title": "General Construction Worker",
+   "employer": "Bell Holdings Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150641",
+   "description": "Please find document uploaded"
+  },
+  {
+   "jobId": "150640",
+   "title": "Plumber",
+   "employer": "Bell Holdings Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150640",
+   "description": "The successful candidate will be responsible for a wide range of plumbing and heating duties, including:\nCarrying out domestic and commercial plumbing installations, maintenance and repairs.\nInstalling, maintaining and repairing hot and cold water systems.\nInstalling and maintaining central heating systems, including radiators, pipework, valves and associated equipment.\nWorking on domestic and commercial heating installations.\nInstalling, servicing and maintaining unvented hot water cylinders.\nInstalling, maintaining and fault-finding on pumps, booster sets and pressurised water systems.\nWorking on oil-fired heating systems, including installation, servicing and maintenance where appropriately qualified.\nDiagnosing plumbing and heating faults and identifying effective solutions."
+  },
+  {
+   "jobId": "150639",
+   "title": "Associate Jersey",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150639",
+   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n5-7 year of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.?\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+  },
+  {
+   "jobId": "150638",
+   "title": "Manager jersey",
+   "employer": "Project Accountants Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150638",
+   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n5-7?years of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.?\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+  },
+  {
+   "jobId": "150637",
+   "title": "Enterprise Risk Management: Risk Analyst",
+   "employer": "Jersey Financial Services Commission",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150637",
+   "description": "The ideal candidate for this role will bring experience in managing enterprise risk management (ERM)\nactivities, including risks, controls, issues, and incident management. They will possess analytical skills,\nwith the ability to interpret risk information and translate it into clear, actionable insights. With a naturally\ncurious mindset, they will be confident in constructively challenging assumptions and practices to drive\ncontinuous improvement.\nYou will add value to the organisation by:\nYou will strengthen the JFSC’s risk management maturity by developing and embedding effective,\nproportionate and forward-looking risk management processes across the organisation. Using data\nanalysis and insights, you will play a key role enhancing risk understanding and supporting better\ndecision making."
+  },
+  {
+   "jobId": "150636",
+   "title": "Aluminium Window & Door Fabricator – Jersey",
+   "employer": "Glass Tec Jersey",
+   "category": "Apprentices & Trainees",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150636",
+   "description": "Join our workshop team manufacturing high-quality aluminium windows, doors and glazing systems for prestigious residential and commercial projects. Working with Schüco and Reynaers systems, you will produce bespoke products to the highest standards.\nEnjoy island living with beautiful beaches, outdoor activities, short commutes and an excellent work-life balance.\nResponsibilities\n• Fabricate aluminium windows, doors and glazing systems\n• Operate saws, routers, crimpers and CNC machinery\n• Assemble frames and fit hardware, gaskets and locking systems\n• Read technical drawings and cutting lists\n• Carry out quality inspections and maintain workshop standards\nRequirements\n• Aluminium fabrication experience\n• Ability to read technical drawings\n• Strong attention to detail, reliability and teamwork\n• Knowledge of Schüco or Reynaers systems preferred"
+  },
+  {
+   "jobId": "150635",
+   "title": "CAD Designer - windows, doors, curtain walls",
+   "employer": "Glass Tec Jersey",
+   "category": "Architecture & Design",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-06",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150635",
+   "description": "About the Role\nWe are seeking an experienced CAD Designer to join our technical team, delivering commercial and high-end residential aluminium glazing projects. Working with Schüco and Reynaers systems, you will develop designs from concept through to fabrication and installation.\nWhy Jersey?\nCombine a rewarding career with an exceptional island lifestyle. Jersey offers beaches, coastal walks, watersports, short commutes, a welcoming community, and excellent work-life balance, while working on the island’s prestigious construction projects.\nKey Responsibilities\n• Produce AutoCAD drawings, elevations and interface details.\n• Process projects in Orgadata LogiKal.\n• Design compliant window, door, sliding and curtain walling systems.\n• Liaise with architects, contractors, clients and site teams.\n• Ensure compliance with technical and regulatory requirements."
+  },
   {
    "jobId": "150634",
    "title": "Window Fitter - Service Engineer",
@@ -1738,7 +1930,7 @@
    "salary": "£13.86 p/h",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150489",
-   "description": "Weekly working hours will vary with the needs of the cinema and availability will need to be between 17.00pm-midnight, candidates must be Entitled or Entitled To Work and be over 16 years old.\nAs a Team Member, you’ll be responsible for making sure every customer has an unrivalled cinema experience. You’ll be out there as the face of Cineworld, meeting, greeting and providing a superior standard of service to our customers in the various offer areas. Whether selling tickets, selling freshly prepared popcorn or showing people to their seats, you and your team mates will ensure everyone has a great time in a safe and clean environment."
+   "description": ""
   },
   {
    "jobId": "150488",
@@ -2074,7 +2266,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150459",
-   "description": "JOB DETAILS\nWe are seeking a skilled Service Engineer to join our dynamic team. In this role, you will be responsible for providing exceptional service support to our diverse customer base. Key responsibilities include:\nConducting service visits to address reported calls and maintain high standards of professional service support.\nResponding promptly to customer service requests for the repair of business equipment.\nPerforming fault diagnosis and implementing effective repairs through adjustments, cleaning, or spare parts replacement.\nCarrying out preventative maintenance as per manufacturer guidelines and service management recommendations.\nCommunicating effectively with customers, providing detailed reports on work completed, and ensuring acceptance of equipment condition and performance post-service.\nInstalling equipment sold by the company and ensuring"
+   "description": ""
   },
   {
    "jobId": "150458",
@@ -2098,7 +2290,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150457",
-   "description": "Nova Health is recruiting experienced support staff for wake night shifts on a, therapy-led 1:1 care package in Jersey.\nYou'll support an adult with complex needs in their own home, awake and on duty all night, backed by a multi-disciplinary team including clinical leads.\nThe role:\nWelfare checks and responding to needs through the night\nPersonal care and reassurance when needed\nClear night records and handover to the day team\nLone working with on-call management support\nWhat we're looking for:\nExperience in care\nNight work experience preferred\nNVQ Level 3 preferred, not essential\nCalm, professional, consistent\nDrivers with own vehicle\nMust be Entitled / Entitled to Work and living in Jersey\nWhy work with us?\nSmall, stable, supportive team\nReflective supervision from our therapy team\nRegular MDTs and tailored training"
+   "description": ""
   },
   {
    "jobId": "150455",
@@ -2110,7 +2302,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150455",
-   "description": "EM Interiors are looking for a talented, passionate and reliable Junior Interior Designer.\nThis opportunity is for a creative individual with a genuine passion for interior design, to develop their skills and grow their career within our studio. Working on a variety of considered, high-end residential projects and have the opportunity to contribute to all aspects of the design process. From initial concepts, creative development and interior architectural detailing, through to material and furniture selection, procurement and final installation.\nRequirements:\nDetail orientated with an eye for high quality aesthetics\nExceptional organisation, communication and teamwork skills\nA pro-active, enthusiastic attitude, and willingness to learn\nKnowledge of CAD, Adobe Suite and Microsoft Office is preferred\nRelevant qualification and previous experience are preferred"
+   "description": ""
   },
   {
    "jobId": "150454",
@@ -2182,7 +2374,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150449",
-   "description": "More about the role\nAre you good with people and a natural leader, or a great customer assistant looking for the next step in your career?\nWe are looking to recruit Team Leaders to lead our Morrisons Daily and drive our performance forward for our customers.\nAs a Morrisons Daily Team Leader your responsibilities will include:\nTill and cash operation\nStock Control, ensuring we are providing the best availability and shop standards for customers\nEnsure store is operating safe and legal\nCreate a team that delivers outstanding, friendly and helpful service to all our customers\nBuild a supportive and performance driven culture where achievement and contributions are recognised and rewarded"
+   "description": ""
   },
   {
    "jobId": "150448",
@@ -2194,7 +2386,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150448",
-   "description": "More about the role\nAre you a friendly approachable person who loves going above and beyond for customers? We’re looking to recruit our future convenience stars to work in your local Morrisons Daily stores.\nThis role will cover a number of responsibilities to ensure the smooth running of our shop floors, including:\nTill and cash operation\nStock Control\nMerchandising\nEnsure store is operating safe and legal"
+   "description": ""
   },
   {
    "jobId": "150447",
@@ -2266,7 +2458,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150442",
-   "description": "Le Petit Bosquet Nursing and Residential Home is looking for a Staff Nurse, ideally with management experience to join the team on a fixed-term contract basis for 9 months to cover maternity leave from March 2027 to January 2028.\nThe successful applicant will be responsible for providing high-quality care to Service Users, in-line with the highest regulatory standards. Reporting to the Registered Manager, you will also be responsible for overseeing the care provided by our Health Care Assistants."
+   "description": ""
   },
   {
    "jobId": "150441",
@@ -2290,7 +2482,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150440",
-   "description": "Le Petit Bosquet Nursing and Residential Home is looking for a Housekeeping/Domestic Assistant to join the team and undertake cleaning duties relating to the provision of high-quality hygiene and cleanliness. The Housekeeping/Domestic Assistant will undertake routine cleaning duties of the home not limited to vacuuming, mopping, dusting, washing dishes and utensils etc."
+   "description": ""
   },
   {
    "jobId": "150438",
@@ -2314,7 +2506,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150437",
-   "description": "Le Petit Bosquet Nursing and Residential Home is looking for an Activities Coordinator to join the team to lead and encourage residents (some with Dementia) to join in meaningful activities whilst maintaining their independence, choice and dignity, to enable them to lead as full and active life as possible.\nThe Activities Coordinator will create a stimulating and varied programme of leisure activities and social events, inside and outside of the home, for residents to enjoy. They will work with each new resident to understand their likes/dislikes, abilities and needs to put together an individual social care plan and to evaluate regularly."
+   "description": ""
   },
   {
    "jobId": "150434",
@@ -2350,7 +2542,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150432",
-   "description": "DB Cummins – Demolition and Groundworks | Jersey\nDue to our continued workload, DB Cummins is looking for experienced and reliable individuals to join our team.\nCurrent Vacancies:\n- Groundworkers\n- Concrete Workers\n- Multi-Skilled Labourers\n- HGV / Lorry Drivers\n- Demolition Labourers\n- Plant Operators\nWe Offer:\nCompetitive rates of pay\nFull-time, long-term employment\nVaried projects across Jersey\nOpportunities for career progression\nApplicants should be hardworking, reliable and able to work well as part of a team. Relevant experience and qualifications are preferred but not essential.\nTo apply or find out more, please contact:\nmatthew@cummins.je"
+   "description": ""
   },
   {
    "jobId": "150431",
@@ -2362,7 +2554,7 @@
    "salary": "£14.74 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150431",
-   "description": "Duty Manager – Jersey St Helier (Bath Street) Premier Inn\nThis isn’t a desk job.\nYou’ll spend your shift helping guests, leading your team and keeping the hotel running smoothly.\nOne moment you might be helping reception with a guest query. The next, you could be supporting housekeeping, checking rooms, helping during a busy breakfast service or briefing the team before the next rush.\nIf you enjoy leading from the front, solving problems and making things happen, this could be your next step.\nAnd if you’d like to become a Hotel Manager one day, this is a brilliant place to start.\nPay, hours and location\nPay: Up to £14.74 per hour\nContract: Fixed term – we don’t do zero-hours contracts.\nHours: 37.5 guaranteed hours per week.\nShifts: Includes evenings, weekends and busy guest periods"
+   "description": ""
   },
   {
    "jobId": "150430",
@@ -2374,7 +2566,7 @@
    "salary": "£13.64 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150430",
-   "description": "Join us at Premier Inn Jersey St Helier (Bath Street) as a Housekeeper, part of the Housekeeping team that clean our hotel rooms. From bedrooms to bathrooms, sheets to shiny mirrors, getting everything clean and fresh on time."
+   "description": ""
   },
   {
    "jobId": "150429",
@@ -2398,7 +2590,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150428",
-   "description": "Lead the technology team supporting our Corporate Services business, combining people leadership with hands-on delivery. You’ll manage a team of three, focusing on QuantiosCore and system improvements.\nWhat you’ll do\n- Prioritise projects, support and BAU\n- Lead and support the team\n- Deliver the QuantiosCore upgrade and CSP projects\n- Improve processes using Power Automate, Power BI, automation and AI\n- Work with CSP and Technology stakeholders on improvements\nWhat you’ll bring\n- Minimum three years’ management experience and business solutions technology experience in Corporate Services or a regulated fiduciary environment.\n- Power Automate and Power BI required\n- NAV1/Viewpoint, integrations and APIs advantageous."
+   "description": ""
   },
   {
    "jobId": "150427",
@@ -2446,7 +2638,7 @@
    "salary": "£19.95 p/h",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150422",
-   "description": "Join the Listening Lounge as we expand our free peer support for islanders aged 18 and over. You’ll provide one-to-one support at the Listening Lounge and in community settings, as well as by phone and online. You’ll work with colleagues and partner mental health organisations to develop peer-led groups and social activities and connect people with local services.\nPersonal lived experience of mental health challenges and recovery is essential. You’ll draw on it thoughtfully to build trust, foster hope and support people to identify their strengths and work towards their own goals. You’ll listen with empathy and maintain confidentiality and professional boundaries.\nYou’ll receive regular supervision, training and support. Some evening and weekend work is required.\nContact us for more information or an informal chat about the role. Closing date 06/12/26."
+   "description": ""
   },
   {
    "jobId": "150421",
@@ -2458,7 +2650,7 @@
    "salary": "£19.95 p/h",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150421",
-   "description": "Join the Listening Lounge as we expand our free peer support for islanders aged 18 and over. You’ll provide one-to-one support at the Listening Lounge and in community settings, as well as by phone and online. You’ll work with colleagues and partner mental health organisations to develop peer-led groups and social activities and connect people with local services.\nPersonal lived experience of mental health challenges and recovery is essential. You’ll draw on it thoughtfully to build trust, foster hope and support people to identify their strengths and work towards their own goals. You’ll listen with empathy and maintain confidentiality and professional boundaries.\nYou’ll receive regular supervision, training and support. Some evening and weekend work is required.\nContact us for more information or an informal chat about the role. Closing date 06/12/26."
+   "description": ""
   },
   {
    "jobId": "150420",
@@ -2470,7 +2662,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150420",
-   "description": "Based at the Listening Lounge, you’ll coordinate a peer support service delivered by LV Care Group and partner mental health organisations. The service offers general mental health and specialist perinatal peer support.\nYou’ll manage referrals and initial assessments, working with partner Peer Leads and clinical teams to connect people with the right support. You’ll lead weekly coordination meetings, monitor waiting times and capacity, and coordinate reviews and transitions between services as people’s needs change.\nCoordination is the main focus of the role. You’ll also hold a small caseload, drawing on your own lived experience safely and purposefully to provide one-to-one peer support, build hope and support people to work towards their own recovery goals.\nContact us for more information or an informal chat about the role. Closing date 06/12/26."
+   "description": ""
   },
   {
    "jobId": "150419",
@@ -2482,7 +2674,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150419",
-   "description": "We are seeking experienced fund accounting professionals at Senior Accountant to Manager level to support a client project within our BSO team. Successful candidates will contribute to the delivery of key implementation and change programmes, while ensuring high standards of financial reporting, data integrity, operational controls and client service.\nPrevious hands-on eFront experience is essential for all positions. Candidates are not expected to have experience across all four workstreams; the specific workstream and level of responsibility will be aligned to individual experience and expertise\nWe are ideally looking for candidates who are immediately available. Please note that these opportunities are offered on a fixed-term contract basis."
+   "description": ""
   },
   {
    "jobId": "150417",
@@ -2578,7 +2770,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150407",
-   "description": "To work as part of our Charity Shop team at Jersey Zoo, supporting the Charity Shop Manager and delivering excellent service to all Charity Shop visitors and Durrell supporters.\nThe right person will be a strong communicator and administrator who is enthusiastic in supporting and developing team members, with a passion for customer care and the ability to remain calm, professional, and adaptable in a fast-paced environment."
+   "description": ""
   },
   {
    "jobId": "150404",
@@ -2710,7 +2902,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150375",
-   "description": "In this role, you will join the Business Services and Outsourcing (BSO) team and be responsible for delivering high-quality accounting and financial reporting services to clients. Reporting to the BSO Director, the successful candidate will work closely with client stakeholders as part of an outsourced finance function, providing support across a range of accounting, reporting and financial management activities. Training on client-specific systems and processes will be provided where required.\nThis position is available on a fixed-term contract of 2-3 months."
+   "description": ""
   },
   {
    "jobId": "150373",
@@ -2902,7 +3094,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150335",
-   "description": "Job Purpose\nWe are seeking a highly organised, proactive and people-focused HR professional to join our People and Values team. This role is responsible for supporting the delivery of high-quality HR services to employees and volunteers across the organisation, encompassing recruitment, onboarding, employee relations and administration throughout the employee lifecycle.\nPlease see the website for a full JD and application process. https://api.occupop.com/job/application/hr-and-volunteer-advisor-df425b"
+   "description": ""
   },
   {
    "jobId": "150327",
@@ -3142,7 +3334,7 @@
    "salary": "£27.00 p/h",
    "posted": "2026-11-08",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150231",
-   "description": "We are a small, established e-commerce business looking for an experienced Bookkeeper / Finance Officer to manage our day-to-day bookkeeping and accounts.\nResponsibilities include managing supplier invoices and payments, reconciling shipping invoices, maintaining accurate QuickBooks records, payroll and associated returns, bank reconciliations, GST returns, cashflow reporting, preparing monthly management PandL reports in Excel, and liaising with our external accountant.\n15 hours per week, ideally over 3 days. Flexibility over the working pattern to suit the right candidate. The role would suit an experienced, organised and reliable bookkeeper who is comfortable working independently within a small, friendly team."
+   "description": ""
   },
   {
    "jobId": "150225",
@@ -3154,7 +3346,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-08",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150225",
-   "description": "The role holder will be required to assist in the administration duties and activities that are required to support the successful delivery of administration for a client portfolio. This will be under the supervision of the Senior Administrator / Assistant Manager and Manager.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/2231?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150144",
