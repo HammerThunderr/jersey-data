@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-06T13:26:16.846158+00:00",
+ "lastUpdated": "2026-12-06T21:51:14.877269+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 0
+   "count": 2
   },
   {
    "source": "Channel 103",
-   "count": 70
+   "count": 71
   },
   {
    "source": "Government of Jersey",
@@ -24,6 +24,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Minister defends £1.3m Durrell grant after questions about former role as trustee",
+   "summary": "The Economic Development Minister has defended a £1.3 million grant to Durrell after Reform Jersey questioned whether his former role as a trustee influenced the decision. Deputy Gerald Voisin said the one-off payment followed advice from government officers and that the charity ",
+   "link": "https://www.bailiwickexpress.com/news/minister-defends-1-3m-durrell-grant-after-questions-about-former-role-as-trustee/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-06T19:17:33+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/08/5761125-1024x683.jpg"
+  },
+  {
+   "title": "Education Minister quits Reform Jersey to sit as independent",
+   "summary": "Education Minister has quit Reform Jersey, leaving the party with six States Members – down from ten before June’s election. Deputy Catherine Curtis will sit as an independent for St Helier Central and continue as Minister for Education and Lifelong Learning. She gave no reason f",
+   "link": "https://www.bailiwickexpress.com/news/education-minister-quits-reform-jersey-to-sit-as-independent/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-06T18:56:18+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/06/Img39490945-scaled-1-1024x683.jpg"
+  },
+  {
+   "title": "‘Significant milestone’ for new hospital as construction works start at Overdale",
+   "summary": "WORK on the foundations of Jersey’s new Acute Hospital at Overdale has begun, marking the start of construction of the main building after years of planning and political debate. Contractor Bouygues UK expects to install six to eight foundation piles a day, with tower cranes due ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/significant-milestone-for-new-hospital-as-construction-works-start-at-overdale/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T16:32:53+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/42644019-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Extra police patrols planned for Christmas party season",
+   "summary": "POLICE will put on extra patrols over the festive season as Islanders are urged to plan how they will get home from Christmas parties and avoid drink-driving. Inspector David Turnbull, who heads the States of Jersey Police community safety team, urged revellers to help anyone the",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/extra-police-patrols-planned-for-christmas-party-season/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T16:18:47+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/sojp-2.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Festive Appeal hits £45,000 after live auction finale",
+   "summary": "The Jersey Christmas Appeal has now passed £45,000 after a marathon broadcast on Channel 103.",
+   "link": "https://www.channel103.com/news/jersey/festive-appeal-in-live-auction-finale/",
+   "source": "Channel 103",
+   "published": "2026-12-06T14:24:24+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b1546855ccfcac1464.png"
+  },
   {
    "title": "Advance Jersey struck off political parties register",
    "summary": "ADVANCE Jersey, the centre-right party founded by former Bailiff Sir Philip Bailhache, was removed from Jersey’s register of political parties by the Royal Court on Friday after fielding no candidates in this year’s election. Sir Philip, who served as Bailiff from 1995 to 2009, r",
@@ -159,22 +199,6 @@
    "source": "Jersey Evening Post",
    "published": "2026-12-05T10:27:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42568969-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Charities supporting abuse survivors see funding cuts despite new law on sexual threats",
-   "summary": "TWO Jersey charities supporting survivors of abuse have seen their funding fall despite rising demand and increasingly complex cases, the chair of the violence against women taskforce has warned – as the first of five new laws came into force. Kate Wright welcomed the law change,",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/charities-supporting-abuse-survivors-see-funding-cuts-despite-new-law-on-sexual-threats/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T10:00:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/kate-4.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Minister defends £1.3m Durrell grant after concerns over former trustee role at charity",
-   "summary": "THE Economic Development Minister has defended a £1.3m government grant to Durrell after questions were raised about his former role as a trustee of the charity. Reform Jersey is seeking assurances that Deputy Gerald Voisin’s ties to the wildlife conservation trust had no bearing",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/minister-defends-1-3m-durrell-grant-after-concerns-over-former-trustee-role-at-charity/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T08:44:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/gerald-voisin-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Jersey suffer big UAE loss in opening qualifier",
@@ -447,14 +471,6 @@
    "source": "Channel 103",
    "published": "2026-11-27T07:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b081247bcb5a93fd4a.png"
-  },
-  {
-   "title": "New direct Jersey to Paris Orly flights launching",
-   "summary": "There'll be new direct flights from Jersey to Paris Orly for the first time next year.",
-   "link": "https://www.channel103.com/news/jersey/new-direct-jersey-to-paris-orly-flights-launching/",
-   "source": "Channel 103",
-   "published": "2026-11-26T15:03:37+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b081489e43807485f2.jpeg"
   }
  ]
 }
