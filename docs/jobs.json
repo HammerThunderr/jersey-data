@@ -1,26 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-06T14:29:31.829315+00:00",
+ "lastUpdated": "2026-12-06T23:27:15.822510+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 295,
+ "totalCount": 273,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 13,
-  "Architecture & Design": 4,
-  "Banking, Finance Legal & Insurance": 62,
-  "Building & Construction": 35,
+  "Architecture & Design": 3,
+  "Banking, Finance Legal & Insurance": 57,
+  "Building & Construction": 34,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 9,
   "Education & Childcare": 14,
-  "Engineering, Manufacturing & Motor Trades": 8,
+  "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 10,
-  "Health & Social Care": 50,
-  "Hospitality & Catering": 43,
+  "Health & Social Care": 43,
+  "Hospitality & Catering": 40,
   "IT & Communication": 7,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 19,
-  "Secretarial & Administrative": 4,
+  "Retail, Sales, Warehouse & Fulfilment": 16,
+  "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
@@ -1921,18 +1921,6 @@
    "description": "Delivery Driver – £14.50/hour | Wednesdays and Sundays\nViva is looking for a reliable, friendly Delivery Driver to join our team!\nBased at our Holme Grown kitchen in Grouville, you'll help pack customer orders, load our delivery van and deliver our healthy, ready-to-eat meals across Jersey.\nWhat we're looking for:\nFull Jersey driving licence and aged 25+\nEntitled or Entitled to Work status\nReliable, punctual and detail-oriented\nConfident driving a van and using a smartphone app\nFriendly and professional with customers\nLevel 2 Food Hygiene certificate (or willing to complete it at our expense)\nHours: Wednesdays and Sundays (times TBC)\nPay: £14.50/hour\nVehicle: Provided by Viva\nStart: ASAP\nPrevious delivery experience is a bonus!\nApply here: https://viva.je/careers/delivery-driver/"
   },
   {
-   "jobId": "150489",
-   "title": "Team Member",
-   "employer": "Cineworld",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "£13.86 p/h",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150489",
-   "description": ""
-  },
-  {
    "jobId": "150488",
    "title": "Contracts Manager",
    "employer": "Santos Building & Rennovations Limited",
@@ -2257,18 +2245,6 @@
    "description": "Exciting Career Opportunity in Jersey!\nJoin Project Accountants Ltd. as an Assistant Manager - Compliance. We’re looking for a candidate with a Bachelor's/Master’s degree in Law, International Relations, Risk Management, Forensic Audit, or Accounting and Finance, with relevant firm experience. You will assist in managing compliance functions and ensuring regulatory requirements are met across client portfolios and internal operations.\nResponsibilities:\n- Assist in monitoring and ensuring compliance with regulations\n- Prepare compliance reports, audits, and internal assessments\n- Support client relationships and assist with compliance-related inquiries\nWhy Join Us?\n- Competitive salary, professional growth opportunities, and a supportive work environment\nApply:\n- Send your CV to careers@projectaccountants.co.uk"
   },
   {
-   "jobId": "150459",
-   "title": "Field Service Engineer - Jersey",
-   "employer": "Apogee Jersey",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150459",
-   "description": ""
-  },
-  {
    "jobId": "150458",
    "title": "Senior Administrator - Commercial Office",
    "employer": "JTC",
@@ -2279,30 +2255,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150458",
    "description": "The purpose of the role is to support the department in regular and ad hoc reporting, assisting with project work and collaborating with various business areas across the Group. JTC’s Group Commercial Office enables sustainable, diversified growth by identifying opportunities through MandA, existing clients, and innovation, as well as driving data strategy and ensuring appropriate commercial governance.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/6/home/requisition/3081?c=jtcgroup"
-  },
-  {
-   "jobId": "150457",
-   "title": "Specialist 1:1 Wake Night Support Worker",
-   "employer": "Nova Health Jersey Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150457",
-   "description": ""
-  },
-  {
-   "jobId": "150455",
-   "title": "Junior Interior Designer",
-   "employer": "EM Interior Architecture & Design Ltd",
-   "category": "Architecture & Design",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150455",
-   "description": ""
   },
   {
    "jobId": "150454",
@@ -2365,30 +2317,6 @@
    "description": "4Health Home Care agency is looking for Health care Assistants to join our team who support people with their independence and wellbeing in their own homes. Empathy and a caring nature are essential but full training will be provided. 4Health's RQF assessor and our team of Senior Carers and Registered Nurses will support you in the workplace. We value and care for our staff and offer:\n12 hour Sleeping nights weekdays £477.00 with more at weekends\n12 hour Waking nights £600.00 with more at weekends\nDouble time on bank holidays\nAn Open-door policy\nPaid travel time between clients\nPaid mileage between clients\nExcellent training opportunities\n-Work mobile\nYearend bonus\n4yearly bonus\nRecognition of great care\nWellbeing support\nPaid holiday\nSickness pay on a rolling basis\nprofessional and career opportunities"
   },
   {
-   "jobId": "150449",
-   "title": "Team Leader",
-   "employer": "Food Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150449",
-   "description": ""
-  },
-  {
-   "jobId": "150448",
-   "title": "Sales Assistant",
-   "employer": "Food Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150448",
-   "description": ""
-  },
-  {
    "jobId": "150447",
    "title": "Team Leader Care",
    "employer": "L'Hermitage Care Centre",
@@ -2449,18 +2377,6 @@
    "description": "A Charlotte Tilbury Retail Artist is the true heart of where all the magic happens. You are responsible for encompassing our mission of empowering our customers to be the most beautiful version of themselves, so they have the confidence to achieve their dreams.\n- You can work at a fast pace to achieve and exceed KPIs\n- “Teamwork makes the dream work” is your working motto\n- You champion the art of world-class artistry and an impeccable customer experience\n- You easily adapt your approach to activities, customers and opportunities\n- You follow the company grooming standards to a tee\n- Ideally an NVQ Level 3 in Beauty Therapy.\n- You will ideally have had some experience as a Sales Advisor\n- You will have experience in applying makeup and knowing how to adapt your style to different customers with different needs\n- You champion positivity."
   },
   {
-   "jobId": "150442",
-   "title": "Staff Nurse (9m FTC)",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150442",
-   "description": ""
-  },
-  {
    "jobId": "150441",
    "title": "Health Care Assistant days",
    "employer": "4 Health Home Care Agency Limited",
@@ -2473,18 +2389,6 @@
    "description": "4Health Home Care agency is looking for Health care Assistants to join our team who support people with their independence and wellbeing in their own homes. Empathy and a caring nature are essential but full training will be provided. 4Health's RQF assessor and our team of Senior Carers and Registered Nurses will support you in the workplace. We value and care for our staff and offer\nAn Open-door policy\nPaid travel time\nPaid mileage\nExcellent training opportunities\nWork mobile\nYearend bonus\n4yearly bonus\nRecognition of great care\nWellbeing support\nPaid holiday\nSickness pay on a rolling basis\nprofessional and career opportunities"
   },
   {
-   "jobId": "150440",
-   "title": "Housekeeping/Domestic Assistant",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150440",
-   "description": ""
-  },
-  {
    "jobId": "150438",
    "title": "Sawyer",
    "employer": "Eco-Space Jersey Limited",
@@ -2495,18 +2399,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150438",
    "description": "SAWYER WANTED – Eco-Space Offsite Ltd, Five Oaks\nWe’re an established timber frame and roof truss manufacturer, and we need an experienced sawyer to run our cutting operation.\n£36,500 – £40,500 depending on experience\n39 hours, Monday to Friday, 6am to 2pm (1pm finish on Friday)\nTruss, timber frame or joinery experience preferred\nHelping with Posi-Joist, truss and panel making as needed, alongside our factory foreman\nEntitled status preferred, and a work permit can be supported for the right candidate. Start in the new year."
-  },
-  {
-   "jobId": "150437",
-   "title": "Activities Coordinator",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150437",
-   "description": ""
   },
   {
    "jobId": "150434",
@@ -2533,42 +2425,6 @@
    "description": "You are educated to the equivalent of A-Level or University Degree.?\nYou hold a (or will shortly be completing your) professional qualification such as ACCA or ACA or equivalent.?\nYou have a minimum of 3 years relevant experience managing structures of a similar nature (experience with Real Estate clients would be considered highly beneficial however candidates with accounting experience in other alternative asset classes would be considered).?\nYou possess team spirit, the capacity to build strong client relationships, and take initiative to act without waiting for direction when appropriate.?\nYou are ambitious with a high level of energy and commitment.?\nYou can work under pressure and meet a range of deadlines.?\nYou possess excellent communication skills.?\nYou have an adaptable approach to using appropriate software and systems (experience worki"
   },
   {
-   "jobId": "150432",
-   "title": "Various positions",
-   "employer": "DB Cummins",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150432",
-   "description": ""
-  },
-  {
-   "jobId": "150431",
-   "title": "Duty Manager",
-   "employer": "Premier Inn",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£14.74 p/h",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150431",
-   "description": ""
-  },
-  {
-   "jobId": "150430",
-   "title": "Housekeeping Team member",
-   "employer": "Premier Inn",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "£13.64 p/h",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150430",
-   "description": ""
-  },
-  {
    "jobId": "150429",
    "title": "Assistant Chef (Perm / 6 days per week)",
    "employer": "Voisins Department Store",
@@ -2579,18 +2435,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150429",
    "description": "Voisins Café is seeking a friendly, reliable and experienced Assistant Chef to join the team. You will:\n- Prepare and cook menu items to agreed recipes and presentation standards\n- Plan daily preparation and organise kitchen tasks to support efficient service\n- Ensure all food is fresh, correctly stored, clearly labelled and prepared safely\n- Maintain high standards of cleanliness and hygiene across the kitchen and food preparation areas\n- Monitor stock levels, rotate ingredients appropriately and support ordering where required\n- Assist with the development of new menu items, seasonal specials\n- Comply with food safety, allergen, health and sanitation requirements at all times.\n- Work calmly and efficiently during busy service periods\n- Have previous experience as an Assistant Chef, Cook or kitchen professional in a café, restaurant or similar food service environment"
-  },
-  {
-   "jobId": "150428",
-   "title": "Business Solutions Manager - CSP",
-   "employer": "Carey Olsen",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150428",
-   "description": ""
   },
   {
    "jobId": "150427",
@@ -2627,54 +2471,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150423",
    "description": "Purpose of Role:\nProvide compassionate home care that helps individuals maintain their independence, dignity, and quality of life. Often working independently, you deliver person-centred care shaped by each individual's assessed needs and preferences. You need empathy, professionalism, strong communication, and a calm manner while representing Trinity247Care in Jersey.\nKey Responsibilities:\nDeliver safe, respectful, person-centred care that honours each individual's choices and promotes dignity and independence. You may be the only regular visitor an individual sees. Promptly spot and report changes, concerns, or risks to your line manager, and ask for guidance whenever needed to protect their safety and wellbeing.\nMust be entitled/ entitled to work."
-  },
-  {
-   "jobId": "150422",
-   "title": "Peer support worker (mental health)",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": ",",
-   "hours": "",
-   "salary": "£19.95 p/h",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150422",
-   "description": ""
-  },
-  {
-   "jobId": "150421",
-   "title": "Peer Support Worker (mental health)",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "£19.95 p/h",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150421",
-   "description": ""
-  },
-  {
-   "jobId": "150420",
-   "title": "Peer Support Coordinator (mental health)",
-   "employer": "LV Group",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150420",
-   "description": ""
-  },
-  {
-   "jobId": "150419",
-   "title": "Fund Accountant",
-   "employer": "BDO Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Temporary, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150419",
-   "description": ""
   },
   {
    "jobId": "150417",
@@ -2759,18 +2555,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150408",
    "description": "Hartigan is seeking an experienced Structural Engineer, to join our growing Jersey team. This is an excellent opportunity to work on high-profile residential, commercial and public-sector projects across the Island, delivering innovative solutions from concept to construction.\nThe Role\nLead structural design projects from inception to completion\nPrepare calculations, drawings and technical reports\nLiaise with clients, architects and contractors\nManage project budgets and programmes\nAbout You\nChartered or working towards chartership\nStrong structural design experience\nProficient in design and detailing software\nExcellent communication skills and commercial awareness\nWhat We Offer\nCompetitive salary, diverse projects, chartership support, career progression opportunities and a collaborative working environment.\nWe'd love to hear from you by phone or email."
-  },
-  {
-   "jobId": "150407",
-   "title": "Charity Shop Assistant Manager",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150407",
-   "description": ""
   },
   {
    "jobId": "150404",
@@ -2891,18 +2675,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150384",
    "description": "We’re looking for an experienced restaurant manager who genuinely loves hospitality and wants to help make Awabi the best restaurant in Jersey.\nYou’ll be highly organised, obsessive about detail and a self-confessed clean freak. You dine out yourself, so you know what great service feels like from the guest’s side of the table.\nYou’ll lead from the front, set high standards and hold people to them – doing it right matters more to you than being liked. You’re a doer, not just an ideas person: you build SOPs, make them stick and own the day-to-day running of the restaurant.\nSolid hospitality experience, professionalism and a real feel for the Awabi brand and vision are essential.\nYou must live in Jersey with the correct licence. Overseas applicants: exceptional only.\nSound like you? Send us your CV and a little about yourself."
-  },
-  {
-   "jobId": "150375",
-   "title": "Contract Accountant",
-   "employer": "BDO Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150375",
-   "description": ""
   },
   {
    "jobId": "150373",
@@ -3083,18 +2855,6 @@
    "posted": "2026-11-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150340",
    "description": "Clean and Shine Housekeeping Solutions is a trusted, fully insured local cleaning company providing high quality domestic, Airbnb, commercial, and end of tenancy cleaning services across Jersey. Due to continued growth, we are looking for a reliable and motivated Domestic Cleaner to join our team."
-  },
-  {
-   "jobId": "150335",
-   "title": "HR and Volunteer Advisor",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150335",
-   "description": ""
   },
   {
    "jobId": "150327",
@@ -3323,30 +3083,6 @@
    "posted": "2026-11-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150245",
    "description": "We feel understood, cared for and rewarded.\nWe want the best from you – so we do our best for you. You’ll be part of a supportive, open culture where colleagues are cared for and share in our success. We’ll give you a fair reward package, including heavily discounted cars, and our innovative approach to work will make for a more flexible working life for you. We’ll also champion you and your career from day one. From our thorough induction to our strong emphasis on growing and retaining, this is a great place to develop and thrive.\nWe have a great opportunity for an Assistant Bodyshop Manager to join us. You will be responsible for the Assisting in running the daily operational side of our Bodyshop Department at Rue Des Pres, Jersey, ensuring that volume and profit targets are met, and maximise the use of all available resources to ensure the department is run"
-  },
-  {
-   "jobId": "150231",
-   "title": "Part-Time Bookkeeper / Finance Officer",
-   "employer": "Creoly.com",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "£27.00 p/h",
-   "posted": "2026-11-08",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150231",
-   "description": ""
-  },
-  {
-   "jobId": "150225",
-   "title": "Administrator - Private Client",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-08",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150225",
-   "description": ""
   },
   {
    "jobId": "150144",
