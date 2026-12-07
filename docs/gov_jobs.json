@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-06T23:27:21.499534+00:00",
+ "lastUpdated": "2026-12-07T17:10:14.006845+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 62,
+ "totalCount": 50,
  "jobs": [
+  {
+   "id": "1379919555",
+   "title": "Physiotherapy Support Worker",
+   "department": "Health and Care Jersey",
+   "area": "Physiotherapy - General Hosp.",
+   "posted": "2026-12-07",
+   "url": "https://careers.gov.je/job/Physiotherapy-Support-Worker/1379919555/"
+  },
   {
    "id": "1374164755",
    "title": "Team Manager / Specialist Learning Support Assistant - Mont a L'Abbe",
@@ -246,14 +254,6 @@
    "url": "https://careers.gov.je/job/Assistant/1378674455/"
   },
   {
-   "id": "1378673655",
-   "title": "Advisor",
-   "department": "Health and Care Jersey",
-   "area": "New Healthcare Facility",
-   "posted": "2026-11-26",
-   "url": "https://careers.gov.je/job/Advisor/1378673655/"
-  },
-  {
    "id": "1378657855",
    "title": "Social Worker",
    "department": "Children, Young People, Edu & Skills",
@@ -294,14 +294,6 @@
    "url": "https://careers.gov.je/job/Clinical-Fellow-in-Cardiology/1378514655/"
   },
   {
-   "id": "1378501055",
-   "title": "Mental Health Nurse Practitioner",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "CAMHS",
-   "posted": "2026-11-25",
-   "url": "https://careers.gov.je/job/Mental-Health-Nurse-Practitioner/1378501055/"
-  },
-  {
    "id": "1378486955",
    "title": "Gardener / Groundsman",
    "department": "Health and Care Jersey",
@@ -318,20 +310,20 @@
    "url": "https://careers.gov.je/job/Technical-Shift-Operator/1378467855/"
   },
   {
-   "id": "1378466055",
-   "title": "DT Specialist Technician",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Haute Vallee School",
-   "posted": "2026-11-25",
-   "url": "https://careers.gov.je/job/DT-Specialist-Technician/1378466055/"
-  },
-  {
    "id": "1378462655",
    "title": "Team Leader / Senior Learning Support Assistant",
    "department": "Children, Young People, Edu & Skills",
    "area": "Victoria College School",
    "posted": "2026-11-25",
    "url": "https://careers.gov.je/job/Team-Leader-Senior-Learning-Support-Assistant/1378462655/"
+  },
+  {
+   "id": "1378326555",
+   "title": "Rehabilitation Support Worker",
+   "department": "Health and Care Jersey",
+   "area": "Physiotherapy - General Hosp.",
+   "posted": "2026-11-24",
+   "url": "https://careers.gov.je/job/Rehabilitation-Support-Worker/1378326555/"
   },
   {
    "id": "1378320955",
@@ -358,14 +350,6 @@
    "url": "https://careers.gov.je/job/Full-Time-Work-Based-Assessor-in-Electrical/1378269655/"
   },
   {
-   "id": "1378252355",
-   "title": "Art & Photography Teacher - Grainville",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Grainville School",
-   "posted": "2026-11-24",
-   "url": "https://careers.gov.je/job/Art-&amp;-Photography-Teacher-Grainville/1378252355/"
-  },
-  {
    "id": "1370323655",
    "title": "Pharmacy Technician",
    "department": "Health and Care Jersey",
@@ -382,36 +366,12 @@
    "url": "https://careers.gov.je/job/Shift-Operator-Technician-Sewage-Treatment-Works/1378154355/"
   },
   {
-   "id": "1378130455",
-   "title": "Lunchtime Supervisor - Jersey College Prep",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Jersey College Prep",
-   "posted": "2026-11-23",
-   "url": "https://careers.gov.je/job/Lunchtime-Supervisor-Jersey-College-Prep/1378130455/"
-  },
-  {
-   "id": "1378114055",
-   "title": "Senior Process Improvement Engineer - Solid Waste",
-   "department": "Infrastructure and Environment",
-   "area": "Solid Waste Management",
-   "posted": "2026-11-23",
-   "url": "https://careers.gov.je/job/Senior-Process-Improvement-Engineer-Solid-Waste/1378114055/"
-  },
-  {
    "id": "1365905655",
    "title": "ZH Invigilator - Les Quennevais School",
    "department": "Children, Young People, Edu & Skills",
    "area": "Education",
    "posted": "2026-11-23",
    "url": "https://careers.gov.je/job/ZH-Invigilator-Les-Quennevais-School/1365905655/"
-  },
-  {
-   "id": "1377832755",
-   "title": "Consultant in Cardiology",
-   "department": "Health and Care Jersey",
-   "area": "Cardiology",
-   "posted": "2026-11-21",
-   "url": "https://careers.gov.je/job/Consultant-in-Cardiology/1377832755/"
   },
   {
    "id": "1377774455",
@@ -422,28 +382,12 @@
    "url": "https://careers.gov.je/job/Teacher-SEMH/1377774455/"
   },
   {
-   "id": "1377626855",
-   "title": "Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Rouge Bouillon School",
-   "posted": "2026-11-19",
-   "url": "https://careers.gov.je/job/Learning-Support-Assistant/1377626855/"
-  },
-  {
    "id": "1369272255",
    "title": "Housekeeping Assistant ZH",
    "department": "Health and Care Jersey",
    "area": "Housekeeping Services",
    "posted": "2026-11-19",
    "url": "https://careers.gov.je/job/Housekeeping-Assistant-ZH/1369272255/"
-  },
-  {
-   "id": "1377480255",
-   "title": "Specialist Nurse Practitioner - CAMHS",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "CAMHS",
-   "posted": "2026-11-18",
-   "url": "https://careers.gov.je/job/Specialist-Nurse-Practitioner-CAMHS/1377480255/"
   },
   {
    "id": "1340393055",
@@ -460,46 +404,6 @@
    "area": "Youth Service",
    "posted": "2026-11-11",
    "url": "https://careers.gov.je/job/St-Helier-Sessional-Youth-Worker-PT-Scale-A-JE/1371418055/"
-  },
-  {
-   "id": "1376426455",
-   "title": "Senior Economic Crime Investigator - Economic Crime and Confiscation Unit",
-   "department": "Non-executives and legislature",
-   "area": "Law Officers' Department",
-   "posted": "2026-11-10",
-   "url": "https://careers.gov.je/job/Senior-Economic-Crime-Investigator-Economic-Crime-and-Confiscation-Unit/1376426455/"
-  },
-  {
-   "id": "1376425855",
-   "title": "Legal Adviser 2 - Economic Crime and Confiscation Unit",
-   "department": "Non-executives and legislature",
-   "area": "Law Officers' Department",
-   "posted": "2026-11-10",
-   "url": "https://careers.gov.je/job/Legal-Adviser-2-Economic-Crime-and-Confiscation-Unit/1376425855/"
-  },
-  {
-   "id": "1376425555",
-   "title": "Economic Crime Investigator - Economic Crime and Confiscation Unit",
-   "department": "Non-executives and legislature",
-   "area": "Law Officers' Department",
-   "posted": "2026-11-10",
-   "url": "https://careers.gov.je/job/Economic-Crime-Investigator-Economic-Crime-and-Confiscation-Unit/1376425555/"
-  },
-  {
-   "id": "1376424755",
-   "title": "Investigations Manager - Economic Crime and Confiscation Unit",
-   "department": "Non-executives and legislature",
-   "area": "Law Officers' Department",
-   "posted": "2026-11-10",
-   "url": "https://careers.gov.je/job/Investigations-Manager-Economic-Crime-and-Confiscation-Unit/1376424755/"
-  },
-  {
-   "id": "1376422755",
-   "title": "Legal Adviser 1 - Economic Crime and Confiscation Unit",
-   "department": "Non-executives and legislature",
-   "area": "Law Officers' Department",
-   "posted": "2026-11-10",
-   "url": "https://careers.gov.je/job/Legal-Adviser-1-Economic-Crime-and-Confiscation-Unit/1376422755/"
   }
  ]
 }

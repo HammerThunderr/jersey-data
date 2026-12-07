@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-06T23:27:15.822510+00:00",
+ "lastUpdated": "2026-12-07T17:10:09.772669+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 273,
+ "totalCount": 277,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 13,
@@ -11,7 +11,7 @@
   "Banking, Finance Legal & Insurance": 57,
   "Building & Construction": 34,
   "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 9,
+  "Domestic & Security": 13,
   "Education & Childcare": 14,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 10,
@@ -1666,7 +1666,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-27",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150511",
-   "description": "Power Station Electrician\nWe are seeking a skilled Power Station Electrician to support the safe, reliable and efficient operation of our power generation and distribution systems. You will carry out planned and reactive maintenance on generators, transformers, switchgear, motors and control systems, ensuring compliance with company procedures, statutory regulations and safety standards.\nWorking as part of the Electrical Engineering Team, you will maintain assets across Distribution, Production and Transmission, support plant improvement projects, and work closely with colleagues and contractors to deliver high standards of safety and performance.\nApplicants should hold a recognised electrical qualification, have completed an apprenticeship or equivalent training, possess at least three years' relevant experience, strong fault finding skills, good IT literacy."
+   "description": ""
   },
   {
    "jobId": "150510",
@@ -2086,7 +2086,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150474",
-   "description": "The Client Relationship Manager supports the delivery of high-quality financial planning services within a regulated environment. Working closely with Advisers, Directors and Compliance, the role ensures an excellent client experience and adherence to regulatory requirements.\nKey responsibilities include onboarding clients, completing KYC/AML checks, maintaining accurate records, preparing client documentation, supporting adviser meetings, managing workflows, coordinating client reviews and responding to client enquiries. The role also provides support with client communications and relationship initiatives.\nThe successful candidate will demonstrate strong communication skills, attention to detail, professionalism, integrity, commercial awareness and the ability to manage multiple priorities in a client-focused financial services environment."
+   "description": ""
   },
   {
    "jobId": "150473",
@@ -2446,7 +2446,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150427",
-   "description": "Family Nursing and Home Care is a Jersey charity. We have the courage to do things differently and strive to provide innovation and new levels of care to the community.\nThe Facilities Manager is responsible for a wide range of tasks for premises and asset related activities and functions of the organisation. These include associated health and safety issues (in conjunction with appointed Health and Safety consultants and Governance team) and projects. You will be facilitating the ordering, distribution/replacement and testing (in accordance with safety requirements) of clinical equipment.\nWe are looking for an exceptional person who can adapt to an ever changing environment with integrity and a common sense attitude.\nFor an informal discussion contact Paul Woodman, Financial Director on 01534 497687\nTo apply go to www.fnhc.org.je/careers/facilities-manager/"
+   "description": ""
   },
   {
    "jobId": "150424",
@@ -2578,7 +2578,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150401",
-   "description": "We're looking for an experienced Service Manager to lead the maintenance and repair of energy installations, ensuring technical quality, compliance and excellent customer service.\nResponsibilities include managing servicing and repairs across solar, battery, electrical and roofing systems, conducting energy audits, maintaining compliance records, resolving technical issues, identifying upgrades and supporting contract development. You will also mentor electricians, oversee service standards and support NIC Qualified Supervisor duties.\nThe candidate will have practical knowledge of solar PV, batteries, EV charging and electrical systems, with an understanding of BS 7671, MCS and relevant regulations. Experience in testing, commissioning, quality control and team leadership is essential.\nTo apply: Email your CV and a short introduction to daniel@sunworks.je"
+   "description": ""
   },
   {
    "jobId": "150400",
@@ -2590,7 +2590,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150400",
-   "description": "SunWorks is looking for an Energy Solutions Specialist to help customers find the right energy solutions.\nResponsibilities include managing sales opportunities, building customer relationships, conducting site surveys, recommending solar PV, battery storage, EV charging and roofing solutions, preparing proposals, maintaining CRM records and achieving sales targets. You will also coordinate handovers to Delivery teams and develop ongoing customer relationships, maintenance opportunities and referrals.\nThe ideal candidate will have knowledge of renewable energy, electrical systems or construction, with strong sales, communication and organisational skills. CRM and Microsoft 365 experience is desirable.\nTo apply: Email your CV and a short introduction to mark@sunworks.je\nFull job description here: https://sunworks.je/join-our-team-as-an-energy-solutions-specialist/"
+   "description": ""
   },
   {
    "jobId": "150391",
@@ -3070,7 +3070,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150248",
-   "description": "As a Sales Consultant at Goldsmiths, you’ll play a key role in creating memorable experiences for our clients while working towards personal and team goals. You’ll develop your product knowledge and share your passion for luxury watches and jewellery.\nAbout You\n- Positive, can-do attitude\n- Passionate about client service\n- Confident communicator\n- Eager to learn and develop\n- Flexible team player\nAbout Us\nGoldsmiths, part of the Watches of Switzerland Group, is one of the UK’s leading luxury watch and jewellery retailers. Our success is built on expert teams, strong brand partnerships, and delivering outstanding client experiences.\nBenefits Birthday day off, Holiday Purchase Scheme, Employee Assistance Programme, Virtual GP, Share Save Scheme, colleague discounts, wellbeing tools, and enhanced maternity pay."
+   "description": ""
   },
   {
    "jobId": "150245",
@@ -3214,7 +3214,19 @@
    "salary": "Negotiable",
    "posted": "2026-09-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149485",
-   "description": "We are looking for a skilled cabinet maker/joiner to join our team, producing high-quality custom cabinetry and joinery from shop drawings through to finished installation-ready pieces.\nResponsibilities to include;\nRead and interpret shop drawings, cut lists, and specifications.\nSelect and prepare materials (solid timber, veneers, sheet goods)\nMaintain a safe, organized workspace and care for tools/equipment\nCollaborate with designers, project managers, and installers\nRequirements\nHistory of similar previous roles held or apprenticeship completed\nProficient with both traditional hand tools and modern shop machinery\nComfortable reading technical drawings and working to tight tolerances\nStrong attention to detail and pride in craftsmanship\nIf you are interested in finding out more about the role please email your CV to carl@designdiemnsions.co.uk"
+   "description": ""
+  },
+  {
+   "jobId": "141868",
+   "title": "Cleaners and Housekeepers Domestic & Commercial",
+   "employer": "Natural Clean Jersey Ltd",
+   "category": "Domestic & Security",
+   "contract": ",",
+   "hours": "",
+   "salary": "£17.00 p/h",
+   "posted": "2026-09-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=141868",
+   "description": "Domestic and Commercial Cleaner – Various Hours Available\nNatural Clean Jersey is looking for reliable, detail-focused cleaners to join our growing team. We provide eco-friendly cleaning for homes and offices across the island.\n- Shifts are flexible\n- Starting at £17.00 per hour.\n- Breaks are also paid\n- Additional pay if you are using your own car\nYou’ll be part of a supportive, friendly team that values doing a proper job and respecting every space we clean.\nAll products and equipment provided.\nExperience preferred but not essential—training provided.\nTo apply, email recruitment@naturalcleanjersey.com"
   },
   {
    "jobId": "145683",
@@ -3265,6 +3277,18 @@
    "description": "Sales Associate,\nWe are seeking an exceptional Sales Associate to join our Jersey showroom, an individual who understands that luxury is not simply sold, it is experienced.\nThis is a unique opportunity to represent a respected luxury brand where craftsmanship, heritage and client relationships are central to everything we do.\nYou will deliver refined, highly personalised experiences, guiding clients through meaningful purchases while building long-term relationships founded on trust, and exceptional service.\nResponsibilities\n• Create an elevated client journey from first interaction to aftercare\n• Build and nurture lasting client relationships\n• Demonstrate strong product knowledge and storytelling\n• Maintain impeccable showroom presentation\nIf you are polished, professional and passionate about luxury service, we invite you to apply\nlee@catherinebest.com"
   },
   {
+   "jobId": "146242",
+   "title": "Part Time Cleaner",
+   "employer": "Active Cleaning",
+   "category": "Domestic & Security",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-03-04",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146242",
+   "description": "We are looking for a part time cleaner to work in St Helier for 2 hours Monday to Friday 18:30-20:30. £15 p/h"
+  },
+  {
    "jobId": "146197",
    "title": "WAITER/WAITRESS",
    "employer": "Globebites Limited",
@@ -3299,6 +3323,30 @@
    "posted": "2026-02-27",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146175",
    "description": "Assists the Head Chef in overseeing daily kitchen operations and food preparation. Supervises junior chefs, ensuring consistent quality, portion control and presentation standards. Supports menu planning, stock ordering and cost control. Maintains compliance with food hygiene and safety regulations (HACCP). Ensures smooth service during busy periods and helps coordinate workflow across kitchen sections. Trains and mentors kitchen staff while maintaining high culinary standards and efficient kitchen organisation."
+  },
+  {
+   "jobId": "120680",
+   "title": "Full Time Cleaner/ Driver",
+   "employer": "Active Cleaning",
+   "category": "Domestic & Security",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£16.00 p/h",
+   "posted": "2025-08-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=120680",
+   "description": "Cleaner /Driver, we are recruiting cleaners with a driving license to our full time day team, the job is to clean private properties, and we are offer £16 p/hour to the right candidates, 5 years residence not required. To include 3 weeks holiday pay and other benefits."
+  },
+  {
+   "jobId": "122358",
+   "title": "Full Time Cleaner",
+   "employer": "Active Cleaning",
+   "category": "Domestic & Security",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£15.00 p/h",
+   "posted": "2024-06-03",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=122358",
+   "description": "We are recruiting a full time Cleaner to provide Domestic cleaning services, 5 years residency not required, we offer good rates of pay plus other contract benefits. £15 per hour."
   }
  ]
 }
