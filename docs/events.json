@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-06T14:33:53.245670+00:00",
+ "lastUpdated": "2026-12-07T17:19:48.183095+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
  "totalCount": 122,
@@ -17397,50 +17397,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/wendy-peter-pan/"
   },
   {
-   "id": "79658",
-   "slug": "christmas-open-studios-meet-the-makers",
-   "title": "Christmas Open Studios: Meet The Makers",
-   "summary": "Discover the magic of handmade this Christmas at Devil’s Hole and join us for a festive day celebrating creativity, craftsmanship and Jersey’s talented independent makers. Meet three local artisans, discover the stories behind their work and enjoy the opportunity to see traditional skills brought to life through live demonstrations.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Seasonal",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-06",
-     "start": "11:00",
-     "end": "15:00"
-    }
-   ],
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "venue": "Devil's Hole",
-   "address": "Opposite The Priory Inn, JE3 3BD",
-   "parish": "St Mary",
-   "lat": 49.249984846,
-   "lng": -2.16793094412,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.facebook.com/events/1104986732361438/",
-   "organiser": "",
-   "phone": "+44 (0) 7797 816933",
-   "bus": [
-    "7"
-   ],
-   "facilities": [
-    "Indoor",
-    "Outdoor",
-    "Family friendly",
-    "Couples",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794931779/Listings/149242149243_open-studios.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-open-studios-meet-the-makers/"
-  },
-  {
    "id": "53046",
    "slug": "christmas-lights-sing-a-long-tour",
    "title": "Christmas Light Sing-a-Long Tour",
@@ -21013,6 +20969,51 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1785415591/Listings/141767142305_story.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/wace-the-norman-conquests/"
+  },
+  {
+   "id": "79794",
+   "slug": "turkey-buster-walk",
+   "title": "Turkey Buster Walk",
+   "summary": "Kick off 2026 with a breath of fresh air! The National Trust for Jersey's annual Turkey Buster Walk is back on New Year’s Day – the perfect way to burn off those festive treats and enjoy Jersey’s stunning coastline.",
+   "categories": [
+    "Family friendly",
+    "Health & wellbeing",
+    "Seasonal",
+    "Outdoor"
+   ],
+   "dates": [
+    {
+     "date": "2027-01-01",
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "venue": "St John's Parish Hall",
+   "address": "La Rue de la Mare Ballam",
+   "parish": "St John",
+   "lat": 49.2453918,
+   "lng": -2.138542,
+   "priceFrom": 0.0,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://www.nationaltrust.je",
+   "organiser": "National Trust for Jersey",
+   "phone": "+44 (0) 1534 483193",
+   "bus": [
+    "5",
+    "7"
+   ],
+   "facilities": [
+    "Outdoor",
+    "Family friendly",
+    "Couples",
+    "Pet friendly",
+    "Parking"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796637247/Listings/National%20Trust%20For%20Jersey/148631150031_25-09-07_0042_visit-jersey-trail-run-scott-welsh_xt501766.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/turkey-buster-walk/"
   },
   {
    "id": "78995",
