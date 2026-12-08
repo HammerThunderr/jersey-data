@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T05:46:51.384819+00:00",
+ "lastUpdated": "2026-12-08T19:43:03.213646+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -61,20 +61,6 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
-   "parish": "St Lawrence",
-   "road": "La Grande Route de St Laurent",
-   "where": "Between La Verte Rue and La Rue de Bas",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-04",
-   "end": "2026-12-23",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Jersey Water",
-   "contractor": "Jayen",
-   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
-  },
-  {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
    "parish": "St Clement",
    "road": "La Greve d`Azette",
@@ -87,20 +73,6 @@
    "promoter": "Private Individual",
    "contractor": "Brenwal",
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
-  },
-  {
-   "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between La Route de Beaumont and La Rue des Vignes",
-   "parish": "St Peter",
-   "road": "L`Avenue de la Reine Elizabeth II",
-   "where": "Between La Route de Beaumont and La Rue des Vignes",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "traffic": "Portable Signals After PM Peak",
-   "promoter": "GoJ Road Patching",
-   "contractor": "Pallot Tarmac",
-   "description": "Essential carriageway repairs will take place, between 6pm and 10:30pm using temporary traffic lights. Delays are expected, so please allow extra time for your journey and use alternative routes where possible."
   },
   {
    "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
@@ -117,10 +89,38 @@
    "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
   },
   {
-   "title": "Emergency Activity - St.Helier - Rouge Bouillon - GHA",
+   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
+   "parish": "St Lawrence",
+   "road": "La Grande Route de St Laurent",
+   "where": "Between La Verte Rue and La Rue de Bas",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-04",
+   "end": "2026-12-23",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Jersey Water",
+   "contractor": "Jayen",
+   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+  },
+  {
+   "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between La Route de Beaumont and La Rue des Vignes",
+   "parish": "St Peter",
+   "road": "L`Avenue de la Reine Elizabeth II",
+   "where": "Between La Route de Beaumont and La Rue des Vignes",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-12-07",
+   "end": "2026-12-10",
+   "traffic": "Portable Signals After PM Peak",
+   "promoter": "GoJ Road Patching",
+   "contractor": "Pallot Tarmac",
+   "description": "Essential carriageway repairs will take place, between 6pm and 10:30pm using temporary traffic lights. Delays are expected, so please allow extra time for your journey and use alternative routes where possible."
+  },
+  {
+   "title": "Emergency Activity - St. Helier - Rouge Bouillon - Between Saville Street and Pomona Road",
    "parish": null,
-   "road": "St.Helier",
-   "where": "Rouge Bouillon - GHA",
+   "road": "St. Helier",
+   "where": "Rouge Bouillon - Between Saville Street and Pomona Road",
    "type": "Delays",
    "when": "current",
    "start": "2026-12-06",
@@ -128,21 +128,7 @@
    "traffic": "Give/Take All Day",
    "promoter": "Island Energy",
    "contractor": "Island Energy",
-   "description": "REPORTED SMELL OF GAS INVESTIGATION"
-  },
-  {
-   "title": "Emergency Activity - Grouville - La Rue a Don - GHA",
-   "parish": null,
-   "road": "Grouville",
-   "where": "La Rue a Don - GHA",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "traffic": "Stop/Go (1 Man) Between AM and PM Peaks",
-   "promoter": "GoJ Civil Works",
-   "contractor": "GoJ Civil Works",
-   "description": "Dangerous raised kerb roadside, unable to board over it safely, so will remove and rebed today with a stop-go board system"
+   "description": "Traffic will be controlled under Stop/Go boards at peak times to allow IEG to repair their infrastructure. Delays are expected, please use alternative routes where possible."
   },
   {
    "title": "St. Martin - Le Mont de Gouray - Between La Chevre Rue and Le Mont Gabard",
@@ -156,7 +142,49 @@
    "traffic": "Road Closure Between AM and PM Peaks",
    "promoter": "Fetch and Karry",
    "contractor": "Fetch and Karry",
-   "description": "Road closed for a Hiab to lift glass over property. Diversion routes posted. Please allow extra time for your journey."
+   "description": "Road closed between 9am and 2pm for a Hiab to lift glass over property. Diversion routes posted. Please allow extra time for your journey."
+  },
+  {
+   "title": "Trinity - La Route d`Ebenezer - Between L'Allee and La Rue Guerdain",
+   "parish": "Trinity",
+   "road": "La Route d`Ebenezer",
+   "where": "Between L'Allee and La Rue Guerdain",
+   "type": "Road closures",
+   "when": "future",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "traffic": "Road Closure After PM Peak",
+   "promoter": "Parish of Trinity",
+   "contractor": "N/A",
+   "description": "The road will be closed by the Honorary Police from 5:30pm to 7:30pm to facilitate the Trinity Primary School Carol Service at Ebenezer Chapel. Diversion routes posted. Please allow extra time for your journey."
+  },
+  {
+   "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
+   "parish": "St Helier",
+   "road": "La Route de St Aubin",
+   "where": "Between King George V Homes and St Aubin's Road",
+   "type": "Delays",
+   "when": "future",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "traffic": "Lanes Reduced All Day",
+   "promoter": "JEC Street Lighting",
+   "contractor": "JEC Street Lighting",
+   "description": "Eastbound traffic will be reduced to a single lane near the JEC substation to allow a lighting column to be replaced. Please allow extra time for your journey."
+  },
+  {
+   "title": "St.Helier - Rouge Bouillon - Between Palmyra Road and Drury Lane",
+   "parish": "St Helier",
+   "road": "Rouge Bouillon",
+   "where": "Between Palmyra Road and Drury Lane",
+   "type": "Delays",
+   "when": "future",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "traffic": "Stop/Go (2 Men) Between AM and PM Peaks",
+   "promoter": "JLM Tree Surgery",
+   "contractor": "JLM Tree Surgery",
+   "description": "Traffic will be controlled using Stop/Go boards at peak times to facilitate the re-pollarding of a row of trees. Delays are expected, and motorists are advised to use alternative routes where possible."
   },
   {
    "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between Airport Road and La Rue des Landes",
