@@ -1,15 +1,15 @@
 {
  "success": true,
- "lastUpdated": "2026-12-07T17:10:09.772669+00:00",
+ "lastUpdated": "2026-12-08T05:42:42.649846+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 277,
+ "totalCount": 269,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 13,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 57,
-  "Building & Construction": 34,
+  "Banking, Finance Legal & Insurance": 55,
+  "Building & Construction": 29,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 13,
   "Education & Childcare": 14,
@@ -19,7 +19,7 @@
   "Hospitality & Catering": 40,
   "IT & Communication": 7,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 16,
+  "Retail, Sales, Warehouse & Fulfilment": 15,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 4
  },
@@ -1657,18 +1657,6 @@
    "description": "To work within the primary catering areas of Jersey Zoo – Café Firefly and Café Dodo – managing the preparation of hot and cold food, ensuring high levels of service, customer satisfaction, and compliance with Food Safety regulations."
   },
   {
-   "jobId": "150511",
-   "title": "Power Station Electrician",
-   "employer": "Jersey Electricity PLC",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150511",
-   "description": ""
-  },
-  {
    "jobId": "150510",
    "title": "Healthcare Assistant",
    "employer": "Tesh Healthcare Jersey Limited",
@@ -1798,7 +1786,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150500",
-   "description": "Senior Implementation Consultant\nThe Role\nOwn customer implementations from kick-off to go-live and beyond: run workshops with compliance, risk and governance teams, configure our low/no-code platform, deliver to plan and support live customers. Part consultant, project manager and platform builder, you will be as comfortable facilitating discussions with Directors as configuring workflows, data models and reports\nEssential Skills and Experience\n• Software implementations for businesses\n• Workshop facilitation and requirements gathering\n• Project management\n• Configuring low/no-code or workflow platforms\n• Structuring, cleaning and migrating data\n• Excellent communication\n• Calmly resolving issues\nPersonal Attributes\n• Customer-first, credible, collaborative\n• Self-managing across several projects\n• Curious about the platform, regulation and AI"
+   "description": ""
   },
   {
    "jobId": "150499",
@@ -1858,7 +1846,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150495",
-   "description": "As a PA within our audit department, you will deliver exceptional support to leadership and team members. The ideal candidate will be confident, highly organised and able to adapt to constantly changing demands and circumstance.\n• Diary management for audit leadership – both day-to-day and with forward planning\n• Managing all travel logistics; including client meetings, lunches and accommodation bookings\n• Assist in the management and prioritisation of the inflow and outflow of correspondence and meeting requests for leadership\n• Discreet and tactful handling of confidential and sensitive material\n• Extensive client liaison with research on clients and industry background before meetings\n• Document production to KPMG standards\n• Attend team meetings and take appropriate minutes\n• Assist with co-ordination and preparation of client and internal seminars/events"
+   "description": ""
   },
   {
    "jobId": "150494",
@@ -2077,18 +2065,6 @@
    "description": "We are recruiting a Plumbing Maintenance Engineer to join our team. The role would suit someone with a background in plumbing or water hygiene monitoring, with specific involvement in water hygiene programmes, however training will be given to the successful applicant. Good customer service skills, a willingness to work out of hours, including supporting our emergency call out service and a driving licence are also requirements for this role.\nDue to the sensitivity of our working environments the successful candidate will be required to provide a current enhanced DBS. We offer a competitive salary, pension and healthcare schemes, a company vehicle and a great working environment.\nPlease visit www.amalgamatedfm.com/careers/jersey for more information."
   },
   {
-   "jobId": "150474",
-   "title": "Client Relationship Manager",
-   "employer": "Oakglen Wealth Planning (Jersey) Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150474",
-   "description": ""
-  },
-  {
    "jobId": "150473",
    "title": "Nursery Practitioner",
    "employer": "Cheeky Monkeys at Durrell",
@@ -2111,18 +2087,6 @@
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150472",
    "description": "We’re looking for a passionate and driven Sales and Duty Manager\nKey Responsibilities\nLead and motivate the team to achieve sales targets\nExceptional customer service. Manage daily club operations including health and safety\nopening/closing. local marketing initiatives and outreach to grow membership numbers. Provide tours\nand inductions to potential new members. Assist in the supervision and training of team members to\nensure a smooth and efficient sales process is followed. Take full responsibility for the club when\nacting as Duty Manager.\nRequirements\nProven experience in a fitness leisure or retail sales management role\nConfident communicator with strong people and leadership skills. Results-driven with a passion for\nhealth fitness and member engagement. Skills with reporting and understanding data and conversion.\nOrganised reliable and proactive with excellent problem-solving skills"
-  },
-  {
-   "jobId": "150470",
-   "title": "Trainee Fund Administrator",
-   "employer": "Langham Hall",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150470",
-   "description": "This is a great opportunity for a driven and talented individual to make a real difference as part of a dedicated and professional team. The Trainee Administrator will work on a range of matters providing administration, management and secretarial services for established and new Real Estate and Private Equity Funds. Which are typically Limited Partnerships, Fund Company’s and SPVs.\nThere will be a number of interesting and varied ad hoc projects which will give the individual exposure to a wide variety of high quality clients.\nThis is a position best suited to an enthusiastic individual who is eager to progress a career in fund administration and works well in a team with a willingness to commit to professional qualifications when required."
   },
   {
    "jobId": "150469",
@@ -2437,18 +2401,6 @@
    "description": "Voisins Café is seeking a friendly, reliable and experienced Assistant Chef to join the team. You will:\n- Prepare and cook menu items to agreed recipes and presentation standards\n- Plan daily preparation and organise kitchen tasks to support efficient service\n- Ensure all food is fresh, correctly stored, clearly labelled and prepared safely\n- Maintain high standards of cleanliness and hygiene across the kitchen and food preparation areas\n- Monitor stock levels, rotate ingredients appropriately and support ordering where required\n- Assist with the development of new menu items, seasonal specials\n- Comply with food safety, allergen, health and sanitation requirements at all times.\n- Work calmly and efficiently during busy service periods\n- Have previous experience as an Assistant Chef, Cook or kitchen professional in a café, restaurant or similar food service environment"
   },
   {
-   "jobId": "150427",
-   "title": "Facilities Manager",
-   "employer": "Family Nursing and Home Care",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150427",
-   "description": ""
-  },
-  {
    "jobId": "150424",
    "title": "Sport Development Officer (Workforce)",
    "employer": "Jersey Sport",
@@ -2567,30 +2519,6 @@
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150404",
    "description": "The Savoy Hotel is seeking an experienced, passionate and highly motivated Sous Chef to take a leading role in the day-to-day management of our kitchen. We are looking for a confident, hands-on professional with strong leadership skills, excellent culinary knowledge and the ability to independently manage a busy kitchen while maintaining consistently high standards.\nEssential Requirements:\n-Proven professional experience as a Chef is essential\n-Ability to work independently, lead a team and perform under pressure\n-Ensure full compliance with HACCP, food hygiene and health and safety standards.\n-Must already have the legal right to live and work in Jersey without requiring visa or work permit sponsorship.\nWhat We Offer:\n-Competitive salary based on experience.\n-A key leadership role within an established hotel.\n-A supportive and professional working environment."
-  },
-  {
-   "jobId": "150401",
-   "title": "Service Manager | SunWorks",
-   "employer": "Sun Works C.I. Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150401",
-   "description": ""
-  },
-  {
-   "jobId": "150400",
-   "title": "Energy Solutions Specialist | SunWorks",
-   "employer": "Sun Works C.I. Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150400",
-   "description": ""
   },
   {
    "jobId": "150391",
@@ -3061,18 +2989,6 @@
    "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
   },
   {
-   "jobId": "150248",
-   "title": "Supervisor",
-   "employer": "Goldsmiths",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150248",
-   "description": ""
-  },
-  {
    "jobId": "150245",
    "title": "Assistant Bodyshop Manager",
    "employer": "Trust Ford Jersey",
@@ -3203,18 +3119,6 @@
    "posted": "2026-10-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149715",
    "description": "We are looking for an enthusiastic, experienced and caring Senior Practitioner to join our nursery team.\nThis is a fantastic opportunity for someone who is passionate about early years education, enjoys supporting both children and colleagues, and is ready to take on additional leadership responsibilities.\n-Level 3 qualification in Early Years/Childcare or equivalent\n-Team Leader/Leadership qualification\n-Previous experience working within an Early Years setting\n-Experience of supporting and leading a staff team\n-Good knowledge of safeguarding and Early Years practice\nAs a Senior Practitioner, you will lead by example, support the day-to-day running of the setting and help ensure that every child receives high-quality care, learning opportunities and experiences."
-  },
-  {
-   "jobId": "149485",
-   "title": "Experienced Cabinet Maker/Joiner",
-   "employer": "Design Dimensions Ltd.",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-09-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149485",
-   "description": ""
   },
   {
    "jobId": "141868",
