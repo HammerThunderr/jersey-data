@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T05:00:10.451002+00:00",
+ "lastUpdated": "2026-12-08T18:18:26.148924+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 1
+   "count": 0
   },
   {
    "source": "Channel 103",
-   "count": 73
+   "count": 72
   },
   {
    "source": "Government of Jersey",
@@ -24,6 +24,102 @@
   }
  ],
  "items": [
+  {
+   "title": "Call for social media ban for under 16s",
+   "summary": "Governments in the Channel Island are considering the predicted impact of the UK's social media ban.",
+   "link": "https://www.bbc.co.uk/news/articles/cjp3vp90zdr4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T17:52:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8656/live/e56d1150-f2ec-11f1-9540-23dedee026a3.jpg"
+  },
+  {
+   "title": "Impact of UK under-16 social media ban on Jersey uncertain",
+   "summary": "After the UK Government announced that under-16s will be banned from social media from May 2027, Jersey's government says officers are working closely with UK counterparts to confirm the impact of those restrictions here.",
+   "link": "https://www.channel103.com/news/jersey/impact-of-uk-under-16-social-media-ban-on-jersey-uncertain/",
+   "source": "Channel 103",
+   "published": "2026-12-08T17:50:29+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b1842beb4270db49d9.jpg"
+  },
+  {
+   "title": "Man dies after falling from scaffolding in Guernsey",
+   "summary": "Emergency services were called to a property in the Green Lanes, St Peter Port, this morning (8 December), following reports of a man falling from scaffolding.",
+   "link": "https://www.channel103.com/news/guernsey/man-dies-after-falling-from-scaffolding-in-guernsey/",
+   "source": "Channel 103",
+   "published": "2026-12-08T17:42:35+00:00",
+   "image": "https://mmo.aiircdn.com/277/62728aac7c2ca.jpg"
+  },
+  {
+   "title": "75-year-old sexually assaults woman in St Helier pub",
+   "summary": "Bernando Da Silva Perreira (75) sexually assaulted a woman in a St Helier pub in October last year.",
+   "link": "https://www.channel103.com/news/jersey/75-year-old-sexual-assaults-woman-in-st-helier-pub/",
+   "source": "Channel 103",
+   "published": "2026-12-08T17:08:54+00:00",
+   "image": "https://mmo.aiircdn.com/277/63d10d716a4f8.jpeg"
+  },
+  {
+   "title": "Founder delighted by growth of annual soup kitchen",
+   "summary": "Michelle Cuthbert and her team have running the annual event since 1998.",
+   "link": "https://www.bbc.co.uk/news/articles/cmpdwpnyzg38o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T14:24:53+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7478/live/d690c040-f306-11f1-b77b-4144a083dc41.jpg"
+  },
+  {
+   "title": "Budget 'deficit' without pension fund cut - senator",
+   "summary": "Senator Alan Maclean says reducing the amount of money paid into the pension pot was not \"ideal\".",
+   "link": "https://www.bbc.co.uk/news/articles/cr9d7442v68po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T12:23:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6f5/live/182d5a80-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
+  },
+  {
+   "title": "Bailiff declares 'unwavering' support for Ukraine",
+   "summary": "Robert MacRae addresses a meeting of the world's parliamentary leaders in London.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gn072g05lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T12:21:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ed5/live/83f0b000-f2fe-11f1-b77b-4144a083dc41.jpg"
+  },
+  {
+   "title": "Deputy invites scrutiny review of £1.3m zoo grant",
+   "summary": "The review is called for after Reform Jersey raised concerns over potential conflicts of interest.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kpjm90yyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T11:44:52+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2321/live/7d8993a0-dd26-11f1-ab46-9fae224bbf6f.jpg"
+  },
+  {
+   "title": "Bowling alley owner considers go-kart track for Fort Regent",
+   "summary": "The owner of Tamba Bowl says he is considering how he can bring part of Fort Regent back into use.",
+   "link": "https://www.channel103.com/news/jersey/bowling-alley-owner-considers-go-kart-track-for-fort-regent/",
+   "source": "Channel 103",
+   "published": "2026-12-08T09:30:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b17c997af6e9ea68a8.jpg"
+  },
+  {
+   "title": "Nearly £25M owed in overdue ITIS payments",
+   "summary": "Nearly £25 million is owed to Revenue Jersey in overdue ITIS payments.",
+   "link": "https://www.channel103.com/news/jersey/nearly-25m-owed-in-overdue-itis-payments/",
+   "source": "Channel 103",
+   "published": "2026-12-08T08:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/5f9aed2c62e52.jpg"
+  },
+  {
+   "title": "Shelter Trust's Soup Kitchen back with 40 flavours",
+   "summary": "Soup is back on the menu in Jersey's Royal Square.",
+   "link": "https://www.channel103.com/news/jersey/shelter-trusts-soup-kitchen-back-today-with-40-flavours/",
+   "source": "Channel 103",
+   "published": "2026-12-08T06:30:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b169e102e16d497a6d.jpg"
+  },
+  {
+   "title": "Plans in for security fence at inclusive school",
+   "summary": "A planning application is submitted to build a security fence which was recommended two years ago.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j51mj6y2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T06:24:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d70/live/4a666e50-f331-11f1-bdf3-0bcad70d3196.jpg"
+  },
   {
    "title": "Bailiff presents Silver Medal as symbol of 'enduring solidarity' with Ukraine",
    "summary": "The Bailiff of Jersey has presented a silver medal to the speaker of Ukraine's parliament as a symbol of Jersey’s enduring solidarity with the war-hit country.",
@@ -47,6 +143,14 @@
    "source": "Channel 103",
    "published": "2026-12-07T15:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b13fde23995bbee619.jpg"
+  },
+  {
+   "title": "Transgender Islanders left with “no access” to gender-affirming medication",
+   "summary": "MEMBERS of Jersey’s transgender community have been left “with effectively no access” to crucial gender-affirming medication for over a year because of staff shortages and the absence of any path to private treatment, an Islander has told the JEP. “Ash” – who asked not to be iden",
+   "link": "https://jerseyeveningpost.com/news/2026/12/07/transgender-islanders-left-with-no-access-to-gender-affirming-medication/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-07T14:15:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2538329141-1-scaled.jpg?fit=1024%2C678&ssl=1"
   },
   {
    "title": "Charity slashes aid trips amid rising fuel costs",
@@ -73,14 +177,6 @@
    "image": "https://mmo.aiircdn.com/277/6b169204bb1bc2d751c.jpg"
   },
   {
-   "title": "Jersey Heritage challenges government over 11% funding squeeze",
-   "summary": "Jersey Heritage has challenged the government’s response to its warning that its operating grant has lost 11% of its spending power since 2022, saying the squeeze threatens its ability to maintain agreed service levels. The trust said that the 11% figure was based solely on Jerse",
-   "link": "https://www.bailiwickexpress.com/news/jersey-heritage-challenges-minister-over-11-funding-squeeze/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-07T10:48:24+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-10.47.30-1024x525.png"
-  },
-  {
    "title": "Greenwood selected for another England squad",
    "summary": "Multi-talented Jersey athlete and footballer Grace Greenwood has been selected for the England Women’s Cerebral Palsy development squad.",
    "link": "https://www.channel103.com/news/jersey/greenwood-selected-for-another-england-squad/",
@@ -105,12 +201,12 @@
    "image": "https://mmo.aiircdn.com/277/6b15c7c78e4b6aacdc3.jpg"
   },
   {
-   "title": "Jersey Bulls Women go second after 6-1 victory",
-   "summary": "Jersey Bulls Women move up to second place after an emphatic 6-1 win at Walton and Hersham.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8qlq7zr0906o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T08:13:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f26b/live/22ff1ef0-c08e-11f1-a4af-19dbf5352a59.png"
+   "title": "Gov recruitment freeze impacts “like-for-like” staff replacement in some departments",
+   "summary": "CONCERNS that some government departments have been unable to replace staff on a “like-for-like” basis as a result of the ongoing recruitment freeze have been highlighted by a Scrutiny panel. The Corporate Services Scrutiny Panel has also called for ministers to publish “departme",
+   "link": "https://jerseyeveningpost.com/news/2026/12/07/gov-recruitment-freeze-impacts-like-for-like-staff-replacement-in-some-departments/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-07T07:36:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/09/Gov-building-on-union-street.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Jersey's Budget 2027 is 'a very boring budget'",
@@ -121,12 +217,28 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd79/live/3a9b1550-f009-11f1-8975-399a36592ce4.jpg"
   },
   {
+   "title": "Jersey-born singer-songwriter set to release new single this month",
+   "summary": "A JERSEY-BORN singer-songwriter is set to release a new single inspired by the “bittersweet” feeling of leaving someone behind. Secondary school music teacher Luke Piziura, who is now based in Brighton, will release new song Home on Friday 18 December. His musical style combines ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/07/jersey-born-singer-songwriter-set-to-release-new-single-this-month/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-07T06:50:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/Luke-Piziura-Editorial-Portrait.jpeg?fit=1024%2C1024&ssl=1"
+  },
+  {
    "title": "Taxi services need to meet 'modern expectations'",
    "summary": "The minister for infrastructure says taxi services in Jersey need to meet \"modern expectations\".",
    "link": "https://www.bbc.co.uk/news/articles/c6gqxe5577klo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-07T06:16:31+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3397/live/73fe9550-effb-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "Jersey taxis set to carry adverts as minister reviews rules",
+   "summary": "JERSEY taxis are set to carry advertising under plans to lift a blanket ban for future licences, as the Infrastructure Minister reviews how the Island regulates the industry. Deputy Jonathan Renouf has signed a ministerial decision to remove the ban and work on the new advertisin",
+   "link": "https://jerseyeveningpost.com/news/2026/12/07/jersey-taxis-set-to-carry-adverts-as-minister-reviews-rules/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-07T05:38:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/04/Taxis-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Government launches Future Economist Essay Competition",
@@ -137,6 +249,22 @@
    "image": ""
   },
   {
+   "title": "‘Significant milestone’ for new hospital as construction works start at Overdale",
+   "summary": "WORK on the foundations of Jersey’s new Acute Hospital at Overdale has begun, marking the start of construction of the main building after years of planning and political debate. Contractor Bouygues UK expects to install six to eight foundation piles a day, with tower cranes due ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/significant-milestone-for-new-hospital-as-construction-works-start-at-overdale/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T16:32:53+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/42644019-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Extra police patrols planned for Christmas party season",
+   "summary": "POLICE will put on extra patrols over the festive season as Islanders are urged to plan how they will get home from Christmas parties and avoid drink-driving. Inspector David Turnbull, who heads the States of Jersey Police community safety team, urged revellers to help anyone the",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/extra-police-patrols-planned-for-christmas-party-season/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T16:18:47+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/sojp-2.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
    "title": "Festive Appeal hits £45,000 after live auction finale",
    "summary": "The Jersey Christmas Appeal has now passed £45,000 after a marathon broadcast on Channel 103.",
    "link": "https://www.channel103.com/news/jersey/festive-appeal-in-live-auction-finale/",
@@ -145,20 +273,36 @@
    "image": "https://mmo.aiircdn.com/277/6b1546855ccfcac1464.png"
   },
   {
-   "title": "New centre gives islanders chance to try curling",
-   "summary": "Up to eight people can play curling at once on synthetic ice.",
-   "link": "https://www.bbc.co.uk/news/articles/c69vwxzx7jyro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T07:07:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f936/live/d09e0840-f000-11f1-8e99-17a57ee02872.jpg"
+   "title": "Advance Jersey struck off political parties register",
+   "summary": "ADVANCE Jersey, the centre-right party founded by former Bailiff Sir Philip Bailhache, was removed from Jersey’s register of political parties by the Royal Court on Friday after fielding no candidates in this year’s election. Sir Philip, who served as Bailiff from 1995 to 2009, r",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/advance-jersey-struck-off-political-parties-register/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T11:43:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/12/Img39426478-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Award win recognises work of student mediators",
-   "summary": "One of the winning pupils says mediation is \"one of the most important things in our playground\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4e0kkxk29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T07:06:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b56/live/8c37e960-eff0-11f1-94e8-f5fc2bd6120d.jpg"
+   "title": "Education Minister Catherine Curtis quits Reform Jersey",
+   "summary": "THE Education Minister has quit Reform Jersey and will sit as an independent, leaving the party with six sitting States Members. Deputy Catherine Curtis gave no reason for her departure when she announced it over the weekend. “I’ll continue to follow the manifesto while working h",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/education-minister-catherine-curtis-quits-reform-jersey/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T11:41:48+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/03/Catherine-Curtis-new-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Four appointed to oversee Jersey’s assisted dying service",
+   "summary": "FOUR people have been appointed to oversee the rollout of Jersey’s assisted dying service, which is due to launch in autumn 2027. The Assisted Dying Assurance and Delivery Committee will supervise the creation of the service and continue to oversee it once it is running. Jersey H",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/four-appointed-to-oversee-jerseys-assisted-dying-service/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T08:24:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/image002.jpg?fit=480%2C640&ssl=1"
+  },
+  {
+   "title": "‘A single punch can kill’ – police warning after three violent incidents",
+   "summary": "A MAN needed surgery for a fractured jaw after an unprovoked attack last weekend, one of three incidents that have prompted Jersey Police to warn Islanders that a single punch can kill. Police are investigating two other separate incidents in which people suffered facial and head",
+   "link": "https://jerseyeveningpost.com/news/2026/12/06/a-single-punch-can-kill-police-warning-after-three-violent-incidents/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-06T05:57:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2278318519-scaled.jpg?fit=1024%2C646&ssl=1"
   },
   {
    "title": "Deputy leaves Reform Jersey",
@@ -169,38 +313,6 @@
    "image": "https://mmo.aiircdn.com/277/6a30e69c4b78b3cc77f.jpg"
   },
   {
-   "title": "Jersey Bulls go top after dramatic Binfield victory",
-   "summary": "Lorne Bickley's late winner sees Jersey Bulls go top of the league after a dramatic 4-3 win over Binfield at Springfield.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwm2j1zn1djjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T17:12:32+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69ad/live/5e812ce0-f0ca-11f1-9105-71ad8febac3b.jpg"
-  },
-  {
-   "title": "‘He has suffered two Christmases without knowing what is going to happen to him’",
-   "summary": "A MAN who spent more than two years waiting to learn his fate after a drunken assault has been sentenced to 288 hours of community service. Joseph McMillan (33) repeatedly punched a man near St Thomas’ Church, leaving him with a fracture, and was later caught with two class A dru",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/he-has-suffered-two-christmases-without-knowing-what-is-going-to-happen-to-him/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T15:57:45+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/royal-court-3-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Working families ‘have nowhere else to turn’ as charity faces record demand",
-   "summary": "WORKING families are running out of money before payday and turning to charity for help with food and heating, as Caring Cooks faces “unprecedented demand” for its support. The charity has increased the number of Christmas Day food hampers it will hand out from 100 to 120 this ye",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/caring-cooks-demand-rising/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T15:49:12+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39339115-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Reform Jersey deputy Catherine Curtis quits party",
-   "summary": "The party said it respected her decision and thanked her for her work over the past four years.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyj06w65x1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T13:18:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a8/live/dcb80f80-f0ab-11f1-bc8d-79584d2d9d2b.jpg"
-  },
-  {
    "title": "Memorial to honour those who've lost their lives in crashes",
    "summary": "People's Park is hosting a special event to honour those who have lost their lives in crashes.",
    "link": "https://www.channel103.com/news/jersey/memorial-to-honour-those-whove-lost-their-lives-in-crashes/",
@@ -209,68 +321,12 @@
    "image": "https://mmo.aiircdn.com/277/6b129d99edbf0e58b84.jpeg"
   },
   {
-   "title": "Abuse survivors told to downplay their experiences in Jersey’s family courts, review finds",
-   "summary": "ISLANDERS who reported domestic abuse told an independent review that their own lawyers had advised them to play it down in Jersey’s family courts, amid fears they would not be believed or that judges would see it as irrelevant to their case. A government-commissioned review into",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/abuse-survivors-told-to-downplay-their-experiences-in-jerseys-family-courts-review-finds/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T11:14:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/06/woman_sad_homelessness.jpeg?fit=1024%2C678&ssl=1"
-  },
-  {
-   "title": "Whistleblower warns of impact on children’s safety after losing tribunal case",
-   "summary": "A WHISTLEBLOWER who lost her unfair dismissal case against the government has raised concerns that the outcome risks deterring others from speaking out about safeguarding concerns – potentially leaving children in Jersey less safe. Former safeguarding partnership manager Alison R",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/whistleblower-warns-of-impact-on-childrens-safety-after-losing-tribunal-case/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T10:27:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42568969-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Charities supporting abuse survivors see funding cuts despite new law on sexual threats",
-   "summary": "TWO Jersey charities supporting survivors of abuse have seen their funding fall despite rising demand and increasingly complex cases, the chair of the violence against women taskforce has warned – as the first of five new laws came into force. Kate Wright welcomed the law change,",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/charities-supporting-abuse-survivors-see-funding-cuts-despite-new-law-on-sexual-threats/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T10:00:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/kate-4.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Minister defends £1.3m Durrell grant after concerns over former trustee role at charity",
-   "summary": "THE Economic Development Minister has defended a £1.3m government grant to Durrell after questions were raised about his former role as a trustee of the charity. Reform Jersey is seeking assurances that Deputy Gerald Voisin’s ties to the wildlife conservation trust had no bearing",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/minister-defends-1-3m-durrell-grant-after-concerns-over-former-trustee-role-at-charity/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T08:44:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/gerald-voisin-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Durrell government grant questioned by Reform Jersey",
    "summary": "Jersey's Economic Development Minister has rejected suggestions that his former association with Durrell had any bearing on the decision to give the charity a £1.3M grant.",
    "link": "https://www.channel103.com/news/jersey/durrell-government-grant-questioned-by-reform-jersey/",
    "source": "Channel 103",
    "published": "2026-12-05T08:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6af06c8b7b4281812a3.jpg"
-  },
-  {
-   "title": "New domestic abuse law hailed as step forward",
-   "summary": "Changes to expand the definition of domestic abuse will help survivors, says a campaigner.",
-   "link": "https://www.bbc.co.uk/news/articles/cjn50lg1y55go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T07:15:19+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d85/live/d0356e40-ee46-11f1-95b3-bff07e36c896.jpg"
-  },
-  {
-   "title": "Telecoms prices in Jersey compare favourably with UK, review finds",
-   "summary": "THE average cost of telecoms services such as fixed broadband and mobile data packages are lower in Jersey than they are in the UK, a new review has revealed. A review by the Organisation for Economic Co-operation and Development (OECD) found that consumers in Jersey have benefit",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/telecoms-prices-in-jersey-compare-favourably-with-uk-review-finds/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T05:44:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/06/shutterstock_2372082703-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Memorial to honour lives lost on roads",
-   "summary": "A MEMORIAL for victims of road collisions is due to bring together bereaved families and friends – and organisers are looking for owners of red vehicles to help create a giant heart. Anna Pitt is organising the Red Heart Memorial Tribute on Sunday after losing her mother Natalie ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/05/memorial-to-honour-lives-lost-on-roads/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-05T05:17:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/IMG_3583-683x1024-1-e1796307960984.jpeg?fit=683%2C645&ssl=1"
   },
   {
    "title": "Jersey Cricket in Nepal for latest World Cup Qualifiers",
@@ -289,28 +345,12 @@
    "image": "https://mmo.aiircdn.com/277/6756c39132fc0.jpg"
   },
   {
-   "title": "Ministers question bid for £400,000 funding boost for specific charity",
-   "summary": "MINISTERS have questioned why Brighter Futures should receive an extra £400,000 when other Jersey charities also help families experiencing poverty. In an amendment to the government Budget, Deputy Louise Doublet proposed transferring the money from the Cabinet Office budget to B",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/ministers-question-bid-for-400000-funding-boost-for-specific-charity/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T14:59:11+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/01/Img37418096-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Eligible islanders encouraged to get flu vaccine",
    "summary": "Public Health in Jersey are urging eligible islanders to get their flu vaccine as soon as possible.",
    "link": "https://www.channel103.com/news/jersey/eligible-islanders-encouraged-to-get-flu-vaccine/",
    "source": "Channel 103",
    "published": "2026-12-04T14:31:34+00:00",
    "image": "https://mmo.aiircdn.com/277/6b12ceac102c9b4017b.jpg"
-  },
-  {
-   "title": "Teenager earns national bravery award for helping firefighters find suicidal woman",
-   "summary": "A TEENAGER who led firefighters to a woman who was at risk of taking her own life on the north coast cliffs has received a national bravery award. Madison Farrell was presented with a Royal Humane Society Certificate of Commendation during a service at Government House this week ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/04/teenager-earns-national-bravery-award-for-helping-firefighters-find-suicidal-woman/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-04T14:09:53+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Madison-Farrell-receives-certificate-scaled.jpg?fit=683%2C1024&ssl=1"
   },
   {
    "title": "Review finds 'patchy' understanding of domestic abuse in Jersey Family Court",
@@ -471,22 +511,6 @@
    "source": "Channel 103",
    "published": "2026-11-30T08:20:00+00:00",
    "image": "https://mmo.aiircdn.com/277/633fdecfa1e99.jpg"
-  },
-  {
-   "title": "National Trust to restore Le Bourg Tower in Grouville",
-   "summary": "The National Trust for Jersey is giving Le Bourg Tower in Grouville an historically-accurate restoration.",
-   "link": "https://www.channel103.com/news/jersey/national-trust-to-restore-le-bourg-tower-in-grouville/",
-   "source": "Channel 103",
-   "published": "2026-11-28T08:05:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b086a4ef2e28abf6ab.png"
-  },
-  {
-   "title": "Jersey teenager hand-painting cards to save for South Africa trip",
-   "summary": "A Jersey teenager is hand-painting Christmas cards to raise money to fly to South Africa to see her ill grandfather.",
-   "link": "https://www.channel103.com/news/jersey/jersey-teenager-hand-painting-cards-to-save-for-south-africa-trip/",
-   "source": "Channel 103",
-   "published": "2026-11-28T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b0821225a65be65724.png"
   }
  ]
 }
