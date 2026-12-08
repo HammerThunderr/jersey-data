@@ -1,14 +1,14 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T05:42:42.649846+00:00",
+ "lastUpdated": "2026-12-08T20:32:54.464272+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 269,
+ "totalCount": 266,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 13,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 55,
+  "Banking, Finance Legal & Insurance": 54,
   "Building & Construction": 29,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 13,
@@ -20,8 +20,8 @@
   "IT & Communication": 7,
   "Marketing, Advertising & Media": 3,
   "Retail, Sales, Warehouse & Fulfilment": 15,
-  "Secretarial & Administrative": 3,
-  "Transport, Driving & Deliveries": 4
+  "Secretarial & Administrative": 2,
+  "Transport, Driving & Deliveries": 3
  },
  "jobs": [
   {
@@ -445,18 +445,6 @@
    "description": "Nestling Day Care Nursery has an exciting opportunity for a Level 3 Nursery Officer and Level 2 Nursery Assistant to join our dynamic and friendly team. This is an opportunity to further a career in Childcare and Education\nWe offer an excellent working environment in a purpose-built Nursery for 47 children from 3 months to school age.\nWe offer a 4 day working week and extra holidays between Christmas and New Year included in your contract.\nWe offer a full induction programme and an appointed mentor during your probationary period for support and guidance throughout.\nWe offer a competitive salary a retirement pension plan and comprehensive training opportunities, a host of other benefits"
   },
   {
-   "jobId": "150615",
-   "title": "Driver/Store person",
-   "employer": "Randalls Limited",
-   "category": "Transport, Driving & Deliveries",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150615",
-   "description": "Randalls are looking for a driver/storeman in our Bellozanne warehouse for December working from 8am-4pm, Mon-Fri.\nYou will be required to make up orders in the store and deliver to our customers. You will need to have a good command of the English language and a clean driving licence. Immediate start, contact Adrian.Follain@randalls.je"
-  },
-  {
    "jobId": "150614",
    "title": "Community Engagement Co-ordinator",
    "employer": "Beresford Street Kitchen",
@@ -658,7 +646,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150597",
-   "description": "We are looking for a Finance Assistant to join our friendly and busy Finance team at Woodside Logistics Jersey Head Office.\nThis is a varied, hands-on role and a great opportunity for someone looking to develop their career in finance. Previous accounts or office experience would be beneficial, but you do not need to be fully experienced in all areas of the role as training and support will be provided.\nThe main attributes we are seeking in the successful candidate is a positive attitude, good attention to detail, a willingness to learn and the ability to work successfully as part of our team.\nPlease see the attached full job description."
+   "description": "We are looking for a Finance Assistant to join our friendly and busy Finance team at Woodside Logistics Jersey Head Office.\nThis is a varied, hands-on role and a great opportunity for someone looking to develop their career in finance. Previous accounts or office experience would be beneficial, but you do not need to be fully experienced in all areas of the role as training and support will be provided.\nThe main attributes we are seeking in the successful candidate is a positive attitude, good attention to detail, a willingness to learn and the ability to work successfully as part of our team.\nPlease email for full job description."
   },
   {
    "jobId": "150596",
@@ -1777,18 +1765,6 @@
    "description": "Do you have experience working with bikes and enjoy getting hands-on in a workshop? Join our energetic team of bike lovers at Evolution Cycles!\nWe are looking for an experienced bike mechanic to help with servicing, repairs, maintenance and preparing our bikes for customers and rentals. The more experience you have, the better! Additional training will be provided to help you develop your skills further.\nWhat we are looking for:\nPrevious experience in bike/ E-bike mechanics and repairs\nGood knowledge of bike servicing and maintenance\nExcellent attention to detail\nA positive attitude and a reliable approach to work\nThe ability to work independently and as part of a team\nSalary: Negotiable depending on experience.\nOvertime opportunities for those interested\nDriving licence is essential.\n*No 5 years residency required / registered position."
   },
   {
-   "jobId": "150500",
-   "title": "Senior Implementation Consultant",
-   "employer": "Altair",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150500",
-   "description": ""
-  },
-  {
    "jobId": "150499",
    "title": "Nursery Officer",
    "employer": "Nestling Day Care Nursery",
@@ -1835,18 +1811,6 @@
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150496",
    "description": "Jersey Eyecare Ltd, proud franchise partner of Boots Opticians Jersey, is seeking a hands-on leader committed to great patient care and helping patients achieve their best possible vision.\nWorking alongside our Practice Manager, you’ll lead by example on the shop floor: supporting patients, helping them choose eyewear through consultative selling, resolving issues, dispensing with training, and coordinating shifts.\nWe welcome experienced supervisors or managers from retail, hospitality and other customer-focused sectors. You’ll bring strong people skills, commercial awareness and an interest in premium eyewear brands. Optical experience is welcome, but not essential.\nWe offer training and development, a Boots Colleague Discount Card, and generous annual eyewear allowances and discounts for you, friends and family."
-  },
-  {
-   "jobId": "150495",
-   "title": "Personal Assistant",
-   "employer": "KPMG CI Ltd",
-   "category": "Secretarial & Administrative",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150495",
-   "description": ""
   },
   {
    "jobId": "150494",
