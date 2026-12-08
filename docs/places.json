@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-07T13:56:25.029584+00:00",
+ "lastUpdated": "2026-12-08T14:44:07.007516+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/",
  "totalCount": 446,
@@ -7969,6 +7969,7 @@
    ],
    "subTypes": [],
    "facilities": [
+    "Pool",
     "Parking"
    ],
    "location": [
@@ -7984,7 +7985,7 @@
    "priceFrom": null,
    "priceTo": null,
    "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1777460441/Listings/La%20Haule%20Manor/137036137049_self-catering-main.jpg",
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796738819/Listings/La%20Haule%20Manor/137036137049_self-catering-main.jpg",
    "url": "https://www.jersey.com/places-to-stay/listings/luxury-self-catering-cottages-at-la-haule-manor/",
    "style": [
     "Luxury",
