@@ -1,10 +1,54 @@
 {
  "success": true,
- "lastUpdated": "2026-12-07T17:19:48.183095+00:00",
+ "lastUpdated": "2026-12-08T16:56:44.853963+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 122,
+ "totalCount": 124,
  "events": [
+  {
+   "id": "66365",
+   "slug": "battle-of-flowers-christmas-parade",
+   "title": "Battle of Flowers Christmas Parade",
+   "summary": "It’s back – brighter, and more magical than ever! The beloved Battle of Flowers Christmas Parade will once again light up the streets this festive season. Join us as beautifully decorated floats, dazzling performers, twinkling lights, and festive music fill the night with Christmas cheer ✨🎄🎅",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Seasonal"
+   ],
+   "dates": [
+    {
+     "date": "2025-11-15",
+     "start": "",
+     "end": ""
+    },
+    {
+     "date": "2026-12-20",
+     "start": "16:45",
+     "end": ""
+    }
+   ],
+   "start": "2025-11-15",
+   "end": "2026-12-20",
+   "venue": "Start/Finish: Maritime House",
+   "address": "See Route Below",
+   "parish": null,
+   "lat": null,
+   "lng": null,
+   "priceFrom": 0.0,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://www.facebook.com/JerseyBattleofFlowers",
+   "organiser": "Battle of Flowers",
+   "phone": "",
+   "bus": [],
+   "facilities": [
+    "Outdoor",
+    "Family friendly",
+    "Couples"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796719524/Listings/Jersey%20Battle%20Of%20Flowers/123894124200_battle.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/battle-of-flowers-christmas-parade/"
+  },
   {
    "id": "76390",
    "slug": "art-in-the-arches-safe-haven",
@@ -17971,6 +18015,47 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1786371976/Listings/Kalimukti/142930142924_screenshot.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/a-journey-through-the-yamas-yoga-course/"
+  },
+  {
+   "id": "79800",
+   "slug": "christmas-tractor-run",
+   "title": "Christmas Tractor Run",
+   "summary": "Get ready for a festive spectacle as Jersey’s Christmas Tractor Run returns on Sunday 13th December 2026! Bringing a little extra Christmas magic to the island, a convoy of festively decorated tractors will make its way around Jersey, spreading Christmas cheer and bringing communities together along the route 🚜🎄",
+   "categories": [
+    "Family friendly",
+    "Seasonal",
+    "Outdoor",
+    "Spectator"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "16:43",
+     "end": "18:35"
+    }
+   ],
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "venue": "See Description for Route",
+   "address": "",
+   "parish": null,
+   "lat": null,
+   "lng": null,
+   "priceFrom": 0.0,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://www.facebook.com/Christmastractorrun2026",
+   "organiser": "Les Amis",
+   "phone": "+44 (0) 1534 850600",
+   "bus": [],
+   "facilities": [
+    "Outdoor",
+    "Family friendly",
+    "Couples",
+    "Wheelchair access"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796727365/Listings/150105150106_842368304_122122460955472457_6220863829605592130_n.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-tractor-run/"
   },
   {
    "id": "79751",
