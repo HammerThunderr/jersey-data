@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T20:32:58.746888+00:00",
+ "lastUpdated": "2026-12-09T19:03:22.298057+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 52,
+ "totalCount": 53,
  "jobs": [
   {
    "id": "1380106655",
@@ -156,6 +156,14 @@
    "area": "Mental Health",
    "posted": "2026-12-02",
    "url": "https://careers.gov.je/job/Senior-Health-Care-Assistant/1360646855/"
+  },
+  {
+   "id": "1379240855",
+   "title": "Patient Safety Officer",
+   "department": "Health and Care Jersey",
+   "area": "Clinical Governance",
+   "posted": "2026-12-01",
+   "url": "https://careers.gov.je/job/Patient-Safety-Officer/1379240855/"
   },
   {
    "id": "1379215855",
