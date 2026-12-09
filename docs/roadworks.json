@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T19:43:03.213646+00:00",
+ "lastUpdated": "2026-12-09T06:03:03.346747+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -61,6 +61,20 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
+   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
+   "parish": "St Lawrence",
+   "road": "La Grande Route de St Laurent",
+   "where": "Between La Verte Rue and La Rue de Bas",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-04",
+   "end": "2026-12-23",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Jersey Water",
+   "contractor": "Jayen",
+   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+  },
+  {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
    "parish": "St Clement",
    "road": "La Greve d`Azette",
@@ -87,20 +101,6 @@
    "promoter": "Hacquoil and Cook",
    "contractor": "PSP Asphalt",
    "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
-  },
-  {
-   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
-   "parish": "St Lawrence",
-   "road": "La Grande Route de St Laurent",
-   "where": "Between La Verte Rue and La Rue de Bas",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-04",
-   "end": "2026-12-23",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Jersey Water",
-   "contractor": "Jayen",
-   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
   },
   {
    "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between La Route de Beaumont and La Rue des Vignes",
