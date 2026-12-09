@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-08T16:56:44.853963+00:00",
+ "lastUpdated": "2026-12-09T19:10:08.751559+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 124,
+ "totalCount": 128,
  "events": [
   {
    "id": "66365",
@@ -18017,6 +18017,48 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/a-journey-through-the-yamas-yoga-course/"
   },
   {
+   "id": "79811",
+   "slug": "handel-messiah",
+   "title": "Handel Messiah",
+   "summary": "Join Jersey Chamber Choir for a very special festive performance of Handel’s much-loved masterpiece, Messiah, at St Mark’s Church. On Saturday 12 December, audiences are invited to enjoy this spectacular work in its entirety, featuring some of the most beautiful and uplifting music ever written.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Music",
+    "Seasonal"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "17:30",
+     "end": ""
+    }
+   ],
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "venue": "St. Mark's Church",
+   "address": "David Place, JE2",
+   "parish": "St Helier",
+   "lat": 49.1900615,
+   "lng": -2.1032487,
+   "priceFrom": 16.05,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://www.choir.je/tickets",
+   "organiser": "Jersey Chamber Choir",
+   "phone": "+44 (0) 1534 733957",
+   "bus": [],
+   "facilities": [
+    "Indoor",
+    "Family friendly",
+    "Couples",
+    "Wheelchair access",
+    "Parking"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796810798/Listings/150176150177_handel-2.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/handel-messiah/"
+  },
+  {
    "id": "79800",
    "slug": "christmas-tractor-run",
    "title": "Christmas Tractor Run",
@@ -18599,6 +18641,49 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/mindful-meanders/"
   },
   {
+   "id": "79822",
+   "slug": "winter-solstice-dreamtime-retreat",
+   "title": "Winter Solstice: Dreamtime Retreat",
+   "summary": "An invitation to soften, surrender and dream on the longest night of the year. As winter reaches its deepest point, join Maria, Alexander and Laura for a special Winter Solstice gathering – a beautiful opportunity to slow down, turn inward and reconnect with yourself, nature and the changing seasons.",
+   "categories": [
+    "Arts & cultural",
+    "Seasonal"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-20",
+     "start": "14:00",
+     "end": "19:30"
+    }
+   ],
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "venue": "Frances le Sueur Centre",
+   "address": "La Grande Route des Mielles, JE3",
+   "parish": "St Ouen",
+   "lat": 49.2261129,
+   "lng": -2.22829,
+   "priceFrom": 60.29,
+   "priceTo": 68.42,
+   "booking": true,
+   "website": "https://www.eventbrite.co.uk/e/winter-solstice-dreamtime-retreat-tickets-2004548240749",
+   "organiser": "Soul Ground",
+   "phone": "",
+   "bus": [
+    "22",
+    "X22"
+   ],
+   "facilities": [
+    "Indoor",
+    "Outdoor",
+    "Couples",
+    "Catering",
+    "Parking"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796814405/Listings/150199150200_winter.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/winter-solstice-dreamtime-retreat/"
+  },
+  {
    "id": "79500",
    "slug": "a-white-christmas-concert-with-harmonious-friends",
    "title": "A White Christmas Concert with Harmonious Friends",
@@ -18984,6 +19069,47 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788951366/Listings/The%20Club%20Hotel%20Spa/142954142969_festive-lunch-1.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/boxing-day-lunch/"
+  },
+  {
+   "id": "79809",
+   "slug": "festive-family-fun-day",
+   "title": "Festive Family Fun Day",
+   "summary": "Looking for something fun to do with the children over the Christmas holidays? Ocean Culture Life is hosting a Festive Family Fun Day at The Watersplash on Tuesday 30 December, bringing families together for an afternoon of creativity and ocean-inspired activities.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Outdoor"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-30",
+     "start": "12:30",
+     "end": ""
+    }
+   ],
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "venue": "Watersplash Beach Bar & Diner",
+   "address": "La Grande Route Des Mielles, JE3 7FN",
+   "parish": "St Peter",
+   "lat": 49.2101786,
+   "lng": -2.2241021,
+   "priceFrom": 0.0,
+   "priceTo": null,
+   "booking": true,
+   "website": "https://www.eventbrite.co.uk/e/festive-family-fun-day-tickets-2005135921518",
+   "organiser": "Ocean Culture Life",
+   "phone": "",
+   "bus": [
+    "22",
+    "X22"
+   ],
+   "facilities": [
+    "Indoor",
+    "Outdoor"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796809632/Listings/150169150170_ocl.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/festive-family-fun-day/"
   },
   {
    "id": "79432",
@@ -27700,6 +27826,42 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1789548232/Listings/145203145207_les-landes-race-course.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/last-crapaud-crawling-backyard-ultra/"
+  },
+  {
+   "id": "79806",
+   "slug": "phil-daniels-quadrophenia-to-parklife",
+   "title": "Phil Daniels: Quadrophenia to Parklife",
+   "summary": "Iconic British screen and stage star Phil Daniels will journey from Quadrophenia to Parklife as the star revisits his storied career. An Evening With Phil Daniels will offer an intimate, front-row seat to the extraordinary career of one of the UK’s most versatile and beloved actors.",
+   "categories": [
+    "Arts & cultural",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-09-25",
+     "start": "19:30",
+     "end": "23:00"
+    }
+   ],
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "venue": "The Drift",
+   "address": "Weighbridge Place, JE2 3NG",
+   "parish": "St Helier",
+   "lat": 49.1827217,
+   "lng": -2.1077364,
+   "priceFrom": 44.04,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://www.eventbrite.co.uk/e/phil-daniels-quadrophenia-to-parklife-tickets-1999385252111",
+   "organiser": "Island Music",
+   "phone": "+44 (0) 1534 870053",
+   "bus": [],
+   "facilities": [
+    "Indoor"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796808477/Listings/150158150159_quad.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/phil-daniels-quadrophenia-to-parklife/"
   },
   {
    "id": "63817",
