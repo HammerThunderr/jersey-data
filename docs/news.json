@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T04:46:25.125706+00:00",
+ "lastUpdated": "2026-12-09T20:52:04.685493+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 0
+   "count": 3
   },
   {
    "source": "Channel 103",
-   "count": 72
+   "count": 69
   },
   {
    "source": "Government of Jersey",
@@ -25,7 +25,183 @@
  ],
  "items": [
   {
-   "title": "Call for social media ban for under 16s",
+   "title": "Idea for taxes to fund Fort Regent work dismissed",
+   "summary": "A proposal for using extra money from taxing wealthy businesses instead of borrowing, is voted out.",
+   "link": "https://www.bbc.co.uk/news/articles/c680899r5zmpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T17:33:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2a/live/14ce7e90-f3ea-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
+   "title": "Minister hits out at ‘hyperbole’ over pension fund",
+   "summary": "THE state of the Social Security Fund has been robustly defended by the minister responsible for it, following criticism that money was being taken by the government to cover “overspending” in other areas. Social Security Minister Elaine Millar hit out at what she described as “s",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/minister-hits-out-at-hyperbole-over-pension-fund/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T16:40:47+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5816104-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Lodging-house rules could be reviewed for first time in more than 60 years",
+   "summary": "JERSEY’S lodging-house registration standards have barely changed since 1962, the Housing Minister has revealed, as he considers whether to review the law governing accommodation used by seasonal workers and new arrivals. Deputy Malcolm Ferey said he expected to consider options ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/lodging-house-rules-could-be-reviewed-for-first-time-in-more-than-60-years/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T16:33:51+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39322066-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Praise for pub landlord who intervened to stop sexual offence",
+   "summary": "A PUB landlord who intervened when he saw a vulnerable customer being sexually assaulted has been praised for his quick actions. The Royal Court found that Bernardino De Silva Pereira sexually touched a woman without consent. Crown Advocate Luke Sette, prosecuting, said the woman",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/praise-for-pub-landlord-who-intervened-to-stop-sexual-offence/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T16:08:50+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/royal-court-3-1-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Chef served up 39-figure bill for business levy",
+   "summary": "Cornwall Council apologises for a \"mistake\" in the letter and says it was a \"system error\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2edvy7mjmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T16:00:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e28e/live/bbaef560-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
+  },
+  {
+   "title": "Third of adults struggle financially, survey says",
+   "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
+   "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T15:52:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg"
+  },
+  {
+   "title": "Caritas announces latest increase in the Jersey Living Wage rate",
+   "summary": "THE Jersey Living Wage rate for 2027 has been announced amid continued efforts by those behind the campaign to combat poverty in the Island and create “a stronger, fairer and more sustainable local economy”. Caritas Jersey chief executive Patrick Lynch said that the rise to £15.7",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/caritas-announces-latest-increase-in-the-jersey-living-wage-rate/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T15:46:26+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Patrick-Lynch-portrait-scaled.jpg?fit=683%2C1024&ssl=1"
+  },
+  {
+   "title": "Living wage campaign sets higher rate for 2027",
+   "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+   "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T15:40:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee8/live/90665f80-f31f-11f1-b94d-ad6c8e568ee6.jpg"
+  },
+  {
+   "title": "Plans to use rainy day fund for pensions rejected",
+   "summary": "The Council of Ministers says drawing on the Strategic Reserve would weaken financial resilience.",
+   "link": "https://www.bbc.co.uk/news/articles/cm930xx1nw10o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T13:45:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dca/live/8f41d740-f3d0-11f1-b3ea-7d6e4c523b25.jpg"
+  },
+  {
+   "title": "JCG named highest-performing school in Channel Islands by The Times",
+   "summary": "Jersey College for Girls has been recognised as the highest-performing school in the Channel Islands in The Times’ Best Schools League Table. The school was ranked 330th nationally, placing it ahead of neighbours Victoria College, which came 544th in the rankings. Elizabeth Colle",
+   "link": "https://www.bailiwickexpress.com/news/jcg-named-highest-performing-school-in-channel-islands-by-the-times/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T12:30:52+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2020/04/jcgvcpfees-1024x653.jpg"
+  },
+  {
+   "title": "Visit Jersey’s core grant set to rise by £1.9m next year",
+   "summary": "Visit Jersey is set for a £1.9 million increase in its core grant next year, with the Economic Development Minister already pushing for a further rise in 2028. The tourism body’s core grant is set to rise from £4.72 million in 2026 to £6.6 million in 2027 – an increase of around ",
+   "link": "https://www.bailiwickexpress.com/news/visit-jerseys-core-grant-set-to-rise-by-1-9m-next-year/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T12:12:14+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2018/12/tourismaerialvisitjerseyeasyjetflyingairplane-1024x601.jpg"
+  },
+  {
+   "title": "Data limiting response to children’s views on financial strain",
+   "summary": "LIMITED data has affected the government’s ability to react to a report spelling out the effects of financial stress on young Islanders, the Children’s Minister has said. Constable Richard Vibert was asked during question time in the States Assembly about what action would be tak",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/data-limiting-response-to-childrens-views-on-financial-strain/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T11:53:24+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Still-2026-10-31-104514_1.17.1.png?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Jersey Living Wage rate for 2027 announced",
+   "summary": "The Catholic social action charity behind the Jersey Living Wage Campaign has announced that the rate will rise to £15.76 an hour at the start of 2027. Caritas Jersey chief executive Patrick Lynch said the increase came at a time when the Jersey Living Wage has “never been as imp",
+   "link": "https://www.bailiwickexpress.com/business/jersey-living-wage-rate-for-2027-announced/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T11:50:37+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/11/Patrick-Lynch-1024x683.jpg"
+  },
+  {
+   "title": "Soup Kitchen raises £28,000 for Shelter Trust",
+   "summary": "The 28th annual Soup Kitchen has raised £28,000 for The Shelter Trust's work with homeless people in Jersey.",
+   "link": "https://www.channel103.com/news/jersey/soup-kitchen-raises-28000-for-shelter-trust/",
+   "source": "Channel 103",
+   "published": "2026-12-09T11:21:59+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b19382debd63350733.jpg"
+  },
+  {
+   "title": "Review launched following whistleblower’s safeguarding concerns completed",
+   "summary": "AN independent review of Jersey’s safeguarding arrangements commissioned after a whistleblower raised serious concerns almost two years ago has been completed – but its findings are yet to be made public. Senator Helen Miles, chair of the Safeguarding Ministerial Group, confirmed",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/review-launched-following-whistleblowers-safeguarding-concerns-completed/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T11:10:15+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42568965-e1794585959310.jpg?fit=1024%2C617&ssl=1"
+  },
+  {
+   "title": "Jersey unlikely to match UK’s May deadline for social media ban",
+   "summary": "JERSEY is unlikely to have new laws to protect children online by the time the UK bans under-16s from holding social media accounts in May, the Chief Minister has said. Senator Lyndon Farnham told the States Assembly yesterday that ministers had asked officials to develop Jersey’",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/jersey-unlikely-to-match-uks-may-deadline-for-social-media-ban/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T10:41:38+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/06/shutterstock_2123071868-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Budget debate starts with defeat for move to restore Care Commission funding",
+   "summary": "AFTER presenting a Budget that he said combined fiscal discipline with compassion, the Treasury Minister saw off an early bid from a Scrutiny panel to force a change of direction around proposed funding cuts for a regulatory body. Nine years after the last Budget of his previous ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/budget-debate-starts-with-defeat-for-move-to-restore-care-commission-funding/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T10:28:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5865220.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey suffer Uganda loss in World Cup qualifier",
+   "summary": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T10:16:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/a6b56820-f3b6-11f1-a20d-45780e565f8f.jpg"
+  },
+  {
+   "title": "Prisoner jailed for six years after officer ‘feared she would die’ in attack",
+   "summary": "A PRISONER who repeatedly punched a prison officer as she carried out her duties, leaving her fearing for her life and needing surgery, has been sentenced to six years in prison. Shawn Le Lay (56) appeared before the Royal Court’s superior number – which sits only for the most se",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/prisoner-jailed-for-six-years-after-officer-feared-she-would-die-in-attack/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T09:43:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/royal-court-2-1.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Minister condemns ‘absolutely vile’ comments as he backs planning change for children’s homes",
+   "summary": "THE Children’s Minister has backed plans to allow small children’s homes to open in residential properties without planning permission, telling the States Assembly that he had seen “absolutely vile comments” about children in care homes. Constable Richard Vibert said children in ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/minister-condemns-absolutely-vile-comments-as-he-backs-planning-change-for-childrens-homes/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T08:26:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/12/Img39436563-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "£53,000 raised through Gorey Fete and St Martin's Bonfire",
+   "summary": "The Gorey Fete and St Martin's Bonfire have together raised more than £53,000 for local charities.",
+   "link": "https://www.channel103.com/news/jersey/53000-raised-through-gorey-fete-and-st-martins-bonfire/",
+   "source": "Channel 103",
+   "published": "2026-12-09T07:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b190953cf22adcc7d7.jpg"
+  },
+  {
+   "title": "Calls to remove earnings cap for long-term care",
+   "summary": "How long-term care is funded is set to be a key debate as politicians discuss the government budget.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkg5p8xkx45o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T06:22:12+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/347a/live/c4823ab0-f323-11f1-9357-3d4f07238939.jpg"
+  },
+  {
+   "title": "Call for social media ban for under-16s",
    "summary": "Governments in the Channel Island are considering the predicted impact of the UK's social media ban.",
    "link": "https://www.bbc.co.uk/news/articles/cjp3vp90zdr4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -49,28 +225,12 @@
    "image": "https://mmo.aiircdn.com/277/62728aac7c2ca.jpg"
   },
   {
-   "title": "75-year-old sexually assaults woman in St Helier pub",
+   "title": "75-year-old sexually assaulted woman in St Helier pub",
    "summary": "Bernando Da Silva Perreira (75) sexually assaulted a woman in a St Helier pub in October last year.",
    "link": "https://www.channel103.com/news/jersey/75-year-old-sexual-assaults-woman-in-st-helier-pub/",
    "source": "Channel 103",
    "published": "2026-12-08T17:08:54+00:00",
    "image": "https://mmo.aiircdn.com/277/63d10d716a4f8.jpeg"
-  },
-  {
-   "title": "Family courts review makes ‘sad’ reading but is welcomed",
-   "summary": "A REVIEW that found widespread public mistrust in professionals across Jersey’s family court system has been welcomed by the Bailiff, lawyers and social workers – despite featuring some “really sad” testimonials. The Markham Review, conducted by Hannah Markham KC, looked at how t",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/family-courts-review-makes-sad-reading-but-is-welcomed/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T16:08:35+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Image-1-scaled.jpeg?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "More than £8m set to be taken from Jersey’s technology fund",
-   "summary": "MORE than £8 million is set to be diverted from a fund that backs technology innovation in Jersey, without a specific assessment of what opportunities Island businesses might miss out on. Economic Development Minister Gerald Voisin said that £6.87 million had been transferred fro",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/more-than-8m-set-to-be-taken-from-jerseys-technology-fund/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T15:03:11+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/03/Img37760637-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Founder delighted by growth of annual soup kitchen",
@@ -79,14 +239,6 @@
    "source": "BBC News",
    "published": "2026-12-08T14:24:53+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7478/live/d690c040-f306-11f1-b77b-4144a083dc41.jpg"
-  },
-  {
-   "title": "Sauna to open at Portelet Bay Café",
-   "summary": "A SAUNA is set to open at Portelet Bay Café, which will offer refreshments during the winter months to coincide with sauna sessions. Café owner Piers Ostroumoff has spent the past few months designing and building the sauna and is now adding the finishing touches. The café, which",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/sauna-to-open-at-portelet-bay-cafe/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T13:04:02+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/04/Img33112217-4-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Budget 'deficit' without pension fund cut - senator",
@@ -105,14 +257,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ed5/live/83f0b000-f2fe-11f1-b77b-4144a083dc41.jpg"
   },
   {
-   "title": "Nine-year-old twins raise £170 for Hospice with handmade gifts stall",
-   "summary": "A PAIR of nine-year-old twins have raised £170 for Jersey Hospice Care after setting up their own fundraising stall outside their home. Ava and Sienna Hearne decided to raise money by selling handmade gifts, jewellery, decorations and signs, alongside some of their old books. The",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/nine-year-old-twins-raise-170-for-hospice-with-handmade-gifts-stall/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T12:09:13+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/image1-1-scaled.jpeg?fit=768%2C1024&ssl=1"
-  },
-  {
    "title": "Deputy invites scrutiny review of £1.3m zoo grant",
    "summary": "The review is called for after Reform Jersey raised concerns over potential conflicts of interest.",
    "link": "https://www.bbc.co.uk/news/articles/cwe9kpjm90yyo?at_medium=RSS&at_campaign=rss",
@@ -121,60 +265,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2321/live/7d8993a0-dd26-11f1-ab46-9fae224bbf6f.jpg"
   },
   {
-   "title": "Man spared jail after indecent images found on donated phone",
-   "summary": "A MAN whose old phone was found to contain indecent images of children as young as five after he donated it to a charity shop has avoided prison. Graham Halpin (49) was sentenced to 160 hours of community service in the Magistrate’s Court on Monday after he pleaded guilty to thre",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/man-spared-jail-after-indecent-images-found-on-donated-phone/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T11:25:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39333069-1-scaled.jpg?fit=1024%2C681&ssl=1"
-  },
-  {
-   "title": "Christmas market encourages Islanders to support local artists",
-   "summary": "ISLANDERS are being invited to shop local this Christmas at a market bringing together Jersey artists, makers, creative businesses and charities. ArtHouse Jersey’s Future Festive: Winter Art Market returns to St Helier this evening, with original artworks, limited-edition prints,",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/christmas-market-encourages-islanders-to-support-local-artists/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T11:15:45+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Artwork-by-Lisa-MacDonald.jpeg?fit=772%2C1024&ssl=1"
-  },
-  {
-   "title": "Women and girls to be asked how safe they feel in St Helier at night",
-   "summary": "WOMEN and girls will be asked about their experiences of St Helier at night as part of efforts to assess whether measures to tackle harassment and violence are working. Home Affairs Minister Helen Miles said work in 2027 would seek direct feedback from women and girls alongside i",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/women-and-girls-to-be-asked-how-safe-they-feel-in-st-helier-at-night/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T10:49:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/03/Img32833396-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Brand-new bowling league raising money for Hospice",
-   "summary": "BUSINESSES are being invited to swap the boardroom for the bowling lanes as a new corporate competition launches in support of Jersey Hospice Care. The Jersey Hospice Care Tamba Bowl Bowling League will bring together 30 local businesses for four weeks of friendly competition, te",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/brand-new-bowling-league-raising-money-for-hospice/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T09:39:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Bowling-Alley-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Bowling alley owner considers go-kart track for Fort Regent",
    "summary": "The owner of Tamba Bowl says he is considering how he can bring part of Fort Regent back into use.",
    "link": "https://www.channel103.com/news/jersey/bowling-alley-owner-considers-go-kart-track-for-fort-regent/",
    "source": "Channel 103",
    "published": "2026-12-08T09:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b17c997af6e9ea68a8.jpg"
-  },
-  {
-   "title": "Insolvent employers owe £4m in unpaid tax deducted from wages",
-   "summary": "INSOLVENT employers that have ceased trading owe £4 million in income tax deducted from wages, as Revenue Jersey steps up referrals for possible prosecution over unpaid bills. The £4m forms part of the £24.8m in overdue payments owed to Revenue Jersey at the end of October. Treas",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/insolvent-employers-owe-4m-in-unpaid-tax-deducted-from-wages/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T08:59:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/5829608.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Manchester City lawyers cite Jersey court ruling in defence against ‘sham’ contract claims",
-   "summary": "LAWYERS representing Manchester City FC attempted to utilise a historical decision from Jersey’s Royal Court to argue that contracts used to inflate the club’s finances by £920m were not “sham” agreements, a judgment from the Premier League’s independent commission has revealed. ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/08/manchester-city-lawyers-cite-jersey-court-ruling-in-defence-against-sham-contract-claims/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-08T08:44:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2294234227-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Nearly £25M owed in overdue ITIS payments",
@@ -193,14 +289,6 @@
    "image": "https://mmo.aiircdn.com/277/6b169e102e16d497a6d.jpg"
   },
   {
-   "title": "Plans in for security fence at inclusive school",
-   "summary": "A planning application is submitted to build a security fence which was recommended two years ago.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2j51mj6y2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-08T06:24:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d70/live/4a666e50-f331-11f1-bdf3-0bcad70d3196.jpg"
-  },
-  {
    "title": "Bailiff presents Silver Medal as symbol of 'enduring solidarity' with Ukraine",
    "summary": "The Bailiff of Jersey has presented a silver medal to the speaker of Ukraine's parliament as a symbol of Jersey’s enduring solidarity with the war-hit country.",
    "link": "https://www.channel103.com/news/jersey/bailiff-presents-silver-medal-as-symbol-of-enduring-solidarity-with-ukraine/",
@@ -209,36 +297,12 @@
    "image": "https://mmo.aiircdn.com/277/6b16ed756471e1140b4.jpg"
   },
   {
-   "title": "Report calls for government spending transparency",
-   "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
-   "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T15:36:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b8/live/5e3072d0-d876-11f1-a364-a1fce50dd192.png"
-  },
-  {
    "title": "Support for children and families in budget 'a good starting point'",
    "summary": "The Children's Minister has described the support for young people and families in the upcoming budget as a 'good starting point'.",
    "link": "https://www.channel103.com/news/jersey/support-for-children-and-families-in-budget-a-good-starting-point/",
    "source": "Channel 103",
    "published": "2026-12-07T15:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b13fde23995bbee619.jpg"
-  },
-  {
-   "title": "Charity slashes aid trips amid rising fuel costs",
-   "summary": "Mustard Seed is reducing its annual aid trips from three to two.",
-   "link": "https://www.bbc.co.uk/news/articles/cqn4evd1eeepo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T13:01:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/024f/live/260f4740-f235-11f1-9cef-c73695e27e64.png"
-  },
-  {
-   "title": "Anne awards medal to former harbour master",
-   "summary": "The Princess Royal presented Capt Brian Nibbs with a medal for his service to maritime charities.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj05vemj68yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T12:27:18+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d01/live/a55bc220-f222-11f1-805c-8fbfca3a3de6.jpg"
   },
   {
    "title": "Captain Nibbs receives Merchant Navy Medal",
@@ -257,36 +321,12 @@
    "image": "https://mmo.aiircdn.com/277/6b100a56e7cfa7f77f5.jpg"
   },
   {
-   "title": "Brennan guides Jersey to first win in World Cup qualifiers",
-   "summary": "Charlie Brennan's knock of 78 helps Jersey recover to beat Kuwait by six wickets and get their first win in the ICC Cricket World Cup Qualifier play-offs.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T09:46:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d31/live/afe1fd80-f21e-11f1-805c-8fbfca3a3de6.jpg"
-  },
-  {
    "title": "Construction of Jersey's new hospital officially underway",
    "summary": "The foundations are being laid for Jersey's new hospital at Overdale.",
    "link": "https://www.channel103.com/news/jersey/construction-of-jerseys-new-hospital-officially-underway/",
    "source": "Channel 103",
    "published": "2026-12-07T08:13:51+00:00",
    "image": "https://mmo.aiircdn.com/277/6b15c7c78e4b6aacdc3.jpg"
-  },
-  {
-   "title": "Jersey's Budget 2027 is 'a very boring budget'",
-   "summary": "The treasury minister disagrees it is a boring budget as it paves the way for changes next year.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0n7ekk6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T07:35:35+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd79/live/3a9b1550-f009-11f1-8975-399a36592ce4.jpg"
-  },
-  {
-   "title": "Taxi services need to meet 'modern expectations'",
-   "summary": "The minister for infrastructure says taxi services in Jersey need to meet \"modern expectations\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6gqxe5577klo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T06:16:31+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3397/live/73fe9550-effb-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "title": "Government launches Future Economist Essay Competition",
