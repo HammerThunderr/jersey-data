@@ -1,48 +1,23 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T10:48:05.517902+00:00",
+ "lastUpdated": "2026-12-10T01:23:28.455833+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "12.5°C",
-  "issued": "09:25",
-  "date": "09 December 2026"
+  "temp": "11.4°C",
+  "issued": "00:05",
+  "date": "10 December 2026"
  },
  "days": [
   {
-   "summary": "Mostly cloudy, chance of patchy drizzle.",
-   "morningDescripiton": "Mostly cloudy, chance of patchy drizzle.",
-   "afternoonDescripiton": "Mainly cloudy. A chance of patchy drizzle. Perhaps a few bight or sunny spells.",
-   "nightDescripiton": "Cloudy with the chance patchy rain or drizzle towards dawn.",
-   "rainProbMorning": "25",
-   "rainProbAfternoon": "25",
-   "rainProbEvening": "40",
-   "windDescription": "West to northwest light F3 to moderate F4, perhaps occasionally fresh F5 later.",
-   "windDirection": "WNW",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
-   "dayToolTip": "Cloudy, a few brighter spells",
-   "iconMorningToolTip": "Cloudy",
-   "iconAfternoonToolTip": "Cloudy",
-   "iconEveningToolTip": "Cloudy",
-   "dayName": "Today",
-   "maxTemp": "13°C",
-   "minTemp": "10°C",
-   "uvIndex": "1",
-   "sunRise": "07:51",
-   "sunSet": "16:10",
-   "frost": "",
-   "visibility": ""
-  },
-  {
    "summary": "Cloudy with occasional rain or drizzle.",
    "morningDescripiton": "Cloudy with occasional rain or drizzle.",
-   "afternoonDescripiton": "Cloudy with any rain soon clearing, perhaps some bright or sunny spells.",
-   "nightDescripiton": "Rather cloudy at first, clear spells developing but perhaps the odd shower.",
+   "afternoonDescripiton": "Mainly cloudy with patchy rain possible, especially towards dusk.",
+   "nightDescripiton": "Mainly cloudy, with patchy rain possible at first, clear spells developing but perhaps the odd shower.",
    "rainProbMorning": "80",
-   "rainProbAfternoon": "30",
-   "rainProbEvening": "30",
-   "windDescription": "West moderate F4 to fresh F5, perhaps occasionally strong F6.",
+   "rainProbAfternoon": "40",
+   "rainProbEvening": "40",
+   "windDescription": "West to northwest fresh F5, perhaps occasionally strong F6.",
    "windDirection": "WNW",
    "windSpeedMPH": "22",
    "windSpeed": "F5",
@@ -50,7 +25,7 @@
    "iconMorningToolTip": "Cloudy with showers",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Fair",
-   "dayName": "Thu 10 Dec",
+   "dayName": "Today",
    "maxTemp": "12°C",
    "minTemp": "9°C",
    "uvIndex": "1",
@@ -60,17 +35,17 @@
    "visibility": ""
   },
   {
-   "summary": "Sunny periods",
-   "morningDescripiton": "Bright or sunny spells and the chance of a shower.",
-   "afternoonDescripiton": "Bright or sunny spells and the chance of a shower.",
-   "nightDescripiton": "Becoming cloudy.",
-   "rainProbMorning": "25",
+   "summary": "Bright or sunny periods and the chance of showers.",
+   "morningDescripiton": "Bright or sunny periods and the chance of showers.",
+   "afternoonDescripiton": "Bright or sunny periods and the chance of a shower.",
+   "nightDescripiton": "Mainly cloudy with the chance of a shower.",
+   "rainProbMorning": "30",
    "rainProbAfternoon": "25",
-   "rainProbEvening": "10",
-   "windDescription": "",
+   "rainProbEvening": "20",
+   "windDescription": "Northwest fresh F5, decreasing moderate F4.",
    "windDirection": "NW",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
+   "windSpeedMPH": "10",
+   "windSpeed": "F3",
    "dayToolTip": "Sunny periods",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Sunny periods",
@@ -88,12 +63,12 @@
    "summary": "Rain later",
    "morningDescripiton": "Rather cloudy with patchy rain or drizzle possible later.",
    "afternoonDescripiton": "Cloudy with rain and drizzle likely for a time.",
-   "nightDescripiton": "Cloudy with occasional rain, clearing towards dawn.",
+   "nightDescripiton": "Cloudy with occasional rain, clearing by dawn.",
    "rainProbMorning": "30",
-   "rainProbAfternoon": "55",
+   "rainProbAfternoon": "60",
    "rainProbEvening": "60",
    "windDescription": "",
-   "windDirection": "SSW",
+   "windDirection": "SW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Rain later",
@@ -111,14 +86,14 @@
   },
   {
    "summary": "Cloudy",
-   "morningDescripiton": "Mainly cloudy with the small chance of rain or drizzle at times.",
+   "morningDescripiton": "Mainly cloudy.",
    "afternoonDescripiton": "Cloudy.",
-   "nightDescripiton": "Cloudy with rain or drizzle possible at times.",
-   "rainProbMorning": "20",
-   "rainProbAfternoon": "15",
-   "rainProbEvening": "45",
+   "nightDescripiton": "Cloudy with the chance of a little patchy rain.",
+   "rainProbMorning": "10",
+   "rainProbAfternoon": "10",
+   "rainProbEvening": "25",
    "windDescription": "",
-   "windDirection": "SW",
+   "windDirection": "WNW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Cloudy",
@@ -135,20 +110,20 @@
    "visibility": ""
   },
   {
-   "summary": "Cloudy a.m. Sunny p.m.",
-   "morningDescripiton": "Rather cloudy with the chance of the odd shower.",
-   "afternoonDescripiton": "Bright or sunny spells.",
-   "nightDescripiton": "Rather cloudy with the chance of a shower at first.",
+   "summary": "Cloudy",
+   "morningDescripiton": "Cloudy with the chance of a little patchy rain.",
+   "afternoonDescripiton": "Cloudy with the chance of a little patchy rain.",
+   "nightDescripiton": "Cloudy with the chance of a little patchy rain.",
    "rainProbMorning": "20",
-   "rainProbAfternoon": "15",
+   "rainProbAfternoon": "20",
    "rainProbEvening": "20",
    "windDescription": "",
-   "windDirection": "NW",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
-   "dayToolTip": "Cloudy a.m. Sunny p.m.",
+   "windDirection": "SW",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
+   "dayToolTip": "Cloudy",
    "iconMorningToolTip": "Cloudy",
-   "iconAfternoonToolTip": "Sunny periods",
+   "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
    "dayName": "Mon 14 Dec",
    "maxTemp": "13°C",
@@ -158,35 +133,34 @@
    "sunSet": "16:10",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Cloudy a.m. Sunny p.m.",
+   "morningDescripiton": "Cloudy with the chance of a little patchy rain.",
+   "afternoonDescripiton": "Sunny periods developing.",
+   "nightDescripiton": "Clear periods.",
+   "rainProbMorning": "20",
+   "rainProbAfternoon": "15",
+   "rainProbEvening": "15",
+   "windDescription": "",
+   "windDirection": "SW",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
+   "dayToolTip": "Cloudy a.m. Sunny p.m.",
+   "iconMorningToolTip": "Cloudy",
+   "iconAfternoonToolTip": "Sunny periods",
+   "iconEveningToolTip": "Fair",
+   "dayName": "Tue 15 Dec",
+   "maxTemp": "14°C",
+   "minTemp": "8°C",
+   "uvIndex": "1",
+   "sunRise": "07:57",
+   "sunSet": "16:10",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-09",
-   "label": "Wednesday 09 December",
-   "tides": [
-    {
-     "time": "00:31",
-     "height": 2.6,
-     "type": "LW"
-    },
-    {
-     "time": "06:16",
-     "height": 10.1,
-     "type": "HW"
-    },
-    {
-     "time": "12:51",
-     "height": 2.4,
-     "type": "LW"
-    },
-    {
-     "time": "18:35",
-     "height": 9.9,
-     "type": "HW"
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "label": "Thursday 10 December",
@@ -290,7 +264,45 @@
      "type": "HW"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Monday 14 December",
+   "tides": [
+    {
+     "time": "03:14",
+     "height": 3.1,
+     "type": "LW"
+    },
+    {
+     "time": "09:01",
+     "height": 9.4,
+     "type": "HW"
+    },
+    {
+     "time": "15:39",
+     "height": 3.1,
+     "type": "LW"
+    },
+    {
+     "time": "21:24",
+     "height": 9.0,
+     "type": "HW"
+    }
+   ]
   }
  ],
- "warnings": []
+ "warnings": [
+  {
+   "type": "Channel Islands Shipping Area Wind",
+   "colour": "Yellow",
+   "issued": "Issued at 20:44 UTC Wednesday 09 December 2026",
+   "message": "W to NW wind F6 expected soon.",
+   "impacts": [
+    "Disruption to sea travel is possible.",
+    "Damage to moored boats is possible in exposed locations.",
+    "Check the latest weather forecast."
+   ]
+  }
+ ]
 }
