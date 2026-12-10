@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T19:03:22.298057+00:00",
+ "lastUpdated": "2026-12-10T08:54:05.379447+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 53,
+ "totalCount": 48,
  "jobs": [
+  {
+   "id": "1371418055",
+   "title": "Sessional Youth Worker P/T Scale A",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Youth Service",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/St-Helier-Sessional-Youth-Worker-PT-Scale-A-JE/1371418055/"
+  },
   {
    "id": "1380106655",
    "title": "Occupational Therapy Asst. Equip. Servs.",
@@ -78,14 +86,6 @@
    "url": "https://careers.gov.je/job/School-Administrator/1379486355/"
   },
   {
-   "id": "1371397655",
-   "title": "Medical Secretary - Medical Secretaries",
-   "department": "Health and Care Jersey",
-   "area": "Medical Secretaries",
-   "posted": "2026-12-03",
-   "url": "https://careers.gov.je/job/Medical-Secretary-Medical-Secretaries/1371397655/"
-  },
-  {
    "id": "1379419355",
    "title": "Zero Hours - Exam Invigilator",
    "department": "Children, Young People, Edu & Skills",
@@ -108,14 +108,6 @@
    "area": "Energy Recovery Facility",
    "posted": "2026-12-02",
    "url": "https://careers.gov.je/job/Site-Advisor/1379368555/"
-  },
-  {
-   "id": "1379362555",
-   "title": "Head of Religious Studies - JCG",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "JCG School",
-   "posted": "2026-12-02",
-   "url": "https://careers.gov.je/job/Head-of-Religious-Studies-JCG/1379362555/"
   },
   {
    "id": "1379358755",
@@ -286,14 +278,6 @@
    "url": "https://careers.gov.je/job/Social-Worker/1378657855/"
   },
   {
-   "id": "1378589055",
-   "title": "ZH Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Samares School",
-   "posted": "2026-11-26",
-   "url": "https://careers.gov.je/job/ZH-Learning-Support-Assistant/1378589055/"
-  },
-  {
    "id": "1362112955",
    "title": "Education Supply Teacher",
    "department": "Children, Young People, Edu & Skills",
@@ -308,22 +292,6 @@
    "area": "LDS Staffing - Ass'mnt & Care",
    "posted": "2026-11-26",
    "url": "https://careers.gov.je/job/Senior-Healthcare-Assistant-Learning-Disability-Service/1360477855/"
-  },
-  {
-   "id": "1378514655",
-   "title": "Clinical Fellow in Cardiology",
-   "department": "Health and Care Jersey",
-   "area": "Cardiology",
-   "posted": "2026-11-25",
-   "url": "https://careers.gov.je/job/Clinical-Fellow-in-Cardiology/1378514655/"
-  },
-  {
-   "id": "1378486955",
-   "title": "Gardener / Groundsman",
-   "department": "Health and Care Jersey",
-   "area": "Gardening Service",
-   "posted": "2026-11-25",
-   "url": "https://careers.gov.je/job/Gardener-Groundsman/1378486955/"
   },
   {
    "id": "1378467855",
@@ -420,14 +388,6 @@
    "area": "Probation Service",
    "posted": "2026-11-14",
    "url": "https://careers.gov.je/job/ZH-Community-Service-Supervisor/1340393055/"
-  },
-  {
-   "id": "1371418055",
-   "title": "Sessional Youth Worker P/T Scale A",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Youth Service",
-   "posted": "2026-11-11",
-   "url": "https://careers.gov.je/job/St-Helier-Sessional-Youth-Worker-PT-Scale-A-JE/1371418055/"
   }
  ]
 }

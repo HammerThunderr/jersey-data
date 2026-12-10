@@ -1,29 +1,221 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T19:03:18.800466+00:00",
+ "lastUpdated": "2026-12-10T08:54:00.572191+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 272,
+ "totalCount": 288,
  "categories": {
   "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 12,
+  "Apprentices & Trainees": 13,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 56,
+  "Banking, Finance Legal & Insurance": 60,
   "Building & Construction": 30,
-  "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 13,
+  "Creative, Crafts & Textiles": 3,
+  "Domestic & Security": 14,
   "Education & Childcare": 11,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 9,
-  "Health & Social Care": 45,
-  "Hospitality & Catering": 43,
-  "IT & Communication": 7,
+  "Health & Social Care": 47,
+  "Hospitality & Catering": 46,
+  "IT & Communication": 10,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 16,
+  "Retail, Sales, Warehouse & Fulfilment": 17,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
+  {
+   "jobId": "150688",
+   "title": "F&B and Events Co-ordinator",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150688",
+   "description": "This role is suited to someone with strong administrative and organisational skills who enjoys liaising with clients and working across departments. You will be responsible for the co-ordination and administration of meetings, private parties, baby showers, afternoon tea parties and other functions and events.\nMain duties to include processing and converting incoming meeting and event enquiries, liaising with clients to establish their requirements, preparing function sheets and communicating all relevant information to the appropriate departments regarding room set-up, menus and service requirements.\nYou will also assist with the administration of Food and Beverage promotions, events and general departmental paperwork.You will have a very good standard of English, both spoken and written, with strong communication, administrative and customer service skills."
+  },
+  {
+   "jobId": "150687",
+   "title": "Cyber Security Architect",
+   "employer": "BDO Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150687",
+   "description": "This role sets the security direction for the Group's clients, designing secure, resilient and scalable technology environments across on-premises, hybrid and multi-cloud estates. Experience with Zero Trust and defence-in-depth principles are highly desirable. This is a varied and demanding role and candidates will be expected to contribute to the practical and hands on execution of designs and decisions; this will include some configuration and implementation work.\nCandidates will be expected to work with client leadership, third party Security Operations Centres, engineering and infrastructure teams, and third-party partners. The role also gives expert guidance on incident response, data protection, identity and privileged access, and the responsible adoption of emerging technologies such as AI, and mentors engineers to embed security best practice."
+  },
+  {
+   "jobId": "150686",
+   "title": "Cyber Security Architect",
+   "employer": "C5 Alliance Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150686",
+   "description": "This role sets the security direction for the Group's clients, designing secure, resilient and scalable technology environments across on-premises, hybrid and multi-cloud estates. Experience with Zero Trust and defence-in-depth principles are highly desirable. This is a varied and demanding role and candidates will be expected to contribute to the practical and hands on execution of designs and decisions; this will include some configuration and implementation work.\nCandidates will be expected to work with client leadership, third party Security Operations Centres, engineering and infrastructure teams, and third-party partners. The role also gives expert guidance on incident response, data protection, identity and privileged access, and the responsible adoption of emerging technologies such as AI, and mentors engineers to embed security best practice."
+  },
+  {
+   "jobId": "150685",
+   "title": "Cyber Security Engineer",
+   "employer": "C5 Alliance Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150685",
+   "description": "This role will provide Cyber Security Engineering services to clients who will overwhelmingly operate Microsoft environments. Existing cyber security experience is highly desired, but experienced IT engineers who will have accumulated cyber experience through generalist roles are welcomed and encouraged to apply. Again, while experience is prized, we welcome applications for candidates who have at least three years cyber security experience or five years IT or technology experience. More experienced candidates will be considered for Senior Engineer positions."
+  },
+  {
+   "jobId": "150684",
+   "title": "Manager, Management Consulting",
+   "employer": "BDO Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150684",
+   "description": "As a Manager in the Management Consulting team, you will play a key role in delivering strategic, transformation, and advisory services to our clients. This is a management role requiring a combination of broad consulting expertise and knowledge.\nThis role offers opportunities for career growth, with relevant training and exposure to diverse industries which includes, financial services, public sector, private client and not for profit organisations. International work could include working with colleagues from other BDO Member Firms.\nWe are accepting applications from Managers and experienced Assistant Managers."
+  },
+  {
+   "jobId": "150683",
+   "title": "Receptionist",
+   "employer": "Radisson Blu Waterfront Hotel Jersey",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£28,267 p/a",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150683",
+   "description": "At Radisson Hotel Group, we are in search of individuals who go beyond the resume – those with character, skills, talents, and a passion for creating memorable experiences.\nAs a Receptionist you bring an unmatched level of dedication, a focus on delivering exceptional service, and a genuine passion for creating positive guest experiences to our dynamic Front Office Team.\nOur Receptionists love the hustle and bustle of life! It’s not just about check-in and check-out. It’s about everything in-between.\nYou will be our guests’ superhero ensuring all aspects of the guest journey and experience are delivered to the highest level.\nYou will exude patience, empathy and have the personality to host the show.\nAs an integral part of the team, you will work proactively to ensure guest satisfaction and the smooth running of the front office department."
+  },
+  {
+   "jobId": "150682",
+   "title": "Assistant Event Manager",
+   "employer": "3D Performance",
+   "category": "Creative, Crafts & Textiles",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150682",
+   "description": "The Assistant Event Manager is an entry level opportunity for someone looking to develop a career in event management and be part of a team delivering exciting, successful and commercially focused live events.\nWorking alongside and supported by an experienced team of Event Managers and Directors, the post holder will gain hands-on experience across all aspects of event planning and delivery. They will gradually take ownership of defined workstreams and smaller events, developing their skills and confidence through involvement in everything from initial concepts, planning and supplier liaison to event promotion, live delivery and post-event evaluation"
+  },
+  {
+   "jobId": "150681",
+   "title": "Delivery Driver",
+   "employer": "Domino's",
+   "category": "Apprentices & Trainees",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150681",
+   "description": "Delivery Drivers Wanted!\nJoin our Domino’s teams in St Helier and St Brelade. Full time and part time positions available.\nEnjoy working in a fast paced team, delivering great customer service and making sure our customers receive their pizzas hot, fresh and on time. Full training is provided.\nWe offer:\nUp to £15.50 per hour\nAn additional £1.25 per delivery\n50% staff discount, even when you’re not working\nFree pizza while on shift\nHoliday pay\nUniform provided\nRequirements:\nYou must have access to your own car, a valid driving licence and appropriate insurance. Company motorbikes are also available for delivery use if you hold the appropriate motorcycle licence.\nTo apply: Visit your nearest Domino’s in St Helier or St Brelade and ask for an application form, or email S28994@dominos.co.uk.\nCome and join the team!"
+  },
+  {
+   "jobId": "150680",
+   "title": "Sous Chef",
+   "employer": "Randalls Limited",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150680",
+   "description": "We are looking for a full-time team Sous Chef to join our fantastic team at the Boat House in St Aubins. The successful candidate will ideally have previous Sous Chef experience and ideally lives on the island.\nThe Sous Chef is accountable for food quality, food safety, allergen controls, team supervision, ordering, stock, wastage, GP support, system compliance and the effective operation of the kitchen in the Head Chef’s absence.\nWe offer a competitive rate of pay, meals on duty, a share of tips and staff accommodation at an additional cost.\nA full job description is available upon request."
+  },
+  {
+   "jobId": "150679",
+   "title": "Pharmacy assistant / dispenser",
+   "employer": "Le Quesne Pharmacies Ltd.",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150679",
+   "description": "We are Jersey's oldest pharmacy. We are looking for a pharmacy assistant or a dispenser. The role will depend on whether you have any experience; no experience is necessary, any necessary training will be provided. The role will include serving customers, assisting with their enquiries, dispensing prescriptions, stacking shelves, checking prices, date checking, cleaning, and stock rotation."
+  },
+  {
+   "jobId": "150678",
+   "title": "Bar & Catering Manager",
+   "employer": "Jersey Opera House",
+   "category": "Domestic & Security",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£40,000 p/a",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150678",
+   "description": "The Bar and Catering Manager is a key member of the Customer Experience team. They are responsible for the overall management, development and delivery of the Food and Beverage (FandB) operation at the Jersey Opera House, ensuring a professional, efficient and commercially successful service across all bars, kiosks, hospitality areas, private events and performances, also working across the department as required.\nFor more information or to apply, please email cover letter and CV to careers@jerseyoperahouse.co.uk."
+  },
+  {
+   "jobId": "150677",
+   "title": "Graduate, Risk, Regulatory and FinTech",
+   "employer": "PwC CI LLP",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150677",
+   "description": "Programme\nOur training programme is underpinned by a development framework that broadens and deepens your knowledge. You'll learn from hands-on coaching and an outstanding variety of work, picking up business, personal and technical skills you can use across the network, and throughout your career.\nWhat you’ll do\nWe are looking for ambitious, creative thinkers, who want to get their career off to a great start, working in an environment that will challenge and reward you as you progress.\nThe Risk and Reg / FinTech team forms the largest and most prominent part of our Advisory business with the broadest range of projects and client diversity across a variety of industry sectors but primarily focused on financial services. You’ll be providing market leading services to an unprecedented range of global clients."
+  },
+  {
+   "jobId": "150676",
+   "title": "Project Manager",
+   "employer": "Carey Olsen",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150676",
+   "description": "We have an exciting opportunity for an experienced Project Manager to join our Projects team in Jersey. Working across multiple business areas and jurisdictions, you will play a key role in delivering projects within Carey Olsen's Group change programme, supporting business transformation, operational improvements and strategic initiatives.\nThis is an excellent opportunity for a proactive and commercially minded Project Manager who enjoys driving change, building strong stakeholder relationships and delivering meaningful improvements within a dynamic, international environment.\nIf you have a minimum of five year's experience as a Project Manager and are looking for an opportunity to deliver impactful change within an international professional services environment, we would welcome your application."
+  },
+  {
+   "jobId": "150675",
+   "title": "Senior Fund Administrator",
+   "employer": "Saltgate Group",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150675",
+   "description": "Your Focus:\n- Lead client transactions from start to end process\n- Lead the process for opening and closing of bank accounts\n- Lead the communications with client contacts, lawyers, auditors, investors, bankers and other third parties\n- Review company records, minutes, registers, notices, investor statements, payments and any administration outputs prepared by junior colleagues\n- Accurately review all workflows and check-sheets for tasks in real-time, as tasks are completed.\n- Supervise and mentor junior colleagues.\n?\nYour experience:\n- Holds ICSA Certificates (or equivalent)\n- 2 years + relevant experience\n- Able to demonstrate excellent communication skills providing clear direction around delivery and able to delegate effectively\n- Demonstrate a collaborate style working with others\n- Be able to analyse complex information to effectively solve problems"
+  },
+  {
+   "jobId": "150674",
+   "title": "Charity Retail Manager",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150674",
+   "description": "This is a rare opportunity to lead an exciting new charity retail concept for Durrell in the heart of St Helier, creating a vibrant high-street destination where retail, conservation and supporter engagement come together.\nAs Manager, you will take day-to-day leadership of the shop from opening, leading and developing a team of employees and volunteers, taking ownership of commercial performance and creating an outstanding customer and supporter experience.\nMore than a charity shop, the space will provide a gateway to Durrell's wider work, connecting new audiences through membership, animal adoptions, fundraising, volunteering and conservation storytelling.\nFor the right person, this is an opportunity to shape and grow a commercially successful, community-focused operation that generates unrestricted income and lasting support for wildlife conservation."
+  },
+  {
+   "jobId": "150673",
+   "title": "Associate Dentist",
+   "employer": "SMile Architect Jersey Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-10",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150673",
+   "description": "General Dentist, St Helier, Jersey\n3 - 4 days a week | Approx. £150,000 per year\nAn independent two-surgery practice in the heart of St Helier is looking for an experienced general dentist to take over a loyal patient list. You'll have regular patients to see from the start.\nWe offer:\n-An established list of private\n-Flexible days, Monday to Friday, 9:00 - 17:00\n-Experienced nurse, an in-house hygienist and mentoring\n-Modern kit, including a DEXIS intraoral scanner, a microscope, digital X-rays and SFD software\nInterested? Send your CV to smilearchitect.jersey@gmail.com."
+  },
   {
    "jobId": "150672",
    "title": "Food & Beverage Manager",
@@ -1654,7 +1846,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150531",
-   "description": "An exciting opportunity has arisen for a motivated, experienced Practice Nurse to join our team full-time. You will be responsible for delivering effective nursing services, including managing chronic disease clinics, supporting public health campaigns, and acting as the lead for Infection Control. The ideal candidate must a hold a current NMC registration, should be competent in a range of clinical skills including wound care, venepuncture, and immunisations. Experience in a primary care environment, chronic disease management and cervical cytology is desirable. The successful applicant will be an excellent communicator who can work both autonomously and as part of our dedicated team. We offer a competitive renumeration package and a commitment to ongoing development. If you are a forward-thinking, dedicated nurse looking for a new challenge - apply now."
+   "description": ""
   },
   {
    "jobId": "150530",
@@ -1990,7 +2182,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150498",
-   "description": "Feel Connected to the future at Sure by joining as a Business Sales Account Director, working 37.5 hours per week.\nTo drive the role forward, the individual will Account Manage Small and Medium Businesses (SME) and act as a key point of contact for customers. The successful applicant will proactively prospect for new business into the SME Market through face-to-face customer visits, email, phone and event attendance, whilst being responsible for retaining and growing Sure’s revenues in line with annual targets.\nWe are proud of the “way we do things” at Sure; We work together as One Team, We strive for Customer Satisfaction, We are Reliable, We have a Passion for Technology and Learning and We are Community and Sustainability Focused.\nFind out more:\nhttps://careers.sure.com/careers/business-sales-account-director/"
+   "description": ""
   },
   {
    "jobId": "150497",
@@ -2002,7 +2194,7 @@
    "salary": "£13.59 p/h",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150497",
-   "description": "** Please make sure you have the correct Right to Work Permissions **\n** From 7th December to the 31st December 2026**\n** There are various shifts available**\nYou already know MandS for amazing food and uncompromising quality, but we need to keep on surprising our customers with all the ways we can support them in store – could this be you?\nYou’ll have a positive attitude, always working towards making welcome recommendations and improving sales.\nThere are lots of ways you can discover your potential at MandS. You just must put your all into every moment, for every customer."
+   "description": ""
   },
   {
    "jobId": "150496",
@@ -2014,7 +2206,7 @@
    "salary": "£33,150 p/a",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150496",
-   "description": "Jersey Eyecare Ltd, proud franchise partner of Boots Opticians Jersey, is seeking a hands-on leader committed to great patient care and helping patients achieve their best possible vision.\nWorking alongside our Practice Manager, you’ll lead by example on the shop floor: supporting patients, helping them choose eyewear through consultative selling, resolving issues, dispensing with training, and coordinating shifts.\nWe welcome experienced supervisors or managers from retail, hospitality and other customer-focused sectors. You’ll bring strong people skills, commercial awareness and an interest in premium eyewear brands. Optical experience is welcome, but not essential.\nWe offer training and development, a Boots Colleague Discount Card, and generous annual eyewear allowances and discounts for you, friends and family."
+   "description": ""
   },
   {
    "jobId": "150494",
@@ -2062,7 +2254,7 @@
    "salary": "£14.96 p/h",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150491",
-   "description": "Join our team as a Club Receptionist – a vital role at the heart of our member experience.\nWe are seeking an organised, methodical multi-tasker with proven relevant experience in a customer-facing or administrative role. You’ll be a natural people person, confident in building rapport, managing enquiries, and delivering exceptional service at all times.\nKey responsibilities include:\n- handling daily administration, coordinating bookings,\n- supporting team operations, and ensuring the smooth running of reception in a fast-paced environment.\nThis is a key position within the club, requiring attention to detail, efficiency, and a proactive\napproach. If you thrive under pressure, take pride in your organisation skills, and enjoy being part\nof a supportive team, we’d love to hear from you.\nBenefits: free use of the gym, swimming pool, sauna and steam room."
+   "description": ""
   },
   {
    "jobId": "150487",
@@ -2566,7 +2758,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150404",
-   "description": "The Savoy Hotel is seeking an experienced, passionate and highly motivated Sous Chef to take a leading role in the day-to-day management of our kitchen. We are looking for a confident, hands-on professional with strong leadership skills, excellent culinary knowledge and the ability to independently manage a busy kitchen while maintaining consistently high standards.\nEssential Requirements:\n-Proven professional experience as a Chef is essential\n-Ability to work independently, lead a team and perform under pressure\n-Ensure full compliance with HACCP, food hygiene and health and safety standards.\n-Must already have the legal right to live and work in Jersey without requiring visa or work permit sponsorship.\nWhat We Offer:\n-Competitive salary based on experience.\n-A key leadership role within an established hotel.\n-A supportive and professional working environment."
+   "description": ""
   },
   {
    "jobId": "150391",
@@ -3010,7 +3202,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-12",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150271",
-   "description": "Come and Join the Charlie Farley's Too Team!\nAre you an experienced Level 2 or Level 3 Early Years Practitioner who is passionate about helping young children learn, grow, and thrive?\nAt Charlie Farley's Too, we are looking for a caring, enthusiastic, and confident Early Years Practitioner to join our friendly team.\nAs a small, nurturing nursery, we have just two rooms, our Baby Room and Toddler Room, allowing us to create a warm, family atmosphere where children and staff are truly valued. This role will be based within either of these rooms, supporting our youngest learners through play, exploration, and meaningful experiences.\nWe pride ourselves on building strong relationships with our children, families, and staff team. If you're looking to be part of a supportive nursery where your contributions are recognised. Email recruitment@charliefarleys.com"
+   "description": ""
   },
   {
    "jobId": "150269",
@@ -3022,7 +3214,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-12",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150269",
-   "description": "We're looking for a creative and commercially minded Visual Merchandiser to bring our department store to life. You'll be responsible for creating inspiring displays that engage customers, showcase our products, and drive sales across our departments and window displays. Working closely with store management and department teams, you'll ensure our visual standards are consistently high while delivering seasonal campaigns and promotional activity creating an exceptional shopping experience. Relocation support may be available in addition to subsidised accommodation.\nYou'll ideally have:\n- Previous experience in visual merchandising/retail display\n- Experience working across multiple product categories.\n- Strong design and styling skills\n- Good understanding of retail trends and customer behaviours\nRelocation support may be available in addition to subsidised accommodation"
+   "description": ""
   },
   {
    "jobId": "150144",
@@ -3058,7 +3250,7 @@
    "salary": "Negotiable",
    "posted": "2026-10-30",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=148437",
-   "description": "Ensuring the diary of the Clinic is efficiently and effectively run, ensuring adequate and appropriate scheduling of appointments.\nAct as the primary point of contact for all incoming calls, emails, and mail, prioritizing and redirecting as necessary. Meeting and greeting patients at the clinic.\nEnsuring all customer record keeping is accurate and up to date and easily accessible.\nOrdering and maintaining stock of products to the required level.\nCarrying out the application of procedures prior to treatment if requested, preparing for treatments, supporting aftercare and emergency support.\nDealing with all administrative duties, queries, returns, etc. to ensure the clinic operates effectively.\nComplete ad-hoc tasks and personal errands as required."
+   "description": ""
   },
   {
    "jobId": "150071",
@@ -3082,7 +3274,7 @@
    "salary": "Negotiable",
    "posted": "2026-10-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150039",
-   "description": "Join our Recovery and Reorganisation team as an Associate and gain hands-on experience from day one, working on a varied portfolio of cases alongside experienced professionals who will support your development every step of the way.\nYou’ll help deliver insolvency and restructuring engagements, support client onboarding, maintain case records, carry out research and assist with day-to-day case administration. Along the way, you’ll build valuable experience in client interactions, stakeholder management and company secretarial processes.\nWe’re looking for someone who is organised, curious and eager to learn, with strong attention to detail and a proactive approach.\nIn return, we offer a fully funded professional qualification, paid study leave, access to leading AI tools and excellent opportunities for career growth.\nWe look forward to hearing from you!"
+   "description": ""
   },
   {
    "jobId": "150038",
@@ -3094,7 +3286,7 @@
    "salary": "Negotiable",
    "posted": "2026-10-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150038",
-   "description": "Start your career in accountancy with us\nWhether you're a school leaver, graduate or looking for a career change, build a rewarding future in audit. You'll support audit planning and delivery, learn about clients, prepare financial statements and gain valuable client-facing experience.\nWe're looking for curious, organised and analytical people with strong communication skills, attention to detail and a proactive approach. Academic requirements are flexible and considered alongside your strengths and motivation.\nWhat you'll get:\n• A fully funded professional qualification, including paid study leave, tuition and course fees\n• Access to leading AI and digital tools\n• Meaningful client experience\n• Early exposure to senior leaders and new initiatives\nBring your curiosity, ambition and drive to learn, and we'll help you build the skills and experience for a career."
+   "description": ""
   },
   {
    "jobId": "150037",
@@ -3106,7 +3298,7 @@
    "salary": "Negotiable",
    "posted": "2026-10-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150037",
-   "description": "Are you a school leaver or graduate ready to start your career in tax?\nJoin a varied and rewarding role where you'll work with clients from exciting start-ups to established organisations. You'll help businesses navigate tax legislation, manage risk, spot opportunities and stay compliant, while gaining valuable experience and building trusted relationships.\nWhat you'll do\n• Analyse client information and prepare accurate supporting schedules.\n• Research tax rules and support technical decisions.\n• Build strong client relationships and understand their businesses.\n• Develop your knowledge and contribute to business growth.\nWhat you'll bring: Curiosity, strong organisation and attention to detail, plus analytical thinking and confident communication. You'll be proactive, keen to learn and ready to develop your skills as you take the first steps in your career."
+   "description": ""
   },
   {
    "jobId": "150027",
