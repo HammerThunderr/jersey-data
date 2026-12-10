@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T20:52:04.685493+00:00",
+ "lastUpdated": "2026-12-10T10:23:20.948044+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 3
+   "count": 5
   },
   {
    "source": "Channel 103",
-   "count": 69
+   "count": 71
   },
   {
    "source": "Government of Jersey",
@@ -25,36 +25,60 @@
  ],
  "items": [
   {
+   "title": "IN NUMBERS: What does life in Jersey look like in 2026?",
+   "summary": "Seven in ten young Islanders have experienced loneliness, more than half of adults regularly use artificial intelligence, and almost a third are struggling to make ends meet. From our spending habits and health to how we consume news, travel to work and engage with politics, the ",
+   "link": "https://www.bailiwickexpress.com/news/in-numbers-what-does-life-in-jersey-look-like-in-2026/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T10:17:53+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-7-1024x602.png"
+  },
+  {
+   "title": "FOCUS: Election watchdog warns “toxic” campaigning could deter future politicians",
+   "summary": "Election candidates have been left questioning whether they want to stand for public office again after a campaign marred by anonymous insults, personal attacks and misinformation – with Jersey’s election watchdog warning that it lacks the powers and resources to effectively deal",
+   "link": "https://www.bailiwickexpress.com/news/focus-election-watchdog-warns-toxic-campaigning-could-deter-future-politicians/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T09:57:07+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-6-1024x602.png"
+  },
+  {
+   "title": "Call for legislation on political movements ahead of 2030 election",
+   "summary": "A report into Jersey's 2026 election says a gap in the law needs closing for political movements that do not register as political parties.",
+   "link": "https://www.channel103.com/news/jersey/call-for-legislation-on-political-movements-ahead-of-2030-election/",
+   "source": "Channel 103",
+   "published": "2026-12-10T09:06:28+00:00",
+   "image": "https://mmo.aiircdn.com/277/6a426453f40da555978.jpg"
+  },
+  {
+   "title": "Haut Du Mont memorial garden opens on fourth anniversary",
+   "summary": "On the fourth anniversary of the fatal explosion at the Haut Du Mont flats, a memorial garden has opened for those who lost loved ones or their home in the disaster.",
+   "link": "https://www.channel103.com/news/jersey/haut-du-mont-memorial-garden-opens/",
+   "source": "Channel 103",
+   "published": "2026-12-10T06:30:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b1821255adffbbd33f.jpg"
+  },
+  {
+   "title": "Memorial garden for gas explosion victims to open",
+   "summary": "Architect Barry Freeman says he worked with families on a garden \"designed to bring comfort\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm62peey73ewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:23:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa23/live/2e9eee60-aa96-11f1-ab09-7f2415c9a652.png"
+  },
+  {
+   "title": "Go-kart track proposed for 'dead' attraction",
+   "summary": "The Infrastructure and Environment Department says essential safety works \"must take priority\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0dp825k1no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:22:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c2b/live/111213a0-f3ba-11f1-b002-47edb454bc46.png"
+  },
+  {
    "title": "Idea for taxes to fund Fort Regent work dismissed",
    "summary": "A proposal for using extra money from taxing wealthy businesses instead of borrowing, is voted out.",
    "link": "https://www.bbc.co.uk/news/articles/c680899r5zmpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-09T17:33:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2a/live/14ce7e90-f3ea-11f1-a11e-7d1d67700488.jpg"
-  },
-  {
-   "title": "Minister hits out at ‘hyperbole’ over pension fund",
-   "summary": "THE state of the Social Security Fund has been robustly defended by the minister responsible for it, following criticism that money was being taken by the government to cover “overspending” in other areas. Social Security Minister Elaine Millar hit out at what she described as “s",
-   "link": "https://jerseyeveningpost.com/news/2026/12/09/minister-hits-out-at-hyperbole-over-pension-fund/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-09T16:40:47+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5816104-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Lodging-house rules could be reviewed for first time in more than 60 years",
-   "summary": "JERSEY’S lodging-house registration standards have barely changed since 1962, the Housing Minister has revealed, as he considers whether to review the law governing accommodation used by seasonal workers and new arrivals. Deputy Malcolm Ferey said he expected to consider options ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/09/lodging-house-rules-could-be-reviewed-for-first-time-in-more-than-60-years/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-09T16:33:51+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39322066-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Praise for pub landlord who intervened to stop sexual offence",
-   "summary": "A PUB landlord who intervened when he saw a vulnerable customer being sexually assaulted has been praised for his quick actions. The Royal Court found that Bernardino De Silva Pereira sexually touched a woman without consent. Crown Advocate Luke Sette, prosecuting, said the woman",
-   "link": "https://jerseyeveningpost.com/news/2026/12/09/praise-for-pub-landlord-who-intervened-to-stop-sexual-offence/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-09T16:08:50+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/royal-court-3-1-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Chef served up 39-figure bill for business levy",
@@ -71,14 +95,6 @@
    "source": "BBC News",
    "published": "2026-12-09T15:52:06+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg"
-  },
-  {
-   "title": "Caritas announces latest increase in the Jersey Living Wage rate",
-   "summary": "THE Jersey Living Wage rate for 2027 has been announced amid continued efforts by those behind the campaign to combat poverty in the Island and create “a stronger, fairer and more sustainable local economy”. Caritas Jersey chief executive Patrick Lynch said that the rise to £15.7",
-   "link": "https://jerseyeveningpost.com/news/2026/12/09/caritas-announces-latest-increase-in-the-jersey-living-wage-rate/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-09T15:46:26+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Patrick-Lynch-portrait-scaled.jpg?fit=683%2C1024&ssl=1"
   },
   {
    "title": "Living wage campaign sets higher rate for 2027",
@@ -111,14 +127,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-09T12:12:14+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2018/12/tourismaerialvisitjerseyeasyjetflyingairplane-1024x601.jpg"
-  },
-  {
-   "title": "Data limiting response to children’s views on financial strain",
-   "summary": "LIMITED data has affected the government’s ability to react to a report spelling out the effects of financial stress on young Islanders, the Children’s Minister has said. Constable Richard Vibert was asked during question time in the States Assembly about what action would be tak",
-   "link": "https://jerseyeveningpost.com/news/2026/12/09/data-limiting-response-to-childrens-views-on-financial-strain/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-09T11:53:24+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Still-2026-10-31-104514_1.17.1.png?fit=1024%2C682&ssl=1"
   },
   {
    "title": "Jersey Living Wage rate for 2027 announced",
@@ -185,6 +193,14 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/12/Img39436563-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
+   "title": "Go-karting at Fort Regent by April?",
+   "summary": "AN outdoor go-karting track could open at Fort Regent as early as April if the government agrees to rent out part of the site, the businessman behind Tamba Bowl has said. Jonathan Ruff wants to use existing stretches of tarmac at the Fort for a temporary, privately funded circuit",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/go-karting-at-fort-regent-by-april/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T08:16:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2739823619-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
    "title": "£53,000 raised through Gorey Fete and St Martin's Bonfire",
    "summary": "The Gorey Fete and St Martin's Bonfire have together raised more than £53,000 for local charities.",
    "link": "https://www.channel103.com/news/jersey/53000-raised-through-gorey-fete-and-st-martins-bonfire/",
@@ -199,6 +215,14 @@
    "source": "BBC News",
    "published": "2026-12-09T06:22:12+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/347a/live/c4823ab0-f323-11f1-9357-3d4f07238939.jpg"
+  },
+  {
+   "title": "Jersey cannabis growers could move a step closer to making finished medicines in 2027",
+   "summary": "JERSEY’S medicinal cannabis producers could move a step closer to selling prescription-ready products made in the Island next year, with health officials aiming to draw up interim licensing rules by the end of February. Health Minister Tom Bine said his department had received ap",
+   "link": "https://jerseyeveningpost.com/news/2026/12/09/jersey-cannabis-growers-could-move-a-step-closer-to-making-finished-medicines-in-2027/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-09T05:47:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/05/Caprica-2-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Call for social media ban for under-16s",
@@ -233,12 +257,28 @@
    "image": "https://mmo.aiircdn.com/277/63d10d716a4f8.jpeg"
   },
   {
-   "title": "Founder delighted by growth of annual soup kitchen",
-   "summary": "Michelle Cuthbert and her team have running the annual event since 1998.",
-   "link": "https://www.bbc.co.uk/news/articles/cmpdwpnyzg38o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-08T14:24:53+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7478/live/d690c040-f306-11f1-b77b-4144a083dc41.jpg"
+   "title": "Family courts review makes ‘sad’ reading but is welcomed",
+   "summary": "A REVIEW that found widespread public mistrust in professionals across Jersey’s family court system has been welcomed by the Bailiff, lawyers and social workers – despite featuring some “really sad” testimonials. The Markham Review, conducted by Hannah Markham KC, looked at how t",
+   "link": "https://jerseyeveningpost.com/news/2026/12/08/family-courts-review-makes-sad-reading-but-is-welcomed/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-08T16:08:35+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Image-1-scaled.jpeg?fit=1024%2C768&ssl=1"
+  },
+  {
+   "title": "More than £8m set to be taken from Jersey’s technology fund",
+   "summary": "MORE than £8 million is set to be diverted from a fund that backs technology innovation in Jersey, without a specific assessment of what opportunities Island businesses might miss out on. Economic Development Minister Gerald Voisin said that £6.87 million had been transferred fro",
+   "link": "https://jerseyeveningpost.com/news/2026/12/08/more-than-8m-set-to-be-taken-from-jerseys-technology-fund/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-08T15:03:11+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/03/Img37760637-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Sauna to open at Portelet Bay Café",
+   "summary": "A SAUNA is set to open at Portelet Bay Café, which will offer refreshments during the winter months to coincide with sauna sessions. Café owner Piers Ostroumoff has spent the past few months designing and building the sauna and is now adding the finishing touches. The café, which",
+   "link": "https://jerseyeveningpost.com/news/2026/12/08/sauna-to-open-at-portelet-bay-cafe/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-08T13:04:02+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/04/Img33112217-4-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Budget 'deficit' without pension fund cut - senator",
@@ -255,14 +295,6 @@
    "source": "BBC News",
    "published": "2026-12-08T12:21:57+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ed5/live/83f0b000-f2fe-11f1-b77b-4144a083dc41.jpg"
-  },
-  {
-   "title": "Deputy invites scrutiny review of £1.3m zoo grant",
-   "summary": "The review is called for after Reform Jersey raised concerns over potential conflicts of interest.",
-   "link": "https://www.bbc.co.uk/news/articles/cwe9kpjm90yyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-08T11:44:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2321/live/7d8993a0-dd26-11f1-ab46-9fae224bbf6f.jpg"
   },
   {
    "title": "Bowling alley owner considers go-kart track for Fort Regent",
@@ -543,14 +575,6 @@
    "source": "Channel 103",
    "published": "2026-11-30T10:24:59+00:00",
    "image": "https://mmo.aiircdn.com/277/6b0d5079cea9e097057.jpg"
-  },
-  {
-   "title": "Police appeal after man suffers broken jaw in Snow Hill assault",
-   "summary": "A man has suffered a broken jaw after stepping in to check on a woman receiving unwanted attention from another man.",
-   "link": "https://www.channel103.com/news/jersey/police-appeal-after-man-suffers-broken-jaw-in-snow-hill-assault/",
-   "source": "Channel 103",
-   "published": "2026-11-30T08:20:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/633fdecfa1e99.jpg"
   }
  ]
 }
