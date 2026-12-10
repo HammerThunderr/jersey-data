@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T22:42:49.413717+00:00",
+ "lastUpdated": "2026-12-10T21:15:30.611628+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -17,20 +17,6 @@
    "promoter": "GoJ Engineering and Development",
    "contractor": "Brenwal",
    "description": "Traffic will be restricted One-Way Westbound during works to change the entrance layout for busses entering the Liberation Station. Eastbound traffic diverted via La Route de la Liberation. Liberation Station will remain operational as usual."
-  },
-  {
-   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
-   "parish": "St Helier",
-   "road": "La Grande Route de St Jean",
-   "where": "Between Le Vert Chemin and La Fredee Lane",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-05-22",
-   "end": "2027-03-09",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Drainage Capital Works",
-   "contractor": "Geomarine",
-   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
    "title": "St.Martin - La Rue de la Genestiere - Between La Grande Route de Faldouet and La Verte Rue",
@@ -59,6 +45,20 @@
    "promoter": "GoJ Drainage Capital Works",
    "contractor": "Techno Groundworks",
    "description": "Northern Sewer Network Upgrades project - Works area 8"
+  },
+  {
+   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
+   "parish": "St Helier",
+   "road": "La Grande Route de St Jean",
+   "where": "Between Le Vert Chemin and La Fredee Lane",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-05-22",
+   "end": "2027-03-09",
+   "traffic": "Road Closure All Day",
+   "promoter": "GoJ Drainage Capital Works",
+   "contractor": "Geomarine",
+   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
    "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
@@ -129,20 +129,6 @@
    "promoter": "Island Energy",
    "contractor": "Island Energy",
    "description": "Traffic will be controlled under Stop/Go boards at peak times to allow IEG to repair their infrastructure. Delays are expected, please use alternative routes where possible."
-  },
-  {
-   "title": "St. Martin - Le Mont de Gouray - Between La Chevre Rue and Le Mont Gabard",
-   "parish": "St Martin",
-   "road": "Le Mont de Gouray",
-   "where": "Between La Chevre Rue and Le Mont Gabard",
-   "type": "Road closures",
-   "when": "future",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "traffic": "Road Closure Between AM and PM Peaks",
-   "promoter": "Fetch and Karry",
-   "contractor": "Fetch and Karry",
-   "description": "Road closed between 9am and 2pm for a Hiab to lift glass over property. Diversion routes posted. Please allow extra time for your journey."
   },
   {
    "title": "Trinity - La Route d`Ebenezer - Between L'Allee and La Rue Guerdain",
