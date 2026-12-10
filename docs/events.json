@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-09T19:10:08.751559+00:00",
+ "lastUpdated": "2026-12-10T21:04:39.588362+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 128,
+ "totalCount": 127,
  "events": [
   {
    "id": "66365",
@@ -17673,54 +17673,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793803731/Listings/Arthouse%20Jersey/148049148040_25-12-09_0378_25-12-09-arthouse-jersey-x-winter-markets_x1vi5720_a-max-burnett.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/future-festive-winter-market/"
-  },
-  {
-   "id": "66734",
-   "slug": "festive-wreath-making-workshop-2",
-   "title": "Festive Wreath Making Workshop",
-   "summary": "Join Eden by Claire at our favourite neighbours, Hugo’s, for a magical evening of festive creativity, seasonal treats and wreath-making magic! Back by popular demand, these much-loved workshops are the perfect opportunity to learn a new skill, embrace the festive spirit and create your very own beautiful Christmas door wreath.",
-   "categories": [
-    "Arts & cultural",
-    "Seasonal",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-08",
-     "start": "18:00",
-     "end": ""
-    },
-    {
-     "date": "2026-12-09",
-     "start": "18:00",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "venue": "Hugos",
-   "address": "Halkett Street, JE2",
-   "parish": "St Helier",
-   "lat": 49.1846646,
-   "lng": -2.1034983,
-   "priceFrom": 125.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.eventbrite.co.uk/e/festive-wreath-making-workshop-tickets-2001778771191",
-   "organiser": "Eden by Claire x Hugos",
-   "phone": "",
-   "bus": [
-    "1",
-    "1A"
-   ],
-   "facilities": [
-    "Indoor",
-    "Couples",
-    "Catering",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794300631/Listings/125228148545_eden-by-claire.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/festive-wreath-making-workshop-2/"
   },
   {
    "id": "79197",
