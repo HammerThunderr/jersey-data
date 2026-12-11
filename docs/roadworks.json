@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-10T21:15:30.611628+00:00",
+ "lastUpdated": "2026-12-11T11:06:25.449353+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -73,20 +73,6 @@
    "promoter": "Jersey Water",
    "contractor": "Jayen",
    "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
-  },
-  {
-   "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between La Route de Beaumont and La Rue des Vignes",
-   "parish": "St Peter",
-   "road": "L`Avenue de la Reine Elizabeth II",
-   "where": "Between La Route de Beaumont and La Rue des Vignes",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "traffic": "Portable Signals After PM Peak",
-   "promoter": "GoJ Road Patching",
-   "contractor": "Pallot Tarmac",
-   "description": "Essential carriageway repairs will take place, between 6pm and 10:30pm using temporary traffic lights. Delays are expected, so please allow extra time for your journey and use alternative routes where possible."
   },
   {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
@@ -171,20 +157,6 @@
    "promoter": "JLM Tree Surgery",
    "contractor": "JLM Tree Surgery",
    "description": "Traffic will be controlled using Stop/Go boards at peak times to facilitate the re-pollarding of a row of trees. Delays are expected, and motorists are advised to use alternative routes where possible."
-  },
-  {
-   "title": "St.Peter - L`Avenue de la Reine Elizabeth II - Between Airport Road and La Rue des Landes",
-   "parish": "St Peter",
-   "road": "L`Avenue de la Reine Elizabeth II",
-   "where": "Between Airport Road and La Rue des Landes",
-   "type": "Delays",
-   "when": "future",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "traffic": "Portable Signals Between AM and PM Peaks",
-   "promoter": "GoJ Road Patching",
-   "contractor": "GoJ Road Patching",
-   "description": "Essential carriageway repairs will take place, near the Jersey Aero Club, between 9am and 4pm using temporary traffic lights. Delays are expected, so please allow extra time for your journey and use alternative routes where possible."
   }
  ]
 }
