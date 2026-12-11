@@ -1,0 +1,20 @@
+name: Check domain
+
+# Shows whether jersey.hammerlabs.app is active on Cloudflare Pages and serving the site.
+on: workflow_dispatch
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Status
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          curl -s -H "Authorization: Bearer $TOKEN" "https://api.cloudflare.com/client/v4/accounts/$ACCT/pages/projects/jersey-now/domains/jersey.hammerlabs.app" | jq -c '.result | {name,status,verification_data,validation_data}'
+          echo "Home:    $(curl -s -o /dev/null -w '%{http_code}' https://jersey.hammerlabs.app/)"
+          echo "Sitemap: $(curl -s -o /dev/null -w '%{http_code}' https://jersey.hammerlabs.app/sitemap.xml)"
+          echo "Key:     $(curl -s -w ' %{http_code}' https://jersey.hammerlabs.app/30608b6e83ba98678016de2c9d1640b8.txt)"
+          dig +short jersey.hammerlabs.app | head -3
