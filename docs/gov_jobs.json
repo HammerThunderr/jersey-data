@@ -1,10 +1,58 @@
 {
  "success": true,
- "lastUpdated": "2026-12-10T08:54:05.379447+00:00",
+ "lastUpdated": "2026-12-11T04:29:30.062726+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
  "totalCount": 48,
  "jobs": [
+  {
+   "id": "1380502755",
+   "title": "Leisure Assistant Standard (Dry Facilities)",
+   "department": "Infrastructure and Environment",
+   "area": "Sport Dryside",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Leisure-Assistant-Standard-%28Dry-Facilities%29/1380502755/"
+  },
+  {
+   "id": "1380501655",
+   "title": "Leisure Assistant Standard",
+   "department": "Infrastructure and Environment",
+   "area": "Sport Dryside",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Leisure-Assistant-Standard/1380501655/"
+  },
+  {
+   "id": "1380446055",
+   "title": "Business Support Officer",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Children's Services",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Business-Support-Officer/1380446055/"
+  },
+  {
+   "id": "1380431455",
+   "title": "Porter - General Hospital",
+   "department": "Health and Care Jersey",
+   "area": "Portering Services - General H",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Porter-General-Hospital/1380431455/"
+  },
+  {
+   "id": "1380426055",
+   "title": "Senior Staff Nurse - Corbiere Ward",
+   "department": "Health and Care Jersey",
+   "area": "Corbiere Ward",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Senior-Staff-Nurse-Corbiere-Ward/1380426055/"
+  },
+  {
+   "id": "1380418555",
+   "title": "Police Constable - VAWG",
+   "department": "Justice and Home Affairs",
+   "area": "Police",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Police-Constable-VAWG/1380418555/"
+  },
   {
    "id": "1371418055",
    "title": "Sessional Youth Worker P/T Scale A",
@@ -76,14 +124,6 @@
    "area": "Grainville School",
    "posted": "2026-12-04",
    "url": "https://careers.gov.je/job/Fixed-Term-Team-Leader-Senior-Learning-Support-Assistant/1379691855/"
-  },
-  {
-   "id": "1379486355",
-   "title": "School Administrator",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "St Martin School",
-   "posted": "2026-12-03",
-   "url": "https://careers.gov.je/job/School-Administrator/1379486355/"
   },
   {
    "id": "1379419355",
@@ -230,22 +270,6 @@
    "url": "https://careers.gov.je/job/Healthcare-Asst-Sandybrook-Res_-Home/1378815155/"
   },
   {
-   "id": "1373156455",
-   "title": "Caretaker - Mont a L'Abbe",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Mont a L'Abbe",
-   "posted": "2026-11-27",
-   "url": "https://careers.gov.je/job/Caretaker-Mont-a-L&amp;apos;Abbe/1373156455/"
-  },
-  {
-   "id": "1372911155",
-   "title": "Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Janvrin School",
-   "posted": "2026-11-27",
-   "url": "https://careers.gov.je/job/Learning-Support-Assistant/1372911155/"
-  },
-  {
    "id": "1369793955",
    "title": "Clinical Costing Manager",
    "department": "Health and Care Jersey",
@@ -302,14 +326,6 @@
    "url": "https://careers.gov.je/job/Technical-Shift-Operator/1378467855/"
   },
   {
-   "id": "1378462655",
-   "title": "Team Leader / Senior Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Victoria College School",
-   "posted": "2026-11-25",
-   "url": "https://careers.gov.je/job/Team-Leader-Senior-Learning-Support-Assistant/1378462655/"
-  },
-  {
    "id": "1378326555",
    "title": "Rehabilitation Support Worker",
    "department": "Health and Care Jersey",
@@ -324,22 +340,6 @@
    "area": "Day Surgery Unit",
    "posted": "2026-11-24",
    "url": "https://careers.gov.je/job/Senior-Staff-Nurse-ODP-Theatres/1378320955/"
-  },
-  {
-   "id": "1378270155",
-   "title": "Part Time - Work Based Assessor in Electrical",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Highlands College",
-   "posted": "2026-11-24",
-   "url": "https://careers.gov.je/job/Part-Time-Work-Based-Assessor-in-Electrical/1378270155/"
-  },
-  {
-   "id": "1378269655",
-   "title": "Full Time - Work Based Assessor in Electrical",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Highlands College",
-   "posted": "2026-11-24",
-   "url": "https://careers.gov.je/job/Full-Time-Work-Based-Assessor-in-Electrical/1378269655/"
   },
   {
    "id": "1370323655",
