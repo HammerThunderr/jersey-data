@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-11T22:39:15+00:00",
+  "generated": "2026-12-11T22:48:00+00:00",
   "sources": [
    {
     "agent": "Quemard Estates",
@@ -124,8 +124,8 @@
    {
     "agent": "Pinnacle Estates",
     "url": "https://www.pinnacle.je",
-    "count": 75,
-    "withPrice": 74,
+    "count": 78,
+    "withPrice": 77,
     "status": "ok"
    },
    {
@@ -15922,26 +15922,6 @@
    "lastSeen": "2026-12-11"
   },
   {
-   "id": "pinnacle-property-1495",
-   "agent": "Pinnacle Estates",
-   "url": "https://www.pinnacle.je/property-listings/property-1495",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 1395000,
-   "bedrooms": 3,
-   "bathrooms": 2,
-   "propertyType": "detached",
-   "address": "3 Bed Country Residence",
-   "locality": "",
-   "parish": null,
-   "postcode": null,
-   "qualification": null,
-   "status": null,
-   "category": "residential",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
-  },
-  {
    "id": "pinnacle-property-1500",
    "agent": "Pinnacle Estates",
    "url": "https://www.pinnacle.je/property-listings/property-1500",
@@ -16822,6 +16802,26 @@
    "lastSeen": "2026-12-11"
   },
   {
+   "id": "pinnacle-property-7955",
+   "agent": "Pinnacle Estates",
+   "url": "https://www.pinnacle.je/property-listings/property-7955",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 699000,
+   "bedrooms": 3,
+   "bathrooms": null,
+   "propertyType": "house",
+   "address": "3 Bedroom House, St Lawrence",
+   "locality": "St Lawrence",
+   "parish": "St Lawrence",
+   "postcode": null,
+   "qualification": null,
+   "status": "Sold STC",
+   "category": "residential",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11"
+  },
+  {
    "id": "pinnacle-property-7990",
    "agent": "Pinnacle Estates",
    "url": "https://www.pinnacle.je/property-listings/property-7990",
@@ -16839,6 +16839,26 @@
    "status": "Sold STC",
    "category": "residential",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "id": "pinnacle-property-8000",
+   "agent": "Pinnacle Estates",
+   "url": "https://www.pinnacle.je/property-listings/property-8000",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 795000,
+   "bedrooms": 3,
+   "bathrooms": null,
+   "propertyType": "detached",
+   "address": "Detached 3 Bedroom House, St Martin",
+   "locality": "St Martin",
+   "parish": "St Martin",
+   "postcode": null,
+   "qualification": null,
+   "status": "Sold STC",
+   "category": "residential",
+   "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-11"
   },
   {
@@ -16879,6 +16899,26 @@
    "status": "Sold STC",
    "category": "residential",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "id": "pinnacle-property-8444",
+   "agent": "Pinnacle Estates",
+   "url": "https://www.pinnacle.je/property-listings/property-8444",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 849000,
+   "bedrooms": 3,
+   "bathrooms": null,
+   "propertyType": "apartment",
+   "address": "3 Bedroom Apartment, Grouville",
+   "locality": "Grouville",
+   "parish": "Grouville",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-11"
   },
   {
@@ -16979,6 +17019,26 @@
    "status": "Under Offer",
    "category": "residential",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "id": "pinnacle-property-8952",
+   "agent": "Pinnacle Estates",
+   "url": "https://www.pinnacle.je/property-listings/property-8952",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 895000,
+   "bedrooms": 3,
+   "bathrooms": null,
+   "propertyType": "detached",
+   "address": "Detached 3 Bedroom House, St Clement",
+   "locality": "St Clement",
+   "parish": "St Clement",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-11"
   },
   {
