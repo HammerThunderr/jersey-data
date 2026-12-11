@@ -228,11 +228,13 @@ def _main_text(html):
     return common.clean(html)
 
 
-def _first_type(s):
+def _first_type(s, skip=()):
     """The property type mentioned first in s (the longest one wins a tie,
     so "semi-detached" beats "detached")."""
     best = None
     for t in PROPERTY_TYPES:
+        if t in skip:
+            continue
         m = re.search(rf"\b{t}s?\b", s)
         if m and (best is None or m.start() < best[0] or (m.start() == best[0] and len(t) > len(best[1]))):
             best = (m.start(), t)
@@ -315,7 +317,11 @@ def parse(html, url, kind, agent=""):
     # The title first; otherwise the description, starting from the heading.
     body = text.lower()
     at = body.find(h1.lower()[:40]) if h1 else -1
-    ptype = _first_type(head.lower()) or _first_type(body[at if at > 0 else 0:][:2500])
+    desc = body[at if at > 0 else 0:][:2500]
+    ptype = _first_type(head.lower()) or _first_type(desc)
+    if ptype in ("land", "plot") and info["beds"]:
+        # "Country home with surrounding land": it's the house that's for sale.
+        ptype = _first_type(head.lower(), ("land", "plot")) or _first_type(desc, ("land", "plot")) or ptype
     # Housing status and sale status: only close to the title or the price, so
     # a site-wide search filter ("First time buyer") isn't mistaken for it.
     near = head.lower()
