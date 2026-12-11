@@ -9,7 +9,7 @@
 #   BREVO_API_KEY              Brevo API key (sends the emails)
 # Optional repository variables:
 #   ALERTS_FROM   sender address (default alerts@hammerlabs.app)
-#   SITE_URL      website address (default https://jersey-now.pages.dev)
+#   SITE_URL      website address (default https://jersey.hammerlabs.app)
 
 name: Email alerts
 
@@ -51,7 +51,7 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           ALERTS_FROM: ${{ vars.ALERTS_FROM || 'alerts@hammerlabs.app' }}
-          SITE_URL: ${{ vars.SITE_URL || 'https://jersey-now.pages.dev' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://jersey.hammerlabs.app' }}
           ALERTS_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
         run: python scripts/alerts/send_alerts.py
 

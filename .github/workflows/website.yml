@@ -10,7 +10,7 @@ name: Website (build & publish)
 # Without them the site is still built and checked, just not published.
 #
 # Optional repository variable SITE_URL sets the public address used for
-# canonical links and the sitemap (default https://jersey-now.pages.dev).
+# canonical links and the sitemap (default https://jersey.hammerlabs.app).
 
 on:
   workflow_run:
@@ -39,7 +39,7 @@ jobs:
       run:
         working-directory: web
     env:
-      SITE_URL: ${{ vars.SITE_URL || 'https://jersey-now.pages.dev' }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://jersey.hammerlabs.app' }}
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - name: Checkout
@@ -80,6 +80,20 @@ jobs:
         run: |
           npx --yes wrangler@3.114.17 pages project create jersey-now --production-branch=main 2>/dev/null || true
           npx --yes wrangler@3.114.17 pages deploy dist --project-name=jersey-now --branch=main --commit-dirty=true
+
+      # IndexNow tells Bing, DuckDuckGo, Yahoo, Ecosia, Seznam and Yandex about
+      # pages straight away. After the jobs update (and when run by hand) it sends
+      # the main lists and the job pages. The key is public by design
+      # (web/public/30608b6e83ba98678016de2c9d1640b8.txt).
+      - name: Tell search engines about new pages (IndexNow)
+        if: env.CF_TOKEN != '' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.name == 'Jobs'))
+        continue-on-error: true
+        run: |
+          HOST=$(echo "$SITE_URL" | sed -E 's#https?://##; s#/.*##')
+          URLS=$( (grep -o "<loc>[^<]*</loc>" dist/sitemap.xml | sed -E 's#</?loc>##g' | grep -E '/(jobs|gov-jobs)/[^/]+/$' | head -2000; for p in / /jobs/ /gov-jobs/ /events/ /property/ /news/ /pharmacy/ /bins/; do echo "$SITE_URL$p"; done) | sort -u | jq -R . | jq -s -c .)
+          echo "Sending $(echo "$URLS" | jq length) URLs for $HOST"
+          curl -s -o /dev/null -w 'IndexNow: %{http_code}\n' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"$HOST\",\"key\":\"30608b6e83ba98678016de2c9d1640b8\",\"keyLocation\":\"$SITE_URL/30608b6e83ba98678016de2c9d1640b8.txt\",\"urlList\":$URLS}"
 
       - name: Not published
         if: env.CF_TOKEN == ''

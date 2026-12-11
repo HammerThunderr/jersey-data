@@ -48,7 +48,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
 STATE_PATH = Path(os.environ.get("STATE_PATH", ROOT / "state" / "alerts_state.json"))
-SITE = os.environ.get("SITE_URL", "https://jersey-now.pages.dev").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://jersey.hammerlabs.app").rstrip("/")
 FROM = os.environ.get("ALERTS_FROM", "alerts@hammerlabs.app")
 REPLY_TO = "hammerpunch786@gmail.com"
 DRY = os.environ.get("ALERTS_DRY_RUN") == "1"
