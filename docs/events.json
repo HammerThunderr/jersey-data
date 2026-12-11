@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-10T21:04:39.588362+00:00",
+ "lastUpdated": "2026-12-11T22:10:45.117408+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 127,
+ "totalCount": 129,
  "events": [
   {
    "id": "66365",
@@ -17675,43 +17675,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/future-festive-winter-market/"
   },
   {
-   "id": "79197",
-   "slug": "sip-shop-socialise",
-   "title": "Sip, Shop & Socialise",
-   "summary": "Celebrate Christmas in Gorey with the perfect girls' night out at Beautiful Things! (We've even taken care of the transport!) This Christmas, we are taking care of all the important things so you can enjoy fizz, food and fashion with friends as well as a fun, festive shopping experience,",
-   "categories": [
-    "Food & drink",
-    "Seasonal",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-10",
-     "start": "17:30",
-     "end": "21:30"
-    }
-   ],
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "venue": "Beautiful Things",
-   "address": "Gorey Coast Road, JE3 6EU",
-   "parish": "St Martin",
-   "lat": 49.1971791,
-   "lng": -2.0298527,
-   "priceFrom": 58.5,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.eventbrite.com/e/sip-sup-and-socialise-christmas-shopping-beautiful-things-tickets-2003197859723?aff=ebdssbdestsearch",
-   "organiser": "",
-   "phone": "+44 (0) 7797752232",
-   "bus": [],
-   "facilities": [
-    "Indoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794304990/Listings/Beautiful%20Things%20Gorey/146916146922_141324141367_bam01462-2.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/sip-shop-socialise/"
-  },
-  {
    "id": "79430",
    "slug": "father-christmas-experience",
    "title": "Father Christmas Experience",
@@ -18937,6 +18900,48 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-lunch/"
   },
   {
+   "id": "79838",
+   "slug": "boxing-day-motown-disco",
+   "title": "Boxing Day - Motown Disco",
+   "summary": "Looking for something to do on Boxing Day, then why not put on your dancing shoes and head on down to the Motown Disco at the Dockyard Restaurant at Havre Des Pas.",
+   "categories": [
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-26",
+     "start": "",
+     "end": ""
+    },
+    {
+     "date": "2026-12-26",
+     "start": "17:00",
+     "end": "24:00"
+    }
+   ],
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "venue": "Dockyard Restaurant",
+   "address": "Havre Des Pas, JE2 4UQ",
+   "parish": "St Helier",
+   "lat": 49.1766241,
+   "lng": -2.1036289,
+   "priceFrom": 0.0,
+   "priceTo": null,
+   "booking": false,
+   "website": "https://marinametrojersey",
+   "organiser": "Marina Metro Hotel x Dockyard Restaurant",
+   "phone": "+44 (0) 7700 720100",
+   "bus": [
+    "1"
+   ],
+   "facilities": [
+    "Indoor"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796980115/Listings/Marina%20Metro%20Hotel/150262150259_bar.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/boxing-day-motown-disco/"
+  },
+  {
    "id": "78833",
    "slug": "boxing-day-afternoon-tea",
    "title": "Boxing Day Afternoon Tea",
@@ -19062,6 +19067,46 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796809632/Listings/150169150170_ocl.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/festive-family-fun-day/"
+  },
+  {
+   "id": "79834",
+   "slug": "new-years-eve-gala-dinner-party",
+   "title": "New Years Eve Gala Dinner Party",
+   "summary": "Welcome the New Year in spectacular style with Dinner and Dancing at the Dockyard Restaurant in Havre Des Pas, hosted by Elvis Tribute Artist.",
+   "categories": [
+    "Food & drink",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "start": "18:00",
+     "end": "01:00"
+    }
+   ],
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "venue": "Dockyard Restaurant",
+   "address": "Marina Metro Hotel, JE2 4UL",
+   "parish": "St Helier",
+   "lat": 49.1766241,
+   "lng": -2.1036289,
+   "priceFrom": 61.0,
+   "priceTo": 110.0,
+   "booking": true,
+   "website": "https://marinametrojersey",
+   "organiser": "Marina Metro Hotel x Dockyard Restaurant",
+   "phone": "+44 (0) 07700720100",
+   "bus": [
+    "1"
+   ],
+   "facilities": [
+    "Indoor",
+    "Family friendly",
+    "Catering"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796979956/Listings/Marina%20Metro%20Hotel/150272150266_party.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-gala-dinner-party/"
   },
   {
    "id": "79432",
@@ -21179,6 +21224,45 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/turkey-buster-walk/"
   },
   {
+   "id": "79836",
+   "slug": "new-years-day-party",
+   "title": "New Years Day Party",
+   "summary": "New Year, New Day, New Party!! Yes another great party with live music and great food awaits you in the Dockyard Restaurant! 🎉🪩",
+   "categories": [
+    "Food & drink",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-01-01",
+     "start": "17:00",
+     "end": "01:00"
+    }
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "venue": "Dockyard Restaurant",
+   "address": "Marina Metro Hotel, JE2 4UL",
+   "parish": "St Helier",
+   "lat": 49.1766241,
+   "lng": -2.1036289,
+   "priceFrom": 45.0,
+   "priceTo": 110.0,
+   "booking": true,
+   "website": "https://marinametrojersey",
+   "organiser": "Marina Metro Hotel x Dockyard Restaurant",
+   "phone": "+44 (0) 7700 720100",
+   "bus": [
+    "1"
+   ],
+   "facilities": [
+    "Indoor",
+    "Catering"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796980070/Listings/Marina%20Metro%20Hotel/150279150259_bar.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-day-party/"
+  },
+  {
    "id": "78995",
    "slug": "jack-and-the-beanstalk-relaxed-performance",
    "title": "Jack and the Beanstalk – Relaxed Performance",
@@ -22118,6 +22202,42 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/facing-now/"
   },
   {
+   "id": "79840",
+   "slug": "salome-jordania-piano-recital",
+   "title": "Salome Jordania - Piano Recital",
+   "summary": "Moments Musicaux Jersey is delighted to welcome acclaimed young Georgian pianist Salome Jordania to Jersey for an evening of outstanding music.\nProgramme:\n🎼Ludwig van Beethoven – Piano Sonata No. 30 in E major, Op. 109\n🎼Robert Schumann – Arabesque in C major, Op. 18\n🎼Johannes Brahms – Piano Sonata No. 3 in F minor, Op. 5",
+   "categories": [
+    "Arts & cultural",
+    "Music"
+   ],
+   "dates": [
+    {
+     "date": "2027-01-30",
+     "start": "19:00",
+     "end": "20:20"
+    }
+   ],
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "venue": "St Helier Parish Church",
+   "address": "Church Street, JE2 3NN",
+   "parish": "St Helier",
+   "lat": 49.1836743,
+   "lng": -2.1062197,
+   "priceFrom": 15.0,
+   "priceTo": 20.0,
+   "booking": true,
+   "website": "https://www.eventbrite.co.uk/e/salome-jordania-piano-recital-moments-musicaux-jersey-tickets-2005932007633",
+   "organiser": "Moments Musicaux Jersey",
+   "phone": "+44 (0) 7829 893095",
+   "bus": [],
+   "facilities": [
+    "Indoor"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796980769/Listings/Moments%20Musicaux%20Jersey/150239150236_1d646d3d-23c5-4fcd-965c-45d743b8739d.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/salome-jordania-piano-recital/"
+  },
+  {
    "id": "79402",
    "slug": "cake-cabaret",
    "title": "Cake & Cabaret",
@@ -22426,253 +22546,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793202448/Listings/Music%20In%20Action/147703147700_2027-02-05-banner-1.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/vivaldi-four-seasons-classics-with-the-jco/"
-  },
-  {
-   "id": "57728",
-   "slug": "live-music-at-coast-bar-bistro",
-   "title": "Live Music at Coast Bar & Bistro",
-   "summary": "Enjoy live music every Friday from 8-10pm at Coast Bar & Bistro at the Ommaroo Hotel! Each week we welcome one of our talented musical partners to entertain you. Covering a range of easy listening genres, come along and enjoy music from Melody Man, Natasha Wilson Duo, Ben Taylor or Ant Noel. Explore our website for more info on performers.",
-   "categories": [
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2027-02-05",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-02-12",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-02-19",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-03-05",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-03-12",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-03-19",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-03-26",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-04-02",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-04-09",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-04-16",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-04-23",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-04-30",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-05-07",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-05-14",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-05-21",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-05-28",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-06-04",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-06-11",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-06-18",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-06-25",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-07-02",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-07-09",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-07-16",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-07-23",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-07-30",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-08-06",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-08-13",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-08-20",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-08-27",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-09-03",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-09-10",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-09-17",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-09-24",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-10-01",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-10-08",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-10-15",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-10-22",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-10-29",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-11-05",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-11-12",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-11-19",
-     "start": "20:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2027-11-26",
-     "start": "20:00",
-     "end": "22:00"
-    }
-   ],
-   "start": "2027-02-05",
-   "end": "2027-11-26",
-   "venue": "Ommaroo Hotel",
-   "address": "Havre des Pas, JE2 4UL",
-   "parish": "St Helier",
-   "lat": 49.1775231,
-   "lng": -2.0993843,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "http://www.ommaroo.com",
-   "organiser": "Coast Bar &amp; Bistro",
-   "phone": "+44 (0) 1534 723493",
-   "bus": [
-    "1",
-    "1A"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Catering",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796039731/Listings/Ommaroo%20Hotel/107088107076_live-music-image.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/live-music-at-coast-bar-bistro/"
   },
   {
    "id": "79396",
