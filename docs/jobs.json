@@ -1,23 +1,23 @@
 {
  "success": true,
- "lastUpdated": "2026-12-11T04:29:25.301657+00:00",
+ "lastUpdated": "2026-12-11T22:03:50.163596+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 280,
+ "totalCount": 267,
  "categories": {
   "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 13,
+  "Apprentices & Trainees": 12,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 59,
-  "Building & Construction": 32,
+  "Banking, Finance Legal & Insurance": 56,
+  "Building & Construction": 28,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 16,
-  "Education & Childcare": 11,
+  "Education & Childcare": 9,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 8,
-  "Health & Social Care": 45,
+  "Health & Social Care": 43,
   "Hospitality & Catering": 41,
-  "IT & Communication": 9,
+  "IT & Communication": 8,
   "Marketing, Advertising & Media": 3,
   "Retail, Sales, Warehouse & Fulfilment": 17,
   "Secretarial & Administrative": 2,
@@ -157,18 +157,6 @@
    "description": "This role is suited to someone with strong administrative and organisational skills who enjoys liaising with clients and working across departments. You will be responsible for the co-ordination and administration of meetings, private parties, baby showers, afternoon tea parties and other functions and events.\nMain duties to include processing and converting incoming meeting and event enquiries, liaising with clients to establish their requirements, preparing function sheets and communicating all relevant information to the appropriate departments regarding room set-up, menus and service requirements.\nYou will also assist with the administration of Food and Beverage promotions, events and general departmental paperwork.You will have a very good standard of English, both spoken and written, with strong communication, administrative and customer service skills."
   },
   {
-   "jobId": "150687",
-   "title": "Cyber Security Architect",
-   "employer": "BDO Limited",
-   "category": "IT & Communication",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150687",
-   "description": "This role sets the security direction for the Group's clients, designing secure, resilient and scalable technology environments across on-premises, hybrid and multi-cloud estates. Experience with Zero Trust and defence-in-depth principles are highly desirable. This is a varied and demanding role and candidates will be expected to contribute to the practical and hands on execution of designs and decisions; this will include some configuration and implementation work.\nCandidates will be expected to work with client leadership, third party Security Operations Centres, engineering and infrastructure teams, and third-party partners. The role also gives expert guidance on incident response, data protection, identity and privileged access, and the responsible adoption of emerging technologies such as AI, and mentors engineers to embed security best practice."
-  },
-  {
    "jobId": "150686",
    "title": "Cyber Security Architect",
    "employer": "C5 Alliance Limited",
@@ -226,7 +214,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150682",
-   "description": "3D Events is looking for an enthusiastic, organised Assistant Event Manager to join our team. This entry-level role suits someone starting out in events, or moving across from hospitality, tourism, sport, marketing or customer service.\nSupported by an experienced team, you'll help plan and deliver sporting, community, corporate and charity events across Jersey. You'll work with clients, venues and suppliers, coordinate logistics, support event marketing and be on site on event days. As your confidence grows, you'll take ownership of smaller events.\nPermanent, 37.5 hours per week with flexibility for events. Salary negotiable.\nApplicants must have the right to work in Jersey and be island-based, as we can't offer visa sponsorship."
+   "description": "3D Events is looking for an enthusiastic, organised Assistant Event Manager to join our team. This entry-level role suits someone starting out in events, or moving across from hospitality, tourism, sport, marketing or customer service.\nSupported by an experienced team, you'll help plan and deliver sporting, community, corporate and charity events across Jersey. You'll work with clients, venues and suppliers, coordinate logistics, support event marketing and be on site on event days. As your confidence grows, you'll take ownership of smaller events.\nTo apply, email your CV and a cover letter to enquiries@3d-events.co.uk by Friday 18 December 2026."
   },
   {
    "jobId": "150681",
@@ -2089,30 +2077,6 @@
    "description": "The Assistant Administrator will support the line manager and other colleagues to achieve the financial, strategic and marketing objectives of the Private Client Services (PCS) division, through the effective delivery of the agreed BD and Marketing programme\nThis role will provide BD and marketing services to the PCS client team (including any designated ‘finders’) in all jurisdictions and across all PCS service lines and sectors, including JTC Private Office.\nThis is a fantastic entry-level marketing opportunity with a wide range of responsibilities, support and opportunities for growth.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3084?c=jtcgroup"
   },
   {
-   "jobId": "150516",
-   "title": "Registered Nurse",
-   "employer": "Lakeside Care Home (Barchester)",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£27.00 p/h",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150516",
-   "description": ""
-  },
-  {
-   "jobId": "150515",
-   "title": "Warehouse Operative Rue Des Pres",
-   "employer": "Pentagon Builders Merchant",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150515",
-   "description": ""
-  },
-  {
    "jobId": "150514",
    "title": "Head Chef",
    "employer": "Durrell Wildlife Conservation Trust",
@@ -2159,42 +2123,6 @@
    "posted": "2026-11-27",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150508",
    "description": "Responsible for the day-to-day operation of the hotel laundry, ensuring all linen, towels, uniforms and guest laundry are cleaned and presented to a high standard.\nKey Responsibilities:\nSort, wash, dry, iron and fold laundry.\nOperate laundry machinery safely and correctly.\nCheck linen for stains, damage and wear.\nMaintain clean linen stocks and organised storage.\nProcess guest laundry with care and accuracy.\nKeep laundry areas clean, tidy and hygienic.\nFollow health, safety and hygiene procedures.\nWork effectively with housekeeping and other departments.\nRequirements: Reliable, hardworking and organised, with good attention to detail. Previous laundry experience desirable but not essential. Ability to work in a team and undertake physical duties."
-  },
-  {
-   "jobId": "150507",
-   "title": "Wealth Manager",
-   "employer": "HSBC Bank",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150507",
-   "description": ""
-  },
-  {
-   "jobId": "150506",
-   "title": "Premier Relationship Manager",
-   "employer": "HSBC Bank",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150506",
-   "description": ""
-  },
-  {
-   "jobId": "150505",
-   "title": "Premier Wealth Relationship Manager",
-   "employer": "HSBC Bank",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150505",
-   "description": ""
   },
   {
    "jobId": "150504",
@@ -2521,18 +2449,6 @@
    "description": "About the role\nKitchen Assistant\nFull time hours working alternate weekends\n£14.10 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nAre you a passionate and a fast learner, looking for a place where you can grow in hospitality? We have a great opportunity for a Kitchen Assistant so why not get in touch!\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
   },
   {
-   "jobId": "150450",
-   "title": "Health Care Assistant",
-   "employer": "4 Health Home Care Agency Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£600.00 p/w",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150450",
-   "description": ""
-  },
-  {
    "jobId": "150447",
    "title": "Team Leader Care",
    "employer": "L'Hermitage Care Centre",
@@ -2639,18 +2555,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150429",
    "description": "Voisins Café is seeking a friendly, reliable and experienced Assistant Chef to join the team. You will:\n- Prepare and cook menu items to agreed recipes and presentation standards\n- Plan daily preparation and organise kitchen tasks to support efficient service\n- Ensure all food is fresh, correctly stored, clearly labelled and prepared safely\n- Maintain high standards of cleanliness and hygiene across the kitchen and food preparation areas\n- Monitor stock levels, rotate ingredients appropriately and support ordering where required\n- Assist with the development of new menu items, seasonal specials\n- Comply with food safety, allergen, health and sanitation requirements at all times.\n- Work calmly and efficiently during busy service periods\n- Have previous experience as an Assistant Chef, Cook or kitchen professional in a café, restaurant or similar food service environment"
-  },
-  {
-   "jobId": "150424",
-   "title": "Sport Development Officer (Workforce)",
-   "employer": "Jersey Sport",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£45,000 p/a",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150424",
-   "description": ""
   },
   {
    "jobId": "150423",
@@ -2881,18 +2785,6 @@
    "description": "Are you an inspiring Store Manager looking for your next challenge? Join Vision Express, part of the global EssilorLuxottica group, and lead a team delivering exceptional customer experiences while working with leading brands including Ray-Ban, Meta, Oakley, Prada and Nuance.\nWhat You’ll Do\n• Lead, coach and develop a high-performing retail team\n• Deliver outstanding customer service and create memorable experiences\n• Drive store performance, sales growth and key business objectives\n• Support the delivery of eye care services using the latest optical technology\n• Ensure your store is operationally excellent, compliant and customer focused\nEarn More at Vision Express\nAs a Store Manager, you'll benefit from a competitive bonus scheme that rewards strong store performance. Your leadership has a direct impact on results, customer experience and earnings."
   },
   {
-   "jobId": "150365",
-   "title": "SEND Parent Carer Collective Lead",
-   "employer": "Happy Heroes",
-   "category": "Education & Childcare",
-   "contract": ", Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150365",
-   "description": ""
-  },
-  {
    "jobId": "150364",
    "title": "Finance Administrator (Fixed Term Contract)",
    "employer": "Grant Thornton Limited",
@@ -2939,42 +2831,6 @@
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150357",
    "description": "**Please ensure that you have the correct right to work documents**\n** Candidates must be fully flexible with hours**\n**Candidates must be over 18 as this is a supervisory role**\nWe are seeking a reliable and motivated Food Store Supervisor to support the day-to-day running of our St Brelade store. The successful candidate will lead by example, supervise staff on shift, ensure excellent customer service, and maintain high standards of food safety, cleanliness, and stock control. This role involves opening and closing the store, handling customer queries, supporting team performance, and ensuring all procedures are followed efficiently in a fast-paced retail food environment."
-  },
-  {
-   "jobId": "150354",
-   "title": "Trade Counter Supervisor - West",
-   "employer": "Pentagon Builders Merchant",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150354",
-   "description": ""
-  },
-  {
-   "jobId": "150353",
-   "title": "Trade Counter Assistant - Rue Des Pres",
-   "employer": "Pentagon Builders Merchant",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150353",
-   "description": ""
-  },
-  {
-   "jobId": "150352",
-   "title": "Bathroom Design Consultant - The Design Studio",
-   "employer": "Pentagon Builders Merchant",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150352",
-   "description": ""
   },
   {
    "jobId": "150351",
@@ -3109,18 +2965,6 @@
    "description": "As a Senior Carer you will provide high quality, safe, appropriate care to residents. You will promote Barchester’s ‘Whole Home Approach’ to care delivery within our Care and Life Enrichment framework. In addition, you will focus on delivering good and outstanding care to residents and contributing to continuous improvement of services"
   },
   {
-   "jobId": "150302",
-   "title": "Domestic cleaner",
-   "employer": "Magic Marcia Cleaning",
-   "category": "Apprentices & Trainees",
-   "contract": ",",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-11-15",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150302",
-   "description": ""
-  },
-  {
    "jobId": "150298",
    "title": "Healthcare Assistant",
    "employer": "Orchid Care Services Ltd",
@@ -3155,18 +2999,6 @@
    "posted": "2026-11-14",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150293",
    "description": "Socrates Architects, St Helier\nFlexible hours, contract and salary\nA senior technical position is open in the studio.\nThe role covers technical design, Building Control, tender and construction, with real responsibility and a high degree of independence.\nIt suits an experienced technician or technologist with sound knowledge of construction, detailing and the Jersey Building Bye-laws.\nWe work in Revit. Experience is welcome but not essential, as training is provided.\nHours, contract and salary are flexible and open to discussion.\nTo apply, send your CV and examples of your technical work to studio@socratesarchitects.com. Informal conversations are welcome, and all enquiries are treated in confidence.\nApplicants must be entitled to work in Jersey."
-  },
-  {
-   "jobId": "150281",
-   "title": "Business Advisory Trainee (2027 Intake)",
-   "employer": "Grant Thornton Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-13",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150281",
-   "description": ""
   },
   {
    "jobId": "150144",
@@ -3299,6 +3131,18 @@
    "posted": "2026-07-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145679",
    "description": "Indian Chef : Responsible for preparing authentic Indian dishes using traditional techniques and spices. Duties include menu preparation, cooking, portion control, maintaining food hygiene standards, and ensuring consistent quality.\nItalian Chef: Prepares traditional Italian cuisine including pasta, pizza, and sauces. Responsible for food preparation, cooking, stock control, kitchen hygiene, and maintaining consistent taste and presentation.\nTurkish / Grill Chef: Specialist in grilled meats, kebabs, and Turkish dishes. Handles marination, grilling, food preparation, temperature control, and ensures hygiene and quality standards are maintained.\nContinental Chef :Prepares a range of Continental dishes following standard recipes. Responsible for food preparation, cooking, presentation, kitchen cleanliness, and compliance with food safety regulations."
+  },
+  {
+   "jobId": "147501",
+   "title": "Data & AI Senior Consultant",
+   "employer": "C5 Alliance Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-05-14",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=147501",
+   "description": "As a Senior Data and AI Consultant, you will be an integral member of our Data and AI practice, responsible for the high-quality delivery of modern data platforms and AI solutions. You will lead client engagements end-to-end: shaping requirements, designing architectures, guiding build teams, and ensuring solutions are secure, well-governed, and ready for production. You will combine strong engineering fundamentals (data modelling, integration, analytics) with practical Generative AI delivery (for example, retrieval-augmented generation), and you will communicate clearly with both technical and non-technical stakeholders."
   },
   {
    "jobId": "146325",
