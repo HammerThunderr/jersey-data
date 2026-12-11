@@ -222,8 +222,21 @@ def _num(s):
 
 def _main_text(html):
     html = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
-    html = re.sub(r"<(footer|nav)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
+    # Site menus and search boxes list every property type ("Apartments,
+    # Houses, ..."), which made most listings look like apartments.
+    html = re.sub(r"<(footer|nav|form|select)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
     return common.clean(html)
+
+
+def _first_type(s):
+    """The property type mentioned first in s (the longest one wins a tie,
+    so "semi-detached" beats "detached")."""
+    best = None
+    for t in PROPERTY_TYPES:
+        m = re.search(rf"\b{t}s?\b", s)
+        if m and (best is None or m.start() < best[0] or (m.start() == best[0] and len(t) > len(best[1]))):
+            best = (m.start(), t)
+    return best[1] if best else None
 
 
 BAD_ADDRESS = re.compile(r"^(£|\d[\d,]*$|key details|sold by|property (details|search)|home$|mortgage)|\b(for sale|to rent|to let|for rent)\b", re.I)
@@ -299,8 +312,10 @@ def parse(html, url, kind, agent=""):
         m = re.search(r"(\d+)\s*bath(?:room)?s?\b", low)
         info["baths"] = int(m.group(1)) if m and 0 < int(m.group(1)) < 15 else None
 
-    ptype = next((t for t in PROPERTY_TYPES if re.search(rf"\b{t}\b", head.lower())), None) or \
-        next((t for t in PROPERTY_TYPES if re.search(rf"\b{t}\b", low)), None)
+    # The title first; otherwise the description, starting from the heading.
+    body = text.lower()
+    at = body.find(h1.lower()[:40]) if h1 else -1
+    ptype = _first_type(head.lower()) or _first_type(body[at if at > 0 else 0:][:2500])
     # Housing status and sale status: only close to the title or the price, so
     # a site-wide search filter ("First time buyer") isn't mistaken for it.
     near = head.lower()
