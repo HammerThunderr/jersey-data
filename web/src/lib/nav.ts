@@ -27,6 +27,7 @@ const ALL: Section[] = [
   { key: 'jobs', title: 'Jobs', subtitle: 'Private sector vacancies', icon: 'work', color: '#1E88E5', href: '/jobs/', group: 'work' },
   { key: 'govJobs', title: 'Gov Jobs', subtitle: 'Government of Jersey', icon: 'account_balance', color: '#3949AB', href: '/gov-jobs/', group: 'work' },
   { key: 'property', title: 'Property', subtitle: 'Buy & rent', icon: 'home_work', color: '#6D4C41', href: '/property/', group: 'work' },
+  { key: 'cars', title: 'Cars', subtitle: 'Used cars for sale', icon: 'directions_car', color: '#455A64', href: '/cars/', group: 'work' },
   { key: 'alerts', title: 'Email Alerts', subtitle: 'New jobs, homes & events', icon: 'notifications', color: '#F57C00', href: '/my/', group: 'work' },
   { key: 'volunteer', title: 'Volunteer', subtitle: 'Give back', icon: 'volunteer_activism', color: '#43A047', href: '/volunteer/', group: 'work' },
   { key: 'bookmarks', title: 'Saved', subtitle: 'Your saved jobs & homes', icon: 'bookmark', color: '#00897B', href: '/bookmarks/', group: 'work' },
