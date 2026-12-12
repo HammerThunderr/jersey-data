@@ -18,3 +18,6 @@ jobs:
           echo "Sitemap: $(curl -s -o /dev/null -w '%{http_code}' https://jersey.hammerlabs.app/sitemap.xml)"
           echo "Key:     $(curl -s -w ' %{http_code}' https://jersey.hammerlabs.app/30608b6e83ba98678016de2c9d1640b8.txt)"
           dig +short jersey.hammerlabs.app | head -3
+          echo "Jersey cars: $(curl -s https://jersey.hammerlabs.app/cars/ | grep -o '[0-9,]* used cars from [0-9]* Jersey dealers' | head -1)"
+          echo "Manx cars:   $(curl -s https://manxone.hammerlabs.app/cars/ | grep -o '[0-9,]* used cars from [0-9]* Isle of Man dealers' | head -1)"
+          echo "Manx nav:    $(curl -s https://manxone.hammerlabs.app/ | grep -c 'href="/cars/"')"
