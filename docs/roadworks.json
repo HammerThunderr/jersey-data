@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-11T11:06:25.449353+00:00",
+ "lastUpdated": "2026-12-12T04:28:33.187381+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -17,20 +17,6 @@
    "promoter": "GoJ Engineering and Development",
    "contractor": "Brenwal",
    "description": "Traffic will be restricted One-Way Westbound during works to change the entrance layout for busses entering the Liberation Station. Eastbound traffic diverted via La Route de la Liberation. Liberation Station will remain operational as usual."
-  },
-  {
-   "title": "St.Martin - La Rue de la Genestiere - Between La Grande Route de Faldouet and La Verte Rue",
-   "parish": "St Martin",
-   "road": "La Rue de la Genestiere",
-   "where": "Between La Grande Route de Faldouet and La Verte Rue",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Road Patching",
-   "contractor": "Jsy Rd Driveway Repairs",
-   "description": "Road closed for essential carriageway repairs. Diversion routes posted. Please allow extra time for your journey."
   },
   {
    "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
@@ -61,18 +47,18 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
-   "parish": "St Lawrence",
-   "road": "La Grande Route de St Laurent",
-   "where": "Between La Verte Rue and La Rue de Bas",
+   "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
+   "parish": "St Helier",
+   "road": "La Route de St Aubin",
+   "where": "Between King George V Homes and St Aubin's Road",
    "type": "Delays",
    "when": "current",
-   "start": "2026-11-04",
-   "end": "2026-12-23",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Jersey Water",
-   "contractor": "Jayen",
-   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "traffic": "Lanes Reduced All Day",
+   "promoter": "JEC Street Lighting",
+   "contractor": "JEC Street Lighting",
+   "description": "Eastbound traffic will be reduced to a single lane near the JEC substation to allow a lighting column to be replaced. Please allow extra time for your journey."
   },
   {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
@@ -89,32 +75,18 @@
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
-   "title": "St.Peter - La Grande Route de St Pierre - Between La Verte Rue and La Route du Manoir",
-   "parish": "St Peter",
-   "road": "La Grande Route de St Pierre",
-   "where": "Between La Verte Rue and La Route du Manoir",
+   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
+   "parish": "St Lawrence",
+   "road": "La Grande Route de St Laurent",
+   "where": "Between La Verte Rue and La Rue de Bas",
    "type": "Delays",
    "when": "current",
-   "start": "2026-11-16",
-   "end": "2026-12-18",
+   "start": "2026-11-04",
+   "end": "2026-12-23",
    "traffic": "Portable Signals All Day",
-   "promoter": "Hacquoil and Cook",
-   "contractor": "PSP Asphalt",
-   "description": "Temporary traffic lights will be in operation to allow a new entrance to be created for a new estate being built. Expect delays, especially at peak times."
-  },
-  {
-   "title": "Emergency Activity - St. Helier - Rouge Bouillon - Between Saville Street and Pomona Road",
-   "parish": null,
-   "road": "St. Helier",
-   "where": "Rouge Bouillon - Between Saville Street and Pomona Road",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-06",
-   "end": "2026-12-18",
-   "traffic": "Give/Take All Day",
-   "promoter": "Island Energy",
-   "contractor": "Island Energy",
-   "description": "Traffic will be controlled under Stop/Go boards at peak times to allow IEG to repair their infrastructure. Delays are expected, please use alternative routes where possible."
+   "promoter": "Jersey Water",
+   "contractor": "Jayen",
+   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
   },
   {
    "title": "Trinity - La Route d`Ebenezer - Between L'Allee and La Rue Guerdain",
@@ -131,20 +103,6 @@
    "description": "The road will be closed by the Honorary Police from 5:30pm to 7:30pm to facilitate the Trinity Primary School Carol Service at Ebenezer Chapel. Diversion routes posted. Please allow extra time for your journey."
   },
   {
-   "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
-   "parish": "St Helier",
-   "road": "La Route de St Aubin",
-   "where": "Between King George V Homes and St Aubin's Road",
-   "type": "Delays",
-   "when": "future",
-   "start": "2026-12-12",
-   "end": "2026-12-14",
-   "traffic": "Lanes Reduced All Day",
-   "promoter": "JEC Street Lighting",
-   "contractor": "JEC Street Lighting",
-   "description": "Eastbound traffic will be reduced to a single lane near the JEC substation to allow a lighting column to be replaced. Please allow extra time for your journey."
-  },
-  {
    "title": "St.Helier - Rouge Bouillon - Between Palmyra Road and Drury Lane",
    "parish": "St Helier",
    "road": "Rouge Bouillon",
@@ -157,6 +115,20 @@
    "promoter": "JLM Tree Surgery",
    "contractor": "JLM Tree Surgery",
    "description": "Traffic will be controlled using Stop/Go boards at peak times to facilitate the re-pollarding of a row of trees. Delays are expected, and motorists are advised to use alternative routes where possible."
+  },
+  {
+   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
+   "parish": "St Clement",
+   "road": "La Grande Route de St Clement",
+   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
+   "type": "Delays",
+   "when": "future",
+   "start": "2026-12-19",
+   "end": "2027-01-02",
+   "traffic": "Portable Signals All Day",
+   "promoter": "GoJ Drainage Maintenance and Callouts",
+   "contractor": "Drain-It",
+   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
   }
  ]
 }
