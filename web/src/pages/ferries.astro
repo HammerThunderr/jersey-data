@@ -2,12 +2,14 @@
 import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
 import Icon from '../components/Icon.astro';
+import WeatherWarnings from '../components/WeatherWarnings.astro';
 ---
 <Layout title="Jersey Ferry Arrivals and Departures" description="Live Jersey harbour arrivals and departures: Condor and French ferries, delays and cancellations." section="ferries">
   <PageHead title="Ferries" sub="Live sailings at St Helier Harbour" icon="directions_boat">
     <span slot="meta" id="updated">Loading…</span>
   </PageHead>
   <div class="wrap narrow">
+    <WeatherWarnings note="Check with Condor or your ferry operator before you travel." />
     <div class="chips" id="tabs">
       <button class="chip" type="button" data-tab="DEPARTURE" aria-pressed="true">Departures</button>
       <button class="chip" type="button" data-tab="ARRIVAL" aria-pressed="false">Arrivals</button>

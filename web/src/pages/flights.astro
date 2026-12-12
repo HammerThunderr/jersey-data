@@ -2,12 +2,14 @@
 import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
 import Icon from '../components/Icon.astro';
+import WeatherWarnings from '../components/WeatherWarnings.astro';
 ---
 <Layout title="Jersey Airport Arrivals and Departures" description="Live Jersey Airport arrivals and departures: times, delays and cancellations, updated every minute." section="flights">
   <PageHead title="Flights" sub="Live Jersey Airport arrivals and departures" icon="flight_takeoff">
     <span slot="meta" id="updated">Loading…</span>
   </PageHead>
   <div class="wrap narrow">
+    <WeatherWarnings note="Check with your airline before you travel." />
     <div class="chips" id="tabs">
       <button class="chip" type="button" data-tab="dep" aria-pressed="true"><Icon name="flight_takeoff" /> Departures</button>
       <button class="chip" type="button" data-tab="arr" aria-pressed="false"><Icon name="flight_land" /> Arrivals</button>

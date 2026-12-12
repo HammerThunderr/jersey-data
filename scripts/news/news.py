@@ -14,10 +14,13 @@ import common  # noqa: E402
 FEEDS = [
     {"source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/europe/jersey/rss.xml"},
     {"source": "Jersey Evening Post", "url": "https://jerseyeveningpost.com/news/feed/"},
-    {"source": "Bailiwick Express", "url": "https://www.bailiwickexpress.com/feed/",
-     # covers both islands: keep Jersey stories only
-     "keep": lambda link, cats: "-je/" in link or "jsy" in " ".join(cats).lower() or "jersey" in " ".join(cats).lower(),
-     "drop": lambda link, cats: "-ge/" in link},
+    # Bailiwick Express covers both islands and its main feed is mostly
+    # Guernsey. Its Jersey "News" category (id 2) via the WordPress API gives
+    # 20 stories; the category feed (10) is the fallback.
+    {"source": "Bailiwick Express", "wp": "https://www.bailiwickexpress.com/wp-json/wp/v2/posts?categories=2&per_page=20"
+     "&_fields=date_gmt,link,title,excerpt,jetpack_featured_media_url",
+     "url": "https://www.bailiwickexpress.com/category/news/feed/",
+     "drop": lambda link, cats: "/news-ge/" in link},
     {"source": "Channel 103", "url": "https://www.channel103.com/news/jersey/feed.xml"},
     {"source": "Government of Jersey", "url": "https://www.gov.je/RSSFeeds/RSSNews.rss"},
 ]
@@ -39,8 +42,40 @@ def _image(item):
     return m.group(1).replace("&amp;", "&") if m else ""
 
 
+def read_wp(feed):
+    res = common.get(feed["wp"])
+    try:
+        posts = res.json() if res else []
+    except ValueError:
+        posts = []
+    out = []
+    for p in posts if isinstance(posts, list) else []:
+        link = (p.get("link") or "").split("?")[0]
+        title = common.clean((p.get("title") or {}).get("rendered", ""))
+        if not link or not title or (feed.get("drop") and feed["drop"](link, [])):
+            continue
+        summary = common.clean((p.get("excerpt") or {}).get("rendered", ""))
+        summary = re.sub(r"\s*The post .* appeared first on .*$", "", summary).strip()
+        out.append({
+            "title": title,
+            "summary": summary[:280],
+            "link": link,
+            "source": feed["source"],
+            "published": p["date_gmt"][:19] + "+00:00",
+            "image": p.get("jetpack_featured_media_url") or "",
+        })
+    print(f"  {feed['source']} (API): {len(out)}")
+    return out
+
+
 def read(feed):
-    res = common.get(feed["url"])
+    if feed.get("wp"):
+        got = read_wp(feed)
+        if got:
+            return got
+    # cache-buster: some feeds are served stale from a cache
+    url = feed["url"] + ("&" if "?" in feed["url"] else "?") + "t=" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
+    res = common.get(url) or common.get(feed["url"])
     if not res:
         return []
     xml = res.content.decode("utf-8", "replace")

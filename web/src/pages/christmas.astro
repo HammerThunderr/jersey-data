@@ -5,42 +5,99 @@ import Icon from '../components/Icon.astro';
 import { load } from '../lib/data';
 import { dateLabel, type JeEvent } from '../lib/events';
 import { fmtDate, isoDay } from '../lib/format';
+import { SEASON, stHelierBins, hospitalPharmacy, libertyBus } from '../data/christmas';
 
 const today = isoDay();
 const y = Number(today.slice(0, 4)) - (today.slice(5, 7) === '01' ? 1 : 0);
-const rx = /christmas|xmas|festive|santa|carol|nativity|panto|advent|new year|hogmanay|winter wonder|mince pie|yule|boxing day/i;
+const rx = /\b(christmas|xmas|festive|santa|carols?|nativity|panto(?:mime)?s?|advent|new year'?s?|hogmanay|winter wonderland|mince pies?|yule|boxing day|chrimbo|turkey)\b/i;
+// Only events on during the festive season (mid-November to Twelfth Night):
+// "festive" in the blurb of a July festival doesn't make it a Christmas event.
+const seasonFrom = `${y}-11-15`;
+const seasonTo = `${y + 1}-01-06`;
 const events = ((load<any>('events.json')?.events ?? []) as JeEvent[])
-  .filter((e) => e.end >= today && rx.test(`${e.title} ${e.summary} ${(e.categories || []).join(' ')}`))
+  .filter((e) => e.end >= today && e.dates.some((d) => d.date >= today && d.date >= seasonFrom && d.date <= seasonTo))
+  .filter((e) => rx.test(`${e.title} ${e.summary} ${(e.categories || []).join(' ')}`))
   .slice(0, 40);
 const hols = (load<any>('bank_holidays.json')?.holidays ?? []).filter((h: any) => h.date >= `${y}-12-01` && h.date <= `${y + 1}-01-31`);
+const lastDay = (e: JeEvent) => e.dates.map((d) => d.date).sort().at(-1) ?? e.end;
+// Pharmacies that open on Sundays (27 Dec and 3 Jan fall on Sundays this year)
+const sundayPharmacies = ((load<any>('pharmacies.json')?.pharmacies ?? []) as any[])
+  .filter((p) => p.hours?.sunday?.length)
+  .map((p) => ({ name: p.name, parish: p.parish, phone: p.phone, hours: p.hours.sunday.map(([a, b]: string[]) => `${clock(a)} to ${clock(b)}`).join(', ') }));
+function clock(hm: string) {
+  const [h, m] = hm.split(':').map(Number);
+  return `${h % 12 || 12}${m ? '.' + String(m).padStart(2, '0') : ''}${h < 12 ? 'am' : 'pm'}`;
+}
+const binDay = (d: string) => fmtDate(d, { weekday: 'short', day: 'numeric', month: 'short' });
+const binClass = (v: string) => (v === 'None' ? 'bad' : v === 'Normal' ? '' : 'warn');
+const thisSeason = y === SEASON;
+// Sundays between Christmas Eve and 3 January
+const sundays = Array.from({ length: 11 }, (_, i) => new Date(Date.UTC(y, 11, 24 + i)))
+  .filter((d) => d.getUTCDay() === 0)
+  .map((d) => fmtDate(d.toISOString().slice(0, 10), { day: 'numeric', month: 'long' }));
 ---
 <Layout title={`Christmas in Jersey ${y} – Events, Opening Hours and Holidays`} description="Christmas in Jersey: festive events, bank holidays, and what's open over Christmas and New Year — buses, bins, pharmacies and doctors." section="christmas">
   <PageHead title="Christmas" sub={`Christmas and New Year in Jersey, ${y}`} icon="celebration" />
   <div class="wrap">
-    <div class="grid two">
+    <div>
       <section class="card pad-lg">
         <h2>Bank holidays</h2>
         <div class="rows">
           {hols.map((h: any) => <div><div class="grow strong">{h.name}</div><span class="small">{fmtDate(h.date, { weekday: 'short', day: 'numeric', month: 'short' })}</span></div>)}
         </div>
       </section>
-      <section class="card pad-lg">
-        <h2>What's open</h2>
-        <ul class="small stack" style="padding-left:18px">
-          <li><strong>Bins:</strong> collection days often move over Christmas — <a href="/bins/">check your parish</a>.</li>
-          <li><strong>Buses:</strong> LibertyBus runs special timetables on the bank holidays — <a href="https://libertybus.je/" target="_blank" rel="noopener">see LibertyBus</a>.</li>
-          <li><strong>Pharmacies:</strong> few open on bank holidays — <a href="/pharmacy/">see who's open</a> and phone ahead.</li>
-          <li><strong>Doctor:</strong> out of hours, phone your own GP surgery and you'll be put through to Jersey Doctors on Call. Emergencies: <a href="tel:999">999</a>.</li>
-          <li><strong>Travel:</strong> check <a href="/flights/">flights</a> and <a href="/ferries/">ferries</a> — winter weather can bring delays.</li>
-        </ul>
-      </section>
     </div>
+    <section class="section">
+      <div class="section-title"><h2>Bins, buses and pharmacies over the holidays</h2></div>
+      <div class="grid two">
+        <section class="card pad-lg">
+          <h3><Icon name="delete" /> Bins</h3>
+          {thisSeason ? (
+            <>
+              <p class="small">St Helier's festive collections:</p>
+              <div class="table-wrap">
+                <table class="xmas-bins">
+                  <thead><tr><th>Day</th><th>Refuse</th><th>Recycling</th><th>Glass</th></tr></thead>
+                  <tbody>
+                    {stHelierBins.rows.map(([d, r, rc, g]) => (
+                      <tr><th scope="row">{binDay(d)}</th>{[r, rc, g].map((v) => <td class={binClass(v)}>{v === 'None' ? 'No collection' : v}</td>)}</tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p class="tiny muted">{stHelierBins.note} Source: <a href={stHelierBins.source} target="_blank" rel="noopener">Parish of St Helier</a>.</p>
+              <p class="small mb0">Other parishes haven't published their Christmas changes yet. <a href="/bins/">Check your parish</a> nearer the time.</p>
+            </>
+          ) : <p class="small mb0">Collection days often move over Christmas. <a href="/bins/">Check your parish</a>.</p>}
+        </section>
+        <section class="card pad-lg">
+          <h3><Icon name="local_pharmacy" /> Pharmacies</h3>
+          <p class="small"><strong>Christmas Day, Boxing Day (Mon 28 Dec) and New Year's Day:</strong> the hospital pharmacy is open {hospitalPharmacy.hours} (<a href={`tel:${hospitalPharmacy.phone.replace(/\s/g, '')}`}>{hospitalPharmacy.phone}</a>). High street pharmacies haven't published their holiday hours yet.</p>
+          <p class="small mb0"><strong>Sundays {sundays.join(' and ')}:</strong> these usually open on Sundays. Phone to check before you go.</p>
+          <div class="rows compact">
+            {sundayPharmacies.map((p) => <div><div class="grow"><div class="strong small">{p.name}</div><div class="tiny muted">{p.parish} · <a href={`tel:${p.phone.replace(/[^\d+]/g, '')}`}>{p.phone}</a></div></div><span class="small">{p.hours}</span></div>)}
+          </div>
+          <p class="tiny muted mb0">Sources: <a href={hospitalPharmacy.source} target="_blank" rel="noopener">gov.je hospital pharmacy</a> and <a href="/pharmacy/">pharmacy opening hours</a>.</p>
+        </section>
+        <section class="card pad-lg">
+          <h3><Icon name="directions_bus" /> Buses</h3>
+          <p class="small mb0">LibertyBus has published how buses will run over Christmas and New Year {y}. See <a href={libertyBus} target="_blank" rel="noopener">"Christmas & New Year Bus Services" on libertybus.je</a> before you travel. Live departures are on our <a href="/bus/">bus page</a>.</p>
+        </section>
+        <section class="card pad-lg">
+          <h3><Icon name="medical_services" /> Doctor and travel</h3>
+          <ul class="small stack mb0" style="padding-left:18px">
+            <li><strong>Doctor:</strong> out of hours, phone your own GP surgery and you'll be put through to Jersey Doctors on Call. Emergencies: <a href="tel:999">999</a>.</li>
+            <li><strong>Travel:</strong> check <a href="/flights/">flights</a> and <a href="/ferries/">ferries</a>. Winter weather can bring delays.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
     <section class="section">
       <div class="section-title"><h2>Festive events</h2><a href="/events/">All events →</a></div>
       {events.length ? (
         <div class="rows">
           {events.map((e) => (
-            <a href={`/events/${e.slug}/`}>
+            <a href={`/events/${e.slug}/`} data-last={lastDay(e)}>
               <span class="dot-ic"><Icon name="celebration" /></span>
               <div class="grow"><div class="strong">{e.title}</div><div class="tiny muted">{dateLabel(e, today)}{e.venue && ` · ${e.venue}`}</div></div>
             </a>
@@ -49,7 +106,22 @@ const hols = (load<any>('bank_holidays.json')?.holidays ?? []).filter((h: any) =
       ) : <p class="empty">No festive events listed yet. See <a href="/events/">What's On</a>.</p>}
     </section>
     <a class="card" href="https://www.jersey.com/holidays/winter/christmas-in-jersey/" target="_blank" rel="noopener"><strong>Christmas in Jersey</strong><p class="small mb0">Visit Jersey's festive guide: markets, lights, shopping and places to eat.</p></a>
-    <p class="source">Events from Visit Jersey; bank holidays from the Government of Jersey.</p>
+    <p class="source">Events from Visit Jersey; bank holidays from the Government of Jersey; bin collections from the Parish of St Helier.</p>
   </div>
 </Layout>
+<script>
+  // Drop events that finished since the page was built.
+  const t = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Jersey' }).format(new Date());
+  document.querySelectorAll<HTMLElement>('[data-last]').forEach((el) => {
+    if ((el.dataset.last || '') < t) el.remove();
+  });
+</script>
+<style>
+  .xmas-bins { width: 100%; font-size: 0.85rem; border-collapse: collapse; }
+  .xmas-bins th, .xmas-bins td { padding: 5px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  .xmas-bins thead th { font-size: 0.78rem; color: var(--text-2); }
+  .xmas-bins td.bad { color: #b71c1c; font-weight: 700; }
+  .xmas-bins td.warn { font-weight: 600; }
+  .rows.compact > * { padding: 6px 0; }
+</style>
 <style>.dot-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, #B71C1C 14%, transparent); color: #B71C1C; flex-shrink: 0; }</style>

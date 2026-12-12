@@ -30,8 +30,10 @@ const soon = ((load<any>('events.json')?.events ?? []) as JeEvent[])
   .sort((a, b) => a.next.localeCompare(b.next))
   .slice(0, 6)
   .map((x) => x.e);
-const forSale = allProps.filter((l) => l.listingType === 'sale').length;
-const toRent = allProps.filter((l) => l.listingType === 'rent').length;
+// Only homes you can still go for: not under offer, sold or let.
+const available = allProps.filter((l) => !statusLabel(l.status));
+const forSale = available.filter((l) => l.listingType === 'sale').length;
+const toRent = available.filter((l) => l.listingType === 'rent').length;
 
 const jsonld = {
   '@context': 'https://schema.org',

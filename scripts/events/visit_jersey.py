@@ -2,6 +2,7 @@
 (jersey.com). Visit Jersey collects events from venues, parishes, charities
 and organisers across the island. Every event links back to its listing."""
 
+import html
 import json
 import os
 import re
@@ -44,7 +45,7 @@ def convert(e, today):
         return None
     addr = a.get("address") or {}
     loc = a.get("map_location") or {}
-    venue = (addr.get("place_name") or a.get("display_name") or loc.get("name") or "").strip()
+    venue = html.unescape(addr.get("place_name") or a.get("display_name") or loc.get("name") or "").strip()
     address = ", ".join(x.strip() for x in (addr.get("address_line_1"), addr.get("postcode")) if x and x.strip())
     price_from = a.get("from_price")
     try:

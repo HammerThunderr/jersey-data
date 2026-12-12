@@ -92,6 +92,9 @@ const today = days[0];
     if (issued && w.now.issued) issued.textContent = `Forecast issued ${w.now.issued} · ${w.now.date}`;
     const now = document.getElementById('wx-now');
     if (now && w.now.temp) now.textContent = w.now.temp;
+  }).catch(() => {});
+  // Warnings live from Jersey Met; if that fails, the copy built into the page stays.
+  fetch('/api/wx-warnings').then((r) => (r.ok ? r.json() : Promise.reject())).then((w: any) => {
     const box = document.getElementById('wx-warnings');
     if (box && Array.isArray(w.warnings)) {
       box.innerHTML = w.warnings.map((x: any) => `<div class="notice ${/red|amber/i.test(x.colour) ? 'bad' : 'warn'}"><span class="ms" aria-hidden="true">warning</span><div><strong>${esc(x.colour)} warning: ${esc(x.type)}</strong><p class="small mb0">${esc(x.message)}</p><p class="tiny muted mb0">${esc(x.issued)}</p></div></div>`).join('');

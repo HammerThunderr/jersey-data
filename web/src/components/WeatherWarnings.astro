@@ -1,0 +1,52 @@
+---
+// Jersey Met weather warnings, shown where they matter for travel (ferries,
+// flights). Built into the page and refreshed in the browser, since
+// warnings can be issued or lifted at any time.
+import Icon from './Icon.astro';
+import { load } from '../lib/data';
+
+const { note = 'Check with your operator before you travel.' } = Astro.props;
+const warnings: any[] = load<any>('weather.json')?.warnings ?? [];
+const kind = (c: string) => (/red|amber|orange/i.test(c) ? 'bad' : 'warn');
+---
+<div class="wx-warn" data-note={note}>
+  {warnings.map((x) => (
+    <div class={`notice ${kind(x.colour)}`}>
+      <Icon name="warning" />
+      <div>
+        <strong>{x.colour} weather warning: {x.type}</strong>
+        <p class="small mb0">{x.message}</p>
+        {x.impacts?.length > 0 && <ul class="small mb0">{x.impacts.map((i: string) => <li>{i}</li>)}</ul>}
+        <p class="tiny muted mb0">Jersey Met · {x.issued}. {note} <a href="/weather/">Forecast</a></p>
+      </div>
+    </div>
+  ))}
+</div>
+<style>
+  .wx-warn ul { margin: 4px 0 2px; padding-left: 18px; }
+</style>
+<script>
+  import { getData, esc } from '../lib/client';
+  const boxes = document.querySelectorAll<HTMLElement>('.wx-warn');
+  if (boxes.length) {
+    // Live from Jersey Met through our /api/wx-warnings function; the
+    // hourly copy is the fallback.
+    fetch('/api/wx-warnings')
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .catch(() => getData<any>('weather.json'))
+      .then((w) => {
+        if (!Array.isArray(w?.warnings)) return;
+        boxes.forEach((box) => {
+          const note = box.dataset.note || '';
+          box.innerHTML = w.warnings
+            .map((x: any) => {
+              const kind = /red|amber|orange/i.test(x.colour) ? 'bad' : 'warn';
+              const impacts = (x.impacts || []).length ? `<ul class="small mb0">${x.impacts.map((i: string) => `<li>${esc(i)}</li>`).join('')}</ul>` : '';
+              return `<div class="notice ${kind}"><span class="ms" aria-hidden="true">warning</span><div><strong>${esc(x.colour)} weather warning: ${esc(x.type)}</strong><p class="small mb0">${esc(x.message)}</p>${impacts}<p class="tiny muted mb0">Jersey Met · ${esc(x.issued)}. ${esc(note)} <a href="/weather/">Forecast</a></p></div></div>`;
+            })
+            .join('');
+        });
+      })
+      .catch(() => {});
+  }
+</script>
