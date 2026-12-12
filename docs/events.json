@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-11T22:10:45.117408+00:00",
+ "lastUpdated": "2026-12-12T20:55:13.597508+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 129,
+ "totalCount": 128,
  "events": [
   {
    "id": "66365",
@@ -17806,47 +17806,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794483130/Listings/122825122837_jersey-rfc.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/jersey-rfc-home-fixtures/"
-  },
-  {
-   "id": "73211",
-   "slug": "family-day-christmas-crafts",
-   "title": "Family Day: Christmas Crafts",
-   "summary": "Kick off the festive season with our Christmas-themed ‘Family Day’ at Jersey Museum! Create beautiful cards, decorations and handmade gifts to celebrate this special time of year.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "History & Heritage",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "10:00",
-     "end": "16:00"
-    }
-   ],
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "venue": "Jersey Museum",
-   "address": "The Weighbridge, JE2 3UG",
-   "parish": "St Helier",
-   "lat": 49.1825186,
-   "lng": -2.1072614,
-   "priceFrom": 10.25,
-   "priceTo": 15.45,
-   "booking": false,
-   "website": "https://www.jerseyheritage.org/",
-   "organiser": "Jersey Heritage",
-   "phone": "+44 (0) 1534 633300",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Catering",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1771850646/Listings/Jersey%20Heritage/133139133136_5.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/family-day-christmas-crafts/"
   },
   {
    "id": "79128",
