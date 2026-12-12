@@ -1,29 +1,53 @@
 {
  "success": true,
- "lastUpdated": "2026-12-11T22:03:50.163596+00:00",
+ "lastUpdated": "2026-12-12T20:51:10.939300+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 267,
+ "totalCount": 249,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 12,
-  "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 56,
-  "Building & Construction": 28,
+  "Architecture & Design": 2,
+  "Banking, Finance Legal & Insurance": 52,
+  "Building & Construction": 27,
   "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 16,
-  "Education & Childcare": 9,
-  "Engineering, Manufacturing & Motor Trades": 7,
+  "Domestic & Security": 15,
+  "Education & Childcare": 6,
+  "Engineering, Manufacturing & Motor Trades": 5,
   "Hair, Beauty & Fitness": 8,
-  "Health & Social Care": 43,
-  "Hospitality & Catering": 41,
+  "Health & Social Care": 39,
+  "Hospitality & Catering": 38,
   "IT & Communication": 8,
-  "Marketing, Advertising & Media": 3,
+  "Marketing, Advertising & Media": 4,
   "Retail, Sales, Warehouse & Fulfilment": 17,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
+  {
+   "jobId": "150700",
+   "title": "Fundraising and Philanthropy Lead",
+   "employer": "JSPCA",
+   "category": "Marketing, Advertising & Media",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-12",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150700",
+   "description": "The Fundraising and Philanthropy Lead is an important role helping to secure sustainable income to support the charity's work and long-term ambitions. The role will be responsible for developing positive relationships with existing and prospective donors, trusts and foundations, and corporate partners.\nWorking closely with the CEO and leadership team, the postholder will contribute to the development and implementation of the JSPCA fundraising strategy, identify new income opportunities, prepare compelling funding applications and ensure that supporters receive excellent stewardship and recognition. This is a practical, hands-on role requiring someone who can combine relationship development, income generation, excellent written communication and effective organisation."
+  },
+  {
+   "jobId": "150691",
+   "title": "Part-time Cleaners",
+   "employer": "Prospero Facilities Services Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-12",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150691",
+   "description": "Join the Prospero Team in Jersey!\nWe are looking for reliable, punctual and hardworking individuals who can work independently and as part of a team.\nWe have several part-time cleaning shifts available:\n- 05:00 – 07:00\n- 15:30 – 17:30\n- 15:30 – 19:30\nWorking Days: Monday to Friday.\nInterested? Contact us today!\n?? milton@prospero.je\n?? 07700 722068"
+  },
   {
    "jobId": "150699",
    "title": "Carpenter Improver",
@@ -1849,18 +1873,6 @@
    "description": "Qualified Dental Nurse\nColomberie Clinic in St Helier is looking for a qualified dental nurse to join our friendly, busy practice.\nWe’re looking for someone caring, reliable and well organised, who enjoys teamwork and helping patients feel comfortable and supported.\nYou’ll work alongside our dentists across a varied range of treatments, including general dentistry, cosmetic dentistry and implants, with opportunities to develop your skills.\nIf you take pride in your work and bring a positive, professional attitude, we’d love to hear from you!"
   },
   {
-   "jobId": "150537",
-   "title": "Senior Administrator, Funds & Corporate",
-   "employer": "Fairway Group Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150537",
-   "description": "The primary purpose of the role is to administer a varied portfolio of clients and the coordination of all aspects of the relevant service offerings including but not limited to: preparation of minutes of meetings; payments; cash management; major transactions; and dealing with day to day correspondence in respect of client structures.\nPlease take a look at our careers website to view the full role profile. https://www.fairwaygroup.com/vacancies/"
-  },
-  {
    "jobId": "150536",
    "title": "Lounge Prep Chef",
    "employer": "No1 Lounges (JER) Ltd",
@@ -1871,66 +1883,6 @@
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150536",
    "description": "No1 Lounges is a UK’s airport lounge provider. We have a genuine passion for great guest experience, we exist to provide every traveller the stay they deserve. You help deliver the No1 food offering to a consistently high standard, ensuring ingredients are prepared, food safety standards upheld.\nRESPONSIBILITIES\n- Preparing and cooking No1’s food offering\n- Ensure the kitchen is always exceptionally clean, by completing regular cleaning\n- Monitoring food stock levels\n- Ensure equipment is of good working order, conducting any required maintenance or cleaning schedules and reporting any defects.\n- Following SOP’s in line with Health and Safety guidelines\n- The promotion of a clean and hygienic kitchen following all company and legal food safety requirements.\nWorking 5 out of 7 days a week a mixture of early shift starting at 5.00am and late shift finishing at 9pm."
-  },
-  {
-   "jobId": "150535",
-   "title": "Laundry Assistant",
-   "employer": "Lakeside Care Home (Barchester)",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£15.10 p/h",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150535",
-   "description": "We're looking for a reliable, hardworking Laundry Assistant to help keep our residents comfortable and our home running smoothly.\nAbout the role\n• Wash, dry, iron, and fold residents' clothing, bed linen, and towels\n• Sort and label items so everything returns to the right person\n• Keep the laundry room clean, tidy, and well stocked\n• Follow infection control and hygiene procedures\n• Report any equipment faults or supply shortages\nWhat we're looking for\n• Previous laundry or housekeeping experience is helpful, but full training is provided\n• A careful, organised approach and good attention to detail\n• Ability to stand for long periods and handle light lifting\n• A warm, respectful attitude toward residents and colleagues\n• Reliability and good timekeeping\nWhat we offer\n• Friendly, supportive team\n• Paid training and a clear induction\n•40 hours per week"
-  },
-  {
-   "jobId": "150534",
-   "title": "Senior Administrator, Funds & Corporate",
-   "employer": "Fairway Group Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150534",
-   "description": "The primary purpose of the role is to administer a varied portfolio of clients and the coordination of all aspects of the relevant service offerings including but not limited to: preparation of minutes of meetings; payments; cash management; major transactions; and dealing with day to day correspondence in respect of client structures.\nPlease take a look at our careers website to view the full role profile. https://www.fairwaygroup.com/vacancies/"
-  },
-  {
-   "jobId": "150533",
-   "title": "Pentafix Town Branch Supervisor",
-   "employer": "Pentagon Builders Merchant",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150533",
-   "description": "We are looking for a friendly and reliable Sales person to join our growing Pentafix Team at our Pierson Road (Town) Shop.\nThis customer facing role involves serving a wide range of friendly local trade and retail customers, offering helpful advice and delivering excellent service at all times.\nYou will be responsible for selling to customers, replenishing stock, maintaining an organized shop floor, and growing relationships with our loyal trade customers.\nThe role is Monday to Friday, with a Saturday morning Rota - totaling a 40hour week.\nIn return, we offer ;\nPension Scheme\nEmployee Discount Scheme\n20 days’ holiday per annum (prorated from start date)\nLoyalty Incentive Scheme\nHospitality Discount\nDeath in Service Scheme"
-  },
-  {
-   "jobId": "150532",
-   "title": "Level 3 Nursery Practitioner",
-   "employer": "Little Squirrels Nursery Ltd",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150532",
-   "description": "Little Squirrels Nursery is looking for a level 3 child care practitioner to join our team. The ideal candidate should have a positive, friendly approach with a passion for both indoor and outdoor adventures with the children. The ideal candidate must be able to communicate effectively with children, parents and the staff team. The position is 34 hours per week working on\na shift rota basis. We welcome applicants who hold a Level 3 child care qualification, and who have a passion in working with children. Our nursery is open 7.30-5pm.\nWe provide a happy, supportive environment with child and staff well-being at the core of our nursery values. To find out more about this role please email your cv to nursery@littlesquirrels.je"
-  },
-  {
-   "jobId": "150530",
-   "title": "VEHICLE PAINT SPRAYER IMPROVER",
-   "employer": "Oz Vehicle Workshop Ltd",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150530",
-   "description": "We are looking for someone who has been learning to paint vehicles and is looking to develop their skills within a small and friendly team. We would like someone who has experience and already knows the basics and has the talent to progress further .\nSalary will be paid dependant on experience and ability level. Please apply by e-mail or telephone."
   },
   {
    "jobId": "150529",
@@ -1945,66 +1897,6 @@
    "description": "Castle Quay Medical Practice is looking for a motivated, organised and proactive Practice Manager to join our friendly and hardworking team. This is an opportunity for someone with strong leadership, financial management and organisational skills who wishes to make a positive difference to the delivery of patient care. Previous healthcare experience would be desirable but is not essential. We welcome applications from candidates with relevant management experience in other sectors.\nStart date: Ideally 1st March 2027, but negotiable depending on the successful candidate's availability"
   },
   {
-   "jobId": "150528",
-   "title": "Nursery Practioner",
-   "employer": "La Petite Ecole Nursery",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£16.05 p/h",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150528",
-   "description": "We are looking for a caring, enthusiastic and motivated Level 2 Nursery Practitioner to join our friendly team at La Petite École St Mark’s. The successful candidate will support the delivery of high-quality care and education, helping to create a safe, welcoming and stimulating environment where children can learn, develop and thrive. Responsibilities include supporting children's daily routines, assisting with fun and engaging activities in line with the EYFS framework, encouraging independence and positive behaviour, observing children's development, and building warm, positive relationships with children, parents and colleagues. The ideal candidate will hold a recognised Level 2 childcare qualification, have a genuine passion for working with young children, and be a reliable, flexible and enthusiastic team player committed to providing excellent early years"
-  },
-  {
-   "jobId": "150527",
-   "title": "Nursery Practioner",
-   "employer": "La Petite Ecole Nursery",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£17.81 p/h",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150527",
-   "description": "We are seeking a caring, enthusiastic and dedicated Level 3 Nursery Practitioner to join our friendly team at La Petite École St Mark’s. The successful candidate will provide high-quality care and education, creating a safe, stimulating and nurturing environment where children can learn, grow and thrive. Responsibilities include planning engaging activities in line with the EYFS framework, supporting children's individual development, observing and recording progress, building positive relationships with parents and colleagues, and ensuring safeguarding and health and safety standards are maintained. The ideal candidate will hold a recognised Level 3 childcare qualification, have a passion for early years education, and demonstrate a positive, flexible and nurturing approach to supporting young children."
-  },
-  {
-   "jobId": "150526",
-   "title": "Business Development Manager",
-   "employer": "Standard Chartered Jersey",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150526",
-   "description": "As a Business Development Manager based in Jersey, you will play a pivotal role in growing our offshore banking business by identifying new opportunities, building strong introducer and client relationships, and converting prospects into sustainable business.\nThis is a varied, hands-on position combining business development, client acquisition and end-to-end onboarding. You will develop and leverage professional networks, promote our Jersey banking proposition across key international corridors, and manage prospective clients from initial engagement through to successful account opening.\nSuccess in this role requires a strong commercial mindset alongside excellent attention to detail."
-  },
-  {
-   "jobId": "150525",
-   "title": "Cocktail Barman",
-   "employer": "Hotel De Normandie",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150525",
-   "description": "Hotel De Normandie is seeking an experienced and enthusiastic Cocktail Bartender to join our hospitality team. The position will be primarily based at Blakes Bistro, with flexibility to work across our other hospitality outlets as required.\nDuties include preparing and serving cocktails and other beverages, delivering excellent customer service, maintaining a clean and organised bar, managing stock and supporting daily operations.\nApplicants must have previous cocktail bar experience, good English, excellent communication skills and a positive, professional attitude. Flexibility to work evenings, weekends and across our company’s outlets is essential."
-  },
-  {
-   "jobId": "150524",
-   "title": "Finance and Office Administrator",
-   "employer": "Little Oaks Nursery",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150524",
-   "description": "Little Oaks Nursery is seeking a friendly and highly organised Finance and Office Administrator to help keep the Nursery running smoothly.\nThe role involves managing the nursery management systems, keeping financial records up to date using QuickBooks, processing staff payroll and related reporting, and handling HR administration such as employment contracts and employee records.\nThe successful applicant will be proficient in Quickbooks and have experience of Microsoft Teams and Office 365.\nThis is a term-time only position working 30/35 hours per week, Monday to Friday."
-  },
-  {
    "jobId": "150523",
    "title": "Vineyards, Orchards & Estate Supervisor",
    "employer": "La Mare Wine Estate",
@@ -2015,54 +1907,6 @@
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150523",
    "description": "Come and look after the land behind Jersey’s award-winning wines, ciders and spirits.\nWe are now looking for a practical, motivated Estate Manager to take charge of the day-to-day running of our vineyard, orchards and estate grounds. This is a truly hands-on role for someone who is happiest outdoors, is confident on a tractor, takes pride in keeping things working, and enjoys leading a small team.\nThe Role\nWorking closely with the Winemaker / Distiller and the wider estate team, you will keep our vineyard, orchards and grounds in excellent condition throughout the seasons, making sure the work is done well, safely and at the right time. You will drive much of the fieldwork yourself, look after our machinery and infrastructure, and guide our seasonal staff and contractors."
-  },
-  {
-   "jobId": "150521",
-   "title": "Auxiliary",
-   "employer": "Longfield Villa Care Home",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150521",
-   "description": "Due to retirement we are looking for a new team member to join our Auxiliary team who are responsible for the house keeping and laundry. The hours are 5 hours per day, 5 days per week to include alternate Saturdays. Start times can be flexible between 07.30 and 09.00. Training will be provided as the specialised nature of the care we provide will also include mental health. There is also an opportunity to train in other areas. Reliability, high working standards, good team skills and a sense of humour are essential."
-  },
-  {
-   "jobId": "150520",
-   "title": "Deputy General Manager",
-   "employer": "Morvan Hotels",
-   "category": "Hospitality & Catering",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150520",
-   "description": "Morvan Hotels, a Gold Investors in People employer, is seeking a friendly, proactive Deputy General Manager. Built on integrity, teamwork, and growing our own talent, we need a hands-on second-in-command to lead daily operations alongside our General Manager and take full ownership in their absence.\nWhat You’ll Do:\n• Operations Excellence: Oversee daily operations, quality, and compliance while supporting cost control, stock, and revenue growth across rooms and FandB.\n• Team and Guests: Coach and motivate a high-performing team while championing an outstanding guest experience and resolving issues warmly.\nWhat We’re Looking For:\n• Proven hotel/hospitality management experience.\n• A natural, values-driven leader who delegates effectively and develops others.\n• Calm, adaptable, and confident under pressure.\nApply today to join our team!"
-  },
-  {
-   "jobId": "150519",
-   "title": "Engineer",
-   "employer": "Fox Managed Services (CI) Limited",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150519",
-   "description": "An exciting opportunity has arisen to join Fox Trading Group Guardian Medical team in Jersey as an Engineer, supporting customers across the Channel Islands. We’re looking for a practical, motivated and customer-focused individual to join our team and support the installation, servicing, maintenance and repair of mobility, healthcare and assistive living equipment. If you enjoy practical work, solving problems and learning new skills, this could be an excellent opportunity to begin a rewarding engineering career within a supportive and experienced team.\nPurpose of the Role\nThe Engineer will support the installation, servicing, maintenance and repair of mobility, healthcare and assistive living equipment across the Channel Islands.\nFor full job description, visit https://foxtrading.co.uk/were-hiring-engineer-guardian-medical-jersey/"
-  },
-  {
-   "jobId": "150518",
-   "title": "Account Manager",
-   "employer": "Fox Managed Services (CI) Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150518",
-   "description": "Purpose of the Role:\nThe Account Manager will play a key role in driving business growth, building customer relationships, and supporting the wider sales strategy, while consistently upholding the Purpose and Values of the Fox Group across every customer touchpoint.\nKey Responsibilities:\nDrive sales growth and build a strong pipeline to achieve business targets\nDevelop and nurture lasting relationships with key customers and partners\nDeliver engaging product presentations and insightful business reviews\nCollaborate with cross-functional teams to design and execute effective sales strategies\nFor full job description, please visit https://foxtrading.co.uk/were-hiring-account-manager-jersey/"
   },
   {
    "jobId": "150517",
@@ -2317,18 +2161,6 @@
    "description": "We are recruiting a Plumbing Maintenance Engineer to join our team. The role would suit someone with a background in plumbing or water hygiene monitoring, with specific involvement in water hygiene programmes, however training will be given to the successful applicant. Good customer service skills, a willingness to work out of hours, including supporting our emergency call out service and a driving licence are also requirements for this role.\nDue to the sensitivity of our working environments the successful candidate will be required to provide a current enhanced DBS. We offer a competitive salary, pension and healthcare schemes, a company vehicle and a great working environment.\nPlease visit www.amalgamatedfm.com/careers/jersey for more information."
   },
   {
-   "jobId": "150465",
-   "title": "HCA | Day shift",
-   "employer": "Serene Care Jersey Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150465",
-   "description": "HCA – Community Care\nSerene Care Jersey is looking for a compassionate and reliable Health Care Assistant to provide person-centred care within the community.\nRequirements:\nFull driving licence (essential)\nExperience supporting individuals with a range of needs\nRQF Level 2 or 3 in Health and Social Care (preferred)\nGood communication skills\nCompassionate, professional and reliable\nAble to work independently and as part of a team\nFlexible to work weekdays, evenings and weekends\nExperience supporting people with Dementia is highly desirable. We are looking for someone who promotes independence, dignity and choice while providing high-quality care tailored to each individual.\nPlease note: Serene Care Jersey does not offer visa sponsorship for this position."
-  },
-  {
    "jobId": "150464",
    "title": "Medical Receptionist (Phlebotomy Skills Desirable",
    "employer": "Medilab Ltd",
@@ -2543,18 +2375,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150433",
    "description": "You are educated to the equivalent of A-Level or University Degree.?\nYou hold a (or will shortly be completing your) professional qualification such as ACCA or ACA or equivalent.?\nYou have a minimum of 3 years relevant experience managing structures of a similar nature (experience with Real Estate clients would be considered highly beneficial however candidates with accounting experience in other alternative asset classes would be considered).?\nYou possess team spirit, the capacity to build strong client relationships, and take initiative to act without waiting for direction when appropriate.?\nYou are ambitious with a high level of energy and commitment.?\nYou can work under pressure and meet a range of deadlines.?\nYou possess excellent communication skills.?\nYou have an adaptable approach to using appropriate software and systems (experience worki"
-  },
-  {
-   "jobId": "150429",
-   "title": "Assistant Chef (Perm / 6 days per week)",
-   "employer": "Voisins Department Store",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-22",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150429",
-   "description": "Voisins Café is seeking a friendly, reliable and experienced Assistant Chef to join the team. You will:\n- Prepare and cook menu items to agreed recipes and presentation standards\n- Plan daily preparation and organise kitchen tasks to support efficient service\n- Ensure all food is fresh, correctly stored, clearly labelled and prepared safely\n- Maintain high standards of cleanliness and hygiene across the kitchen and food preparation areas\n- Monitor stock levels, rotate ingredients appropriately and support ordering where required\n- Assist with the development of new menu items, seasonal specials\n- Comply with food safety, allergen, health and sanitation requirements at all times.\n- Work calmly and efficiently during busy service periods\n- Have previous experience as an Assistant Chef, Cook or kitchen professional in a café, restaurant or similar food service environment"
   },
   {
    "jobId": "150423",
@@ -2963,42 +2783,6 @@
    "posted": "2026-11-15",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150304",
    "description": "As a Senior Carer you will provide high quality, safe, appropriate care to residents. You will promote Barchester’s ‘Whole Home Approach’ to care delivery within our Care and Life Enrichment framework. In addition, you will focus on delivering good and outstanding care to residents and contributing to continuous improvement of services"
-  },
-  {
-   "jobId": "150298",
-   "title": "Healthcare Assistant",
-   "employer": "Orchid Care Services Ltd",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-14",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150298",
-   "description": "Make a difference in someone’s day\nJoin Orchid Care Services, part of the Orchid Group, as a Healthcare Assistant. You’ll support adults in their own homes, helping them feel safe, respected and independent.\nWe’re proud of the high-quality care our team provides in the community. Our induction and ongoing training are a real strength, giving you the support and confidence to do your best work. Whether you’re an experienced carer or new to care, we’ll help you develop your skills and work towards recognised qualifications.\nFull-time and part-time opportunities are available, with competitive pay based on your experience and qualifications, plus health and dental benefits.\nWe are regulated by the Jersey Care Commission. Safeguarding is central to our work, and all appointments are subject to satisfactory references, Enhanced DBS and pre-employment screening."
-  },
-  {
-   "jobId": "150297",
-   "title": "Painter & Decorator",
-   "employer": "Jerri Decor Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-14",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150297",
-   "description": "Experienced decorator with an eye for detail wanted to join busy team. Price work and bonuses available as well as 3 weeks paid holiday."
-  },
-  {
-   "jobId": "150293",
-   "title": "Senior Architectural Technician / Technologist",
-   "employer": "Socrates Architects",
-   "category": "Architecture & Design",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-11-14",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150293",
-   "description": "Socrates Architects, St Helier\nFlexible hours, contract and salary\nA senior technical position is open in the studio.\nThe role covers technical design, Building Control, tender and construction, with real responsibility and a high degree of independence.\nIt suits an experienced technician or technologist with sound knowledge of construction, detailing and the Jersey Building Bye-laws.\nWe work in Revit. Experience is welcome but not essential, as training is provided.\nHours, contract and salary are flexible and open to discussion.\nTo apply, send your CV and examples of your technical work to studio@socratesarchitects.com. Informal conversations are welcome, and all enquiries are treated in confidence.\nApplicants must be entitled to work in Jersey."
   },
   {
    "jobId": "150144",
