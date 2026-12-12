@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-12T02:20:19.668191+00:00",
+ "lastUpdated": "2026-12-12T17:56:07.802761+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "9.8°C",
-  "issued": "00:05",
+  "temp": "12.6°C",
+  "issued": "17:30",
   "date": "12 December 2026"
  },
  "days": [
   {
-   "summary": "Cloudy with patchy rain or drizzle at times.",
-   "morningDescripiton": "Cloudy with patchy rain or drizzle at times.",
-   "afternoonDescripiton": "Cloudy with rain and drizzle possible at times.",
-   "nightDescripiton": "Cloudy with occasional rain, clearing by dawn.",
-   "rainProbMorning": "70",
+   "summary": "Cloudy with rain or drizzle at times. Mist and hill fog patches likely.",
+   "morningDescripiton": "Cloudy with rain or drizzle at times. Mist and hill fog patches likely.",
+   "afternoonDescripiton": "Cloudy, patchy rain or drizzle with mist or hill fog possible, especially late afternoon.",
+   "nightDescripiton": "Cloudy with rain or drizzle and mist or fog at times, clearing after midnight.",
+   "rainProbMorning": "90",
    "rainProbAfternoon": "45",
-   "rainProbEvening": "65",
+   "rainProbEvening": "90",
    "windDescription": "Southwest light F3 to moderate F4, veering west towards midday.",
-   "windDirection": "WSW",
+   "windDirection": "W",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Rain at times",
@@ -26,7 +26,7 @@
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy with showers",
    "dayName": "Today",
-   "maxTemp": "11°C",
+   "maxTemp": "13°C",
    "minTemp": "8°C",
    "uvIndex": "1",
    "sunRise": "07:54",
@@ -35,10 +35,10 @@
    "visibility": ""
   },
   {
-   "summary": "Some brighter spells at first, soon becoming cloudy.",
-   "morningDescripiton": "Some brighter spells at first, soon becoming cloudy.",
-   "afternoonDescripiton": "Mainly cloudy.",
-   "nightDescripiton": "Mainly cloudy with the chance of a little rain.",
+   "summary": "Bright or sunny spells at first, becoming cloudier.",
+   "morningDescripiton": "Bright or sunny spells at first, becoming cloudier.",
+   "afternoonDescripiton": "Mainly cloudy but some brighter spells.",
+   "nightDescripiton": "Some clear spells at first, otherwise cloudy with the chance of a little rain.",
    "rainProbMorning": "10",
    "rainProbAfternoon": "15",
    "rainProbEvening": "20",
@@ -47,7 +47,7 @@
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Cloudy, a few brighter spells",
-   "iconMorningToolTip": "Cloudy",
+   "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
    "dayName": "Sun 13 Dec",
@@ -143,15 +143,15 @@
    "rainProbAfternoon": "30",
    "rainProbEvening": "45",
    "windDescription": "",
-   "windDirection": "SW",
-   "windSpeedMPH": "28",
-   "windSpeed": "F6",
+   "windDirection": "WSW",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
    "dayToolTip": "Sunny a.m. Cloudy p.m.",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
    "dayName": "Thu 17 Dec",
-   "maxTemp": "12°C",
+   "maxTemp": "11°C",
    "minTemp": "8°C",
    "uvIndex": "1",
    "sunRise": "07:58",
@@ -292,5 +292,17 @@
    ]
   }
  ],
- "warnings": []
+ "warnings": [
+  {
+   "type": "Channel Islands Shipping Area Wind",
+   "colour": "Yellow",
+   "issued": "Issued at 14:44 UTC Saturday 12 December 2026",
+   "message": "W to SW wind F6 especially in the north of the area expected soon.",
+   "impacts": [
+    "Disruption to sea travel is possible.",
+    "Damage to moored boats is possible in exposed locations.",
+    "Check the latest weather forecast."
+   ]
+  }
+ ]
 }
