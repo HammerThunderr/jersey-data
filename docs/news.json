@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-12T14:45:27.669446+00:00",
+ "lastUpdated": "2026-12-12T21:05:27.545662+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 1
+   "count": 20
   },
   {
    "source": "Channel 103",
@@ -24,6 +24,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Disabled Islanders risk being priced out of university",
+   "summary": "DISABLED Islanders risk being priced out of a university education by gaps in Jersey’s student finance system and “overwhelming” levels of bureaucracy, students and campaigners have warned. Falmouth University student Cerys McNamara said she was “surprised” to discover the “many”",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/disabled-islanders-risk-being-priced-out-of-university/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T15:26:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2391878665-scaled.jpg?fit=1024%2C576&ssl=1"
+  },
+  {
+   "title": "Jersey Bulls go down to 1-0 Westfield defeat",
+   "summary": "Jersey Bulls lose for a third time in seven games as they go down 1-0 at Westfield in Isthmian League South Central.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c62l5ylygv7wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-12T14:54:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ab1/live/60bd0620-f63b-11f1-bbc1-63997c6f5d9c.jpg"
+  },
+  {
+   "title": "Sunday elections could be scrapped after just one attempt",
+   "summary": "SUNDAY elections could be scrapped after just one outing after Jersey’s election watchdog revealed that the move significantly increased costs for parishes, made it harder to recruit volunteers and placed additional pressure on officials. The Jersey Electoral Authority has recomm",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/sunday-elections-could-be-scrapped-after-just-one-attempt/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T13:15:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5781880-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Atlantic rowers wait for green light to start 3,000-mile race",
+   "summary": "TWO Islanders with ambitions to complete a 3,000-mile rowing challenge across the Atlantic Ocean are waiting anxiously at the start line. Former JCG pupil Jenna Volpert and De La Salle old boy Scott Dingle are among 121 competitors in the World’s Toughest Row, setting off from th",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/atlantic-rowers-wait-for-green-light-to-start-3000-mile-race/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T13:00:31+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5840638-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Record-breaking £220,712 raised by Poppy Appeal this year",
+   "summary": "ISLANDERS have been thanked for their generosity after this year’s Poppy Appeal raised a record-breaking £220,712 to support Armed Forces veterans and their families. The Royal British Legion’s Jersey branch has revealed that this year’s fundraising total was the highest in the I",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/record-breaking-220712-raised-by-poppy-appeal-this-year/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T12:55:51+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/poppy-appeal-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
   {
    "title": "Language learning guide turned into an e-book",
    "summary": "The 358-page book includes the basics of pronunciation.",
@@ -41,12 +81,28 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3a5/live/e60bfb10-f5fa-11f1-ab27-fb6a6570fc8b.jpg"
   },
   {
+   "title": "Renewed calls for government to help offset costs of bringing freight to Jersey",
+   "summary": "COOP chief executive Mark Cox has renewed calls for the government to step in to help offset the costs of bringing freight to the Island. He suggested it should replace charges paid to Ports of Jersey by port users with a subsidy to help bring down the cost of living for Islander",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/renewed-calls-for-government-to-help-offset-costs-of-bringing-freight-to-jersey/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T09:53:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/12/Mark-Cox-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
    "title": "Reform Jersey warns of austerity risk after Budget approved",
    "summary": "Reform Jersey has warned that the government’s newly approved Budget “perpetuates inequality and leaves frontline services exposed to cuts” – while asking Islanders already struggling with the cost of living to pay more towards long-term care. The political party said it had been",
    "link": "https://www.bailiwickexpress.com/news/reform-jersey-warns-of-austerity-risk-after-budget-approved/",
    "source": "Bailiwick Express",
    "published": "2026-12-12T09:24:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-9-1024x602.png"
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-9.png"
+  },
+  {
+   "title": "Reform leadership explains ‘no’ vote on government’s Budget",
+   "summary": "THE Island’s only political party has doubled down on its criticism of government’s Budget, saying ministers’ financial blueprint for 2027 “perpetuates inequality and leaves frontline services exposed to cuts”. The Budget was passed by the States Assembly earlier this week, with ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/12/reform-leadership-explains-no-vote-on-governments-budget/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-12T07:38:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5773654-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Young people invited to share solutions on economy",
@@ -63,6 +119,14 @@
    "source": "BBC News",
    "published": "2026-12-12T07:32:25+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea2a/live/e71f60f0-f307-11f1-b77b-4144a083dc41.jpg"
+  },
+  {
+   "title": "Gorey Fete and St Martin’s Bonfire raise over £53,000 for good causes",
+   "summary": "More than £53,000 has been donated to local good causes following the success of two of the island’s community events this year. The Gorey Fete Committee has distributed the proceeds from its annual summer fete in August and St Martin’s Bonfire in November to six Jersey charities",
+   "link": "https://www.bailiwickexpress.com/news/gorey-fete-and-st-martins-bonfire-raise-over-53000-for-good-causes/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-12T07:05:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/5852677-scaled.jpg"
   },
   {
    "title": "Jersey election review calls for tougher rules on online behaviour and campaign spending",
@@ -137,20 +201,12 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Image-1-scaled.jpeg?fit=1024%2C768&ssl=1"
   },
   {
-   "title": "Jersey nurse received asbestos compensation three days before death",
-   "summary": "A JERSEY nurse received six-figure compensation just three days before she died of an aggressive cancer believed to be linked to asbestos exposure while working at Kent hospitals. Amanda Jones, who was born in Jersey and lived in First Tower, had brought a High Court claim agains",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/jersey-nurse-received-asbestos-compensation-three-days-before-death/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T10:39:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/03/Img35350273.jpg?fit=1024%2C731&ssl=1"
-  },
-  {
-   "title": "Budget 2027 wins Assembly support in spite of fears about lack of vision and detail",
-   "summary": "MINISTERS’ financial blueprint for next year won support from the States Assembly on the final day of parliamentary business for 2026, although only after backbenchers expressed concerns about the lack of vision within Budget 2027 and vowed to continue to hold the government to a",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/budget-2027-wins-assembly-support-in-spite-of-fears-about-lack-of-vision-and-detail/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T10:31:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5865220.jpg?fit=1024%2C683&ssl=1"
+   "title": "ADVICE: “If you do see something that looks too good to be true, it probably is” – Cyber expert urges caution with online shopping",
+   "summary": "The director of Jersey’s Cyber Security Centre has outlined some of the ways Islanders can remain vigilant against cyber criminals while doing their Christmas shopping. Matt Palmer told Express that, during the holiday period, the JCSC sees a rise in online frauds and scams – cit",
+   "link": "https://www.bailiwickexpress.com/news/advice-if-you-do-see-something-that-looks-too-good-to-be-true-it-probably-is-cyber-expert-urges-caution-with-online-shopping/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T10:57:04+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Matt-Palmer-director-of-the-JCSC-scaled.jpg"
   },
   {
    "title": "Watchdog calls for tougher transparency laws",
@@ -169,6 +225,22 @@
    "image": "https://mmo.aiircdn.com/277/6b1bc6e9074ffe609f3.jpg"
   },
   {
+   "title": "Jersey Post to increase letter prices in new year",
+   "summary": "Islanders will have to pay more to send letters from January as Jersey Post seeks to protect its five-day-a-week delivery service amid declining mail volumes. From 5 January 2027, the cost of sending a local letter weighing up to 100g will rise to 86p, while a letter to the UK wi",
+   "link": "https://www.bailiwickexpress.com/news/jersey-post-to-increase-letter-prices-in-new-year/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T10:11:37+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/04/Antonia-Covers-2.jpg"
+  },
+  {
+   "title": "Value Jersey defends election campaign following watchdog report",
+   "summary": "Value Jersey has defended its approach to this year’s election campaign after Jersey’s election watchdog called for legislative changes to address a lack of transparency surrounding political movements. The group said it welcomed the Jersey Electoral Authority’s newly published p",
+   "link": "https://www.bailiwickexpress.com/news/value-jersey-defends-election-campaign-following-watchdog-report/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T10:06:09+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.00.30.png"
+  },
+  {
    "title": "Postage prices to rise in January",
    "summary": "It will cost more to post letters and parcels from Jersey next year.",
    "link": "https://www.channel103.com/news/jersey/postage-price-to-rise-in-january/",
@@ -177,12 +249,20 @@
    "image": "https://mmo.aiircdn.com/277/5e6238c13fe29.jpg"
   },
   {
-   "title": "Children’s Commissioner: Online safety legislation should be accompanied by “effective enforcement”",
-   "summary": "NEW restrictions and regulation that could be placed on tech firms as part of efforts to boost online safety for children must be accompanied by “effective enforcement powers”, according to the Children’s Commissioner. Dr Carmel Corrigan comments followed an update from Chief Min",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/childrens-commissioner-online-safety-legislation-should-be-accompanied-by-effective-enforcement/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T08:07:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/42597136-1-scaled.jpg?fit=1024%2C683&ssl=1"
+   "title": "Every bid for Jersey’s ferry contract would have increased freight costs, says minister",
+   "summary": "Jersey would have faced higher freight costs whichever ferry operator won the Island’s contract, the Economic Development Minister has said – after the previous operator built up “very significant levels of debt”. Deputy Gerald Voisin said that “all tender bids submitted as part ",
+   "link": "https://www.bailiwickexpress.com/news/every-bid-for-jerseys-ferry-contract-would-have-increased-freight-costs-says-minister/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T08:49:33+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/10/5819882-scaled.jpg"
+  },
+  {
+   "title": "Jersey Water: Early results of PFAS treatment trials “encouraging”",
+   "summary": "The early results of Jersey Water’s multi-million-pound research trialling ways of treating PFAS have been described as “encouraging” by the utility company’s head of water quality. Jeanette Sheldon also said that the trials showed different technologies have thepotential to redu",
+   "link": "https://www.bailiwickexpress.com/news/jersey-water-early-results-of-pfas-treatment-trials-encouraging/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T08:21:07+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Jersey-Water-9-scaled.jpg"
   },
   {
    "title": "Latest tests 'confirm high quality' of Jersey drinking water",
@@ -193,12 +273,12 @@
    "image": "https://mmo.aiircdn.com/277/69970d67875a8.jpg"
   },
   {
-   "title": "Christmas market organised by eight-year-old raises £1,200 for charity",
-   "summary": "A FESTIVE market organised by a group of eight- and nine-year-olds raised over £1,000 for Caring Cooks. The group was led by Jersey College Prep student Ophelia Goldsborough, who is a young ambassador for the food education charity. Ophelia’s Jingle Mingle Market took place on Su",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/christmas-market-organised-by-eight-year-old-raises-1200-for-charity/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T07:56:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/caring-cooks.jpg?fit=1024%2C483&ssl=1"
+   "title": "Reading pods and sensory planting to transform St Brelade library’s outdoor space",
+   "summary": "Outdoor reading pods made from recycled wooden pallets, sensory planting and a garden offering a glimpse into what our environment could look like in the future are all set to transform the outdoor space at Communicare Library. Dubbed the ‘Garden of Possible Futures’, the new com",
+   "link": "https://www.bailiwickexpress.com/news/reading-pods-and-sensory-planting-to-transform-st-brelade-librarys-outdoor-space/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-11T07:31:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Communicare-Garden.jpg"
   },
   {
    "title": "Group aims for town events and footfall boost",
@@ -217,14 +297,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c69/live/e29ab780-f499-11f1-a177-cdd300155b36.jpg"
   },
   {
-   "title": "Water quality tests offer ‘strong reassurance’ over Island’s supply",
-   "summary": "JERSEY’S mains drinking water met all required standards for PFAS, nitrates, pesticides and lead over the past year, according to figures released by Jersey Water. The utility company’s annual water quality report, published today, revealed that just four of the 12,003 regulatory",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/water-quality-tests-offer-strong-reassurance-over-islands-supply/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T06:10:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/08/Jersey-Water-10-scaled.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
    "title": "Aquasplash reopening delayed",
    "summary": "The reopening of Aquasplash has been delayed.",
    "link": "https://www.channel103.com/news/jersey/aquasplash-reopening-delayed/",
@@ -233,12 +305,36 @@
    "image": "https://mmo.aiircdn.com/277/6abbc3c382b0e855fb3.jpg"
   },
   {
+   "title": "Budget 2027 approved: What it means for your household",
+   "summary": "Higher tax thresholds, extra financial support for families and an extension of free school meals are among the measures set to come into force next year after politicians approved Jersey’s Budget for 2027. States Members voted by 34 to 10, with no abstentions, to back the spendi",
+   "link": "https://www.bailiwickexpress.com/news/budget-2027-approved-what-it-means-for-your-household/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T14:57:41+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-9.png"
+  },
+  {
    "title": "New survey reveals what drugs islanders are taking",
    "summary": "A survey has found that the most commonly-taken drugs in Jersey are strong painkillers such as morphine and fentanyl, and other opioids.",
    "link": "https://www.channel103.com/news/jersey/new-survey-reveals-what-drugs-islanders-are-taking/",
    "source": "Channel 103",
    "published": "2026-12-10T14:16:59+00:00",
    "image": "https://mmo.aiircdn.com/277/6b1985a81581cde374e.png"
+  },
+  {
+   "title": "New bowling league launched in aid of Jersey Hospice Care",
+   "summary": "A new bowling league has been launched by Jersey Hospice Care inviting businesses to get teams together and compete while raising funds that will help the charity maintain its services. The league, launched in collaboration with Tamba Bowl and supported by Liberation Group, is se",
+   "link": "https://www.bailiwickexpress.com/business/new-bowling-league-launched-in-aid-of-jersey-hospice-care/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T12:19:32+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/IMG_4089-scaled.jpeg"
+  },
+  {
+   "title": "EXPLAINED: What happened in the government Budget debate?",
+   "summary": "Ministers succeeded in keeping their financial plans for next year largely on track after accepting half of the proposed changes to their Budget – and seeing off every other amendment put to a vote in the States Assembly this week. After two days, the debate concluded at 11.40am ",
+   "link": "https://www.bailiwickexpress.com/news/explained-the-government-budget-debate-so-far/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T12:05:35+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-8.png"
   },
   {
    "title": "Boring or prudent? States approve 2027 budget",
@@ -265,6 +361,14 @@
    "image": "https://mmo.aiircdn.com/277/6aeccdb149f8032ad30.jpg"
   },
   {
+   "title": "Record-breaking £220,000 raised through this year’s Poppy Appeal",
+   "summary": "A record-breaking £220,000 has been raised through this year’s Poppy Appeal. The Royal British Legion Jersey confirmed that the total of £220,712 was the most money raised by the appeal on the Island to date. The Poppy Appeal, which runs annually through October and November, rai",
+   "link": "https://www.bailiwickexpress.com/news/record-breaking-220000-raised-through-this-years-poppy-appeal/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T11:01:48+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/poppy-appeal-scaled.jpg"
+  },
+  {
    "title": "Winter Art Market offers unique and handmade-on-island gifts",
    "summary": "Islanders are invited to discover unique gifts and support local artists and makers at ArtHouse Jersey’s Winter Art Market: Future Festive.",
    "link": "https://www.channel103.com/news/jersey/winter-art-market-offers-unique-and-handmade-on-island-gifts/",
@@ -273,20 +377,44 @@
    "image": "https://mmo.aiircdn.com/277/6b1811205fad118e907.jpg"
   },
   {
-   "title": "Deputy’s bid for more money to Social Security Fund is defeated",
-   "summary": "A BID to restore the full States grant to the Island’s Social Security Fund as part of the 2027 Budget has been heavily defeated. Deputy Barbara Ward had put forward an amendment to the Budget seeking to transfer £49 million from the Strategic Reserve to the Social Security Fund.",
-   "link": "https://jerseyeveningpost.com/news/2026/12/10/deputys-bid-for-more-money-to-social-security-fund-is-defeated/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-10T10:49:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5773685-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "New Freeda CEO announced",
    "summary": "Freeda has confirmed its new CEO.",
    "link": "https://www.channel103.com/news/jersey/new-freeda-ceo-announced/",
    "source": "Channel 103",
    "published": "2026-12-10T10:41:02+00:00",
    "image": "https://mmo.aiircdn.com/277/6b1a7fb1a46adbbf3b5.jpg"
+  },
+  {
+   "title": "GALLERY: Haut du Mont memorial garden opens on fourth anniversary of tragedy",
+   "summary": "A memorial garden in honour of the ten Islanders who lost their lives in the Haut du Mont explosion has been completed and will open to the general public tomorrow. The families of the victims have been heavily involved in designing the garden, which features memorials for the de",
+   "link": "https://www.bailiwickexpress.com/news/gallery-haut-du-mont-memorial-garden-opens-on-fourth-anniversary-of-tragedy/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T10:26:09+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/42653667-scaled.jpg"
+  },
+  {
+   "title": "IN NUMBERS: What does life in Jersey look like in 2026?",
+   "summary": "Seven in ten young Islanders have experienced loneliness, more than half of adults regularly use artificial intelligence, and almost a third are struggling to make ends meet. From our spending habits and health to how we consume news, travel to work and engage with politics, the ",
+   "link": "https://www.bailiwickexpress.com/news/in-numbers-what-does-life-in-jersey-look-like-in-2026/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T10:17:53+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-7.png"
+  },
+  {
+   "title": "FOCUS: Election watchdog warns “toxic” campaigning could deter future politicians",
+   "summary": "Election candidates have been left questioning whether they want to stand for public office again after a campaign marred by anonymous insults, personal attacks and misinformation – with Jersey’s election watchdog warning that it lacks the powers and resources to effectively deal",
+   "link": "https://www.bailiwickexpress.com/news/focus-election-watchdog-warns-toxic-campaigning-could-deter-future-politicians/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T09:57:07+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-6.png"
+  },
+  {
+   "title": "Jersey organisations urged to act as cyber threats become “more urgent”",
+   "summary": "Organisations in Jersey have been urged to step up their defences against cyber attacks amid growing concerns about the threats posed by artificial intelligence. Jersey Cyber Security Centre director Matt Palmer said organisations of all sizes had a role to play in protecting the",
+   "link": "https://www.bailiwickexpress.com/news/jersey-organisations-urged-to-act-as-cyber-threats-become-more-urgent/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-10T09:27:11+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Matt-Palmer-JCSC-director-scaled.jpg"
   },
   {
    "title": "Call for legislation on political movements ahead of 2030 election",
@@ -305,20 +433,44 @@
    "image": "https://mmo.aiircdn.com/277/6b1821255adffbbd33f.jpg"
   },
   {
-   "title": "Memorial garden for gas explosion victims to open",
-   "summary": "Architect Barry Freeman says he worked with families on a garden \"designed to bring comfort\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm62peey73ewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-10T06:23:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa23/live/2e9eee60-aa96-11f1-ab09-7f2415c9a652.png"
-  },
-  {
    "title": "Council of Ministers welcomes approval of Budget",
    "summary": "The Council of Ministers welcomes today’s decision by the States Assembly to approve Budget 2027",
    "link": "https://www.gov.je/News/2026/Pages/BudgetApprovalWelcomed.aspx",
    "source": "Government of Jersey",
    "published": "2026-12-10T00:00:00+00:00",
    "image": ""
+  },
+  {
+   "title": "JCG named highest-performing school in Channel Islands by The Times",
+   "summary": "Jersey College for Girls has been recognised as the highest-performing school in the Channel Islands in The Times’ Best Schools League Table. The school was ranked 330th nationally, placing it ahead of neighbours Victoria College, which came 544th in the rankings. Elizabeth Colle",
+   "link": "https://www.bailiwickexpress.com/news/jcg-named-highest-performing-school-in-channel-islands-by-the-times/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T12:30:52+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2020/04/jcgvcpfees.jpg"
+  },
+  {
+   "title": "Visit Jersey’s core grant set to rise by £1.9m next year",
+   "summary": "Visit Jersey is set for a £1.9 million increase in its core grant next year, with the Economic Development Minister already pushing for a further rise in 2028. The tourism body’s core grant is set to rise from £4.72 million in 2026 to £6.6 million in 2027 – an increase of around ",
+   "link": "https://www.bailiwickexpress.com/news/visit-jerseys-core-grant-set-to-rise-by-1-9m-next-year/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T12:12:14+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2018/12/tourismaerialvisitjerseyeasyjetflyingairplane.jpg"
+  },
+  {
+   "title": "Jersey Living Wage rate for 2027 announced",
+   "summary": "The Catholic social action charity behind the Jersey Living Wage Campaign has announced that the rate will rise to £15.76 an hour at the start of 2027. Caritas Jersey chief executive Patrick Lynch said the increase came at a time when the Jersey Living Wage has “never been as imp",
+   "link": "https://www.bailiwickexpress.com/business/jersey-living-wage-rate-for-2027-announced/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T11:50:37+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/11/Patrick-Lynch-scaled.jpg"
+  },
+  {
+   "title": "GALLERY: Shelter Trust Soup Kitchen raises £28,000 during annual event’s 28th year",
+   "summary": "The Shelter Trust has praised the “generosity and community spirit of Islanders” after its annual Soup Kitchen event raised £28,000 yesterday. The fundraiser took place in the Royal Square yesterday, bringing Islanders together to support people experiencing homelessness. A total",
+   "link": "https://www.bailiwickexpress.com/news/gallery-shelter-trust-soup-kitchen-raises-28000-during-annual-events-28th-year/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-09T11:43:09+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Soup-Kitchen-2026-7-scaled.jpg"
   },
   {
    "title": "Soup Kitchen raises £28,000 for Shelter Trust",
