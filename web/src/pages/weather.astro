@@ -55,6 +55,12 @@ const today = days[0];
         </div>
       </div>
     )}
+    <section class="section" id="hourly" hidden>
+      <div class="wx-tiles" id="wx-tiles"></div>
+      <h2>Next 24 hours</h2>
+      <div class="hours" id="hours" tabindex="0" aria-label="Hour by hour forecast, scroll sideways"></div>
+      <p class="tiny muted mb0">Hourly figures are computer model data from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0), not Jersey Met. Wind in mph.</p>
+    </section>
     <section class="section">
       <h2>Next few days</h2>
       <div class="grid">
@@ -81,6 +87,23 @@ const today = days[0];
   .wx-temp { font-size: 2.4rem; font-weight: 800; line-height: 1; }
   .tide-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
   .tide { font-size: .8rem; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); }
+  .wx-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 18px; }
+  .wx-tile { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+  .wx-tile .lbl { font-size: .8rem; color: var(--text-2); display: flex; align-items: center; gap: 6px; }
+  .wx-tile .lbl .ms { font-size: 1.1rem; }
+  .wx-tile b { display: block; font-size: 1.5rem; font-weight: 800; margin-top: 2px; }
+  .wx-tile small { color: var(--text-2); font-size: .78rem; }
+  .hours { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; }
+  .hour { position: relative; flex: 0 0 74px; scroll-snap-align: start; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 10px 4px; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: .8rem; }
+  .hour .t { color: var(--text-2); font-weight: 700; }
+  .hour .ms { font-size: 1.7rem; color: var(--blue); }
+  .hour .temp { font-size: 1.05rem; font-weight: 800; }
+  .hour .rain { color: #1565C0; min-height: 1.1em; }
+  .hour .wind { display: flex; align-items: center; gap: 2px; }
+  .hour .wind .ms { font-size: .95rem; color: var(--text-2); }
+  .hour .gust { color: var(--text-2); font-size: .72rem; }
+  .hour .uv { font-size: .7rem; font-weight: 700; border-radius: 6px; padding: 1px 5px; }
+  .hour.night { background: var(--surface-2); }
   .tide.hw { background: color-mix(in srgb, var(--blue) 14%, var(--surface)); }
 </style>
 <script>
@@ -92,6 +115,47 @@ const today = days[0];
     if (issued && w.now.issued) issued.textContent = `Forecast issued ${w.now.issued} · ${w.now.date}`;
     const now = document.getElementById('wx-now');
     if (now && w.now.temp) now.textContent = w.now.temp;
+  }).catch(() => {});
+  // Hour by hour, gusts, UV and sea temperature (Open-Meteo via /api/forecast).
+  const code = (c: number, day: boolean) =>
+    c === 0 ? (day ? 'clear_day' : 'bedtime') : c <= 2 ? (day ? 'partly_cloudy_day' : 'partly_cloudy_night') : c === 3 ? 'cloud'
+    : c <= 48 ? 'foggy' : c <= 57 ? 'rainy_light' : c <= 67 ? 'rainy' : c <= 77 ? 'weather_snowy' : c <= 82 ? 'rainy_heavy' : c <= 86 ? 'weather_snowy' : 'thunderstorm';
+  const words = (c: number) =>
+    c === 0 ? 'Clear' : c <= 2 ? 'Partly cloudy' : c === 3 ? 'Cloudy' : c <= 48 ? 'Fog' : c <= 57 ? 'Drizzle' : c <= 67 ? 'Rain' : c <= 77 ? 'Snow' : c <= 82 ? 'Showers' : c <= 86 ? 'Snow showers' : 'Thunder';
+  const compass = (d: number) => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(((d % 360) + 360) % 360 / 45) % 8];
+  const uvBand = (u: number) => (u < 3 ? ['Low', '#2E7D32'] : u < 6 ? ['Moderate', '#F9A825'] : u < 8 ? ['High', '#EF6C00'] : u < 11 ? ['Very high', '#C62828'] : ['Extreme', '#6A1B9A']);
+  const r0 = (n: any) => (typeof n === 'number' ? Math.round(n) : '–');
+  fetch('/api/forecast').then((r) => (r.ok ? r.json() : Promise.reject())).then((f: any) => {
+    if (!f?.hours?.length) return;
+    const uv = f.today?.uvMax ?? 0;
+    const [uvWord] = uvBand(uv);
+    const tiles = [
+      ['thermostat', 'Feels like', `${r0(f.now.feels)}°C`, `Model says ${r0(f.now.temp)}°C`],
+      ['air', 'Wind now', `${r0(f.now.wind)} mph`, `From the ${compass(f.now.dir)}, gusts ${r0(f.now.gust)} mph`],
+      ['storm', 'Strongest gust today', `${r0(f.today?.gustMax)} mph`, 'Highest hourly gust forecast'],
+      ['wb_sunny', 'UV today', `${(Math.round(uv * 10) / 10) || 0}`, `${uvWord}${uv >= 3 ? ' · wear sun cream' : ''}`],
+    ];
+    if (f.sea?.temp != null) tiles.push(['water', 'Sea temperature', `${(Math.round(f.sea.temp * 10) / 10)}°C`, f.sea.waves != null ? `Waves about ${(Math.round(f.sea.waves * 10) / 10)} m offshore` : "St Aubin's Bay"]);
+    document.getElementById('wx-tiles')!.innerHTML = tiles
+      .map(([ic, l, v, s]) => `<div class="wx-tile"><div class="lbl"><span class="ms" aria-hidden="true">${ic}</span>${esc(l)}</div><b>${esc(v)}</b><small>${esc(s)}</small></div>`)
+      .join('');
+    document.getElementById('hours')!.innerHTML = f.hours
+      .map((h: any, i: number) => {
+        const t = i === 0 ? 'Now' : new Date(h.time).toLocaleTimeString('en-GB', { hour: 'numeric', hour12: true }).replace(' ', '');
+        const [uw, uc] = uvBand(h.uv ?? 0);
+        return `<div class="hour${h.day ? '' : ' night'}" title="${esc(words(h.code))}">
+          <span class="t">${t}</span>
+          <span class="ms" aria-hidden="true">${code(h.code, h.day)}</span>
+          <span class="sr-only">${esc(words(h.code))}</span>
+          <span class="temp">${r0(h.temp)}°</span>
+          <span class="rain">${h.rain >= 10 ? `${h.rain}%` : ''}</span>
+          <span class="wind"><span class="ms" aria-hidden="true" style="transform:rotate(${(h.dir + 180) % 360}deg)">navigation</span>${r0(h.wind)}</span>
+          <span class="gust">gust ${r0(h.gust)}</span>
+          ${h.day && h.uv >= 1 ? `<span class="uv" style="background:color-mix(in srgb, ${uc} 18%, transparent);color:${uc}" title="UV ${esc(uw)}">UV ${Math.round(h.uv)}</span>` : ''}
+        </div>`;
+      })
+      .join('');
+    document.getElementById('hourly')!.hidden = false;
   }).catch(() => {});
   // Warnings live from Jersey Met; if that fails, the copy built into the page stays.
   fetch('/api/wx-warnings').then((r) => (r.ok ? r.json() : Promise.reject())).then((w: any) => {

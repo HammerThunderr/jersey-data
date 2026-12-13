@@ -24,6 +24,7 @@ const ALL: Section[] = [
   { key: 'webcams', title: 'Webcams', subtitle: 'Beach & airport cams', icon: 'videocam', color: '#00838F', href: '/webcams/', group: 'live' },
   { key: 'radio', title: 'Radio', subtitle: 'Local stations', icon: 'radio', color: '#8E24AA', href: '/radio/', group: 'live' },
   { key: 'roadworks', title: 'Roadworks', subtitle: 'Closures & delays', icon: 'remove_road', color: '#C62828', href: '/roadworks/', group: 'live' },
+  { key: 'parking', title: 'Car Parks', subtitle: 'Live spaces in town', icon: 'local_parking', color: '#1565C0', href: '/parking/', group: 'live' },
   { key: 'jobs', title: 'Jobs', subtitle: 'Private sector vacancies', icon: 'work', color: '#1E88E5', href: '/jobs/', group: 'work' },
   { key: 'govJobs', title: 'Gov Jobs', subtitle: 'Government of Jersey', icon: 'account_balance', color: '#3949AB', href: '/gov-jobs/', group: 'work' },
   { key: 'property', title: 'Property', subtitle: 'Buy & rent', icon: 'home_work', color: '#6D4C41', href: '/property/', group: 'work' },

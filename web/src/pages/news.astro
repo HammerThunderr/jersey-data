@@ -7,10 +7,12 @@ import { fmtDateTime, fmtTime } from '../lib/format';
 import { news } from '../lib/news';
 
 const items = news();
-const sources = [...new Set(items.map((i) => i.source))];
+// Main publishers first, then local notices (Jersey Water, parishes).
+const sources = [...new Set([...items.filter((i) => !i.local), ...items.filter((i) => i.local)].map((i) => i.source))];
 const updated = load<any>('news.json')?.lastUpdated;
+const label = (n: { source: string; parish?: string }) => (n.parish ? `Parish of ${n.parish}` : n.source);
 ---
-<Layout title="Jersey News" description="The latest Jersey news headlines from local publishers and the Government of Jersey, in one place." section="news">
+<Layout title="Jersey News" description="The latest Jersey news headlines from local publishers, the Government of Jersey, Jersey Water and the twelve parishes, in one place." section="news">
   <PageHead title="News" sub="Latest Jersey headlines from local publishers" icon="newspaper">
     <span slot="meta">{updated && `Updated ${fmtDateTime(updated)}`}</span>
   </PageHead>
@@ -19,6 +21,15 @@ const updated = load<any>('news.json')?.lastUpdated;
       <button class="chip" type="button" data-value="" aria-pressed="true">All</button>
       {sources.map((s) => <button class="chip" type="button" data-value={s} aria-pressed="false">{s}</button>)}
     </div>
+    <details class="news-hide" id="hide">
+      <summary><Icon name="tune" />Choose sources <span class="muted small" id="hide-count"></span></summary>
+      <p class="small muted">Untick a source to hide it from "All". This is saved on this device only.</p>
+      <div class="news-hide-list">
+        {sources.map((s) => (
+          <label><input type="checkbox" value={s} checked /> {s}</label>
+        ))}
+      </div>
+    </details>
     <div class="rows" id="list">
       {items.map((n) => (
         <a href={n.link} target="_blank" rel="noopener" data-src={n.source}>
@@ -26,24 +37,58 @@ const updated = load<any>('news.json')?.lastUpdated;
           <div class="grow">
             <div class="strong">{n.title}</div>
             {n.summary && <div class="small muted clamp-2">{n.summary}</div>}
-            <div class="tiny muted">{n.source} · <time datetime={n.published} data-ago>{fmtTime(n.published)}</time></div>
+            <div class="tiny muted">{label(n)} · <time datetime={n.published} data-ago>{fmtTime(n.published)}</time></div>
           </div>
         </a>
       ))}
     </div>
+    <p class="empty" id="none" hidden>Nothing to show. Tick some sources under "Choose sources".</p>
     <p class="source">Headlines link to the original stories on {sources.join(', ')}. Jersey Now shows headlines only and isn't connected to these publishers.</p>
   </div>
 </Layout>
 <style is:global>
   .news-thumb { width: 96px; height: 64px; object-fit: cover; border-radius: 8px; flex-shrink: 0; background: var(--surface-2); }
+  .news-hide { margin: -4px 0 14px; }
+  .news-hide summary { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.9rem; color: var(--text-2); }
+  .news-hide summary .ms { font-size: 1.1rem; }
+  .news-hide-list { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .news-hide-list label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; }
 </style>
 <script>
   import { $$, ago } from '../lib/client';
+  const KEY = 'jn:news-hidden';
   const rows = $$('#list > a');
   const chips = $$('#src .chip');
+  const boxes = $$('#hide input') as HTMLInputElement[];
+  let pick = '';
+  let hidden = new Set<string>();
+  try { hidden = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch {}
+
+  const paint = () => {
+    let shown = 0;
+    rows.forEach((r) => {
+      const src = r.dataset.src!;
+      r.hidden = pick ? src !== pick : hidden.has(src);
+      if (!r.hidden) shown++;
+    });
+    chips.forEach((c) => (c.hidden = !!c.dataset.value && hidden.has(c.dataset.value)));
+    document.getElementById('none')!.hidden = shown > 0;
+    document.getElementById('hide-count')!.textContent = hidden.size ? `(${hidden.size} hidden)` : '';
+  };
   chips.forEach((c) => c.addEventListener('click', () => {
     chips.forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
-    rows.forEach((r) => (r.hidden = !!c.dataset.value && r.dataset.src !== c.dataset.value));
+    pick = c.dataset.value || '';
+    paint();
   }));
+  boxes.forEach((b) => {
+    b.checked = !hidden.has(b.value);
+    b.addEventListener('change', () => {
+      b.checked ? hidden.delete(b.value) : hidden.add(b.value);
+      localStorage.setItem(KEY, JSON.stringify([...hidden]));
+      if (pick && hidden.has(pick)) chips[0].click();
+      else paint();
+    });
+  });
+  paint();
   document.querySelectorAll<HTMLTimeElement>('time[data-ago]').forEach((t) => (t.textContent = ago(t.dateTime)));
 </script>

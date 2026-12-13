@@ -23,7 +23,7 @@ const props = allProps
   .sort((a, b) => String(b.firstSeen).localeCompare(String(a.firstSeen)) || (b.price ?? 0) - (a.price ?? 0))
   .slice(0, 6);
 const today = isoDay();
-const topNews = news().slice(0, 6);
+const topNews = news().filter((n) => !n.local).slice(0, 6); // parish and water notices stay on the News page
 const soon = ((load<any>('events.json')?.events ?? []) as JeEvent[])
   .filter((e) => !isLongRun(e) && e.end >= today)
   .map((e) => ({ e, next: e.dates.find((x) => x.date >= today)!.date }))

@@ -1,0 +1,92 @@
+---
+// Live spaces in St Helier's public car parks, from Government of Jersey
+// open data through our /api/carparks function (refreshed every minute).
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Jersey Car Parks – Live Spaces in St Helier" description="Live free spaces in St Helier's public car parks: Pier Road, Sand Street, Green Street, Patriotic Street, Minden Place, Les Jardins and Charles Street." section="parking">
+  <PageHead title="Car Parks" sub="Live free spaces in St Helier" icon="local_parking">
+    <span slot="meta" id="updated">Loading…</span>
+  </PageHead>
+  <div class="wrap narrow">
+    <div class="chips" id="types" role="group" aria-label="Car park type">
+      <button class="chip" type="button" data-type="" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-type="Short stay" aria-pressed="false">Short stay</button>
+      <button class="chip" type="button" data-type="Long stay" aria-pressed="false">Long stay</button>
+    </div>
+    <div class="rows cp-list" id="list" aria-live="polite"></div>
+    <p class="empty" id="err" hidden><Icon name="cloud_off" />Car park spaces couldn't be loaded just now. Please try again in a minute.</p>
+    <div class="notice"><Icon name="info" /><p class="small mb0">Short stay car parks need a paycard or PayByPhone; long stay car parks are mainly for commuters. Spaces change by the minute, so the numbers are a guide. Please don't check this while driving.</p></div>
+    <p class="source">Source: <a href="https://m.gov.je/parking/" target="_blank" rel="noopener">Government of Jersey parking spaces</a> (open data). Updates every minute while this page is open.</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .cp-list > div { gap: 14px; }
+  .cp-num { min-width: 64px; text-align: right; }
+  .cp-num b { display: block; font-size: 1.6rem; line-height: 1; font-weight: 800; }
+  .cp-num small { color: var(--text-2); font-size: 0.75rem; }
+  .cp-dot { width: 12px; height: 12px; border-radius: 50%; flex: none; background: var(--c); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 18%, transparent); }
+  .cp-closed { opacity: 0.6; }
+</style>
+
+<script>
+  import { esc } from '../lib/client';
+
+  type CP = { name: string; code: string; spaces: number; type: string; status: string; open: boolean; info: string; low: number };
+  const list = document.getElementById('list')!;
+  const err = document.getElementById('err')!;
+  const updated = document.getElementById('updated')!;
+  let all: CP[] = [];
+  let type = '';
+
+  const colour = (c: CP) => (!c.open ? '#9E9E9E' : c.spaces === 0 ? '#C62828' : c.spaces <= c.low || c.status === 'low' ? '#EF6C00' : '#2E7D32');
+  const word = (c: CP) => (!c.open ? 'Closed' : c.spaces === 0 ? 'Full' : c.spaces <= c.low || c.status === 'low' ? 'Filling up' : 'Spaces');
+  const maps = (c: CP) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${c.name} car park, St Helier, Jersey`)}`;
+
+  const draw = () => {
+    const rows = all.filter((c) => !type || c.type === type).sort((a, b) => Number(b.open) - Number(a.open) || b.spaces - a.spaces);
+    list.innerHTML = rows
+      .map(
+        (c) => `<div class="${c.open ? '' : 'cp-closed'}" style="--c:${colour(c)}">
+          <span class="cp-dot" aria-hidden="true"></span>
+          <div class="grow"><div class="strong">${esc(c.name)}</div>
+            <div class="small muted">${esc(c.type)} · ${esc(word(c))}${c.info ? ` · ${esc(c.info)}` : ''} · <a href="${maps(c)}" target="_blank" rel="noopener">Directions</a></div></div>
+          <div class="cp-num">${c.open ? `<b>${c.spaces}</b><small>free</small>` : '<small>Closed</small>'}</div>
+        </div>`,
+      )
+      .join('');
+  };
+
+  const load = () =>
+    fetch('/api/carparks')
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => {
+        all = d.carparks || [];
+        err.hidden = true;
+        updated.textContent = d.updated ? `Updated ${d.updated.replace(/\s+on\s+/, ', ')}` : 'Live';
+        draw();
+      })
+      .catch(() => {
+        err.hidden = all.length > 0;
+        updated.textContent = all.length ? updated.textContent : '';
+      });
+
+  document.getElementById('types')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-type]');
+    if (!b) return;
+    type = b.dataset.type || '';
+    document.querySelectorAll('#types .chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    draw();
+  });
+  load();
+  let timer = setInterval(load, 60000);
+  document.addEventListener('visibilitychange', () => {
+    clearInterval(timer);
+    if (document.visibilityState === 'visible') {
+      load();
+      timer = setInterval(load, 60000);
+    }
+  });
+</script>

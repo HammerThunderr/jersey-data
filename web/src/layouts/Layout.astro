@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
+import Disruptions from '../components/Disruptions.astro';
 import { sections, section as sectionByKey, GROUPS } from '../lib/nav';
 import { features, load } from '../lib/data';
 import { ICONS } from '../lib/icons';
@@ -82,6 +83,7 @@ const groups = Object.entries(GROUPS).map(([g, label]) => ({ label, items: all.f
         </div>
       </div>
     </header>
+    <Disruptions />
     <div class="menu-panel" id="menu-panel" hidden>
       <div class="wrap">
         <div class="search search-row">

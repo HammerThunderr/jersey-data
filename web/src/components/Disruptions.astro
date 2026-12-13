@@ -1,0 +1,109 @@
+---
+// Thin strip under the header on every page when something is disrupted:
+// Jersey Met warnings, and cancelled passenger sailings or flights in the
+// next 24 hours. Filled in the browser from live sources; hidden when quiet.
+// A visitor can close it; it comes back when the disruption changes.
+import Icon from './Icon.astro';
+---
+<div class="disrupt" id="disrupt" hidden role="status">
+  <div class="wrap disrupt-in">
+    <Icon name="warning" />
+    <div class="disrupt-list" id="disrupt-list"></div>
+    <button class="disrupt-x" id="disrupt-x" type="button" aria-label="Hide until something changes"><Icon name="close" /></button>
+  </div>
+</div>
+
+<style>
+  .disrupt { background: color-mix(in srgb, var(--c, #F9A825) 16%, var(--surface)); border-bottom: 1px solid color-mix(in srgb, var(--c, #F9A825) 45%, transparent); font-size: 0.9rem; }
+  .disrupt-in { display: flex; align-items: center; gap: 10px; padding-top: 7px; padding-bottom: 7px; }
+  .disrupt-in > :global(.ms) { color: var(--c, #B26A00); font-size: 1.25rem; flex: none; }
+  .disrupt-list { flex: 1; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .disrupt-list :global(a) { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--text) 35%, transparent); text-underline-offset: 3px; }
+  .disrupt-x { background: none; border: 0; color: var(--text-2); cursor: pointer; padding: 4px; border-radius: 8px; display: grid; place-items: center; flex: none; }
+  .disrupt-x:hover { background: color-mix(in srgb, var(--text) 8%, transparent); }
+  .disrupt-x :global(.ms) { font-size: 1.15rem; }
+</style>
+
+<script>
+  import { esc } from '../lib/client';
+
+  const KEY = 'jn:disrupt-hidden';
+  const CACHE = 'jn:disrupt';
+  const DAY = 24 * 3600000;
+  type Item = { level: 0 | 1 | 2; text: string; href: string };
+
+  const warnings = async (): Promise<Item[]> => {
+    const r = await fetch('/api/wx-warnings');
+    if (!r.ok) return [];
+    const w = await r.json();
+    return (w.warnings || []).map((x: any) => ({
+      level: /red/i.test(x.colour) ? 2 : /amber/i.test(x.colour) ? 1 : 0,
+      text: `${x.colour} warning: ${String(x.type).replace(/^Channel Islands\s+/i, '')}`,
+      href: '/weather/',
+    }));
+  };
+
+  const soon = (when: number, now: number) => when > now - 3 * 3600000 && when < now + DAY;
+
+  const sailings = async (): Promise<Item[]> => {
+    const j = await (await fetch(`https://cdn.ports.je/data/GetHarbourLive.json?t=${Math.floor(Date.now() / 60000)}`)).json();
+    const now = Date.now();
+    const n = (j.HarbourData || []).filter(
+      (s: any) =>
+        /pax|passenger|hsc/i.test(s.VisitReason) &&
+        (/cancel/i.test(s.Status || '') || s.MovementStatus === 'CANCELLED' || /cancel/i.test(s.Remark || '')) &&
+        soon(new Date(s.Scheduled).getTime(), now),
+    ).length;
+    return n ? [{ level: 1, text: `${n} ferry sailing${n > 1 ? 's' : ''} cancelled`, href: '/ferries/' }] : [];
+  };
+
+  const flights = async (): Promise<Item[]> => {
+    const j = await (await fetch(`https://cdn.ports.je/data/airportArrivals48h.json?t=${Math.floor(Date.now() / 60000)}`)).json();
+    const now = Date.now();
+    const seen = new Set<string>();
+    for (const f of [...(j.FlightDepartureDetails || []), ...(j.FlightArrivalDetails || [])]) {
+      if (!/cancel/i.test(f.Status || '')) continue;
+      if (!soon(new Date(String(f.Date).replace(' ', 'T')).getTime(), now)) continue;
+      seen.add(`${f.Date}|${f.From}|${f.To}`); // one per real flight, not per codeshare
+    }
+    const n = seen.size;
+    return n ? [{ level: 1, text: `${n} flight${n > 1 ? 's' : ''} cancelled`, href: '/flights/' }] : [];
+  };
+
+  const show = (items: Item[]) => {
+    const box = document.getElementById('disrupt')!;
+    if (!items.length) return;
+    const sig = items.map((i) => i.text).join('|');
+    if (localStorage.getItem(KEY) === sig) return;
+    const top = Math.max(...items.map((i) => i.level));
+    box.style.setProperty('--c', top === 2 ? '#C62828' : top === 1 ? '#EF6C00' : '#F9A825');
+    document.getElementById('disrupt-list')!.innerHTML = items
+      .sort((a, b) => b.level - a.level)
+      .map((i) => `<a href="${i.href}">${esc(i.text)}</a>`)
+      .join('');
+    box.hidden = false;
+    document.getElementById('disrupt-x')!.onclick = () => {
+      localStorage.setItem(KEY, sig);
+      box.hidden = true;
+    };
+  };
+
+  // One check every 5 minutes per visitor, shared across pages.
+  const cached = (() => {
+    try {
+      const c = JSON.parse(sessionStorage.getItem(CACHE) || 'null');
+      return c && Date.now() - c.at < 5 * 60000 ? (c.items as Item[]) : null;
+    } catch {
+      return null;
+    }
+  })();
+  if (cached) show(cached);
+  else
+    Promise.allSettled([warnings(), sailings(), flights()]).then((rs) => {
+      const items = rs.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
+      try {
+        sessionStorage.setItem(CACHE, JSON.stringify({ at: Date.now(), items }));
+      } catch {}
+      show(items);
+    });
+</script>

@@ -23,6 +23,17 @@ FEEDS = [
      "drop": lambda link, cats: "/news-ge/" in link},
     {"source": "Channel 103", "url": "https://www.channel103.com/news/jersey/feed.xml"},
     {"source": "Government of Jersey", "url": "https://www.gov.je/RSSFeeds/RSSNews.rss"},
+    # Local notices: water supply and the parishes. Shown on the News page
+    # under their own chips, not in the home page's top stories.
+    {"source": "Jersey Water", "url": "https://www.jerseywater.je/feed/", "local": True},
+] + [
+    {"source": "Parishes", "parish": name, "url": f"https://{host}/feed/", "local": True}
+    for name, host in [
+        ("St Helier", "sthelier.je"), ("St Brelade", "stbrelade.je"), ("St Clement", "stclement.je"),
+        ("Grouville", "grouville.je"), ("St John", "stjohn.je"), ("St Lawrence", "stlawrence.je"),
+        ("St Martin", "stmartin.je"), ("St Mary", "stmary.je"), ("St Ouen", "stouen.je"),
+        ("St Peter", "stpeter.je"), ("St Saviour", "stsaviour.je"),
+    ]
 ]
 KEEP_DAYS = 10
 MAX_ITEMS = 200
@@ -103,8 +114,10 @@ def read(feed):
             "source": feed["source"],
             "published": when.replace(microsecond=0).isoformat(),
             "image": _image(item),
+            **({"parish": feed["parish"]} if feed.get("parish") else {}),
+            **({"local": True} if feed.get("local") else {}),
         })
-    print(f"  {feed['source']}: {len(out)}")
+    print(f"  {feed.get('parish') or feed['source']}: {len(out)}")
     return out
 
 
@@ -117,12 +130,12 @@ def main():
     items, seen, sources = [], set(), []
     for feed in FEEDS:
         got = read(feed)
-        sources.append({"source": feed["source"], "count": len(got)})
+        sources.append({"source": feed.get("parish") or feed["source"], "count": len(got)})
         items += got
     items.sort(key=lambda i: i["published"], reverse=True)
     out = []
     for i in items:
-        k = _key(i["title"])
+        k = (_key(i["title"]), i.get("parish"))  # parishes often share titles
         if k in seen or i["published"] < cutoff.isoformat():
             continue
         seen.add(k)
