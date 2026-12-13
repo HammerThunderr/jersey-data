@@ -1,39 +1,14 @@
 {
  "success": true,
- "lastUpdated": "2026-12-12T17:56:07.802761+00:00",
+ "lastUpdated": "2026-12-13T07:27:20.860431+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "12.6°C",
-  "issued": "17:30",
-  "date": "12 December 2026"
+  "temp": "10.2°C",
+  "issued": "07:00",
+  "date": "13 December 2026"
  },
  "days": [
-  {
-   "summary": "Cloudy with rain or drizzle at times. Mist and hill fog patches likely.",
-   "morningDescripiton": "Cloudy with rain or drizzle at times. Mist and hill fog patches likely.",
-   "afternoonDescripiton": "Cloudy, patchy rain or drizzle with mist or hill fog possible, especially late afternoon.",
-   "nightDescripiton": "Cloudy with rain or drizzle and mist or fog at times, clearing after midnight.",
-   "rainProbMorning": "90",
-   "rainProbAfternoon": "45",
-   "rainProbEvening": "90",
-   "windDescription": "Southwest light F3 to moderate F4, veering west towards midday.",
-   "windDirection": "W",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
-   "dayToolTip": "Rain at times",
-   "iconMorningToolTip": "Cloudy with showers",
-   "iconAfternoonToolTip": "Cloudy",
-   "iconEveningToolTip": "Cloudy with showers",
-   "dayName": "Today",
-   "maxTemp": "13°C",
-   "minTemp": "8°C",
-   "uvIndex": "1",
-   "sunRise": "07:54",
-   "sunSet": "16:10",
-   "frost": "",
-   "visibility": ""
-  },
   {
    "summary": "Bright or sunny spells at first, becoming cloudier.",
    "morningDescripiton": "Bright or sunny spells at first, becoming cloudier.",
@@ -42,7 +17,7 @@
    "rainProbMorning": "10",
    "rainProbAfternoon": "15",
    "rainProbEvening": "20",
-   "windDescription": "Northwest moderate F4, perhaps occasionally fresh F5.",
+   "windDescription": "Northwest light F3 to moderate F4.",
    "windDirection": "WNW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
@@ -50,9 +25,9 @@
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
-   "dayName": "Sun 13 Dec",
-   "maxTemp": "12°C",
-   "minTemp": "10°C",
+   "dayName": "Today",
+   "maxTemp": "13°C",
+   "minTemp": "9°C",
    "uvIndex": "1",
    "sunRise": "07:55",
    "sunSet": "16:10",
@@ -60,20 +35,20 @@
    "visibility": ""
   },
   {
-   "summary": "Cloudy, a few brighter spells",
-   "morningDescripiton": "Cloudy with the chance of a little rain.",
-   "afternoonDescripiton": "A few bright or sunny spells, otherwise mainly cloudy with the chance of patchy rain.",
+   "summary": "Cloudy with the chance of a little rain or drizzle.",
+   "morningDescripiton": "Cloudy with the chance of a little rain or drizzle.",
+   "afternoonDescripiton": "Bright or sunny spells.",
    "nightDescripiton": "Clear spells.",
    "rainProbMorning": "20",
-   "rainProbAfternoon": "20",
+   "rainProbAfternoon": "5",
    "rainProbEvening": "10",
-   "windDescription": "",
+   "windDescription": "West to southwest moderate F4.",
    "windDirection": "WSW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Cloudy, a few brighter spells",
+   "dayToolTip": "Cloudy a.m. Sunny p.m.",
    "iconMorningToolTip": "Cloudy",
-   "iconAfternoonToolTip": "Cloudy",
+   "iconAfternoonToolTip": "Sunny periods",
    "iconEveningToolTip": "Fair",
    "dayName": "Mon 14 Dec",
    "maxTemp": "13°C",
@@ -110,18 +85,18 @@
    "visibility": ""
   },
   {
-   "summary": "Rain later",
+   "summary": "Sunny a.m. Rain p.m.",
    "morningDescripiton": "Sunny periods becoming cloudy with the chance of some rain later.",
    "afternoonDescripiton": "Cloudy with rain at times.",
    "nightDescripiton": "Cloudy with rain, clearing overnight.",
-   "rainProbMorning": "25",
-   "rainProbAfternoon": "60",
+   "rainProbMorning": "20",
+   "rainProbAfternoon": "70",
    "rainProbEvening": "60",
    "windDescription": "",
    "windDirection": "SSW",
    "windSpeedMPH": "22",
    "windSpeed": "F5",
-   "dayToolTip": "Rain later",
+   "dayToolTip": "Sunny a.m. Rain p.m.",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Cloudy with showers",
@@ -135,20 +110,20 @@
    "visibility": ""
   },
   {
-   "summary": "Sunny a.m. Cloudy p.m.",
-   "morningDescripiton": "Rather cloudy but sunny periods developing.",
-   "afternoonDescripiton": "Sunny periods becoming cloudy with the odd shower possible.",
+   "summary": "Cloudy with showers",
+   "morningDescripiton": "Rather cloudy but with rain or showers possible.",
+   "afternoonDescripiton": "Mainly cloudy with rain or showers likely.",
    "nightDescripiton": "Rather cloudy with some rain possible at times.",
-   "rainProbMorning": "15",
-   "rainProbAfternoon": "30",
+   "rainProbMorning": "30",
+   "rainProbAfternoon": "60",
    "rainProbEvening": "45",
    "windDescription": "",
-   "windDirection": "WSW",
+   "windDirection": "SSW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Sunny a.m. Cloudy p.m.",
-   "iconMorningToolTip": "Sunny periods",
-   "iconAfternoonToolTip": "Cloudy",
+   "dayToolTip": "Cloudy with showers",
+   "iconMorningToolTip": "Cloudy",
+   "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Cloudy",
    "dayName": "Thu 17 Dec",
    "maxTemp": "11°C",
@@ -158,35 +133,34 @@
    "sunSet": "16:11",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Sunshine and showers",
+   "morningDescripiton": "Mostly cloudy with showers likely.",
+   "afternoonDescripiton": "Mostly cloudy with showers likely.",
+   "nightDescripiton": "Clear spells for a time then cloudy with rain likely.",
+   "rainProbMorning": "55",
+   "rainProbAfternoon": "55",
+   "rainProbEvening": "60",
+   "windDescription": "",
+   "windDirection": "SW",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
+   "dayToolTip": "Sunshine and showers",
+   "iconMorningToolTip": "Sunshine and showers",
+   "iconAfternoonToolTip": "Sunshine and showers",
+   "iconEveningToolTip": "Cloudy with showers",
+   "dayName": "Fri 18 Dec",
+   "maxTemp": "12°C",
+   "minTemp": "8°C",
+   "uvIndex": "1",
+   "sunRise": "07:59",
+   "sunSet": "16:11",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-12",
-   "label": "Saturday 12 December",
-   "tides": [
-    {
-     "time": "02:10",
-     "height": 2.7,
-     "type": "LW"
-    },
-    {
-     "time": "07:56",
-     "height": 10.0,
-     "type": "HW"
-    },
-    {
-     "time": "14:32",
-     "height": 2.6,
-     "type": "LW"
-    },
-    {
-     "time": "20:16",
-     "height": 9.6,
-     "type": "HW"
-    }
-   ]
-  },
   {
    "date": "2026-12-13",
    "label": "Sunday 13 December",
@@ -290,19 +264,33 @@
      "type": "HW"
     }
    ]
-  }
- ],
- "warnings": [
+  },
   {
-   "type": "Channel Islands Shipping Area Wind",
-   "colour": "Yellow",
-   "issued": "Issued at 14:44 UTC Saturday 12 December 2026",
-   "message": "W to SW wind F6 especially in the north of the area expected soon.",
-   "impacts": [
-    "Disruption to sea travel is possible.",
-    "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast."
+   "date": "2026-12-17",
+   "label": "Thursday 17 December",
+   "tides": [
+    {
+     "time": "05:19",
+     "height": 4.0,
+     "type": "LW"
+    },
+    {
+     "time": "11:11",
+     "height": 8.4,
+     "type": "HW"
+    },
+    {
+     "time": "17:55",
+     "height": 3.9,
+     "type": "LW"
+    },
+    {
+     "time": "23:48",
+     "height": 8.2,
+     "type": "HW"
+    }
    ]
   }
- ]
+ ],
+ "warnings": []
 }
