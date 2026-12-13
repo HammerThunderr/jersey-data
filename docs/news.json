@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-12T21:05:27.545662+00:00",
+ "lastUpdated": "2026-12-13T06:25:29.177994+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -711,14 +711,6 @@
    "source": "Channel 103",
    "published": "2026-12-03T07:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6af06c8b7b428282f84.jpg"
-  },
-  {
-   "title": "Four appointed to oversee delivery of Jersey's Assisted Dying Service",
-   "summary": "Four people have been appointed to a committee that will supervise the implementation of Jersey’s Assisted Dying Service.",
-   "link": "https://www.gov.je/News/2026/Pages/AssistedDyingCommittee.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-03T00:00:00+00:00",
-   "image": ""
   }
  ]
 }
