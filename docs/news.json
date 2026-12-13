@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-13T06:25:29.177994+00:00",
+ "lastUpdated": "2026-12-13T18:50:51.565991+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,14 +16,158 @@
   },
   {
    "source": "Channel 103",
-   "count": 72
+   "count": 73
   },
   {
    "source": "Government of Jersey",
    "count": 18
+  },
+  {
+   "source": "Jersey Water",
+   "count": 10
+  },
+  {
+   "source": "St Helier",
+   "count": 10
+  },
+  {
+   "source": "St Brelade",
+   "count": 10
+  },
+  {
+   "source": "St Clement",
+   "count": 10
+  },
+  {
+   "source": "Grouville",
+   "count": 10
+  },
+  {
+   "source": "St John",
+   "count": 10
+  },
+  {
+   "source": "St Lawrence",
+   "count": 10
+  },
+  {
+   "source": "St Martin",
+   "count": 10
+  },
+  {
+   "source": "St Mary",
+   "count": 10
+  },
+  {
+   "source": "St Ouen",
+   "count": 10
+  },
+  {
+   "source": "St Peter",
+   "count": 10
+  },
+  {
+   "source": "St Saviour",
+   "count": 10
   }
  ],
  "items": [
+  {
+   "title": "Fundraising ball raises almost £10,000 for Islanders with neurological conditions",
+   "summary": "ALMOST £10,000 was raised for Islanders impacted by neurological conditions at the Sophie Reid Neurological Association’s inaugural fundraising ball. Founded by Sophie Reid following her own brain tumour diagnosis, the charity aims to improve support and advocacy for Jersey’s neu",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/fundraising-ball-raises-almost-10000-for-islanders-with-neurological-conditions/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T17:27:39+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/image1-2.jpeg?fit=812%2C1024&ssl=1"
+  },
+  {
+   "title": "Four new members appointed to Youth Court panel",
+   "summary": "FOUR Islanders have been appointed to the Youth Court panel following a recruitment campaign earlier this year. The Bailiff, Robert MacRae, welcomed the appointments of Nathan Beddoe, Iselin Jones, Sharon Joynt and William Whitehead, who bring a range of professional and personal",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/four-new-members-appointed-to-youth-court-panel/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T15:48:13+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/mags-court.jpg?fit=1024%2C870&ssl=1"
+  },
+  {
+   "title": "Man denies assaulting and abusing woman",
+   "summary": "A MAN accused of strangling a woman and breaking her jaw shook his head as the charges against him were read out in court. Thomas Roy Allan Jones, who appeared in the Magistrate’s Court by video link, pleaded not guilty to three counts of common assault and one of domestic abuse.",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/man-denies-assaulting-and-abusing-woman/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T14:56:10+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39304014-scaled.jpg?fit=1024%2C681&ssl=1"
+  },
+  {
+   "title": "Volunteers sought to help bring library’s community garden to life",
+   "summary": "VOLUNTEERS are being sought to help transform the outdoor space at Communicare Library into a community garden featuring sensory planting and reading pods made from reclaimed wooden pallets. Jersey Library is appealing to Islanders of all ages to get involved in the creation of i",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/volunteers-sought-to-help-bring-librarys-community-garden-to-life/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T14:35:16+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/4851407-scaled.jpg?fit=1024%2C819&ssl=1"
+  },
+  {
+   "title": "Former senior police officer set to become Charity Commissioner",
+   "summary": "A FORMER senior police officer is set to become Jersey’s next Charity Commissioner. Alison Fossey MBE, who has more than 34 years’ experience in public service, has been selected for an initial three-year term starting on 1 January 2027. Chief Minister Lyndon Farnham has formally",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/former-senior-police-officer-set-to-become-charity-commissioner/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T13:00:55+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/01/Alison-Fossey-1-scaled.jpg?fit=1024%2C768&ssl=1"
+  },
+  {
+   "title": "Strong results from water quality tests, says firm",
+   "summary": "Jersey Water says it achieved a 99.97% compliance with regulatory requirements for water quality.",
+   "link": "https://www.bbc.co.uk/news/articles/cwg7l41gpz1go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T12:13:48+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a83/live/4ce3f6a0-f590-11f1-9a25-eb54c6bfc352.jpg"
+  },
+  {
+   "title": "Cost of sending letters to rise",
+   "summary": "THE cost of sending letters is set to rise in January as Jersey Post seeks to protect its five-day-a-week delivery service. From 5 January, a 100g local letter will cost 86p, while sending a letter to the UK will cost £1.60. Letters to Europe will cost £2.70, while those sent to ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/cost-of-sending-letters-to-rise/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T10:23:02+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/08/Img36478017.jpg?fit=1024%2C681&ssl=1"
+  },
+  {
+   "title": "Jersey 'still here and fighting' in World Cup qualifiers",
+   "summary": "Jersey head coach Neil MacRae says his side are \"still here and fighting\" in the ICC Cricket World Cup Qualifier Play-off.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw1431p2z063o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T08:10:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcfb/live/ea410250-f633-11f1-bbc1-63997c6f5d9c.jpg"
+  },
+  {
+   "title": "Watching the tractor run? Here’s the route and the timings",
+   "summary": "Today’s (13 December) tractor run has fourteen viewing points around the Island. The tractors will slow down so everyone gets a good look. Collectors at every point are raising money for Les Amis. Christmas Tractor Run 2026 Route preview 16:43Viewing point 1: Five Oaks Viewing po",
+   "link": "https://jerseyeveningpost.com/news/2026/12/13/watching-the-tractor-run-heres-the-route-and-the-timings/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-13T07:32:10+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/tractor-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Volunteers sought to help create library garden",
+   "summary": "[Present tense and between 70 and 100 characters. Needs to be different from your headlines, but ideally complement them].",
+   "link": "https://www.bbc.co.uk/news/articles/c8x2rwr9wnnno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T07:29:11+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee36/live/d1cd65a0-f594-11f1-9a25-eb54c6bfc352.jpg"
+  },
+  {
+   "title": "New winter air service to link islands with France",
+   "summary": "The 10-week Finistair service is set to connect Alderney, Jersey and Brest.",
+   "link": "https://www.bbc.co.uk/news/articles/cmgreke7075ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T07:27:37+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b3f/live/68847d70-f578-11f1-bfbb-f7af3aca34ba.jpg"
+  },
+  {
+   "title": "Route and timings for 2026 Christmas Tractor Run",
+   "summary": "Illuminated tractors will be travelling around Jersey on the 2026 Christmas Tractor Run.",
+   "link": "https://www.channel103.com/news/jersey/route-and-timings-for-2026-christmas-tractor-run/",
+   "source": "Channel 103",
+   "published": "2026-12-13T07:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b1a9ff8e77fc00e313.webp"
+  },
   {
    "title": "Disabled Islanders risk being priced out of university",
    "summary": "DISABLED Islanders risk being priced out of a university education by gaps in Jersey’s student finance system and “overwhelming” levels of bureaucracy, students and campaigners have warned. Falmouth University student Cerys McNamara said she was “surprised” to discover the “many”",
@@ -57,12 +201,14 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5840638-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Record-breaking £220,712 raised by Poppy Appeal this year",
-   "summary": "ISLANDERS have been thanked for their generosity after this year’s Poppy Appeal raised a record-breaking £220,712 to support Armed Forces veterans and their families. The Royal British Legion’s Jersey branch has revealed that this year’s fundraising total was the highest in the I",
-   "link": "https://jerseyeveningpost.com/news/2026/12/12/record-breaking-220712-raised-by-poppy-appeal-this-year/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-12T12:55:51+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/poppy-appeal-scaled.jpg?fit=1024%2C683&ssl=1"
+   "title": "Parish Office Christmas Opening Hours",
+   "summary": "",
+   "link": "https://stlawrence.je/parish-office-christmas-opening-hours-2/",
+   "source": "Parishes",
+   "published": "2026-12-12T12:33:56+00:00",
+   "image": "https://stlawrence.je/wp-content/uploads/sites/7/2026/12/image.png",
+   "parish": "St Lawrence",
+   "local": true
   },
   {
    "title": "Language learning guide turned into an e-book",
@@ -81,28 +227,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3a5/live/e60bfb10-f5fa-11f1-ab27-fb6a6570fc8b.jpg"
   },
   {
-   "title": "Renewed calls for government to help offset costs of bringing freight to Jersey",
-   "summary": "COOP chief executive Mark Cox has renewed calls for the government to step in to help offset the costs of bringing freight to the Island. He suggested it should replace charges paid to Ports of Jersey by port users with a subsidy to help bring down the cost of living for Islander",
-   "link": "https://jerseyeveningpost.com/news/2026/12/12/renewed-calls-for-government-to-help-offset-costs-of-bringing-freight-to-jersey/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-12T09:53:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/12/Mark-Cox-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Reform Jersey warns of austerity risk after Budget approved",
    "summary": "Reform Jersey has warned that the government’s newly approved Budget “perpetuates inequality and leaves frontline services exposed to cuts” – while asking Islanders already struggling with the cost of living to pay more towards long-term care. The political party said it had been",
    "link": "https://www.bailiwickexpress.com/news/reform-jersey-warns-of-austerity-risk-after-budget-approved/",
    "source": "Bailiwick Express",
    "published": "2026-12-12T09:24:00+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-9.png"
-  },
-  {
-   "title": "Reform leadership explains ‘no’ vote on government’s Budget",
-   "summary": "THE Island’s only political party has doubled down on its criticism of government’s Budget, saying ministers’ financial blueprint for 2027 “perpetuates inequality and leaves frontline services exposed to cuts”. The Budget was passed by the States Assembly earlier this week, with ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/12/reform-leadership-explains-no-vote-on-governments-budget/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-12T07:38:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5773654-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Young people invited to share solutions on economy",
@@ -145,6 +275,16 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a501/live/5aa2e210-f57c-11f1-9aeb-93c1e64a38f2.jpg"
   },
   {
+   "title": "Parish Clean-up Walk – Saturday 12th December",
+   "summary": "Th Parish Clean Up Walk with Olivia Nobes Details: Picker-uppers will be provided, so just…",
+   "link": "https://stsaviour.je/parish-clean-up-walk-saturday-12th-december/",
+   "source": "Parishes",
+   "published": "2026-12-11T15:09:43+00:00",
+   "image": "",
+   "parish": "St Saviour",
+   "local": true
+  },
+  {
    "title": "Jersey Post cuts price of international parcels",
    "summary": "The postal services cuts prices on international parcels to help offset additional customs duties.",
    "link": "https://www.bbc.co.uk/news/articles/cqg7l4k58ln2o?at_medium=RSS&at_campaign=rss",
@@ -161,44 +301,64 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fae/live/0bd832e0-f56b-11f1-9d6e-911d62292df9.jpg"
   },
   {
-   "title": "Returning Carvalho having 'huge impact' on Jersey Bulls",
-   "summary": "Jersey Bulls boss Elliot Powell says he has been impressed with Miguel Carvalho's return to the side.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx20j3vq3xxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T13:13:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fb6/live/2e3be9e0-f560-11f1-a67a-55122d942ca0.jpg"
+   "title": "Pine processionary caterpillar outbreak – St Ouens",
+   "summary": "",
+   "link": "https://stouen.je/pine-processionary-caterpillar-outbreak-st-ouens/",
+   "source": "Parishes",
+   "published": "2026-12-11T13:34:54+00:00",
+   "image": "",
+   "parish": "St Ouen",
+   "local": true
   },
   {
-   "title": "New hockey pitch proposed for St Peter prep school",
-   "summary": "PUPILS at St George’s Prep School could get a new hockey pitch under plans to convert part of the school’s playing field in St Peter. The pitch would have a 3G artificial surface and be surrounded by a three-metre-high fence. The school said it had been designed to “minimise the ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/new-hockey-pitch-proposed-for-st-peter-prep-school/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T12:50:07+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/03/St-Georges-School.jpg?fit=1024%2C683&ssl=1"
+   "title": "Community Update from the GOJ",
+   "summary": "Enable Jersey – Hidden Disabilities Voice Group – today Friday 11th December Our Hidden Disabilities Group…",
+   "link": "https://stbrelade.je/community-update-from-the-goj-2/",
+   "source": "Parishes",
+   "published": "2026-12-11T13:02:42+00:00",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c5.png",
+   "parish": "St Brelade",
+   "local": true
   },
   {
-   "title": "“Great start” to cyber law as operators of essential services register with JCSC",
-   "summary": "JERSEY’s Cyber Security Centre is anticipating around 81 organisations will have registered as operators of essential services before the end of the month as part of new legislation intended to improve the Island’s capacity to respond to digital threats. The Cyber Security (Jerse",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/great-start-to-cyber-law-as-operators-of-essential-services-register-with-jcsc/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T12:38:20+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/07/Img38620054-scaled.jpg?fit=1024%2C683&ssl=1"
+   "title": "Infrastructure and Environment",
+   "summary": "Parish of St Ouen-Rue de la Forge, Rue Militaire and Le Chemin de L’Eglise Resurfacing…",
+   "link": "https://stpeter.je/infrastructure-and-environment/",
+   "source": "Parishes",
+   "published": "2026-12-11T12:47:19+00:00",
+   "image": "",
+   "parish": "St Peter",
+   "local": true
   },
   {
-   "title": "Changing weather could be behind decline in young hedgehog admissions",
-   "summary": "FEWER young hedgehogs are being taken into care during the autumn months than in previous years, prompting a local conservation group to question whether changing weather patterns could be behind the trend. The Jersey Hedgehog Preservation Group recorded 79 admissions across Octo",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/changing-weather-could-be-behind-decline-in-young-hedgehog-admissions/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T11:28:35+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/hawgs-scaled.jpg?fit=1024%2C683&ssl=1"
+   "title": "Parish of St Lawrence – Christmas Refuse Collections",
+   "summary": "",
+   "link": "https://stlawrence.je/parish-of-st-lawrence-christmas-refuse-collections/",
+   "source": "Parishes",
+   "published": "2026-12-11T12:39:32+00:00",
+   "image": "https://stlawrence.je/wp-content/uploads/sites/7/2026/12/image-1.png",
+   "parish": "St Lawrence",
+   "local": true
   },
   {
-   "title": "Domestic abuse service unable to take on lower-risk police referrals due to demand",
-   "summary": "JERSEY’S specialist domestic abuse support service has been unable to accept some domestic abuse referrals from the police for two years due to capacity pressures, a new report has revealed. Staff at Jersey Domestic and Sexual Abuse Support (JDAS) are managing an average of 35 cl",
-   "link": "https://jerseyeveningpost.com/news/2026/12/11/domestic-abuse-service-unable-to-take-on-lower-risk-police-referrals-due-to-demand/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-11T11:25:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Image-1-scaled.jpeg?fit=1024%2C768&ssl=1"
+   "title": "Christmas Office Opening Hours",
+   "summary": "",
+   "link": "https://stclement.je/christmas-office-opening-hours/",
+   "source": "Parishes",
+   "published": "2026-12-11T11:35:24+00:00",
+   "image": "",
+   "parish": "St Clement",
+   "local": true
+  },
+  {
+   "title": "Christmas Refuse Collection Dates",
+   "summary": "",
+   "link": "https://stclement.je/christmas-refuse-collection-dates/",
+   "source": "Parishes",
+   "published": "2026-12-11T11:34:09+00:00",
+   "image": "",
+   "parish": "St Clement",
+   "local": true
   },
   {
    "title": "ADVICE: “If you do see something that looks too good to be true, it probably is” – Cyber expert urges caution with online shopping",
@@ -207,14 +367,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-11T10:57:04+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Matt-Palmer-director-of-the-JCSC-scaled.jpg"
-  },
-  {
-   "title": "Watchdog calls for tougher transparency laws",
-   "summary": "Deputy Carina Alves says there are gaps in the law around political financing and movements.",
-   "link": "https://www.bbc.co.uk/news/articles/cv702yxww24yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T10:28:57+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a23b/live/a707bb30-6319-11f1-aecd-df176a37a192.jpg"
   },
   {
    "title": "New winter air link between Alderney, Jersey and France",
@@ -281,20 +433,13 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Communicare-Garden.jpg"
   },
   {
-   "title": "Group aims for town events and footfall boost",
-   "summary": "Some businesses welcome the idea, though one is wary the partnership has no budget of its own.",
-   "link": "https://www.bbc.co.uk/news/articles/cvlyjp4zpkd6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T06:35:49+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c9b/live/19747f20-f52b-11f1-8f49-6bf71e046217.jpg"
-  },
-  {
-   "title": "Dog owners urged to give migratory birds space",
-   "summary": "Officials warn that even well-behaved dogs can disturb exhausted birds such as brent geese.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglr3eng12xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T06:30:29+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c69/live/e29ab780-f499-11f1-a177-cdd300155b36.jpg"
+   "title": "Thousands of tests confirm high quality of Jersey’s drinking water",
+   "summary": "Our latest Water Quality Report confirms that Jersey’s drinking water continues to meet high standards, with 99.97% compliance across more than 12,000 regulatory tests. Between October 2025 and September 2026, 11,999 of the 12,003 regulatory tests carried out met the required sta",
+   "link": "https://www.jerseywater.je/thousands-of-tests-confirm-high-quality-of-jerseys-drinking-water/",
+   "source": "Jersey Water",
+   "published": "2026-12-11T01:01:00+00:00",
+   "image": "",
+   "local": true
   },
   {
    "title": "Aquasplash reopening delayed",
@@ -425,6 +570,15 @@
    "image": "https://mmo.aiircdn.com/277/6a426453f40da555978.jpg"
   },
   {
+   "title": "Planning application submitted for work at the desalination plant",
+   "summary": "We’ve submitted a planning application for some demolition work at our desalination plant near Corbière. The work would allow us to remove old structures that are no longer in use and tidy up parts of the site. It’s something we need to do regardless of our future plans for the p",
+   "link": "https://www.jerseywater.je/planning-application-submitted-for-work-at-the-desalination-plant/",
+   "source": "Jersey Water",
+   "published": "2026-12-10T09:06:06+00:00",
+   "image": "",
+   "local": true
+  },
+  {
    "title": "Haut Du Mont memorial garden opens on fourth anniversary",
    "summary": "On the fourth anniversary of the fatal explosion at the Haut Du Mont flats, a memorial garden has opened for those who lost loved ones or their home in the disaster.",
    "link": "https://www.channel103.com/news/jersey/haut-du-mont-memorial-garden-opens/",
@@ -455,6 +609,16 @@
    "source": "Bailiwick Express",
    "published": "2026-12-09T12:12:14+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2018/12/tourismaerialvisitjerseyeasyjetflyingairplane.jpg"
+  },
+  {
+   "title": "St Mary’s Church Raffle prize",
+   "summary": "Who wouldn’t want to spend a luxury overnight somewhere after Christmas to relax and recover…",
+   "link": "https://stmary.je/st-marys-church-raffle-prize/",
+   "source": "Parishes",
+   "published": "2026-12-09T12:05:26+00:00",
+   "image": "",
+   "parish": "St Mary",
+   "local": true
   },
   {
    "title": "Jersey Living Wage rate for 2027 announced",
@@ -513,6 +677,65 @@
    "image": "https://mmo.aiircdn.com/277/63d10d716a4f8.jpeg"
   },
   {
+   "title": "Planned works to install new fire hydrant in St John",
+   "summary": "We’ll be carrying out planned works to install a new fire hydrant on Rue de l’Etocquet in St John, near the junction with Le Canibut, from tomorrow (09 December 2026). The road will remain open throughout the works, with temporary signs in place to help manage traffic. You may ex",
+   "link": "https://www.jerseywater.je/planned-works-to-install-new-fire-hydrant-in-st-john/",
+   "source": "Jersey Water",
+   "published": "2026-12-08T16:06:46+00:00",
+   "image": "",
+   "local": true
+  },
+  {
+   "title": "2026 Christmas Tractor Run",
+   "summary": "",
+   "link": "https://stjohn.je/2026-christmas-tractor-run/",
+   "source": "Parishes",
+   "published": "2026-12-08T15:03:47+00:00",
+   "image": "",
+   "parish": "St John",
+   "local": true
+  },
+  {
+   "title": "Northern sewer upgrades ‘on track’ ahead of Christmas shutdown",
+   "summary": "Work on the Northern Sewer Network Upgrades project is continuing to progress well, with construction…",
+   "link": "https://sthelier.je/northern-sewer-upgrades-on-track-ahead-of-christmas-shutdown/",
+   "source": "Parishes",
+   "published": "2026-12-08T14:34:55+00:00",
+   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Northern-Sewer-Network-Update-1024x682.jpg",
+   "parish": "St Helier",
+   "local": true
+  },
+  {
+   "title": "St Brélade Parish Church- What’s on in December",
+   "summary": "",
+   "link": "https://stbrelade.je/st-brelade-parish-church-whats-on-in-december/",
+   "source": "Parishes",
+   "published": "2026-12-08T10:31:01+00:00",
+   "image": "https://stbrelade.je/wp-content/uploads/sites/3/2026/12/Christmas-Services-Poster-2026-730x1024.jpg",
+   "parish": "St Brelade",
+   "local": true
+  },
+  {
+   "title": "Parish Assembly Reminder",
+   "summary": "",
+   "link": "https://grouville.je/parish-assembly-reminder/",
+   "source": "Parishes",
+   "published": "2026-12-08T10:18:49+00:00",
+   "image": "",
+   "parish": "Grouville",
+   "local": true
+  },
+  {
+   "title": "What’s on? Make the most of Christmas in St Helier – Watch",
+   "summary": "From magical markets and festive performances to illuminated tractors and the return of the Christmas…",
+   "link": "https://sthelier.je/whats-on-make-the-most-of-christmas-in-st-helier-watch/",
+   "source": "Parishes",
+   "published": "2026-12-08T09:52:12+00:00",
+   "image": "",
+   "parish": "St Helier",
+   "local": true
+  },
+  {
    "title": "Bowling alley owner considers go-kart track for Fort Regent",
    "summary": "The owner of Tamba Bowl says he is considering how he can bring part of Fort Regent back into use.",
    "link": "https://www.channel103.com/news/jersey/bowling-alley-owner-considers-go-kart-track-for-fort-regent/",
@@ -567,6 +790,26 @@
    "source": "Channel 103",
    "published": "2026-12-07T10:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b100a56e7cfa7f77f5.jpg"
+  },
+  {
+   "title": "Father Christmas is coming to St Martin’s Public Hall this Tuesday……",
+   "summary": "A quick reminder that Father Christmas will be arriving in his sleigh at the Public…",
+   "link": "https://stmartin.je/father-christmas-is-coming-to-st-martins-public-hall-this-tuesday/",
+   "source": "Parishes",
+   "published": "2026-12-07T09:58:26+00:00",
+   "image": "",
+   "parish": "St Martin",
+   "local": true
+  },
+  {
+   "title": "Christmas Connetable’s Drinks 2026",
+   "summary": "",
+   "link": "https://grouville.je/christmas-connetables-drinks-2026/",
+   "source": "Parishes",
+   "published": "2026-12-07T09:11:46+00:00",
+   "image": "",
+   "parish": "Grouville",
+   "local": true
   },
   {
    "title": "Construction of Jersey's new hospital officially underway",
@@ -633,6 +876,26 @@
    "image": "https://mmo.aiircdn.com/277/6756c39132fc0.jpg"
   },
   {
+   "title": "UPCOMING COMMUNITY EVENTS",
+   "summary": "Coop Christmas Giving: Make a Difference This Festive Season This Christmas, the Coop’s festive giving…",
+   "link": "https://stsaviour.je/upcoming-community-events-3/",
+   "source": "Parishes",
+   "published": "2026-12-04T15:15:14+00:00",
+   "image": "",
+   "parish": "St Saviour",
+   "local": true
+  },
+  {
+   "title": "Notice of footpath closure – Highlands Lane Car Park to Wellington Hill",
+   "summary": "Notice of Footpath Closure From 04 December 2026 until further notice Please be advised that…",
+   "link": "https://stsaviour.je/notice-of-footpath-closure-highlands-lane-car-park-to-wellington-hill/",
+   "source": "Parishes",
+   "published": "2026-12-04T15:14:16+00:00",
+   "image": "",
+   "parish": "St Saviour",
+   "local": true
+  },
+  {
    "title": "Eligible islanders encouraged to get flu vaccine",
    "summary": "Public Health in Jersey are urging eligible islanders to get their flu vaccine as soon as possible.",
    "link": "https://www.channel103.com/news/jersey/eligible-islanders-encouraged-to-get-flu-vaccine/",
@@ -641,12 +904,52 @@
    "image": "https://mmo.aiircdn.com/277/6b12ceac102c9b4017b.jpg"
   },
   {
+   "title": "Children’s Christmas Disco Party",
+   "summary": "",
+   "link": "https://grouville.je/childrens-christmas-disco-party/",
+   "source": "Parishes",
+   "published": "2026-12-04T13:16:29+00:00",
+   "image": "",
+   "parish": "Grouville",
+   "local": true
+  },
+  {
    "title": "Review finds 'patchy' understanding of domestic abuse in Jersey Family Court",
    "summary": "An independent review has recommended a raft of improvements to how Jersey's Family Court deals with domestic abuse cases.",
    "link": "https://www.channel103.com/news/jersey/review-finds-patchy-understanding-of-domestic-abuse-in-jersey-family-court/",
    "source": "Channel 103",
    "published": "2026-12-04T13:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b117d80b3d951d3719.png"
+  },
+  {
+   "title": "Christmas Saturday lunch thanks",
+   "summary": "Marguerite and her helpers have been producing monthly Saturday lunches now for a few years.…",
+   "link": "https://stmary.je/christmas-saturday-lunch-thanks/",
+   "source": "Parishes",
+   "published": "2026-12-04T12:57:23+00:00",
+   "image": "https://stmary.je/wp-content/uploads/sites/9/2026/12/Christmas-Saturday-lunch-2026.jpg",
+   "parish": "St Mary",
+   "local": true
+  },
+  {
+   "title": "Christmas Services and Events at St Peter’s Church",
+   "summary": "Friday 4 December Christmas Tree Festival Opening ceremony at 7.00pm Saturday 05 December – Wednesday…",
+   "link": "https://stpeter.je/christmas-services-and-events-at-st-peters-church/",
+   "source": "Parishes",
+   "published": "2026-12-04T12:42:29+00:00",
+   "image": "",
+   "parish": "St Peter",
+   "local": true
+  },
+  {
+   "title": "2026 Christmas Opening Times – POSB",
+   "summary": "Please see below for the opening times on the following dates in December 2026:",
+   "link": "https://stbrelade.je/2026-christmas-opening-times-posb/",
+   "source": "Parishes",
+   "published": "2026-12-04T12:18:38+00:00",
+   "image": "https://stbrelade.je/wp-content/uploads/sites/3/2026/12/POSB-opening-times.png",
+   "parish": "St Brelade",
+   "local": true
   },
   {
    "title": "Witnesses sought to collision between teen motorcyclist and car",
@@ -687,30 +990,6 @@
    "source": "Government of Jersey",
    "published": "2026-12-04T00:00:00+00:00",
    "image": ""
-  },
-  {
-   "title": "Tribunal concludes government 'acted reasonably' in dismissing social worker",
-   "summary": "A Jersey social worker who claims she was sacked for whistleblowing about child safeguarding concerns has lost her claim of unfair dismissal.",
-   "link": "https://www.channel103.com/news/jersey/tribunal-concludes-government-acted-reasonably-in-dismissing-social-worker/",
-   "source": "Channel 103",
-   "published": "2026-12-03T17:42:37+00:00",
-   "image": "https://mmo.aiircdn.com/277/623cae8db0c2a.jpg"
-  },
-  {
-   "title": "Jersey Sport celebrates athletes' 2026 achievements",
-   "summary": "Swimmer Filip Nowacki is named Outstanding Performance athlete for a second year running, while Jersey Basketball Association is Organisation of the Year.",
-   "link": "https://www.channel103.com/news/jersey/jersey-sport-celebrates-athletes-2026-achievements/",
-   "source": "Channel 103",
-   "published": "2026-12-03T09:16:19+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b112a02de33efe9686.jpg"
-  },
-  {
-   "title": "Durrell to get £1.3m Jersey taxpayer grant",
-   "summary": "The government is giving £1.3 million to Jersey Zoo and Durrell Wildlife Conservation Trust.",
-   "link": "https://www.channel103.com/news/jersey/durrell-to-get-1-3m-taxpayer-grant/",
-   "source": "Channel 103",
-   "published": "2026-12-03T07:30:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6af06c8b7b428282f84.jpg"
   }
  ]
 }
