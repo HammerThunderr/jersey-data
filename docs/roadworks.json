@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-12T20:59:13.849520+00:00",
+ "lastUpdated": "2026-12-13T09:16:14.568906+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -61,6 +61,20 @@
    "description": "REPAIR OF GAS MAIN"
   },
   {
+   "title": "St.Helier - Rouge Bouillon - Between Palmyra Road and Drury Lane",
+   "parish": "St Helier",
+   "road": "Rouge Bouillon",
+   "where": "Between Palmyra Road and Drury Lane",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "traffic": "Stop/Go (2 Men) Between AM and PM Peaks",
+   "promoter": "JLM Tree Surgery",
+   "contractor": "JLM Tree Surgery",
+   "description": "Traffic will be controlled using Stop/Go boards at peak times to facilitate the re-pollarding of a row of trees. Delays are expected, and motorists are advised to use alternative routes where possible."
+  },
+  {
    "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
    "parish": "St Helier",
    "road": "La Route de St Aubin",
@@ -115,20 +129,6 @@
    "promoter": "Parish of Trinity",
    "contractor": "N/A",
    "description": "The road will be closed by the Honorary Police from 5:30pm to 7:30pm to facilitate the Trinity Primary School Carol Service at Ebenezer Chapel. Diversion routes posted. Please allow extra time for your journey."
-  },
-  {
-   "title": "St.Helier - Rouge Bouillon - Between Palmyra Road and Drury Lane",
-   "parish": "St Helier",
-   "road": "Rouge Bouillon",
-   "where": "Between Palmyra Road and Drury Lane",
-   "type": "Delays",
-   "when": "future",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "traffic": "Stop/Go (2 Men) Between AM and PM Peaks",
-   "promoter": "JLM Tree Surgery",
-   "contractor": "JLM Tree Surgery",
-   "description": "Traffic will be controlled using Stop/Go boards at peak times to facilitate the re-pollarding of a row of trees. Delays are expected, and motorists are advised to use alternative routes where possible."
   },
   {
    "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
