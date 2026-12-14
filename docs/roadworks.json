@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T01:17:38.987234+00:00",
+ "lastUpdated": "2026-12-14T23:14:08.572795+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -33,20 +33,6 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "Trinity - La Route d`Ebenezer - Between L'Allee and La Rue Guerdain",
-   "parish": "Trinity",
-   "road": "La Route d`Ebenezer",
-   "where": "Between L'Allee and La Rue Guerdain",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "traffic": "Road Closure After PM Peak",
-   "promoter": "Parish of Trinity",
-   "contractor": "N/A",
-   "description": "The road will be closed by the Honorary Police from 5:30pm to 7:30pm to facilitate the Trinity Primary School Carol Service at Ebenezer Chapel. Diversion routes posted. Please allow extra time for your journey."
-  },
-  {
    "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
    "parish": "Trinity",
    "road": "La Grande Route de St Jean",
@@ -61,10 +47,10 @@
    "description": "Northern Sewer Network Upgrades project - Works area 8"
   },
   {
-   "title": "Emergency Activity - St.Clement - Green Road - GHA, PSC",
+   "title": "Emergency Activity - St.Clement - Green Road",
    "parish": null,
    "road": "St.Clement",
-   "where": "Green Road - GHA, PSC",
+   "where": "Green Road",
    "type": "Road closures",
    "when": "current",
    "start": "2026-12-12",
@@ -72,7 +58,7 @@
    "traffic": "Road Closure All Day",
    "promoter": "Island Energy",
    "contractor": "Island Energy",
-   "description": "REPAIR OF GAS MAIN"
+   "description": "Road closed for infrastructure repairs. Diversion routes posted. Please allow extra time for your journey."
   },
   {
    "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
@@ -89,6 +75,20 @@
    "description": "Eastbound traffic will be reduced to a single lane near the JEC substation to allow a lighting column to be replaced. Please allow extra time for your journey."
   },
   {
+   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
+   "parish": "St Lawrence",
+   "road": "La Grande Route de St Laurent",
+   "where": "Between La Verte Rue and La Rue de Bas",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-04",
+   "end": "2026-12-23",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Jersey Water",
+   "contractor": "Jayen",
+   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+  },
+  {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
    "parish": "St Clement",
    "road": "La Greve d`Azette",
@@ -103,18 +103,32 @@
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
-   "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
-   "parish": "St Lawrence",
-   "road": "La Grande Route de St Laurent",
-   "where": "Between La Verte Rue and La Rue de Bas",
+   "title": "St. Helier - Christmas Battle of Flowers Parade,",
+   "parish": "St Helier",
+   "road": "Christmas Battle of Flowers Parade,",
+   "where": "",
+   "type": "Road closures",
+   "when": "future",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "traffic": "Road Closure After PM Peak",
+   "promoter": "The Jersey Battle of Flowers (Events) Limited",
+   "contractor": "N/A",
+   "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade."
+  },
+  {
+   "title": "Potholes - St.Peter - La Route de Beaumont; Le Clos de Bauche to La Rue du Craslin, Le Vieux Beaumont, La Ruelle es Ruaux",
+   "parish": null,
+   "road": "St.Peter",
+   "where": "La Route de Beaumont; Le Clos de Bauche to La Rue du Craslin, Le Vieux Beaumont, La Ruelle es Ruaux",
    "type": "Delays",
-   "when": "current",
-   "start": "2026-11-04",
-   "end": "2026-12-23",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Jersey Water",
-   "contractor": "Jayen",
-   "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+   "when": "future",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "traffic": "Stop/Go (1 Man) Between AM and PM Peaks",
+   "promoter": "GoJ Road Patching",
+   "contractor": "NJD Asphalt Services",
+   "description": "Traffic will be controlled under Stop/Go boards between 9:30am and 10:30m to allow for urgent pothole repairs. Delays are possible, please allow extra time for your journey."
   },
   {
    "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
