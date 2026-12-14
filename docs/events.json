@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-13T20:06:46.974908+00:00",
+ "lastUpdated": "2026-12-14T22:59:59.432952+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
  "totalCount": 124,
@@ -17038,49 +17038,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/christmas-carols-in-the-royal-square/"
   },
   {
-   "id": "41593",
-   "slug": "garden-railway-winter-wonderland-2023",
-   "title": "Garden Railway Winter Wonderland",
-   "summary": "Step into a magical winter wonderland as we transform our garden into a festive railway scene. For the fourth year in a row, we invite you to experience the enchanting world of G Scale model trains surrounded by beautifully detailed buildings, charming figures, and twinkling Christmas lights.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Outdoor",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": "15:00",
-     "end": "20:00"
-    }
-   ],
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "venue": "Exact Location Disclosed with Booking",
-   "address": "",
-   "parish": "St Mary",
-   "lat": 49.2352679897,
-   "lng": -2.17295408249,
-   "priceFrom": 3.0,
-   "priceTo": 5.0,
-   "booking": true,
-   "website": "https://hsbagardenrailway.com/visit/garden-railway-winter-wonderland-2026",
-   "organiser": "HSBA Garden Railway",
-   "phone": "",
-   "bus": [
-    "5",
-    "7"
-   ],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1789371127/Listings/Hsba%20Garden%20Railway/6780398542_hsba.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/garden-railway-winter-wonderland-2023/"
-  },
-  {
    "id": "41865",
    "slug": "arm-balancing-inversions-yoga-workshops",
    "title": "Soulful Fridays | Yin & Meditation Workshop",
@@ -20451,6 +20408,54 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796980070/Listings/Marina%20Metro%20Hotel/150279150259_bar.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/new-years-day-party/"
+  },
+  {
+   "id": "41593",
+   "slug": "garden-railway-winter-wonderland-2023",
+   "title": "Garden Railway Winter Wonderland",
+   "summary": "Step into a magical winter wonderland as we transform our garden into a festive railway scene. For the fourth year in a row, we invite you to experience the enchanting world of G Scale model trains surrounded by beautifully detailed buildings, charming figures, and twinkling Christmas lights.",
+   "categories": [
+    "Arts & cultural",
+    "Family friendly",
+    "Outdoor",
+    "Spectator"
+   ],
+   "dates": [
+    {
+     "date": "2027-01-02",
+     "start": "12:00",
+     "end": "20:00"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "15:00",
+     "end": "20:00"
+    }
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "venue": "Exact Location Disclosed with Booking",
+   "address": "",
+   "parish": "St Mary",
+   "lat": 49.2352679897,
+   "lng": -2.17295408249,
+   "priceFrom": 3.0,
+   "priceTo": 5.0,
+   "booking": true,
+   "website": "https://hsbagardenrailway.com/visit/garden-railway-winter-wonderland-2026",
+   "organiser": "HSBA Garden Railway",
+   "phone": "",
+   "bus": [
+    "5",
+    "7"
+   ],
+   "facilities": [
+    "Outdoor",
+    "Family friendly",
+    "Catering"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797238052/Listings/Hsba%20Garden%20Railway/6780398542_hsba.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/garden-railway-winter-wonderland-2023/"
   },
   {
    "id": "78995",
