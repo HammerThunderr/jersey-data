@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T13:59:45.651509+00:00",
+ "lastUpdated": "2026-12-15T11:25:49.921107+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 71
+   "count": 68
   },
   {
    "source": "Government of Jersey",
@@ -73,20 +73,148 @@
  ],
  "items": [
   {
-   "title": "Jersey Police prepare for a busy Christmas",
-   "summary": "The Jersey Police are using CCTV cameras to monitor hot spots and stop incidents over Christmas.",
+   "title": "Father and son share special moment as they are called to the Bar together",
+   "summary": "A JERSEY optometrist who waited almost two decades to be called to the Bar has finally done so – alongside his son. Ian Kenny and his son Harry, a former Victoria College student, shared the special milestone at a ceremony at London’s historic Temple Church on Thursday 26 Novembe",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/father-and-son-share-special-moment-as-they-are-called-to-the-bar-together/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T10:55:13+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Kennys.jpg?fit=1024%2C828&ssl=1"
+  },
+  {
+   "title": "Woman allegedly raped and taunted after returning to guest house with three men",
+   "summary": "A WOMAN who returned to a guest house with three men she met on a night out has told a jury how she was allegedly forcibly kissed by one of them and raped by another before fleeing the accommodation feeling “mortified” and “humiliated”. The woman, who initially thought the men we",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/woman-allegedly-raped-and-taunted-after-returning-to-guest-house-with-three-men/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T10:52:13+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/09/5816237-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Ferry company warns of possible weather disruption",
+   "summary": "Ferry company is monitoring weather forecasts and sea conditions as bad weather is forecast.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29wyjq1nqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T10:35:52+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73df/live/3143f320-f868-11f1-9530-a1ac7bb3bb16.jpg"
+  },
+  {
+   "title": "Jersey actor revels in role in US fantasy series",
+   "summary": "A FORMER JCG student and Miss St Clement has added another credit to her acting CV with an appearance in an award-winning TV fantasy series. Gigi Neil, who was born and brought up in Jersey and is now based in Vancouver, featured in the recently aired third series of Percy Jackso",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/jersey-actor-revels-in-role-in-us-fantasy-series/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T10:26:38+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-103130.png?fit=490%2C366&ssl=1"
+  },
+  {
+   "title": "Disgraced former teacher jailed for breaching restraining order at pool and church",
+   "summary": "A FORMER music teacher jailed for sexually abusing pupils has been sent back to La Moye after breaching a restraining order by entering a pool changing room while children were getting dressed. Christopher Roy Bacon (84) appeared by video link in the Magistrate’s Court yesterday ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/disgraced-former-teacher-jailed-for-breaching-restraining-order-at-pool-and-church/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T10:23:22+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/3938350.jpg?fit=567%2C417&ssl=1"
+  },
+  {
+   "title": "Work at desalination plant aims to safeguard future water supply",
+   "summary": "JERSEY Water has lodged a planning application covering the initial phase of a project aiming to increase the capacity of its desalination plant in St Brelade by 50%. The utility company is seeking permission to demolish two redundant buildings on the site at La Rosière, as well ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/work-at-desalination-plant-aims-to-safeguard-future-water-supply/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T09:04:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5808744-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Electrical firm ordered to pay former employee almost £25,000",
+   "summary": "AN electrical firm has been ordered to pay a former employee almost £25,000 after he went months without receiving his wages. The Employment and Discrimination Tribunal awarded Robert James Butterworth £24,769.21 in unpaid wages and holiday pay following a claim against I.C.E Ele",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/electrical-firm-ordered-to-pay-former-employee-almost-25000/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T08:25:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2344232955-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey students launch skate magazine",
+   "summary": "A group of Jersey students and skaters have gained sponsorship and published the first issue of 'Censored', a skate magazine for the island.",
+   "link": "https://www.channel103.com/news/jersey/jersey-students-launch-skate-magazine/",
+   "source": "Channel 103",
+   "published": "2026-12-15T07:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b1fec6adb31d350469.jpg"
+  },
+  {
+   "title": "Chickenpox cases ‘high’ across Island as school issues warning to parents",
+   "summary": "PARENTS are being urged to remain vigilant for early signs of chickenpox amid reports of cases across the Island in the run-up to Christmas. St John’s School has reported a “significant number” of confirmed cases among its pupils and has sought advice from Public Health Jersey ab",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/chickenpox-cases-high-across-island-as-school-issues-warning-to-parents/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T06:55:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2568425493-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Unclear if living wage fund is 'maximising' value",
+   "summary": "Jersey Audit Office looked into how money for transitioning to a living wage was being spent.",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg6wde1xpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T06:23:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc79/live/3a4c4670-45e5-11f0-975b-11a7cfcf1ff6.jpg"
+  },
+  {
+   "title": "Mandatory eye tests considered for over-70s",
+   "summary": "Jersey driving officials consider the proposals as the UK is expected to formalise its plans soon.",
+   "link": "https://www.bbc.co.uk/news/articles/cme3dz8pg5q2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T06:21:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c63/live/44183c90-ed7d-11f1-b51d-fbf7c298adc7.png"
+  },
+  {
+   "title": "Loganair acknowledges investigation findings following tail scrape incident",
+   "summary": "LOGANAIR has acted on recommendations stemming from an investigation launched after one of its aircraft scraped its tail on the runway at Jersey Airport – with the airline stating that passenger and crew safety remains its “highest priority”. The Scottish carrier acknowledged pub",
+   "link": "https://jerseyeveningpost.com/news/2026/12/15/loganair-acknowledges-investigation-findings-following-tail-scrape-incident/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-15T05:43:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/tail-bumper.jpg?fit=1024%2C585&ssl=1"
+  },
+  {
+   "title": "DFDS warns of potential Christmas sailing disruption",
+   "summary": "DFDS has warned of potential disruption to its services over the weekend, with adverse weather and sea conditions forecast.",
+   "link": "https://www.channel103.com/news/jersey/dfds-warns-of-potential-christmas-sailing-disruption/",
+   "source": "Channel 103",
+   "published": "2026-12-14T17:37:48+00:00",
+   "image": "https://mmo.aiircdn.com/277/6aa8e35cd07ec097150.jpg"
+  },
+  {
+   "title": "Child safety put at heart of new family court rules on domestic abuse",
+   "summary": "ABUSIVE parents will only be granted contact with their children if the courts are satisfied that it will not put either the child or the other parent at risk of further harm, under new rules governing family proceedings. The requirement is set out in a new practice direction whi",
+   "link": "https://jerseyeveningpost.com/news/2026/12/14/child-safety-put-at-heart-of-new-family-court-rules-on-domestic-abuse/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-14T16:22:37+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/international-house-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey unveils new fisheries protection boat",
+   "summary": "The 17m Gardienne is to monitor fishing boats and marine life in Jersey's waters.",
+   "link": "https://www.bbc.co.uk/news/articles/c68x0ky0zvr4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T15:49:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ca8/live/b72ba310-f7ce-11f1-9602-df1e2a6c7f07.jpg"
+  },
+  {
+   "title": "Outgoing Auditor General appointed to National Audit Office board",
+   "summary": "JERSEY’S outgoing Comptroller and Auditor General has been appointed to the board of the National Audit Office. Lynn Pamment will take up her new role as a non-executive board member on 1 January 2027, having spent seven years overseeing public audit in the Island. She will be su",
+   "link": "https://jerseyeveningpost.com/news/2026/12/14/outgoing-auditor-general-appointed-to-national-audit-office-board/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-14T15:42:43+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/lynn-pamment-scaled.jpg?fit=768%2C1024&ssl=1"
+  },
+  {
+   "title": "Plans to boost desalination plant's capacity",
+   "summary": "Jersey Water hopes to extend capacity at its desalination plant to help cope with water shortages.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm3rlymp2lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T15:16:14+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/feb16a90-f7b4-11f1-be2c-e9bf5c9acdce.jpg"
+  },
+  {
+   "title": "Jersey police prepare for a busy Christmas",
+   "summary": "Jersey police are using CCTV cameras to monitor hot spots and stop incidents over Christmas.",
    "link": "https://www.bbc.co.uk/news/articles/cm9q8203z1glo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-14T13:04:32+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a29f/live/edd26c80-f79e-11f1-a11e-7d1d67700488.png"
-  },
-  {
-   "title": "St Helier Constable explains decision to withdraw Halkett Street funding bid",
-   "summary": "THE St Helier Constable has said the parish will continue discussions with government “to establish where we can best work together” after withdrawing a £300,000 bid for further improvements to Halkett Street that failed to gain ministers’ backing. Inna Gardiner’s comments follow",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/st-helier-constable-explains-decision-to-withdraw-halkett-street-funding-bid/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T12:49:37+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/09/Inna-picture.jpg?fit=1024%2C723&ssl=1"
   },
   {
    "title": "Jersey's new Fisheries Protection vessel 'Gardienne' commissioned",
@@ -95,22 +223,6 @@
    "source": "Channel 103",
    "published": "2026-12-14T12:42:24+00:00",
    "image": "https://mmo.aiircdn.com/277/6b1fe3ceea11f09c628.jpeg"
-  },
-  {
-   "title": "Teenager accused of punching man in face",
-   "summary": "AN 18-YEAR-OLD accused of repeatedly punching a man in the face has not entered a plea while the court waits for medical evidence. Robert-Andrei Dumitrasc is charged with committing grave and criminal assault in St Helier on 29 July. The Magistrate’s Court heard on Thursday that ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/teenager-accused-of-punching-man-in-face/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T12:19:51+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/11/Img39333066-scaled.jpg?fit=1024%2C681&ssl=1"
-  },
-  {
-   "title": "Festive trail to bring a touch of Battle magic to town",
-   "summary": "YOUNG Islanders are being challenged to track down ten stars hidden in shop windows across St Helier in the run-up to Christmas – with a “money-can’t-buy” experience awaiting one lucky winner. The Battle of Flowers is launching a new festive trail today as part of its celebration",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/festive-trail-to-bring-a-touch-of-battle-magic-to-town/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T12:02:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/10/Img36773705-scaled.jpg?fit=1024%2C682&ssl=1"
   },
   {
    "title": "Fireworks Notice for Rozel on 18th December @ 7pm",
@@ -131,14 +243,6 @@
    "image": "",
    "parish": "St Martin",
    "local": true
-  },
-  {
-   "title": "Beloved Jersey diplomat honoured in the Royal Chapel",
-   "summary": "A JERSEYMAN renowned for his extraordinary commitment to diplomacy and world peace has been honoured with a rare memorial service at the King’s Chapel of the Savoy London. Colin Perchard, who passed away on 15 April 2026 at age 85, spent 47 years working to strengthen India-UK re",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/beloved-jersey-diplomat-honoured-in-the-royal-chapel/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T11:33:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Close-family-and-friends-sing-a-Shona-prayer-from-Zimbabwe-for-Colin-scaled.jpg?fit=1024%2C768&ssl=1"
   },
   {
    "title": "Battle of Flowers launches festive Battle Star Trail and Winter Parade celebrations",
@@ -171,14 +275,6 @@
    "local": true
   },
   {
-   "title": "Concerns raised over lack of scrutiny of legislative changes",
-   "summary": "CONCERNS that significant changes to Jersey’s laws could increasingly be introduced by ministers without scrutiny before they come into force have been raised by a panel of politicians. The Environment, Housing and Infrastructure Scrutiny Panel has called for advance notice of pr",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/concerns-raised-over-lack-of-scrutiny-of-legislative-changes/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T09:51:19+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/06/Jeune_Hilary-e1781614512625.webp?fit=528%2C382&ssl=1"
-  },
-  {
    "title": "🎄 CHRISTMAS & NEW YEAR BIN COLLECTIONS 🎅",
    "summary": "A little festive reminder for all householders! With Christmas and New Year just around the…",
    "link": "https://stouen.je/%f0%9f%8e%84-christmas-new-year-bin-collections-%f0%9f%8e%85/",
@@ -189,44 +285,12 @@
    "local": true
   },
   {
-   "title": "Planning requirement continuing to delay pump track",
-   "summary": "THE Infrastructure Minister has issued an update on the project to construct a pump track at Coronation Park in Millbrook in the wake of renewed frustration from Islanders keen to see the work completed. A target date of August this year was not met, and this week the minister, D",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/planning-requirement-continuing-to-delay-pump-track/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T09:32:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/01/Pump-track.jpg?fit=1024%2C630&ssl=1"
-  },
-  {
-   "title": "Pair admit stealing Lego from St Helier shop",
-   "summary": "A MAN and a woman have pleaded guilty to stealing nearly £200 worth of Lego from a St Helier shop. Scott McCaffrey (33) and Cayleigh Dee Manson (33) admitted stealing the sets – worth £197 – from Sports Direct in March when they appeared in the Magistrate’s Court last week. McCaf",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/pair-admit-stealing-lego-from-st-helier-shop/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T09:20:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/02/The-Magistrates-Court-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Jersey beaten heavily by Namibia in World Cup qualifier",
    "summary": "Jersey suffer another defeat in their ICC Cricket World Cup Qualifier Play-off campaign as they lose by six wickets to leaders Namibia.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-14T08:41:35+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c495/live/761e7e90-f78f-11f1-9763-ff4dc6fa8c92.jpg"
-  },
-  {
-   "title": "“The public needs protecting from you”: Man who stole from 87-year-old widow jailed",
-   "summary": "A MAN with a long history of criminal offending has been jailed for three years and three months for breaking into the home of an 87-year-old widow with a knife and stealing £800 in cash from her personal safe. Luke Clint Cox (39) left fragments of smashed glass from her bedroom ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/the-public-needs-protecting-from-you-man-who-stole-from-87-year-old-widow-jailed/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T08:20:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/COX-1-scaled.jpg?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "Jersey Bulls Women hit 10 in Oxted victory",
-   "summary": "Jersey Bulls Women continue their fine form as they thrash Oxted and District 10-2 at Springfield.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmd914k1k1kyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-14T08:17:03+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dea/live/5f42a670-b003-11f1-9713-5de61387c384.png"
   },
   {
    "title": "Winter parade and festive trail for Christmas",
@@ -245,36 +309,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d5e/live/b2080380-d6cf-11f1-ac20-7783925c811f.jpg"
   },
   {
-   "title": "Hospital pharmacy maintains supplies of vital drug despite UK shortage",
-   "summary": "SUPPLIES of a vital medication used to help patients with conditions including cystic fibrosis and pancreatic cancer have been maintained at Jersey’s General Hospital despite a prolonged UK-wide shortage, the Health Department has confirmed. The availability of Creon – a drug whi",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/hospital-pharmacy-maintains-supplies-of-vital-drug-despite-uk-shortage/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T05:45:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_1846615702-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Man Club Jersey founder calls for more support for men in crisis",
-   "summary": "THE man who runs a Jersey mental health group has called for more support for men facing redundancy, relationship breakdown or bereavement, saying many withdraw when they are struggling. Matt Falla started Man Club Jersey after attending its Guernsey counterpart when his mental h",
-   "link": "https://jerseyeveningpost.com/news/2026/12/14/man-club-jersey-founder-calls-for-more-support-for-men-in-crisis/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-14T05:17:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/matt-falla-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Strong results from water quality tests, says firm",
    "summary": "Jersey Water says it achieved a 99.97% compliance with regulatory requirements for water quality.",
    "link": "https://www.bbc.co.uk/news/articles/cwg7l41gpz1go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-13T12:13:48+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a83/live/4ce3f6a0-f590-11f1-9a25-eb54c6bfc352.jpg"
-  },
-  {
-   "title": "Jersey 'still here and fighting' in World Cup qualifiers",
-   "summary": "Jersey head coach Neil MacRae says his side are \"still here and fighting\" in the ICC Cricket World Cup Qualifier Play-off.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw1431p2z063o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T08:10:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcfb/live/ea410250-f633-11f1-bbc1-63997c6f5d9c.jpg"
   },
   {
    "title": "Volunteers sought to help create library garden",
@@ -301,14 +341,6 @@
    "image": "https://mmo.aiircdn.com/277/6b1a9ff8e77fc00e313.webp"
   },
   {
-   "title": "Jersey Bulls go down to 1-0 Westfield defeat",
-   "summary": "Jersey Bulls lose for a third time in seven games as they go down 1-0 at Westfield in Isthmian League South Central.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c62l5ylygv7wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-12T14:54:19+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ab1/live/60bd0620-f63b-11f1-bbc1-63997c6f5d9c.jpg"
-  },
-  {
    "title": "Parish Office Christmas Opening Hours",
    "summary": "",
    "link": "https://stlawrence.je/parish-office-christmas-opening-hours-2/",
@@ -319,28 +351,12 @@
    "local": true
   },
   {
-   "title": "Language learning guide turned into an e-book",
-   "summary": "The 358-page book includes the basics of pronunciation.",
-   "link": "https://www.bbc.co.uk/news/articles/ck0jx26jv9z8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-12T12:23:37+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2447/live/0eadb570-f3c8-11f1-b69c-7967aa6eaa8e.jpg"
-  },
-  {
    "title": "Reform Jersey warns of austerity risk after Budget approved",
    "summary": "Reform Jersey has warned that the government’s newly approved Budget “perpetuates inequality and leaves frontline services exposed to cuts” – while asking Islanders already struggling with the cost of living to pay more towards long-term care. The political party said it had been",
    "link": "https://www.bailiwickexpress.com/news/reform-jersey-warns-of-austerity-risk-after-budget-approved/",
    "source": "Bailiwick Express",
    "published": "2026-12-12T09:24:00+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-9.png"
-  },
-  {
-   "title": "Young people invited to share solutions on economy",
-   "summary": "The competition is open to people aged 14 to 18 with a Jersey address.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywp2nv4vqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-12T07:32:39+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfd6/live/9eb3e670-f2f7-11f1-9563-dd8fe5256796.jpg"
   },
   {
    "title": "Gorey Fete and St Martin’s Bonfire raise over £53,000 for good causes",
@@ -918,58 +934,6 @@
    "source": "Channel 103",
    "published": "2026-12-05T12:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b129d99edbf0e58b84.jpeg"
-  },
-  {
-   "title": "Durrell government grant questioned by Reform Jersey",
-   "summary": "Jersey's Economic Development Minister has rejected suggestions that his former association with Durrell had any bearing on the decision to give the charity a £1.3M grant.",
-   "link": "https://www.channel103.com/news/jersey/durrell-government-grant-questioned-by-reform-jersey/",
-   "source": "Channel 103",
-   "published": "2026-12-05T08:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6af06c8b7b4281812a3.jpg"
-  },
-  {
-   "title": "Jersey Cricket in Nepal for latest World Cup Qualifiers",
-   "summary": "Jersey's fight to reach the 2027 ICC Men's Cricket World Cup takes them to Nepal.",
-   "link": "https://www.channel103.com/news/jersey/jersey-cricket-in-nepal-for-latest-world-cup-qualifiers/",
-   "source": "Channel 103",
-   "published": "2026-12-04T16:25:36+00:00",
-   "image": "https://mmo.aiircdn.com/277/6aab8e3de349a22b312.jpg"
-  },
-  {
-   "title": "SEB 'remains committed' to supporting employees who raise concerns 'in good faith'",
-   "summary": "The States Employment Board says it remains committed to supporting employees who raise concerns in good faith, after a former employee lost her claim of unfair dismissal for claiming she was sacked for whistleblowing about child safeguarding concerns.",
-   "link": "https://www.channel103.com/news/jersey/seb-remains-committed-to-supporting-employees-who-raise-concerns-in-good-faith/",
-   "source": "Channel 103",
-   "published": "2026-12-04T15:47:04+00:00",
-   "image": "https://mmo.aiircdn.com/277/6756c39132fc0.jpg"
-  },
-  {
-   "title": "UPCOMING COMMUNITY EVENTS",
-   "summary": "Coop Christmas Giving: Make a Difference This Festive Season This Christmas, the Coop’s festive giving…",
-   "link": "https://stsaviour.je/upcoming-community-events-3/",
-   "source": "Parishes",
-   "published": "2026-12-04T15:15:14+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "Notice of footpath closure – Highlands Lane Car Park to Wellington Hill",
-   "summary": "Notice of Footpath Closure From 04 December 2026 until further notice Please be advised that…",
-   "link": "https://stsaviour.je/notice-of-footpath-closure-highlands-lane-car-park-to-wellington-hill/",
-   "source": "Parishes",
-   "published": "2026-12-04T15:14:16+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "Eligible islanders encouraged to get flu vaccine",
-   "summary": "Public Health in Jersey are urging eligible islanders to get their flu vaccine as soon as possible.",
-   "link": "https://www.channel103.com/news/jersey/eligible-islanders-encouraged-to-get-flu-vaccine/",
-   "source": "Channel 103",
-   "published": "2026-12-04T14:31:34+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b12ceac102c9b4017b.jpg"
   }
  ]
 }
