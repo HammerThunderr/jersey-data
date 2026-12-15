@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T19:48:28.492698+00:00",
+ "lastUpdated": "2026-12-15T23:33:43.422471+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/",
- "totalCount": 446,
+ "totalCount": 443,
  "places": [
   {
    "id": "55217",
@@ -637,38 +637,6 @@
    ]
   },
   {
-   "id": "36659",
-   "kind": "stay",
-   "name": "Azalea Cottage",
-   "summary": "Azalea Cottage is a 2 bedroom cottage recently restored in the grounds of a beautiful Jersey homestead. The cottage is surrounded by extensive and mature gardens. The cottage is spacious and well equipped and has lovely original features.",
-   "types": [
-    "Self-catering"
-   ],
-   "subTypes": [],
-   "facilities": [
-    "Wifi"
-   ],
-   "location": [
-    "Countryside"
-   ],
-   "address": "40 New Street, St Helier, JE2 3TE",
-   "parish": "Trinity",
-   "lat": 49.2291554,
-   "lng": -2.0923932,
-   "phone": "+44 (0) 1534 725259",
-   "website": "https://www.freedomholidays.com/Property/View/920",
-   "priceFrom": 795.5,
-   "priceTo": 1495.0,
-   "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1685387921/Listings/Freedom%20Holidays/5681156781_img_4335.jpg",
-   "url": "https://www.jersey.com/places-to-stay/listings/azalea-cottage/",
-   "style": [
-    "Family friendly",
-    "Romantic"
-   ],
-   "rating": ""
-  },
-  {
    "id": "71542",
    "kind": "food",
    "name": "Bacchus",
@@ -1230,39 +1198,6 @@
    "rating": "3 star"
   },
   {
-   "id": "6033",
-   "kind": "stay",
-   "name": "Belle Vue Barn",
-   "summary": "This luxury detached two bedroom granite barn conversion is west facing with amazing, uninterrupted sea views across the beautiful St. Ouen's Bay on the island's west coast. The property can sleep up to four adults and one infant. There are two sheltered patios, ideal for al fresco dining and for viewing the breathtaking sunsets over the beach.",
-   "types": [
-    "Self-catering"
-   ],
-   "subTypes": [],
-   "facilities": [
-    "Wifi",
-    "Parking"
-   ],
-   "location": [
-    "Coastal"
-   ],
-   "address": "40 New Street, JE2 3TE",
-   "parish": "St Ouen",
-   "lat": 49.21664,
-   "lng": -2.21414,
-   "phone": "+44 (0) 1534 725259",
-   "website": "https://www.freedomholidays.com/Property/View/693",
-   "priceFrom": 114.0,
-   "priceTo": 214.0,
-   "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1792762175/Listings/Freedom%20Holidays/10113_10107.jpg",
-   "url": "https://www.jersey.com/places-to-stay/listings/belle-vue-barn/",
-   "style": [
-    "Luxury",
-    "Unique"
-   ],
-   "rating": ""
-  },
-  {
    "id": "6854",
    "kind": "stay",
    "name": "Best Western Royal Hotel",
@@ -1764,41 +1699,6 @@
    "style": [
     "Family friendly",
     "Romantic"
-   ],
-   "rating": ""
-  },
-  {
-   "id": "6011",
-   "kind": "stay",
-   "name": "Bouley Bay Sea View Apartment",
-   "summary": "This lovely two bedroom apartment with two en-suit shower rooms has been finished to a very high standard. The property is just yards from the north coast cliff paths and fishing harbour and pebbled beach at Bouley Bay.",
-   "types": [
-    "Self-catering"
-   ],
-   "subTypes": [],
-   "facilities": [
-    "Pool",
-    "Wifi",
-    "Parking"
-   ],
-   "location": [
-    "Coastal"
-   ],
-   "address": "40 New Street, JE2 3TE",
-   "parish": "Trinity",
-   "lat": 49.237951,
-   "lng": -2.083202,
-   "phone": "+44 (0) 1534 725259",
-   "website": "https://www.freedomholidays.com/Property/View/708",
-   "priceFrom": 128.0,
-   "priceTo": 249.0,
-   "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1733839760/Listings/Freedom%20Holidays/1027110244_bouley-bay.jpg",
-   "url": "https://www.jersey.com/places-to-stay/listings/bouley-bay-sea-view-apartment/",
-   "style": [
-    "Luxury",
-    "Romantic",
-    "Modern"
    ],
    "rating": ""
   },
@@ -5099,6 +4999,44 @@
    "rating": ""
   },
   {
+   "id": "79907",
+   "kind": "stay",
+   "name": "Hedgerow House Farm Stay",
+   "summary": "Hedgerow House is a working family farm in the heart of Jersey. Stay awhile, cut flowers from the field, collect eggs before breakfast or spend the day at The Sheepshed. There’s always something growing, somewhere to gather or something new taking shape. Six family suites in the heart of a working family farm. Each stay has its own character.",
+   "types": [
+    "Self-catering"
+   ],
+   "subTypes": [],
+   "facilities": [
+    "Wheelchair access",
+    "Wifi",
+    "Parking"
+   ],
+   "location": [
+    "Countryside"
+   ],
+   "address": "La Rue De La Hauteur, St Lawrence, JE3 1FY",
+   "parish": "St Lawrence",
+   "lat": 49.2291875,
+   "lng": -2.1395625,
+   "phone": "+44 (0) 1534 869066",
+   "website": "https://www.hedgerowhouse.je/",
+   "priceFrom": 85.0,
+   "priceTo": 275.0,
+   "freeEntry": false,
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797323956/Listings/Hedgerow%20House/150347150433_family-suites-on-a-working-farm-with-wellies-by-the-door-and-the-valley-just-outside.jpg",
+   "url": "https://www.jersey.com/places-to-stay/listings/hedgerow-house-farm-stay/",
+   "style": [
+    "Luxury",
+    "Boutique",
+    "Accessible",
+    "Family friendly",
+    "Unique",
+    "Group friendly"
+   ],
+   "rating": ""
+  },
+  {
    "id": "2365",
    "kind": "stay",
    "name": "Hideaway Motorhome Stopover",
@@ -6852,39 +6790,6 @@
    ]
   },
   {
-   "id": "48938",
-   "kind": "stay",
-   "name": "La Tourelle Self Catering",
-   "summary": "Situated in the north east of the island, this spacious three storey, four bedroom house enjoys stunning sea views over the north coast of the island and beyond to Sark and France. The master bedroom is ensuite and has a lovely balcony with views over the pretty garden, headland, sea and far reaching views to France.",
-   "types": [
-    "Self-catering"
-   ],
-   "subTypes": [],
-   "facilities": [
-    "Wifi",
-    "Parking"
-   ],
-   "location": [
-    "Coastal"
-   ],
-   "address": "40 New Street, St Helier, JE23TE",
-   "parish": "Trinity",
-   "lat": 49.2381497215,
-   "lng": -2.06408420532,
-   "phone": "+44 (0) 01534725259",
-   "website": "https://www.freedomholidays.com/property/view/935",
-   "priceFrom": 499.0,
-   "priceTo": 499.0,
-   "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793024862/Listings/Freedom%20Holidays/8665786627_views-over-garden-and-terrace.jpg",
-   "url": "https://www.jersey.com/places-to-stay/listings/la-tourelle-self-catering/",
-   "style": [
-    "Family friendly",
-    "Modern"
-   ],
-   "rating": ""
-  },
-  {
    "id": "5525",
    "kind": "food",
    "name": "La Vue at Biarritz Hotel",
@@ -7261,39 +7166,6 @@
     "Traditional British"
    ],
    "meals": []
-  },
-  {
-   "id": "27632",
-   "kind": "stay",
-   "name": "Le Petit Catelet Cottage",
-   "summary": "A lovely 1 bedroom cottage to the side of the owners' main residence with its own private entrance and paved outdoor terrace area. The property has been finished to a lovely standard and is the ideal place to stay for those that enjoy exploring the island with nearby access to a network of north coast cliff paths",
-   "types": [
-    "Self-catering"
-   ],
-   "subTypes": [],
-   "facilities": [
-    "Wifi",
-    "Parking"
-   ],
-   "location": [
-    "Countryside"
-   ],
-   "address": "40 New Street, St Helier, JE2 3TE",
-   "parish": "St John",
-   "lat": 49.2415897278,
-   "lng": -2.15335521133,
-   "phone": "+44 (0) 1534 725259",
-   "website": "https://www.freedomholidays.com/Property/View/880",
-   "priceFrom": 79.0,
-   "priceTo": 142.0,
-   "freeEntry": false,
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1669223029/Listings/Freedom%20Holidays/4282442809_lounge-dining.jpg",
-   "url": "https://www.jersey.com/places-to-stay/listings/le-petit-catelet-cottage/",
-   "style": [
-    "Romantic",
-    "Modern"
-   ],
-   "rating": ""
   },
   {
    "id": "22200",
@@ -11538,6 +11410,43 @@
     "Unique"
    ],
    "rating": ""
+  },
+  {
+   "id": "79910",
+   "kind": "food",
+   "name": "Shahrazad Restaurant",
+   "summary": "Lebanese & Mediterranean cuisine. Enjoy great food, generous portions at affordable prices in a cosy, welcoming atmosphere for the whole family.",
+   "types": [
+    "Restaurant"
+   ],
+   "subTypes": [],
+   "facilities": [
+    "Family friendly",
+    "Wheelchair access",
+    "WiFi"
+   ],
+   "location": [
+    "Town"
+   ],
+   "address": "40 Kensington Place, St.helier, JE2 3PA",
+   "parish": "St Helier",
+   "lat": 49.1878680384,
+   "lng": -2.11406366896,
+   "phone": "+44 (1534) 619149",
+   "website": "https://share.google/k30EDkZ8UhW83CIPP",
+   "priceFrom": null,
+   "priceTo": null,
+   "freeEntry": false,
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797324136/Listings/Shahrazad%20Restaurant/150331150362_mixed-grill-platter-for-2.jpg",
+   "url": "https://www.jersey.com/things-to-do/food-and-drink/listings/shahrazad-restaurant/",
+   "cuisine": [
+    "Vegetarian",
+    "Vegan",
+    "Other"
+   ],
+   "meals": [
+    "Dinner"
+   ]
   },
   {
    "id": "71544",
