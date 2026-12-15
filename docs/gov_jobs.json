@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T09:00:23.035061+00:00",
+ "lastUpdated": "2026-12-15T08:45:11.325652+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 53,
+ "totalCount": 54,
  "jobs": [
+  {
+   "id": "1380954855",
+   "title": "Healthcare Assistant - Beauport Ward",
+   "department": "Health and Care Jersey",
+   "area": "Beauport Ward",
+   "posted": "2026-12-14",
+   "url": "https://careers.gov.je/job/Healthcare-Assistant-Beauport-Ward/1380954855/"
+  },
+  {
+   "id": "1380914755",
+   "title": "Senior Category Lead",
+   "department": "Health and Care Jersey",
+   "area": "Digital Foundations",
+   "posted": "2026-12-14",
+   "url": "https://careers.gov.je/job/Senior-Category-Lead/1380914755/"
+  },
   {
    "id": "1340393055",
    "title": "ZH Community Service Supervisor",
@@ -308,14 +324,6 @@
    "area": "HCS24",
    "posted": "2026-12-01",
    "url": "https://careers.gov.je/job/Head-of-Intermediate-Care-Services/1379206755/"
-  },
-  {
-   "id": "1379123055",
-   "title": "Technical Support Officer",
-   "department": "Infrastructure and Environment",
-   "area": "Property Maintenance",
-   "posted": "2026-11-30",
-   "url": "https://careers.gov.je/job/Technical-Support-Officer/1379123055/"
   },
   {
    "id": "1379061255",

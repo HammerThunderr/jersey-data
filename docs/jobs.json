@@ -1,25 +1,25 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T09:00:18.036754+00:00",
+ "lastUpdated": "2026-12-15T08:45:07.230296+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 242,
+ "totalCount": 238,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 11,
   "Architecture & Design": 3,
   "Banking, Finance Legal & Insurance": 46,
-  "Building & Construction": 25,
+  "Building & Construction": 24,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 14,
-  "Education & Childcare": 6,
+  "Education & Childcare": 5,
   "Engineering, Manufacturing & Motor Trades": 5,
   "Hair, Beauty & Fitness": 8,
   "Health & Social Care": 38,
-  "Hospitality & Catering": 40,
+  "Hospitality & Catering": 39,
   "IT & Communication": 8,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 19,
+  "Retail, Sales, Warehouse & Fulfilment": 18,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 4
  },
@@ -589,18 +589,6 @@
    "description": "The role of the Senior Customer Services Advisor will be dealing with a wide range of contacts and tasks, working within digital, social, web, email and phone channels. Direct engagement with customers and property agents, landlords, trade, charities, and the public that visit our amenities."
   },
   {
-   "jobId": "150665",
-   "title": "Twilight Supermarket Assistant",
-   "employer": "Waitrose Jersey Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150665",
-   "description": ""
-  },
-  {
    "jobId": "150664",
    "title": "Care Home Administrator",
    "employer": "Lakeside Care Home (Barchester)",
@@ -995,18 +983,6 @@
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150631",
    "description": "Female Support Worker – Mental Health Community Team\nDays and Sleep-in Nights\nJoin our Mental Health Community Team supporting young adults to overcome challenges, build independence and reach their full potential.\nWe're looking for experienced, resilient female support workers who stay calm under pressure and bring a patient, non-judgemental approach.\nWhat we offer:\nGreat pay\nRolling rota planned 6–12 months ahead\n5 weeks' paid holiday\nPension\nHealthcare cashback scheme\nFully funded specialist training\nPaid travel and mileage\n24-hour nurse support\nWellbeing events and a friendly team\nAnd much more!\nA rewarding role where you see the difference you make everyday\nFemale applicants only due to the personal nature of the role (genuine occupational requirement)."
-  },
-  {
-   "jobId": "150630",
-   "title": "Service Counters Supermarket Assistant",
-   "employer": "Waitrose Jersey Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150630",
-   "description": ""
   },
   {
    "jobId": "150629",
@@ -1510,7 +1486,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150582",
-   "description": "We take pride in delivering exceptional experiences and creating magical memories. We're looking for a passionate and talented Pastry Chef to join our team at Greenhills Country House Hotel.\nDating back to 1674, Greenhills offers guests a unique country house experience, with exceptional hospitality and a restaurant proudly holding 2 AA Rosettes, renowned for its outstanding cuisine and locally sourced produce.\nAs Pastry Chef, you'll take pride in creating delicious desserts, pastries and baked goods that delight our guests. Working closely with the Head Chef and Sous Chef, you'll bring creativity to our menus, maintain exceptional standards of taste and presentation, and help deliver memorable dining experiences.\nIf you're passionate about pastry, love creating beautiful dishes and want to be part of a team dedicated to culinary excellence, we'd love to hear"
+   "description": ""
   },
   {
    "jobId": "150581",
@@ -1522,7 +1498,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150581",
-   "description": "We take pride in delivering exceptional experiences and creating magical memories. We're looking for a passionate and enthusiastic Front Office Assistant to join our team at Greenhills Hotel.\nDating back to 1674 Greenhills offers guests a special country house experience, combining traditional charm with warm hospitality. Our 33-bedroom hotel provides a welcoming retreat where guests can relax, unwind and enjoy memorable stays.\nAs a Front Office Assistant, you'll be the friendly face of the hotel, welcoming guests and ensuring a seamless experience from arrival to departure. Duties include managing check-ins and check-outs, handling enquiries, processing payments, assisting guests and working with other departments to deliver outstanding service.\nIf you're friendly, organised and passionate about making every guest feel special, we'd love to hear from you."
+   "description": ""
   },
   {
    "jobId": "150580",
@@ -1882,7 +1858,7 @@
    "salary": "£16.56 p/h",
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150536",
-   "description": "No1 Lounges is a UK’s airport lounge provider. We have a genuine passion for great guest experience, we exist to provide every traveller the stay they deserve. You help deliver the No1 food offering to a consistently high standard, ensuring ingredients are prepared, food safety standards upheld.\nRESPONSIBILITIES\n- Preparing and cooking No1’s food offering\n- Ensure the kitchen is always exceptionally clean, by completing regular cleaning\n- Monitoring food stock levels\n- Ensure equipment is of good working order, conducting any required maintenance or cleaning schedules and reporting any defects.\n- Following SOP’s in line with Health and Safety guidelines\n- The promotion of a clean and hygienic kitchen following all company and legal food safety requirements.\nWorking 5 out of 7 days a week a mixture of early shift starting at 5.00am and late shift finishing at 9pm."
+   "description": ""
   },
   {
    "jobId": "150529",
@@ -2026,7 +2002,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150499",
-   "description": "To Demonstrate an excellent knowledge of child development and a passion for Childcare in general\nTo be responsible for a group of Key children, planning and reviewing children’s progress and achievements regularly and recording them appropriately to ensure that planned outcomes have been met\nExcellent communication skills when dealing with staff and parents is essential.\nWe offer an excellent working environment in a purpose-built Nursery for 47 children from 3 months to school age.\nWe offer a 4 day working week and extra holidays between Christmas and New Year included in your contract.\nWe offer a full induction programme and an appointed mentor during your probationary period for support and guidance throughout.\nWe offer a competitive salary a retirement pension plan and comprehensive training opportunities, a host of other benefits"
+   "description": ""
   },
   {
    "jobId": "150494",
@@ -2662,7 +2638,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150351",
-   "description": "SEIVA is looking for an experienced Nail Tech to join our team in St Brelade.\nWe are looking for someone who takes real pride in their work, understands the importance of detail and consistency, and knows how to deliver an excellent client experience from consultation through to finish.\nYou will be working within a busy, professional salon environment alongside an established team.\nThe role\n• Deliver high quality manicures and pedicures, Gel polish application and removal BIAB gel services.\n• Maintain excellent hygiene and treatment standards to build strong, long term relationships with clients\nWhat we offer\n• Competitive salary, Ongoing training, Salon benefits, Established clientele, Career progression,Supportive team.\nJoin a salon that values excellence and supports your success.\nEmail a short intro plus your CV to jess@seiva.je\n@seiva_jersey"
+   "description": ""
   },
   {
    "jobId": "150340",
@@ -2675,18 +2651,6 @@
    "posted": "2026-11-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150340",
    "description": "Clean and Shine Housekeeping Solutions is a trusted, fully insured local cleaning company providing high quality domestic, Airbnb, commercial, and end of tenancy cleaning services across Jersey. Due to continued growth, we are looking for a reliable and motivated Domestic Cleaner to join our team."
-  },
-  {
-   "jobId": "150324",
-   "title": "Carpenters x4",
-   "employer": "Crest Construction Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150324",
-   "description": ""
   },
   {
    "jobId": "150304",
@@ -2771,18 +2735,6 @@
    "posted": "2026-10-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150003",
    "description": "This is a great opportunity for a driven and talented individual to make a real difference as part of a dedicated and professional team. The Manager will work on a range of matters providing administration, management and secretarial services for established and new Real Estate and/or Private Equity Funds. Which are typically Limited Partnerships, Fund Company’s and SPVs.\nThere will be a number of interesting and varied ad hoc projects which will give the individual exposure to a wide variety of high quality clients.\nThis position is best suited to a commercial yet technically minded individual who enjoys the challenge of providing technical and operational solutions to our clients."
-  },
-  {
-   "jobId": "149715",
-   "title": "Senior Practitioner",
-   "employer": "La Petite Ecole Nursery",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-10-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=149715",
-   "description": ""
   },
   {
    "jobId": "141868",
