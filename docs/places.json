@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T09:02:17.336076+00:00",
+ "lastUpdated": "2026-12-16T14:41:32.898401+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/",
- "totalCount": 443,
+ "totalCount": 444,
  "places": [
   {
    "id": "55217",
@@ -11166,6 +11166,46 @@
     "Unique"
    ],
    "rating": ""
+  },
+  {
+   "id": "80460",
+   "seasonal": "",
+   "kind": "food",
+   "name": "SALT Jersey",
+   "summary": "SALT sits right on St Brelade's Bay, with two floors and a roof terrace looking out over the beach. Downstairs: flat whites from 10am, a pint after the beach walk, and dogs always welcome. Upstairs: a restaurant led by Jersey hand-dived scallops and day boat fish. Sea & Land Together.",
+   "types": [
+    "Restaurant",
+    "Bar & pub",
+    "Café & tearoom"
+   ],
+   "subTypes": [],
+   "facilities": [
+    "Pet friendly",
+    "Bar"
+   ],
+   "location": [
+    "Coastal"
+   ],
+   "address": "La Route de la Baie, St Brelade's Bay, JE3 8EF",
+   "parish": "St Brelade",
+   "lat": 49.1851499,
+   "lng": -2.2015462,
+   "phone": "+44 (0) 1534 746333",
+   "website": "https://saltjersey.je",
+   "priceFrom": null,
+   "priceTo": null,
+   "freeEntry": false,
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797416050/Listings/Salt%20Jersey/151253151232_salt-upstairs-restaurant-st-brelades-bay.jpg",
+   "url": "https://www.jersey.com/things-to-do/food-and-drink/listings/salt-jersey/",
+   "cuisine": [
+    "Seafood",
+    "Traditional British",
+    "Cocktails"
+   ],
+   "meals": [
+    "Lunch",
+    "Dinner"
+   ]
   },
   {
    "id": "5858",
