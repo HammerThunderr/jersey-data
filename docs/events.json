@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T01:24:39.186456+00:00",
+ "lastUpdated": "2026-12-16T16:09:47.116851+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 123,
+ "totalCount": 127,
  "events": [
   {
    "id": "72677",
@@ -14171,6 +14171,45 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-dip/"
   },
   {
+   "id": "80468",
+   "slug": "christmas-day-at-salt",
+   "title": "Christmas Day at SALT",
+   "summary": "Leave the cooking to us this Christmas. Champagne and canapés on arrival, then a festive lunch overlooking St Brelade's Bay, with Jersey scallops, roast turkey or halibut, and Christmas pudding to finish. Friday 25 December, served from 12pm. £110 per person. Places are limited, so call 01534 746333 to book.",
+   "categories": [
+    "Food & drink",
+    "Seasonal"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-25",
+     "start": "12:00",
+     "end": "15:00"
+    }
+   ],
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "venue": "SALT",
+   "address": "La Route de la Baie, JE3 8EF",
+   "parish": "St Brelade",
+   "lat": 49.1851499,
+   "lng": -2.2015462,
+   "priceFrom": 110.0,
+   "priceTo": null,
+   "booking": true,
+   "website": "https://saltjersey.je/christmas-at-salt/",
+   "organiser": "",
+   "phone": "+44 (0) 1534 746333",
+   "bus": [
+    "14"
+   ],
+   "facilities": [
+    "Indoor",
+    "Catering"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797417723/Listings/Salt%20Jersey/151275151263_christmas-tree-in-salts-restaurant.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-at-salt/"
+  },
+  {
    "id": "78631",
    "slug": "christmas-day-lunch",
    "title": "Christmas Day Lunch",
@@ -14481,6 +14520,50 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796809632/Listings/150169150170_ocl.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/festive-family-fun-day/"
+  },
+  {
+   "id": "80466",
+   "slug": "new-years-eve-at-salt",
+   "title": "New Year's Eve at SALT",
+   "summary": "See out the year by the sea. SALT's à la carte menu runs through New Year's Eve, so settle in for a long lunch overlooking St Brelade's Bay, or book dinner and raise a glass to 2027. Thursday 31 December: lunch 12–2.30pm, dinner 6–8.30pm. Book a table online.",
+   "categories": [
+    "Food & drink",
+    "Seasonal"
+   ],
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "start": "12:00",
+     "end": "14:30"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "18:00",
+     "end": "20:30"
+    }
+   ],
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "venue": "SALT",
+   "address": "La Route de la Baie, JE3 8EF",
+   "parish": "St Brelade",
+   "lat": 49.1851499,
+   "lng": -2.2015462,
+   "priceFrom": 18.0,
+   "priceTo": null,
+   "booking": true,
+   "website": "https://saltjersey.je/christmas-at-salt/",
+   "organiser": "",
+   "phone": "+44 (0) 1534 746333",
+   "bus": [
+    "14"
+   ],
+   "facilities": [
+    "Indoor",
+    "Catering"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797417684/Listings/Salt%20Jersey/151291151279_a-toast-by-st-brelades-bay-at-salt.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-at-salt/"
   },
   {
    "id": "79834",
@@ -16908,6 +16991,104 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/the-glory-of-gaming-table-top-worlds/"
   },
   {
+   "id": "80457",
+   "slug": "discover-the-collections-2",
+   "title": "Discover the Collections",
+   "summary": "Discover the incredible collections in our care and the fascinating stories behind them through a mix of talks, tours, display sessions and other activities.",
+   "categories": [
+    "Arts & cultural",
+    "History & Heritage"
+   ],
+   "dates": [
+    {
+     "date": "2027-01-16",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-02-20",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-03-20",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-04-17",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-05-15",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-06-19",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-07-17",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-08-21",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-09-18",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-10-16",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-11-20",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "date": "2027-12-18",
+     "start": "09:00",
+     "end": "13:00"
+    }
+   ],
+   "start": "2027-01-16",
+   "end": "2027-12-18",
+   "venue": "Jersey Archive",
+   "address": "Clarence Road, JE2 4JY",
+   "parish": "St Helier",
+   "lat": 49.1829647,
+   "lng": -2.0979956,
+   "priceFrom": 0.0,
+   "priceTo": 0.0,
+   "booking": true,
+   "website": "https://www.jerseyheritage.org/visit/whats-on/discover-the-collections/",
+   "organiser": "Jersey Heritage",
+   "phone": "+44 (0) 1534 633300",
+   "bus": [
+    "2",
+    "3",
+    "16"
+   ],
+   "facilities": [
+    "Indoor",
+    "Wheelchair access",
+    "Parking",
+    "Hearing loop"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797412116/Listings/Jersey%20Heritage/150729150726_jersey-archive-small-group-listens-to-talk-from-man.png",
+   "url": "https://www.jersey.com/things-to-do/events/listings/discover-the-collections-2/"
+  },
+  {
    "id": "79774",
    "slug": "the-folklore-trail",
    "title": "The Folklore Trail",
@@ -17826,6 +18007,58 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793803472/Listings/Arthouse%20Jersey/148152148143_cake-cabaret.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/cake-cabaret/"
+  },
+  {
+   "id": "80455",
+   "slug": "death-by-a-deadly-brew-an-immersive-mystery",
+   "title": "Death by a Deadly Brew: An Immersive Mystery",
+   "summary": "Something sinister is brewing at Hamptonne Country Life Museum. A deadly secret has been uncovered, but who is responsible? This entertaining murder mystery experience will transport you back to 1865 for an evening of intrigue and suspicion.",
+   "categories": [
+    "Family friendly",
+    "History & Heritage",
+    "Participant"
+   ],
+   "dates": [
+    {
+     "date": "2027-02-04",
+     "start": "16:30",
+     "end": "21:30"
+    },
+    {
+     "date": "2027-02-05",
+     "start": "16:30",
+     "end": "21:30"
+    },
+    {
+     "date": "2027-02-06",
+     "start": "16:30",
+     "end": "21:30"
+    }
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-06",
+   "venue": "Hamptonne Country Life Museum",
+   "address": "Rue de la Patente, JE3 1HS",
+   "parish": null,
+   "lat": 49.2244784308,
+   "lng": -2.13583767414,
+   "priceFrom": 20.0,
+   "priceTo": 40.0,
+   "booking": true,
+   "website": "https://jerseyheritage.org",
+   "organiser": "Jersey Heritage",
+   "phone": "+44 (0) 1534 633300",
+   "bus": [
+    "7"
+   ],
+   "facilities": [
+    "Indoor",
+    "Outdoor",
+    "Family friendly",
+    "Parking"
+   ],
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797412064/Listings/Jersey%20Heritage/150736150733_p-1036_99-murder-mystery-hamptonne-web-banners-3-eventbrite-banner.jpg",
+   "url": "https://www.jersey.com/things-to-do/events/listings/death-by-a-deadly-brew-an-immersive-mystery/"
   },
   {
    "id": "78945",
