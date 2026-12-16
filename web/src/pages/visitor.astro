@@ -32,7 +32,7 @@ const price = (i: any) => (i.freeEntry ? 'Free entry' : i.priceFrom ? `From £${
       {items.map((i) => (
         <article class="card place" data-tags={tags(i)} data-search={[i.name, i.summary, ...(i.types || []), ...(i.subTypes || []), i.parish].join(' ')}>
           {i.image && <img src={i.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
-          <div class="tags">{(i.types || []).slice(0, 2).map((t: string) => <span class="tag">{t}</span>)}</div>
+          <div class="tags">{(i.types || []).slice(0, 2).map((t: string) => <span class="tag">{t}</span>)}{i.seasonal && <span class="tag warn" title={i.seasonal}>Seasonal times</span>}</div>
           <h3>{i.name}</h3>
           {i.parish && <p class="tiny muted">{i.parish}</p>}
           <p class="small clamp-3">{i.summary}</p>

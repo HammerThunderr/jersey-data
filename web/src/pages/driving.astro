@@ -42,8 +42,10 @@ const dvs = d?.dvs ?? {};
               <div class="stack small">
                 {i.phones.slice(0, 3).map((p: any) => <a href={telHref(p.number)}><Icon name="call" /> {p.number}{p.name && ` (${p.name})`}</a>)}
                 {i.phones.length > 3 && <span class="tiny muted">+{i.phones.length - 3} more instructors</span>}
-                {i.emails.slice(0, 1).map((e: string) => <a href={`mailto:${e}`}><Icon name="mail" /> {e}</a>)}
-                {i.website && <a href={i.website} target="_blank" rel="noopener"><Icon name="language" /> Website</a>}
+                {i.emails.slice(0, 1).map((e: string) => <><Fragment set:html={"<!--email_off-->"} /><a href={`mailto:${e}`}><Icon name="mail" /> {e}</a><Fragment set:html={"<!--/email_off-->"} /></>)}
+                {i.website && (/facebook\.com/i.test(i.website)
+                  ? <a href={i.website} target="_blank" rel="noopener"><Icon name="public" /> Facebook page</a>
+                  : <a href={i.website} target="_blank" rel="noopener"><Icon name="language" /> Website</a>)}
               </div>
             </article>
           );

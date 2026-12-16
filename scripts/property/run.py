@@ -13,7 +13,7 @@ import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, timedelta, datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
@@ -50,10 +50,21 @@ def main():
             print(f"  ! {agent['name']} failed: {exc}")
             found, status = [], f"error: {type(exc).__name__}"
         # Keep the last listings for an agent whose site is down today.
+        prev = [l for l in old.values() if l.get("agent") == agent["name"]]
         if not found:
-            found = [l for l in old.values() if l.get("agent") == agent["name"]]
+            found = prev
             if found:
                 status += " (kept previous)"
+        elif len(prev) >= 10 and len(found) < len(prev) / 2:
+            # A big sudden drop (e.g. a sale page that failed to load while the
+            # rent page worked) is far more often a site hiccup than a sell-off:
+            # keep the missing listings for up to 3 days so they don't vanish.
+            cutoff = (date.today() - timedelta(days=3)).isoformat()
+            have = {l["id"] for l in found}
+            kept = [l for l in prev if l["id"] not in have and (l.get("lastSeen") or "") >= cutoff]
+            if kept:
+                found = found + [dict(l, _kept=True) for l in kept]
+                status += f" (partial: kept {len(kept)} previous)"
         print(f"== {agent['name']}: {len(found)} ({status})")
         return found, {"agent": agent["name"], "url": agent["url"], "count": len(found),
                        "withPrice": sum(1 for l in found if l.get("price")), "status": status}
@@ -80,7 +91,8 @@ def main():
         seen.add(twin)
         prev = old.get(l["id"])
         l["firstSeen"] = (prev or {}).get("firstSeen") or today
-        l["lastSeen"] = today
+        if not l.pop("_kept", False):  # kept-over listings keep their real last-seen date
+            l["lastSeen"] = today
         if prev and prev.get("price") and l.get("price") and prev["price"] != l["price"]:
             l["previousPrice"] = prev["price"]
         elif prev and prev.get("previousPrice"):

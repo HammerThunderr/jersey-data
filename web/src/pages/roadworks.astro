@@ -3,15 +3,15 @@ import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
 import Icon from '../components/Icon.astro';
 import { load } from '../lib/data';
-import { fmtDateTime, fmtDate, isoDay } from '../lib/format';
+import { fmtDateTime, fmtRange, isoDay } from '../lib/format';
 
 type RW = { title: string; parish: string | null; road: string; where: string; type: string; when: string; start: string; end: string; traffic: string; promoter: string; contractor: string; description: string };
 const data = load<any>('roadworks.json');
 const today = isoDay();
+const tidy = (s: string) => (s || '').split(String.fromCharCode(96)).join('’'); // stray backticks in road names
 const items: RW[] = (data?.items ?? []).filter((r: RW) => !r.end || r.end >= today);
 const now = items.filter((r) => r.when !== 'future' && (!r.start || r.start <= today));
 const soon = items.filter((r) => !now.includes(r));
-const d = (s: string) => (s ? fmtDate(s + 'T12:00:00Z', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
 ---
 <Layout title="Jersey Roadworks and Road Closures" description="Current and upcoming roadworks, road closures and delays in Jersey, from the Government of Jersey." section="roadworks">
   <PageHead title="Roadworks" sub={`${now.length} now · ${soon.length} starting soon`} icon="remove_road">
@@ -27,11 +27,11 @@ const d = (s: string) => (s ? fmtDate(s + 'T12:00:00Z', { weekday: 'short', day:
             {(list as RW[]).map((r) => (
               <article class="card rw" data-search={`${r.title} ${r.description}`.toLowerCase()}>
                 <div class="flex between">
-                  <h3 class="mb0">{r.road}</h3>
+                  <h3 class="mb0">{tidy(r.road)}</h3>
                   <span class={`tag ${/closure/i.test(r.type + r.traffic) ? 'bad' : 'warn'}`}>{/closure/i.test(r.traffic) ? 'Road closed' : r.traffic.split(' (')[0] || r.type}</span>
                 </div>
-                <p class="small muted mb0">{[r.parish, r.where].filter(Boolean).join(' · ')}</p>
-                <p class="small" style="margin:6px 0"><strong>{d(r.start)}{r.end && ` – ${d(r.end)}`}</strong>{r.traffic && ` · ${r.traffic}`}</p>
+                <p class="small muted mb0">{tidy([r.parish, r.where].filter(Boolean).join(' · '))}</p>
+                <p class="small" style="margin:6px 0"><strong>{fmtRange(r.start, r.end)}</strong>{r.traffic && ` · ${r.traffic}`}</p>
                 {r.description && <p class="small mb0">{r.description}</p>}
                 {(r.promoter || r.contractor) && <p class="tiny muted mb0" style="margin-top:6px">{[r.promoter, r.contractor && `Contractor: ${r.contractor}`].filter(Boolean).join(' · ')}</p>}
               </article>

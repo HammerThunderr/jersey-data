@@ -22,6 +22,6 @@ import PageHead from '../components/PageHead.astro';
     <h2 id="privacy">Privacy</h2>
     <p>The website doesn't need an account and doesn't use advertising or tracking cookies. Things you save (jobs, your theme choice) are kept only in your own browser. If you turn on email alerts, your email address and what you've asked for are stored securely in Google Firebase and used only to send those alerts; every email has an unsubscribe link.</p>
     <h2>Get in touch</h2>
-    <p>Spotted something wrong, are you an agent who'd like your listings included, or have an idea? Email <a href="mailto:hammerpunch786@gmail.com?subject=Jersey%20Now%20website">hammerpunch786@gmail.com</a>.</p>
+    <p>Spotted something wrong, are you an agent who'd like your listings included, or have an idea? Email <Fragment set:html={'<!--email_off--><a href="mailto:hammerpunch786@gmail.com?subject=Jersey%20Now%20website">hammerpunch786@gmail.com</a><!--/email_off-->'} />.</p>
   </div>
 </Layout>

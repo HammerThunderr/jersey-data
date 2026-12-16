@@ -4,6 +4,7 @@ drink, accommodation) and docs/visitor.json (attractions, activities,
 points of interest such as beaches and headlands). Every entry links back
 to its Visit Jersey listing."""
 
+import re
 import os
 import sys
 
@@ -16,6 +17,25 @@ from visit_jersey import _image  # noqa: E402
 
 PARISH_SLUGS = {p.lower().replace(" ", "-"): p for p in common.PARISHES}
 
+
+
+# Summer-only or seasonal opening mentioned in the description
+SEASONAL = re.compile(r"\b(in (the )?summer|during (the )?summer|summer (only|months|season)|seasonal(ly)?|"
+                      r"(easter|april|may|june) (to|until|-|–) (august|september|october)|"
+                      r"closed (in|during|over) (the )?winter|winter closure|open (from )?(easter|april|may))\b", re.I)
+
+
+def _season_note(t: str) -> str:
+    """The sentence that says something is summer-only or seasonal, or ''."""
+    return next((x for x in re.split(r"(?<=[.!?])\s+", t) if SEASONAL.search(x)), "")
+
+
+def _tidy(t: str) -> str:
+    """Remove stray markup the Visit Jersey editors leave in descriptions."""
+    t = t.replace("`", "")
+    t = re.sub(r"\s*\*+\s*$", "", t)        # trailing ** (unfinished bold)
+    t = re.sub(r"\*\*(.+?)\*\*", r"\1", t)   # **bold**
+    return re.sub(r"\s{2,}", " ", t).strip()
 
 def _labels(v):
     if isinstance(v, dict):
@@ -44,9 +64,10 @@ def convert(e, kind):
     phone = (tel.get("formatted") or "").replace("+1 (0) ", "+44 (0) ")
     out = {
         "id": str(e["id"]),
+        "seasonal": _season_note(_tidy(common.clean(a.get("short_description") or ""))),
         "kind": kind,
         "name": title,
-        "summary": common.clean(a.get("short_description") or "")[:500],
+        "summary": _tidy(common.clean(a.get("short_description") or ""))[:500],
         "types": _labels(a.get("type")),
         "subTypes": _labels(a.get("sub_type")),
         "facilities": _labels(a.get("key_facilities")),

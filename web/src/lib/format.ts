@@ -97,7 +97,7 @@ export function richText(text: string): string {
     escHtml(t)
       .replace(/\bhttps?:\/\/[^\s<]+[^\s<.,;:)]/g, (u) => `<a href="${u}" target="_blank" rel="noopener nofollow">${u}</a>`)
       .replace(/(?<![\/\w.>])(www\.[a-z0-9.-]+\.[a-z]{2,}[^\s<]*[^\s<.,;:)])/gi, (u) => `<a href="https://${u}" target="_blank" rel="noopener nofollow">${u}</a>`)
-      .replace(/\b[\w.+-]+@[\w-]+(\.[\w-]+)+\b/g, (e) => `<a href="mailto:${e}">${e}</a>`);
+      .replace(/\b[\w.+-]+@[\w-]+(\.[\w-]+)+\b/g, (e) => `<!--email_off--><a href="mailto:${e}">${e}</a><!--/email_off-->`);
   const blocks = String(text || '').trim().split(/\n\s*\n/);
   return blocks
     .map((b) => {
@@ -110,4 +110,17 @@ export function richText(text: string): string {
         .join('');
     })
     .join('');
+}
+
+/** "Fri 22 May – Tue 9 Mar 2027": a date range for "YYYY-MM-DD" days, adding
+ *  the year whenever the range crosses into another year or isn't this year. */
+export function fmtRange(start?: string, end?: string): string {
+  const thisYear = isoDay().slice(0, 4);
+  const day = (s: string, year: boolean) =>
+    fmtDate(s + 'T12:00:00Z', { weekday: 'short', day: 'numeric', month: 'short', ...(year ? { year: 'numeric' } : {}) }).replace(',', '');
+  if (!start && !end) return '';
+  if (!end || end === start) return day((start || end)!, (start || end)!.slice(0, 4) !== thisYear);
+  if (!start) return `until ${day(end, end.slice(0, 4) !== thisYear)}`;
+  const split = start.slice(0, 4) !== end.slice(0, 4);
+  return `${day(start, split || start.slice(0, 4) !== thisYear)} – ${day(end, split || end.slice(0, 4) !== thisYear)}`;
 }
