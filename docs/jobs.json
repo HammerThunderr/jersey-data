@@ -1,25 +1,25 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T16:03:48.160325+00:00",
+ "lastUpdated": "2026-12-16T23:28:00.008209+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 250,
+ "totalCount": 232,
  "categories": {
   "Agriculture & Fisheries": 7,
-  "Apprentices & Trainees": 11,
+  "Apprentices & Trainees": 10,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 47,
-  "Building & Construction": 25,
+  "Banking, Finance Legal & Insurance": 44,
+  "Building & Construction": 23,
   "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 14,
+  "Domestic & Security": 13,
   "Education & Childcare": 4,
-  "Engineering, Manufacturing & Motor Trades": 8,
-  "Hair, Beauty & Fitness": 7,
-  "Health & Social Care": 43,
-  "Hospitality & Catering": 41,
+  "Engineering, Manufacturing & Motor Trades": 7,
+  "Hair, Beauty & Fitness": 6,
+  "Health & Social Care": 41,
+  "Hospitality & Catering": 35,
   "IT & Communication": 8,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 21,
+  "Retail, Sales, Warehouse & Fulfilment": 20,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 4
  },
@@ -490,7 +490,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150696",
-   "description": "Overview\nAre you a hands-on IT professional who enjoys solving problems, supporting colleagues and working across a broad range of technologies?\nWe are looking for an IT Administrator to join our IT team in Guernsey. Reporting to the IT Service Manager, you will play a key role in supporting and enhancing the technology services used across the business. This is a varied position that combines Service Desk support, technical troubleshooting, system administration, supplier engagement and involvement in technology projects.\nThe successful candidate will be passionate about delivering excellent customer service, take ownership of technical issues from identification through to resolution, and contribute to maintaining a secure, resilient and well-controlled technology environment.\nThis is an excellent opportunity for someone looking to develop their career with"
+   "description": "Overview\nAre you a hands-on IT professional who enjoys solving problems, supporting colleagues and working across a broad range of technologies?\nWe are looking for an IT Administrator to join our IT team in Jersey. Reporting to the IT Service Manager, you will play a key role in supporting and enhancing the technology services used across the business. This is a varied position that combines Service Desk support, technical troubleshooting, system administration, supplier engagement and involvement in technology projects.\nThe successful candidate will be passionate about delivering excellent customer service, take ownership of technical issues from identification through to resolution, and contribute to maintaining a secure, resilient and well-controlled technology environment.\nThis is an excellent opportunity for someone looking to develop their career with"
   },
   {
    "jobId": "150695",
@@ -1513,18 +1513,6 @@
    "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. This is a permanent all year round position. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
   },
   {
-   "jobId": "150600",
-   "title": "Dental Receptionist",
-   "employer": "The Dental Spa",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150600",
-   "description": ""
-  },
-  {
    "jobId": "150599",
    "title": "Qualified Hairstylist",
    "employer": "Joelene Hill - The Studio",
@@ -1681,30 +1669,6 @@
    "description": "CI Homecare are looking for a Health Care Assistant to join the team and be responsible for providing high-quality care to Service Users, in-line with the highest regulatory standards.\nQualifications;-\nRQF Level 3 Medication Unit is required for Health Care Assistants looking to undertake medication administration tasks - full support with training will be given\nPersonal Characteristics;-\nCaring, kind and friendly.\nWilling to be hands-on with Service Users.\nWilling to do personal care tasks (washing, toileting, etc.).\nAble to follow instructions and procedures.\nAble to work in a team but use their own initiative.\nFlexible and reliable.\nIntegrity.\nPaid holiday allowance / employee benefits"
   },
   {
-   "jobId": "150584",
-   "title": "Dental Hygienist/ Therapist",
-   "employer": "Broad Street Dental",
-   "category": "Health & Social Care",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150584",
-   "description": ""
-  },
-  {
-   "jobId": "150583",
-   "title": "Decontamination Assistant",
-   "employer": "Broad Street Dental",
-   "category": "Apprentices & Trainees",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150583",
-   "description": ""
-  },
-  {
    "jobId": "150580",
    "title": "Head Chef",
    "employer": "Pomme D'Or Hotel",
@@ -1715,30 +1679,6 @@
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150580",
    "description": "An exciting opportunity for an ambitious Head Chef to lead, create and shape the future of dining at the prestigious Pomme d’Or Hotel in Jersey.\nWith significant investment underway, including the redevelopment of the main restaurant and plans to enhance the hotel's wider food offering, this is a fantastic opportunity to make your mark.\nWe're seeking an accomplished Head Chef with fresh ideas, strong leadership skills and a passion for developing talented teams. You'll have the freedom to influence menus, drive standards, inspire your brigade and deliver an outstanding dining experience.\nIn return, you'll enjoy the backing of an established, family-owned hotel group, an attractive employment package and an accommodation option suitable for a family.\nIf you're ready for a fresh challenge and the opportunity to make a lasting impact, we'd love to hear from you."
-  },
-  {
-   "jobId": "150579",
-   "title": "Delivery Driver / Warehouse Assistant",
-   "employer": "MyPad",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150579",
-   "description": ""
-  },
-  {
-   "jobId": "150578",
-   "title": "Sustainability Specialist",
-   "employer": "Standard Bank Offshore",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150578",
-   "description": ""
   },
   {
    "jobId": "150577",
@@ -1765,42 +1705,6 @@
    "description": "Simmons and Co have an exciting job opportunity as a Delivery Driver/Drivers Mate to join their busy team with immediate start\nMain responsibilities include:-\nLoading and unloading of furniture, assisting in the daily delivery and building of a wide range of furniture to customers homes.\nExcellent communication and ability to speak English\nResponsible and reliable with ability to work well in a team\nMust hold a full driving licence\n5 Year Residency required\nWorking hours Monday to Friday 7.30am to 4.00pm\nWarehouse based in Trinity, Showroom based in St Helier"
   },
   {
-   "jobId": "150575",
-   "title": "Premier Financial Consultant",
-   "employer": "HSBC Bank",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150575",
-   "description": ""
-  },
-  {
-   "jobId": "150573",
-   "title": "Working Foreman",
-   "employer": "Invictus Construction Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150573",
-   "description": ""
-  },
-  {
-   "jobId": "150572",
-   "title": "Full-time Cleaning Operative",
-   "employer": "Prospero Facilities Services Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£17.48 p/h",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150572",
-   "description": ""
-  },
-  {
    "jobId": "150571",
    "title": "Health Care Assistant- Night Duty",
    "employer": "Lakeside Manor",
@@ -1823,18 +1727,6 @@
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150570",
    "description": "Voisins is looking for an experienced Buyer to lead our Beauty and Lingerie departments. You’ll bring a passion for product, strong commercial judgement and a proactive approach to seeking out new brands and opportunities to grow the business. Experience in Beauty or Lingerie is preferable but not essential. You will:\n- Own the buying for your departments from strategy to sell-through: deliver sales, margin and full-price sell-through targets by choosing the right brands, buying them with confidence and acting quickly on what the figures tell you\n- Bring experience as a Buyer, ideally within a department store or multi-brand retailer, with experience in Beauty, Lingerie or both\n- Demonstrate confident negotiation skills and the ability to build effective brand partnerships\n- Attend trade shows, visit benchmark stores and review competitors to maintain strong market knowledge."
-  },
-  {
-   "jobId": "150569",
-   "title": "Trainee Solicitor",
-   "employer": "Carey Olsen",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150569",
-   "description": ""
   },
   {
    "jobId": "150568",
@@ -1871,18 +1763,6 @@
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150566",
    "description": "We are seeking a warm, attentive, and energetic Waiter / Waitress to join our team.\nWorking Hours: Part-time hours centred around our busiest periods, mainly Thursday, Friday, Saturday evenings, with weekend lunchtime shifts required as needed.\nKey Responsibilities\n• Greet and seat guests warmly, ensuring an attentive and welcoming experience from arrival to departure.\n• Serve food, drinks and handle tableside service.\n• Polish glassware and cutlery and uphold cleanliness standards.\nRequirements:\n• Previous serving experience in a busy, casual-dining is preferred.\n• Strong interpersonal skills and a calm, positive attitude during\n• Conversational in English is required; conversational Portuguese is a strong advantage.\n• Flexibility to work evenings, weekends, and public holidays.\n• Ability to stand for extended periods and carry heavy trays safely."
-  },
-  {
-   "jobId": "150565",
-   "title": "Waiter / Waitress",
-   "employer": "Mira Restaurant Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150565",
-   "description": ""
   },
   {
    "jobId": "150563",
@@ -2245,18 +2125,6 @@
    "description": "Our renowned Ayush Wellness Spa is looking for a friendly and confident therapist who is driven to use both their skills and knowledge to exceed our guests expectations.\nYou will carry out spa treatments to our high standard maintaining the highest of professionalism in all aspects of Spa operations. You will also be required to cover the Spa Reception when needed, offering a warm and welcoming experience for our guests. You will ensure the pool area is manned at peak times, providing guests with information about the pool, gym and the spa in a friendly and professional manner and ensuring all areas of the are Spa kept clean and stocked.\n1-2 years working in a Spa environment.\nA recognised qualification in massage, beauty and holistic therapies."
   },
   {
-   "jobId": "150479",
-   "title": "Wellness Executive",
-   "employer": "Hotel de France",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150479",
-   "description": "Hotel de France is seeking a motivated and creative individual to develop, organise and promote our\ngrowing range of spa and wellness experiences, including wellness retreats, spa breaks and specialist\nwellbeing events. Working closely with our Sales and Marketing Director, Spa Director and other\ndepartments, the successful candidate will help develop new experiences and packages that showcase\nthe hotel's facilities and services.\nThe role combines the planning and coordination of wellness programmes and events with practical\nknowledge of yoga, spa treatments and wellbeing. You will liaise with local businesses and wellness\npractitioners, coordinate activities and packages, support guest enquiries and promotional initiatives,\nand deliver yoga and wellbeing sessions, drawing on your experience and qualifications."
-  },
-  {
    "jobId": "150478",
    "title": "Beautician",
    "employer": "Envy Limited",
@@ -2581,18 +2449,6 @@
    "description": "Role summary:\nAs an Assistant Manager, you will be reporting to a Manager within the Private Equity Team in Jersey, responsible for the provision of administrative support and relationship management to a client portfolio. Working closely with a Manager to provide quality and efficient services to all customers within the portfolio.\nThe Role and Key Responsibilities:\nMaintenance and development of client relationships for which you are the key client contact;\nEngagement with third parties, client advisors and intermediaries;\nWork with the team manager to ensure development of the underlying administration team;\nMonitor adherence to client service level agreements (SLAs) and implementation of customer specific procedures (CSPs);\nContribute to ad-hoc projects as and when required by the business;\nWork with the Manager to ensure that client responsibilities are"
   },
   {
-   "jobId": "150409",
-   "title": "Fleet & Facilities Coordinator",
-   "employer": "RYDE",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150409",
-   "description": ""
-  },
-  {
    "jobId": "150408",
    "title": "Structural Engineer",
    "employer": "Hartigan",
@@ -2785,18 +2641,6 @@
    "description": "**Please ensure that you have the correct right to work documents**\n** Candidates must be fully flexible with hours**\n**Candidates must be over 18 as this is a supervisory role**\nWe are seeking a reliable and motivated Food Store Supervisor to support the day-to-day running of our St Brelade store. The successful candidate will lead by example, supervise staff on shift, ensure excellent customer service, and maintain high standards of food safety, cleanliness, and stock control. This role involves opening and closing the store, handling customer queries, supporting team performance, and ensuring all procedures are followed efficiently in a fast-paced retail food environment."
   },
   {
-   "jobId": "150340",
-   "title": "Domestic Cleaner",
-   "employer": "Clean and Shine Limited",
-   "category": "Domestic & Security",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-11-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150340",
-   "description": ""
-  },
-  {
    "jobId": "150304",
    "title": "Senior Care Assistant",
    "employer": "Lakeside Manor",
@@ -2893,42 +2737,6 @@
    "description": "Domestic and Commercial Cleaner – Various Hours Available\nNatural Clean Jersey is looking for reliable, detail-focused cleaners to join our growing team. We provide eco-friendly cleaning for homes and offices across the island.\n- Shifts are flexible\n- Starting at £17.00 per hour.\n- Breaks are also paid\n- Additional pay if you are using your own car\nYou’ll be part of a supportive, friendly team that values doing a proper job and respecting every space we clean.\nAll products and equipment provided.\nExperience preferred but not essential—training provided.\nTo apply, email recruitment@naturalcleanjersey.com"
   },
   {
-   "jobId": "145683",
-   "title": "WAITER/WAITRESS",
-   "employer": "BMI UK Ltd",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-07-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145683",
-   "description": ""
-  },
-  {
-   "jobId": "145681",
-   "title": "CHEF DE PARTIE/ COOK",
-   "employer": "BMI UK Ltd",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-07-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145681",
-   "description": ""
-  },
-  {
-   "jobId": "145679",
-   "title": "CHEF(INDIAN,ITALIAN,TURKISH/GRILL,CONTINENTAL",
-   "employer": "BMI UK Ltd",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-07-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145679",
-   "description": ""
-  },
-  {
    "jobId": "147501",
    "title": "Data & AI Senior Consultant",
    "employer": "C5 Alliance Limited",
@@ -2963,30 +2771,6 @@
    "posted": "2026-03-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146242",
    "description": "We are looking for a part time cleaner to work in St Helier for 2 hours Monday to Friday 18:30-20:30. £15 p/h"
-  },
-  {
-   "jobId": "146197",
-   "title": "WAITER/WAITRESS",
-   "employer": "Globebites Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-02-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146197",
-   "description": ""
-  },
-  {
-   "jobId": "146195",
-   "title": "COOK/CHEF DE PARTIE",
-   "employer": "Globebites Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-02-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146195",
-   "description": ""
   },
   {
    "jobId": "146175",
