@@ -1,22 +1,22 @@
 {
  "success": true,
- "lastUpdated": "2026-12-14T23:14:08.572795+00:00",
+ "lastUpdated": "2026-12-16T01:28:40.073069+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
   {
-   "title": "St.Helier - Esplanade - Between Conway Street and Castle Street",
-   "parish": "St Helier",
-   "road": "Esplanade",
-   "where": "Between Conway Street and Castle Street",
+   "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
+   "parish": "Trinity",
+   "road": "La Grande Route de St Jean",
+   "where": "between La Rue du Becquet Vincent and La Rue des Houguettes",
    "type": "Road closures",
    "when": "current",
-   "start": "2026-10-26",
-   "end": "2026-12-14",
-   "traffic": "One Way (All Vehicles) All Day",
-   "promoter": "GoJ Engineering and Development",
-   "contractor": "Brenwal",
-   "description": "Traffic will be restricted One-Way Westbound during works to change the entrance layout for busses entering the Liberation Station. Eastbound traffic diverted via La Route de la Liberation. Liberation Station will remain operational as usual."
+   "start": "2026-01-24",
+   "end": "2027-03-31",
+   "traffic": "Road Closure All Day",
+   "promoter": "GoJ Drainage Capital Works",
+   "contractor": "Techno Groundworks",
+   "description": "Northern Sewer Network Upgrades project - Works area 8"
   },
   {
    "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
@@ -33,20 +33,6 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
-   "parish": "Trinity",
-   "road": "La Grande Route de St Jean",
-   "where": "between La Rue du Becquet Vincent and La Rue des Houguettes",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-01-24",
-   "end": "2027-03-31",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Drainage Capital Works",
-   "contractor": "Techno Groundworks",
-   "description": "Northern Sewer Network Upgrades project - Works area 8"
-  },
-  {
    "title": "Emergency Activity - St.Clement - Green Road",
    "parish": null,
    "road": "St.Clement",
@@ -59,20 +45,6 @@
    "promoter": "Island Energy",
    "contractor": "Island Energy",
    "description": "Road closed for infrastructure repairs. Diversion routes posted. Please allow extra time for your journey."
-  },
-  {
-   "title": "St.Helier - La Route de St Aubin - Between King George V Homes and St Aubin's Road",
-   "parish": "St Helier",
-   "road": "La Route de St Aubin",
-   "where": "Between King George V Homes and St Aubin's Road",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-12",
-   "end": "2026-12-14",
-   "traffic": "Lanes Reduced All Day",
-   "promoter": "JEC Street Lighting",
-   "contractor": "JEC Street Lighting",
-   "description": "Eastbound traffic will be reduced to a single lane near the JEC substation to allow a lighting column to be replaced. Please allow extra time for your journey."
   },
   {
    "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
@@ -103,6 +75,20 @@
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
+   "title": "Emergency Activity - St.Saviour - La Grande Route de St Martin - GHA",
+   "parish": null,
+   "road": "St.Saviour",
+   "where": "La Grande Route de St Martin - GHA",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "traffic": "Stop/Go (1 Man) Between AM and PM Peaks",
+   "promoter": "GoJ Civil Works",
+   "contractor": "GoJ Civil Works",
+   "description": "Loose kerb and sink hole along footpath and carriageway."
+  },
+  {
    "title": "St. Helier - Christmas Battle of Flowers Parade,",
    "parish": "St Helier",
    "road": "Christmas Battle of Flowers Parade,",
@@ -115,20 +101,6 @@
    "promoter": "The Jersey Battle of Flowers (Events) Limited",
    "contractor": "N/A",
    "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade."
-  },
-  {
-   "title": "Potholes - St.Peter - La Route de Beaumont; Le Clos de Bauche to La Rue du Craslin, Le Vieux Beaumont, La Ruelle es Ruaux",
-   "parish": null,
-   "road": "St.Peter",
-   "where": "La Route de Beaumont; Le Clos de Bauche to La Rue du Craslin, Le Vieux Beaumont, La Ruelle es Ruaux",
-   "type": "Delays",
-   "when": "future",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "traffic": "Stop/Go (1 Man) Between AM and PM Peaks",
-   "promoter": "GoJ Road Patching",
-   "contractor": "NJD Asphalt Services",
-   "description": "Traffic will be controlled under Stop/Go boards between 9:30am and 10:30m to allow for urgent pothole repairs. Delays are possible, please allow extra time for your journey."
   },
   {
    "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
