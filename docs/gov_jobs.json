@@ -1,10 +1,42 @@
 {
  "success": true,
- "lastUpdated": "2026-12-15T08:45:11.325652+00:00",
+ "lastUpdated": "2026-12-16T05:05:20.421992+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 54,
+ "totalCount": 56,
  "jobs": [
+  {
+   "id": "1368886755",
+   "title": "Learning Support Assistant - Jersey College Prep",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Jersey College Prep",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Learning-Support-Assistant-Jersey-College-Prep/1368886755/"
+  },
+  {
+   "id": "1381094255",
+   "title": "General Manager",
+   "department": "Health and Care Jersey",
+   "area": "Head of Surgical Services",
+   "posted": "2026-12-15",
+   "url": "https://careers.gov.je/job/General-Manager/1381094255/"
+  },
+  {
+   "id": "1381076455",
+   "title": "Authorised Officer - CAT",
+   "department": "Health and Care Jersey",
+   "area": "Crisis & Assessment",
+   "posted": "2026-12-15",
+   "url": "https://careers.gov.je/job/Authorised-Officer-CAT/1381076455/"
+  },
+  {
+   "id": "1381069155",
+   "title": "Applications Support Technician Business",
+   "department": "Digital Services",
+   "area": "Digital Services",
+   "posted": "2026-12-15",
+   "url": "https://careers.gov.je/job/Applications-Support-Technician-Business/1381069155/"
+  },
   {
    "id": "1380954855",
    "title": "Healthcare Assistant - Beauport Ward",
@@ -158,6 +190,14 @@
    "url": "https://careers.gov.je/job/Senior-Staff-Nurse-Corbiere-Ward/1380426055/"
   },
   {
+   "id": "1380418555",
+   "title": "Police Constable - UK Transferees",
+   "department": "Justice and Home Affairs",
+   "area": "Police",
+   "posted": "2026-12-10",
+   "url": "https://careers.gov.je/job/Police-Constable-UK-Transferees/1380418555/"
+  },
+  {
    "id": "1371418055",
    "title": "Sessional Youth Worker P/T Scale A",
    "department": "Children, Young People, Edu & Skills",
@@ -286,28 +326,12 @@
    "url": "https://careers.gov.je/job/Youth-Worker-Targeted-Youth-Support/1368589555/"
   },
   {
-   "id": "1360646855",
-   "title": "Senior Health Care Assistant",
-   "department": "Health and Care Jersey",
-   "area": "Mental Health",
-   "posted": "2026-12-02",
-   "url": "https://careers.gov.je/job/Senior-Health-Care-Assistant/1360646855/"
-  },
-  {
    "id": "1379240855",
    "title": "Patient Safety Officer",
    "department": "Health and Care Jersey",
    "area": "Clinical Governance",
    "posted": "2026-12-01",
    "url": "https://careers.gov.je/job/Patient-Safety-Officer/1379240855/"
-  },
-  {
-   "id": "1379215855",
-   "title": "Part-Time Lecturer - Construction",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Highlands College",
-   "posted": "2026-12-01",
-   "url": "https://careers.gov.je/job/Part-Time-Lecturer-Construction/1379215855/"
   },
   {
    "id": "1379210555",
@@ -388,14 +412,6 @@
    "area": "Physiotherapy - General Hosp.",
    "posted": "2026-11-24",
    "url": "https://careers.gov.je/job/Rehabilitation-Support-Worker/1378326555/"
-  },
-  {
-   "id": "1378320955",
-   "title": "Senior Staff Nurse / ODP - Theatres",
-   "department": "Health and Care Jersey",
-   "area": "Day Surgery Unit",
-   "posted": "2026-11-24",
-   "url": "https://careers.gov.je/job/Senior-Staff-Nurse-ODP-Theatres/1378320955/"
   },
   {
    "id": "1370323655",

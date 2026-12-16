@@ -1,29 +1,269 @@
 {
  "success": true,
- "lastUpdated": "2026-12-15T08:45:07.230296+00:00",
+ "lastUpdated": "2026-12-16T05:05:15.774022+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 238,
+ "totalCount": 250,
  "categories": {
-  "Agriculture & Fisheries": 8,
+  "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 11,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 46,
-  "Building & Construction": 24,
+  "Banking, Finance Legal & Insurance": 47,
+  "Building & Construction": 25,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 14,
-  "Education & Childcare": 5,
-  "Engineering, Manufacturing & Motor Trades": 5,
-  "Hair, Beauty & Fitness": 8,
-  "Health & Social Care": 38,
-  "Hospitality & Catering": 39,
+  "Education & Childcare": 4,
+  "Engineering, Manufacturing & Motor Trades": 8,
+  "Hair, Beauty & Fitness": 7,
+  "Health & Social Care": 43,
+  "Hospitality & Catering": 41,
   "IT & Communication": 8,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 18,
+  "Retail, Sales, Warehouse & Fulfilment": 21,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
+  {
+   "jobId": "150733",
+   "title": "Cinema Manager",
+   "employer": "Cineworld",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£32,000 p/a",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150733",
+   "description": "?? LIGHTS, CAMERA, CAREER OPPORTUNITY!\nCineworld Jersey is casting for its next Cinema Manager!\nAre you ready to step into the spotlight and take on a starring role in our team?\nCineworld Jersey is looking for a passionate and driven Cinema Manager to join the cast at our 10-screen cinema, located in the heart of St. Helier."
+  },
+  {
+   "jobId": "150732",
+   "title": "Sales Assistant",
+   "employer": "A. De Gruchy & Co. Ltd.",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "£13.59 p/h",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150732",
+   "description": "Jigsaw\nGreat opportunities in our Jigsaw department! We are interested in hearing from you if you:\n• Have a passion for retail, and can offer an excellent level of customer service\n• Have the ability to work on an individual basis and as part of a team\n• Have the ability to use your initiative and seek out opportunities to learn and develop\n• Maintain a good standard of appearance The Role Purpose is 'To make customers smile’ by engaging with customers, delivering excellent service, and providing product information to enable the customer to make an informed choice.\nPrevious experience in retail is desirable but not essential.\nTo apply, please send your CV to Nathan.Chapman@ulsterstores.com\nWe thank all applicants for their interest, however, only those selected for an interview will be contacted. When emailing please specify the role you are applying for."
+  },
+  {
+   "jobId": "150731",
+   "title": "Support Worker (Weekends only)",
+   "employer": "Positive Steps Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150731",
+   "description": "SW needed for weekends only, helping us deliver high-quality, person-centred care. You will support clients with daily living, personal care, and social activities, while promoting independence, dignity, and wellbeing.\nResponsibilities:\nProviding personal and emotional care\nAssisting with meals, medication, and daily living tasks\nEscorting clients to appointments/social activities\nSupporting hobbies, independence, and community involvement\nPromoting safeguarding, health, safety, and infection control\nKeeping accurate records\nThe applicant:\nCaring, approachable, and trustworthy nature\nGood communication and teamwork skills\nCommitment to equality, diversity, and safeguarding\nApplicants must hold a driving license and have a car for work purposes.\nKindly note that we are not accepting overseas at this time."
+  },
+  {
+   "jobId": "150730",
+   "title": "Senior Support Worker",
+   "employer": "Positive Steps Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150730",
+   "description": "PS is seeking an experienced SSW to join our expanding team.\nApplicants must hold a Level 3 QCF (or equivalent) in a relevant field and have 2–3 years of experience in a similar role. Strong knowledge of care planning, risk assessments, safeguarding, medication management, and accurate record-keeping is essential. The ability to lead shifts, mentor staff, and communicate effectively with families and professionals is also important.\nApplicants will be caring, approachable and trustworthy, with excellent communication and teamwork skills, and a strong commitment to equality, diversity, and safeguarding.\nA full driving licence and access to a car suitable for work are required. We operate a two-week rolling rota, with every other weekend off to support work-life balance.\nKindly note we are not accepting overseas applications at this time."
+  },
+  {
+   "jobId": "150729",
+   "title": "Support Worker",
+   "employer": "Positive Steps Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150729",
+   "description": "We are looking for a SW to join our team, helping us deliver high-quality, person-centred care. You will support clients with daily living, personal care, and social activities, while promoting independence, dignity, and wellbeing.\nResponsibilities:\nProviding personal and emotional care\nAssisting with meals, medication, and daily living tasks\nEscorting clients to appointments and social activities\nSupporting hobbies, independence, and community involvement\nPromoting safeguarding, health, safety, and infection control\nKeeping accurate records\nThe applicant:\nCaring, approachable, and trustworthy nature\nGood communication and teamwork skills\nCommitment to equality, diversity, and safeguarding\nApplicants must hold a driving license and have a car for work purposes."
+  },
+  {
+   "jobId": "150728",
+   "title": "Revenue Controller",
+   "employer": "Carey Olsen",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150728",
+   "description": "Help turn legal work into income. Join Carey Olsen’s Jersey Finance team, working with Partners and fee earners to improve billing and cash collection.\nYou’ll resolve billing issues and help reduce outstanding WIP and debt.\nWhat your day-to-day will look like\n- Prepare bills, review narratives and process adjustments.\n- Review WIP and debt with Partners and agree actions.\n- Resolve queries and update 3E records.\nWhat you’ll bring\n- Billing experience and knowledge of revenue control. 3E or e-billing experience is an advantage.\nWho you are\n- Organised, accurate and confident with senior stakeholders.\nWhat we offer in return\n- 25 days’ holiday, with option to buy or sell five days\n- Discretionary bonus\n- Private medical insurance\n- Permanent health insurance and life assurance"
+  },
+  {
+   "jobId": "150727",
+   "title": "Customer Service Advisor",
+   "employer": "Trust Ford Jersey",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150727",
+   "description": "We enjoy working together and can always rely on each other’s support.\nWe like the people we work with and respect how good they are at their jobs. We’re all part of a big network with lots of opportunity, but each location also has its own thriving family, built on co-operation and openness. You’ll be part of a great team who will always support you, and make sure you feel fully informed about the direction of the business and your role in it.\nWe are looking for a Customer Service Advisor who has the ability to work to deadlines and handle sensitive and confidential information. You'll have excellent communication skills and experience in a selling/customer service environment. In addition to a strong people background we are looking for applicants who can demonstrate drive, commitment and enthusiasm along with willingness to contribute to your team and more"
+  },
+  {
+   "jobId": "150726",
+   "title": "Vehicle Technician/Mechanic",
+   "employer": "Trust Ford Jersey",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150726",
+   "description": "For a Technician career that’s future proof DriveForwards\nA lot’s changing for automobile technicians right now. At TrustFord, we’ve got the training to keep you up to date on everything from electric vehicles to state-of-the-art features like voice-recognition controlled playlists. As the largest Ford dealership in Europe, we’ll take good care of you, too. With benefits from 33 days’ holiday to heavily discounted cars, you can Drive Forwards in style as a Technician here.\nAbout You:\nTo deliver high standards of technical advice, service and maintenance to all our TrustFord customers.\nHave a full valid driving licence, an NVQ Level 2 or 3, City and Guilds or equivalent.\nHave previous Automotive Technician experience. Ideally, you'll also have an MOT testing qualification and some main dealership experience."
+  },
+  {
+   "jobId": "150725",
+   "title": "Vehicle Technician/Mechanic",
+   "employer": "Trust Ford Jersey",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£17.12 p/h",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150725",
+   "description": "For a Technician career that’s future proof DriveForwards\nA lot’s changing for automobile technicians right now. At TrustFord, we’ve got the training to keep you up to date on everything from electric vehicles to state-of-the-art features like voice-recognition controlled playlists. As the largest Ford dealership in Europe, we’ll take good care of you, too. With benefits from 33 days’ holiday to heavily discounted cars, you can Drive Forwards in style as a Technician here.\nAbout You:\nTo deliver high standards of technical advice, service and maintenance to all our TrustFord customers.\nHave a full valid driving licence, an NVQ Level 2 or 3, City and Guilds or equivalent.\nHave previous Automotive Technician experience. Ideally, you'll also have an MOT testing qualification and some main dealership experience."
+  },
+  {
+   "jobId": "150724",
+   "title": "Electrician and Fire Alarm Engineer",
+   "employer": "SAP Electrical and Property Maintenance Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150724",
+   "description": "We are looking for a skilled and reliable Electrician / Fire Alarm Engineer to join our team. If you take pride in your work and are looking for an opportunity to develop your career within a supportive company, we would like to hear from you.\nThe Role:\nYou will carry out electrical installation, maintenance and fault finding, alongside the installation, servicing, testing and maintenance of fire alarm systems. You will work closely with colleagues and clients to deliver safe, high-quality work and a professional service."
+  },
+  {
+   "jobId": "150723",
+   "title": "Sales Assistant 30 hours (afternoons) M&S St John",
+   "employer": "SandpiperCI Retail Limited",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150723",
+   "description": "** Please make sure you have the correct Right to Work Permissions **\n**This role needs someone who is available to work afternoons, working 5 days out of 7 **\nYou already know MandS for amazing food and uncompromising quality, but we need to keep on surprising our customers with all the ways we can support them in store – could this be you?\nWith experience in providing friendly, efficient customer service in a fast-paced food retail environment. Skilled in handling cash transactions, restocking shelves, maintaining high standards of cleanliness and food hygiene, and assisting customers with product selection with a positive attitude always working towards making welcome recommendations and improving sales. . Reliable, approachable, and able to work well both independently and as part of a team to ensure a positive shopping experience and meet sales targets."
+  },
+  {
+   "jobId": "150722",
+   "title": "Group Risk & Compliance Manager",
+   "employer": "Van Mossel Jersey limited",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150722",
+   "description": "At Van Mossel Jacksons, we are looking for an experienced, proactive and commercially focused Group Risk and Compliance Manager to join our Senior Leadership Team.\nBased at our Head Office in Jersey, this senior leadership role will have responsibility for risk, compliance, data protection and regulatory frameworks across our operations in Jersey, Guernsey and the Isle of Man.\nAs part of a major international automotive group, you will play a key role in ensuring our business operates responsibly, effectively and in line with applicable legal and regulatory requirements, while supporting our commercial objectives.\nReporting to the Group Company Secretary, you will act as our registered Compliance Officer (CO) and Money Laundering Reporting Officer (MLRO), providing independent advice, oversight and constructive challenge to senior leaders and Boards."
+  },
+  {
+   "jobId": "150721",
+   "title": "Care Assistant",
+   "employer": "Highlands Luxury Residential Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£17.12 p/h",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150721",
+   "description": "1. To understand and provide the requirements for “normal” health and to have insight into the effects on the client and family when continued care is needed\n2. To assist the client in any area of his/her daily care needs which they would normally undertake themselves if they were able to do so\n3. To participate in holistic caring activities\n4. Care for all clients' needs as required with the aim of optimising their independence\n5. Read the Care Plans of each client to promote continuity of care\n6. To understand the right of the individual to confidentiality\n7. Within the Care Team, the following are examples of tasks which may be undertaken:\na. Care of clothes and personal belongings\nb. Bed making - empty and occupied\nc. Moving and handling, dressing and assisting residents in their daily hygiene and dressing needs."
+  },
+  {
+   "jobId": "150720",
+   "title": "Labourer",
+   "employer": "Bakers Carpentry & Building Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150720",
+   "description": "We are looking for a general site labourer.\nMust have previous experience.\nMust be able to work on own and within a team."
+  },
+  {
+   "jobId": "150719",
+   "title": "Carpenter",
+   "employer": "Bakers Carpentry & Building Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150719",
+   "description": "Carpenter with experience to join a small building firm.\nMust be able to work on your own or as part of a team.\nMust be organised and take pride in your work."
+  },
+  {
+   "jobId": "150718",
+   "title": "Housekeeping team member",
+   "employer": "Premier Inn",
+   "category": "Hospitality & Catering",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "£13.64 p/h",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150718",
+   "description": "It’s a physical job, but a rewarding one. You’ll be on your feet, working through rooms and keeping to time. But there’s real satisfaction in seeing what you’ve achieved – and you’ll have a team around you to get the job done.\nNo experience needed – we’ll show you what good looks like. You’ll work through your rooms, getting each one clean, comfortable and ready for our guests. It’s physical work, with a clear goal: get every room ready to our Premier Inn standard."
+  },
+  {
+   "jobId": "150717",
+   "title": "ground floor team member",
+   "employer": "Premier Inn",
+   "category": "Hospitality & Catering",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "£13.64 p/h",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150717",
+   "description": "As a Ground Floor Team Member, no two shifts look exactly the same.\nDepending on where you’re needed, you might:\nWelcome guests and help them check in\nServe breakfast or evening meals, including working behind the bar and serving alcoholic drinks\nAnswer questions and help solve problems\nHelp keep the reception, restaurant and public areas looking their best\nSupport your teammates across the hotel when things get busy\nMake sure every guest feels looked after from arrival to departure\nThis isn’t a role where you'll spend your shift in one place. You’ll be helping guests, supporting teammates and keeping the hotel running smoothly."
+  },
+  {
+   "jobId": "150716",
+   "title": "Assistant Sommelier",
+   "employer": "The Atlantic Hotel and Ocean Restaurant",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£39,325 p/a",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150716",
+   "description": "The Atlantic Hotel is looking for an Assistant Sommelier to join our Food and Beverage team. Working alongside our Head Sommelier, you will support the delivery of an exceptional wine experience for our guests, with responsibilities including wine service, food pairings, wine list maintenance, cellar organisation, stock control and assisting with events. We are looking for someone with previous wine experience, a genuine passion for wine and excellent guest service skills. From October to April, the role will also include Chef de Rang duties on some shifts, supporting restaurant service with table service, coffee making, polishing, mise en place and general front and back of house duties. This is a great opportunity to develop your wine knowledge within a luxury hotel environment. Accommodation is not included."
+  },
+  {
+   "jobId": "150715",
+   "title": "Room Attendant",
+   "employer": "Beachcombers Hotel",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150715",
+   "description": "We are looking for a reliable, hardworking and\ndetail-oriented Full-Time Room Attendant to join our housekeeping team. Duties include cleaning\nand preparing guest rooms, making beds, changing linens, dusting, vacuuming, cleaning\nbathrooms, replenishing guest amenities and maintaining high standards of cleanliness. The role\nalso involves assisting with laundry duties, including washing, drying, ironing, folding and\norganising bed linen, towels and other items. The successful candidate should have good attention\nto detail, time management skills and a positive attitude. Previous housekeeping or laundry\nexperience is preferred but not essential. Full-time position with accommodation and meals\nprovided."
+  },
+  {
+   "jobId": "150714",
+   "title": "Patient Access Supervisor",
+   "employer": "Indigo Medical Practice",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-16",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150714",
+   "description": "Join the growing Indigo Medical team as a Patient Access Supervisor at Indigo House. You'll lead the front-of-house team, ensuring patients receive a welcoming, responsive and efficient service while supporting the smooth and safe running of the practice.\nThis is a hands-on supervisory role where you'll guide and develop colleagues, manage daily priorities and resolve patient access challenges. You'll champion patient-centred care, clinical excellence and a supportive team culture.\nHours: 37.5 hours per week, worked flexibly on a rota between 7:45am and 6:15pm, plus one Saturday morning shift per month.\nHoliday: 23 days annual leave.\nIf you're an experienced team leader who enjoys helping people and making a real difference to patient care, we'd love to hear from you.\nTo request further information or submit your application, contact recruitment@hrnow.je"
+  },
   {
    "jobId": "150713",
    "title": "Teacher of Science (Fixed Term)",
@@ -1117,18 +1357,6 @@
    "description": "Wild and Co. Construction Ltd is seeking an experienced and reliable Carpenter to join our growing team. We undertake a variety of residential and commercial projects, including new builds, extensions, refurbishments and bespoke carpentry and joinery.\nThe successful candidate must be competent in first and second fix carpentry, able to interpret construction drawings and capable of working independently and as part of a team. A high standard of workmanship, attention to detail, good timekeeping and a positive attitude are essential.\nApplicants should have relevant industry experience, a strong understanding of site health and safety and take pride in delivering quality work.\nCompetitive rates of pay based on experience and ability, with opportunities for professional development."
   },
   {
-   "jobId": "150618",
-   "title": "Kitchen Porter",
-   "employer": "Somerville Hotel",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150618",
-   "description": "We're looking for a reliable and self motivated Kitchen porter to work within our established and thriving team on a full time and permanent basis. Hours are flexible and can be negotiated. Main duties include:\n1. The cleaning of all cutlery, crockery and pans etc at all mealtimes.\n2. To keep all equipment, ovens and fridges cleaned on a daily basis.\n3. The cleaning of all floor areas daily.\n4. To maintain bin/rubbish areas, cleaning them after each collection.\n5. To follow company health, safety, hygiene and fire regulations\n6. Report any faults to equipment or other items to the Head Chef.\n7. Maintain correct storage of all cleaning chemicals to avoid dangerous and hazardous situations.\n8. To complete daily / weekly cleaning schedules in line with our Compliance procedures\n9. Any other duties as may be reasonably requested by management."
-  },
-  {
    "jobId": "150617",
    "title": "Cafe Front of House",
    "employer": "Jersey Pearl",
@@ -1294,7 +1522,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150600",
-   "description": "We are looking for a friendly, enthusiastic and highly organised Dental Receptionist to join our busy, modern private dental practice.\nThe successful candidate will be the first point of contact for our patients, providing a warm, professional welcome while managing appointments, telephone enquiries, patient correspondence and general administrative duties. You will need excellent communication skills, a positive and proactive attitude, good organisational skills and the ability to multitask in a fast-paced environment. Previous dental or medical reception experience would be an advantage but is not essential, as full training will be provided.\nAn exciting opportunity for career progression is available, with the potential for the right candidate to undertake further training and professional development, working towards a future Practice Manager role."
+   "description": ""
   },
   {
    "jobId": "150599",
@@ -1462,7 +1690,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150584",
-   "description": "We are looking for an enthusiastic, motivated and compassionate Dental Hygienist/Therapist to join our friendly and progressive team.\nThe ideal candidate will be passionate about patient care, preventative dentistry and delivering exceptional clinical standards.\nWe offer:\n- A modern, well-equipped practice.\n- Advanced technology, including laser dentistry and Guided Biofilm Therapy.\n- A supportive, non-target-driven working environment.\n- Excellent professional development and training opportunities.\n- An on-site digital dental laboratory and training academy.\nApplicants must be appropriately qualified and GDC registered.\nJoin our friendly team and grow your career with us!"
+   "description": ""
   },
   {
    "jobId": "150583",
@@ -1474,30 +1702,6 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150583",
-   "description": "We are looking for a reliable, enthusiastic and detail-oriented Decontamination Assistant to join our friendly team.\nResponsibilities include:\n- Cleaning, disinfecting and sterilising dental instruments.\n- Maintaining high standards of infection prevention and control.\n- Maintaining accurate decontamination records.\n- Supporting the clinical team with the smooth running of the practice.\nThe ideal candidate will be organised, proactive and a good team player.\nPrevious experience is advantageous but not essential, as full training will be provided. Hepatitis B vaccination is required for this role and can be arranged upon commencement of employment.\nJoin our friendly and supportive team!"
-  },
-  {
-   "jobId": "150582",
-   "title": "Pastry Chef",
-   "employer": "Greenhills Country Hotel and Restaurant",
-   "category": "Hospitality & Catering",
-   "contract": "Seasonal, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150582",
-   "description": ""
-  },
-  {
-   "jobId": "150581",
-   "title": "Front Office Assistant - Receptionist",
-   "employer": "Greenhills Country Hotel and Restaurant",
-   "category": "Hospitality & Catering",
-   "contract": "Seasonal, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150581",
    "description": ""
   },
   {
@@ -1522,7 +1726,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150579",
-   "description": "We're looking for a hardworking, reliable and experienced Delivery Driver and Warehouse Assistant to join our small warehouse team at MyPad.\nWe're offering a fantastic package for the right candidate, including:\n- Top rates of pay\n- Paid holidays\n- Paid overtime\n- Permanent employment\n- Guaranteed 5 days a week\nThe role involves delivering and assembling furniture in customers' homes, alongside general warehouse duties.\nPrevious experience and a full, valid driving licence are essential. You must also be physically fit, as the role involves heavy lifting.\nIf you're reliable, hardworking and take pride in what you do, we'd love to hear from you!\n?? Please send your application to lauren.clark@mypadci.com"
+   "description": ""
   },
   {
    "jobId": "150578",
@@ -1534,7 +1738,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150578",
-   "description": "Develop and lead country Sustainability and Environmental, Social and Governance (ESG) initiatives, providing specialist advice to support the Bank's sustainability objectives.\nThe role will assess evolving sustainability developments, ESG risks and opportunities and support their practical integration into business and risk-management processes, including lending and credit. It will also support delivery of Sustainability projects and develop appropriate metrics and reporting.\nDevelop and deliver Sustainability and ESG initiatives aligned with the Bank's strategy and Group ESG Framework.\nIdentify and assess material ESG risks and opportunities and advise on appropriate business responses.\nSupport the integration of ESG into business and risk-management processes.\n5–7 years' relevant experience in Sustainability, ESG, risk or a related field"
+   "description": ""
   },
   {
    "jobId": "150577",
@@ -1570,7 +1774,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150575",
-   "description": "If you’re looking to take an exciting new direction with your HSBC career, an internal move can open the door to many opportunities, allowing you to take on a new challenge, and develop your skills. Bring your knowledge of our brand to a new role and grow yourself further.\nWe’re currently seeking an experienced professional to join our team in the role of Premier Financial consultant\nAs a Trainee Relationship Manager you'll will be the primary point of contact for a portfolio of our global expat Premier Clients. This is a telephony-based role that will require remote client engagement where you’ll build and maintain strong relationship with your portfolio of clients - growing their customer portfolios and securing new business."
+   "description": ""
   },
   {
    "jobId": "150573",
@@ -1582,7 +1786,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150573",
-   "description": "Invictus Construction is seeking a hands-on Working Foreman to lead on-site delivery of medium-sized building projects across Jersey.\nResponsibilities:\nWork alongside and lead subcontractors and site operatives\nCoordinate daily site activity, trades and programme\nMaintain high standards of quality, safety and tidiness\nLiaise with site managers, project managers and clients\nCarry out carpentry and general building work as required\nCheck deliveries, order materials and report progress daily\nResolve on-site issues quickly and keep projects on track\nRequirements:\nPrevious foreman or supervisory experience preferred\nGeneral builder or carpenter background preferred\nStrong communication and problem-solving skills\nSound knowledge of site health and safety\nAdditional training will be provided\nPay is negotiable"
+   "description": ""
   },
   {
    "jobId": "150572",
@@ -1594,7 +1798,7 @@
    "salary": "£17.48 p/h",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150572",
-   "description": "We are currently recruiting a FULL-TIME CLEANER in Jersey!\nAre you reliable, hardworking and motivated? Looking for a professional cleaning opportunity? We would love to hear from you!\nWHAT WE OFFER:\n- £17.48 per hour\n- 40 hours per week\n- Company van provided\n- Company uniform provided\n- Opportunities to work overtime\nREQUIREMENTS:\n- Full, valid driving licence – essential.\n- Previous cleaning experience preferred.\n- Reliable, punctual and hardworking.\n- Ability to work independently and as part of a team.\nREADY FOR A NEW OPPORTUNITY?\nJoin us and become part of a team that takes pride in delivering excellent cleaning services across Jersey.\nAPPLY TODAY!"
+   "description": ""
   },
   {
    "jobId": "150571",
@@ -1630,7 +1834,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150569",
-   "description": "Start your legal career with Carey Olsen\nLooking to qualify as an England and Wales solicitor? Our Solicitor Training Programme gives you the opportunity to earn while you qualify, with your SQE studies and exams fully funded.\nYou’ll gain hands-on legal experience through practice area rotations, supported by experienced lawyers, dedicated mentoring and structured training throughout your qualification.\nWhat you’ll get:\n• Fully funded SQE studies and exams\n• Qualifying work experience\n• Practice area rotations\n• Generous study leave\n• Dedicated mentoring and support\n• Permanent employment with a competitive salary and benefits\nApplicants must have the appropriate right to work and residential qualifications for the relevant Channel Islands jurisdiction.\nApplications are now open and will close on 29 January 2027."
+   "description": ""
   },
   {
    "jobId": "150568",
@@ -1678,7 +1882,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150565",
-   "description": "We are seeking a warm, attentive, and energetic Waiter / Waitress to join our front-of-house team.\nKey Responsibilities\n• Greet and seat guests warmly, ensuring an attentive and welcoming experience from arrival to departure.\n• Take orders, discuss allergies or dietary needs, and coordinate with kitchen.\n• Serve food, drinks and handle tableside service.\n• Present accurate bills and process payments.\n• Polish glassware and cutlery and uphold cleanliness standards.\nRequirements:\n• Previous serving experience in a busy, casual-dining is preferred.\n• Strong interpersonal skills and a calm, positive attitude during\n• Conversational in English is required; conversational Portuguese is a strong advantage.\n• Flexibility to work evenings, weekends, and public holidays.\n• Ability to stand for extended periods and carry heavy trays safely."
+   "description": ""
   },
   {
    "jobId": "150563",
@@ -1849,18 +2053,6 @@
    "description": "Qualified Dental Nurse\nColomberie Clinic in St Helier is looking for a qualified dental nurse to join our friendly, busy practice.\nWe’re looking for someone caring, reliable and well organised, who enjoys teamwork and helping patients feel comfortable and supported.\nYou’ll work alongside our dentists across a varied range of treatments, including general dentistry, cosmetic dentistry and implants, with opportunities to develop your skills.\nIf you take pride in your work and bring a positive, professional attitude, we’d love to hear from you!"
   },
   {
-   "jobId": "150536",
-   "title": "Lounge Prep Chef",
-   "employer": "No1 Lounges (JER) Ltd",
-   "category": "Hospitality & Catering",
-   "contract": ",",
-   "hours": "",
-   "salary": "£16.56 p/h",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150536",
-   "description": ""
-  },
-  {
    "jobId": "150529",
    "title": "Practice Manager",
    "employer": "Castle Quay Medical Practice",
@@ -1993,30 +2185,6 @@
    "description": "Do you have experience working with bikes and enjoy getting hands-on in a workshop? Join our energetic team of bike lovers at Evolution Cycles!\nWe are looking for an experienced bike mechanic to help with servicing, repairs, maintenance and preparing our bikes for customers and rentals. The more experience you have, the better! Additional training will be provided to help you develop your skills further.\nWhat we are looking for:\nPrevious experience in bike/ E-bike mechanics and repairs\nGood knowledge of bike servicing and maintenance\nExcellent attention to detail\nA positive attitude and a reliable approach to work\nThe ability to work independently and as part of a team\nSalary: Negotiable depending on experience.\nOvertime opportunities for those interested\nDriving licence is essential.\n*No 5 years residency required / registered position."
   },
   {
-   "jobId": "150499",
-   "title": "Nursery Officer",
-   "employer": "Nestling Day Care Nursery",
-   "category": "Education & Childcare",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150499",
-   "description": ""
-  },
-  {
-   "jobId": "150494",
-   "title": "Plumbing Engineer",
-   "employer": "Amalgamated Facilities Management",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150494",
-   "description": "We are recruiting a Plumbing Engineer on a full time permanent basis to join our existing team. Applicants must be qualified to City and Guilds Level 3 standards or equivalent, have excellent customer service skills and have the ability to work on their own as well as part of a team. A driving licence is essential for this position.\nWe offer a competitive salary, healthcare and pension schemes, a company vehicle and a great working environment. For more information please visit https://amalgamatedfm.com/careers/jersey\nDue to the sensitivity of our working environments the successful applicant will be required to provide an enhanced DBS.\nTo apply please forward your CV to hr@amalgamatedfm.com"
-  },
-  {
    "jobId": "150493",
    "title": "General Shellfish Farm Worker",
    "employer": "Jersey Oyster",
@@ -2123,18 +2291,6 @@
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150476",
    "description": "Join Mountain Warehouse as an Assistant Store Manager and help lead a high-performing team while delivering a great experience for our customers.\nWorking alongside the Store Manager, you’ll support the day-to-day running of the store, coach and develop the team, drive sales and KPIs, maintain excellent merchandising standards and ensure stock, safety and operational processes run smoothly.\nWe’re looking for an experienced retail leader who is energetic, approachable and results-focused, with strong communication skills and a genuine passion for customer service.\nWhat’s in it for you?\n• Monthly bonus scheme\n• 50% colleague discount\n• Twice-yearly uniform allowance\n• 1 weekend off per month\n• 28 days’ annual leave including Bank Holidays\n• Pension, EAP and referral incentives"
-  },
-  {
-   "jobId": "150475",
-   "title": "Plumbing Maintenance Engineer",
-   "employer": "Amalgamated Facilities Management",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150475",
-   "description": "We are recruiting a Plumbing Maintenance Engineer to join our team. The role would suit someone with a background in plumbing or water hygiene monitoring, with specific involvement in water hygiene programmes, however training will be given to the successful applicant. Good customer service skills, a willingness to work out of hours, including supporting our emergency call out service and a driving licence are also requirements for this role.\nDue to the sensitivity of our working environments the successful candidate will be required to provide a current enhanced DBS. We offer a competitive salary, pension and healthcare schemes, a company vehicle and a great working environment.\nPlease visit www.amalgamatedfm.com/careers/jersey for more information."
   },
   {
    "jobId": "150464",
@@ -2434,7 +2590,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150409",
-   "description": "We’re looking for someone who takes as much pride in a spotless car as they do in a servicing record that’s bang up to date.\nWorking closely with our Operations Manager and Director, you’ll:\n- Valet the fleet and keep vehicle records up to date.\n- Coordinate servicing, taxi licence renewals, inspections and insurance.\n- Be the first person drivers turn to when there’s a problem with a vehicle.\n- Keep our office, warehouse and yard clean, tidy and ready for the team.\nWe’re looking for someone reliable and organised who spots what needs doing, gets stuck in and follows through. Experience helps, but what matters most is your attitude, your eye for detail and how you work with people. We’ll provide full training."
+   "description": ""
   },
   {
    "jobId": "150408",
@@ -2629,18 +2785,6 @@
    "description": "**Please ensure that you have the correct right to work documents**\n** Candidates must be fully flexible with hours**\n**Candidates must be over 18 as this is a supervisory role**\nWe are seeking a reliable and motivated Food Store Supervisor to support the day-to-day running of our St Brelade store. The successful candidate will lead by example, supervise staff on shift, ensure excellent customer service, and maintain high standards of food safety, cleanliness, and stock control. This role involves opening and closing the store, handling customer queries, supporting team performance, and ensuring all procedures are followed efficiently in a fast-paced retail food environment."
   },
   {
-   "jobId": "150351",
-   "title": "Nail Technician",
-   "employer": "Seiva",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150351",
-   "description": ""
-  },
-  {
    "jobId": "150340",
    "title": "Domestic Cleaner",
    "employer": "Clean and Shine Limited",
@@ -2650,7 +2794,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150340",
-   "description": "Clean and Shine Housekeeping Solutions is a trusted, fully insured local cleaning company providing high quality domestic, Airbnb, commercial, and end of tenancy cleaning services across Jersey. Due to continued growth, we are looking for a reliable and motivated Domestic Cleaner to join our team."
+   "description": ""
   },
   {
    "jobId": "150304",
@@ -2758,7 +2902,7 @@
    "salary": "Negotiable",
    "posted": "2026-07-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145683",
-   "description": "Provides table service, takes customer orders, serves food and beverages, and handles home delivery orders. Ensures customer satisfaction, accurate order handling, and maintains cleanliness and service standards."
+   "description": ""
   },
   {
    "jobId": "145681",
@@ -2770,7 +2914,7 @@
    "salary": "Negotiable",
    "posted": "2026-07-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145681",
-   "description": "Responsible for preparing and cooking food within an assigned kitchen section. Ensures food quality, portion control, and presentation standards while maintaining hygiene, safety, and cleanliness in line with regulations."
+   "description": ""
   },
   {
    "jobId": "145679",
@@ -2782,7 +2926,7 @@
    "salary": "Negotiable",
    "posted": "2026-07-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=145679",
-   "description": "Indian Chef : Responsible for preparing authentic Indian dishes using traditional techniques and spices. Duties include menu preparation, cooking, portion control, maintaining food hygiene standards, and ensuring consistent quality.\nItalian Chef: Prepares traditional Italian cuisine including pasta, pizza, and sauces. Responsible for food preparation, cooking, stock control, kitchen hygiene, and maintaining consistent taste and presentation.\nTurkish / Grill Chef: Specialist in grilled meats, kebabs, and Turkish dishes. Handles marination, grilling, food preparation, temperature control, and ensures hygiene and quality standards are maintained.\nContinental Chef :Prepares a range of Continental dishes following standard recipes. Responsible for food preparation, cooking, presentation, kitchen cleanliness, and compliance with food safety regulations."
+   "description": ""
   },
   {
    "jobId": "147501",
@@ -2830,7 +2974,7 @@
    "salary": "Negotiable",
    "posted": "2026-02-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146197",
-   "description": "Responsible for providing professional table service, taking accurate food and beverage orders, and ensuring a positive dining experience for guests. Delivers food and drinks promptly while maintaining high presentation standards. Handles billing, cash/card payments and daily reconciliation where required. Maintains cleanliness of dining areas and complies with health and safety regulations. Works effectively within the front-of-house team, supports colleagues during busy periods and ensures excellent customer service at all times."
+   "description": ""
   },
   {
    "jobId": "146195",
@@ -2842,7 +2986,7 @@
    "salary": "Negotiable",
    "posted": "2026-02-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146195",
-   "description": "Responsible for managing a designated kitchen ( THAI,KOREAN,JAPANESE OR CONTINENTAL ) section and preparing dishes according to menu specifications and company standards. Ensures correct cooking techniques, portion control and consistent presentation. Maintains mise en place, monitors stock levels and minimises waste. Complies with food hygiene and safety regulations (HACCP). Works efficiently during busy service periods to deliver timely food production. Supports senior chefs and assists in training junior staff while maintaining high quality and kitchen organisation."
+   "description": ""
   },
   {
    "jobId": "146175",
