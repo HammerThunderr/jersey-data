@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T16:57:21.676138+00:00",
+ "lastUpdated": "2026-12-16T23:22:28.872713+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "11.1°C",
-  "issued": "16:25",
+  "temp": "8°C",
+  "issued": "21:00",
   "date": "16 December 2026"
  },
  "days": [
@@ -13,10 +13,10 @@
    "summary": "Cloudy, but with some brightness possible.",
    "morningDescripiton": "Cloudy, but with some brightness possible.",
    "afternoonDescripiton": "Cloudy with rain, heavier for a time around dusk.",
-   "nightDescripiton": "Cloudy with rain, heavy for a time, clearing around midnight. Clear spells and showers developing, perhaps with hail later.",
+   "nightDescripiton": "Cloudy. Clear spells and showers developing, perhaps with hail towards dawn.",
    "rainProbMorning": "10",
    "rainProbAfternoon": "90",
-   "rainProbEvening": "100",
+   "rainProbEvening": "70",
    "windDescription": "South fresh F5.",
    "windDirection": "WNW",
    "windSpeedMPH": "10",
@@ -25,7 +25,7 @@
    "iconMorningToolTip": "Cloudy",
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Today",
+   "dayName": "Tonight",
    "maxTemp": "12°C",
    "minTemp": "7°C",
    "uvIndex": "1",
@@ -39,7 +39,7 @@
    "morningDescripiton": "Sunny periods and the chance of the odd shower, perhaps heavy.",
    "afternoonDescripiton": "Bright or sunny spells and a small chance of a shower, becoming cloudier.",
    "nightDescripiton": "Cloudy with rain from around midnight, perhaps heavy, clearing to showers by dawn, perhaps heavy with hail.",
-   "rainProbMorning": "25",
+   "rainProbMorning": "30",
    "rainProbAfternoon": "20",
    "rainProbEvening": "85",
    "windDescription": "South to southwest moderate F4, occasionally fresh F5 towards midday.",
@@ -291,8 +291,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Yellow",
-   "issued": "Issued at 14:45 UTC Wednesday 16 December 2026",
-   "message": "S wind F6 with gusts to 35kt especially in the north of the area continuing.",
+   "issued": "Issued at 18:13 UTC Wednesday 16 December 2026",
+   "message": "Strong wind temporarily moderated but warning of S wind F7 expected later.",
    "impacts": [
     "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
