@@ -24,6 +24,7 @@ jobs:
           echo "JN email obfuscated: $(curl -s https://jersey.hammerlabs.app/driving/ | grep -o 'email&#160;protected\|mailto:alphadrive@gmx.com\|email-decode' | sort | uniq -c | tr '\n' ' ')"
           echo "MX Boxing Day pharmacies: $(curl -s https://manxone.hammerlabs.app/pharmacy/ | grep -o 'Hemensley\|Kinrade\|Laxey Chemist\|Kingsley Muti' | sort | uniq -c | tr '\n' ' ')"
           echo "MX bank hol Boxing: $(curl -s https://manxone.hammerlabs.app/bank-holidays/ | grep -o '26 Dec[^<]*' | head -2 | tr '\n' ' ')"
+          echo "MX manx word: $(curl -s https://manxone.hammerlabs.app/ | grep -c 'Manx word of the day')"
           echo "MX bins notice: $(curl -s https://manxone.hammerlabs.app/bins/ | grep -c 'Holiday collection changes')"
           echo "MX roads stale notice: $(curl -s https://manxone.hammerlabs.app/road-closures/ | grep -c 'id=\"stale\"')"
           echo "Car parks API: $(curl -s https://jersey.hammerlabs.app/api/carparks | head -c 400)"
