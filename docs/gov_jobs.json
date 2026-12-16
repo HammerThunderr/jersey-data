@@ -1,10 +1,50 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T05:05:20.421992+00:00",
+ "lastUpdated": "2026-12-16T16:03:54.718746+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 56,
+ "totalCount": 63,
  "jobs": [
+  {
+   "id": "1381226455",
+   "title": "Buisness Support Officer",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Children's Residential",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Buisness-Support-Officer/1381226455/"
+  },
+  {
+   "id": "1381197255",
+   "title": "Health Protection Nurse",
+   "department": "Health and Care Jersey",
+   "area": "Medical Officer of Health",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Health-Protection-Nurse/1381197255/"
+  },
+  {
+   "id": "1381194455",
+   "title": "Deputy Modality Manager",
+   "department": "Health and Care Jersey",
+   "area": "Radiology",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Deputy-Modality-Manager/1381194455/"
+  },
+  {
+   "id": "1381192355",
+   "title": "Trainee Emergency Medical Technician",
+   "department": "Health and Care Jersey",
+   "area": "Ambulance",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Trainee-Emergency-Medical-Technician/1381192355/"
+  },
+  {
+   "id": "1381188555",
+   "title": "Operations Manager",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Chief Office Directorate",
+   "posted": "2026-12-16",
+   "url": "https://careers.gov.je/job/Operations-Manager/1381188555/"
+  },
   {
    "id": "1368886755",
    "title": "Learning Support Assistant - Jersey College Prep",
@@ -270,6 +310,14 @@
    "url": "https://careers.gov.je/job/Fixed-Term-Team-Leader-Senior-Learning-Support-Assistant/1379691855/"
   },
   {
+   "id": "1379522955",
+   "title": "Director Public Health",
+   "department": "Health and Care Jersey",
+   "area": "Medical Officer of Health",
+   "posted": "2026-12-03",
+   "url": "https://careers.gov.je/job/Director-Public-Health/1379522955/"
+  },
+  {
    "id": "1379419355",
    "title": "Zero Hours - Exam Invigilator",
    "department": "Children, Young People, Edu & Skills",
@@ -452,6 +500,14 @@
    "area": "Housekeeping Services",
    "posted": "2026-11-19",
    "url": "https://careers.gov.je/job/Housekeeping-Assistant-ZH/1369272255/"
+  },
+  {
+   "id": "1368911255",
+   "title": "Sister/Charge Nurse - Oncology",
+   "department": "Health and Care Jersey",
+   "area": "Oncology Nursing",
+   "posted": "",
+   "url": "https://careers.gov.je/job/SisterCharge-Nurse-Oncology/1368911255/"
   }
  ]
 }
