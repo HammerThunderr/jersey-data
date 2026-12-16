@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-16T09:26:55+00:00",
+  "generated": "2026-12-16T15:53:51+00:00",
   "sources": [
    {
     "agent": "Quemard Estates",
@@ -54,9 +54,9 @@
    {
     "agent": "Indigo Estates",
     "url": "https://indigo.je",
-    "count": 102,
-    "withPrice": 102,
-    "status": "empty (kept previous)"
+    "count": 100,
+    "withPrice": 100,
+    "status": "ok"
    },
    {
     "agent": "Hunt Estates",
@@ -75,16 +75,16 @@
    {
     "agent": "Gaudin & Co",
     "url": "https://www.gaudin.je",
-    "count": 206,
-    "withPrice": 205,
+    "count": 207,
+    "withPrice": 206,
     "status": "ok"
    },
    {
     "agent": "Huelin Homes",
     "url": "https://www.huelinhomes.com",
-    "count": 57,
-    "withPrice": 57,
-    "status": "empty (kept previous)"
+    "count": 54,
+    "withPrice": 54,
+    "status": "ok"
    },
    {
     "agent": "Red Properties",
@@ -105,7 +105,7 @@
     "url": "https://www.finderskeepers.je",
     "count": 1,
     "withPrice": 1,
-    "status": "empty (kept previous)"
+    "status": "ok"
    },
    {
     "agent": "ND Estates",
@@ -138,22 +138,22 @@
    {
     "agent": "Le Rossignol Estates",
     "url": "https://www.lerestates.com",
-    "count": 74,
-    "withPrice": 74,
-    "status": "empty (kept previous)"
+    "count": 78,
+    "withPrice": 78,
+    "status": "ok"
    },
    {
     "agent": "Property Store",
     "url": "https://propertystorejersey.com",
     "count": 63,
     "withPrice": 63,
-    "status": "empty (kept previous)"
+    "status": "ok"
    },
    {
     "agent": "Fine & Country Jersey",
     "url": "https://www.fineandcountry.je",
-    "count": 123,
-    "withPrice": 123,
+    "count": 125,
+    "withPrice": 125,
     "status": "ok"
    },
    {
@@ -175,7 +175,7 @@
     "url": "https://www.selectpropertyjersey.com",
     "count": 3,
     "withPrice": 3,
-    "status": "empty (kept previous)"
+    "status": "ok"
    },
    {
     "agent": "Solo Property",
@@ -3551,26 +3551,6 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "indigo-charles-street-jersey-2",
-   "agent": "Indigo Estates",
-   "url": "https://indigo.je/property/charles-street-jersey-2/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 345000,
-   "bedrooms": 1,
-   "bathrooms": 1,
-   "propertyType": "apartment",
-   "address": "First Island House North Flat 9, Charles Street, St Helier",
-   "locality": "Jersey",
-   "parish": "St Helier",
-   "postcode": "JE2 4FP",
-   "qualification": null,
-   "status": null,
-   "category": "residential",
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16"
-  },
-  {
    "id": "indigo-charles-street-jersey",
    "agent": "Indigo Estates",
    "url": "https://indigo.je/property/charles-street-jersey/",
@@ -3768,6 +3748,26 @@
    "status": null,
    "category": "residential",
    "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "indigo-hilary-street-jersey-2",
+   "agent": "Indigo Estates",
+   "url": "https://indigo.je/property/hilary-street-jersey-2/",
+   "listingType": "rent",
+   "priceQualifier": "pcm",
+   "price": 2400,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "propertyType": "penthouse",
+   "address": "Apartment 47 16, Hilary Street, St Helier",
+   "locality": "Jersey",
+   "parish": "St Helier",
+   "postcode": "JE2 4HS",
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -4185,7 +4185,7 @@
    "parish": "St Peter",
    "postcode": "JE3 7HF",
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-16"
@@ -4471,26 +4471,6 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "indigo-la-rue-des-friquettes-jersey",
-   "agent": "Indigo Estates",
-   "url": "https://indigo.je/property/la-rue-des-friquettes-jersey/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 2750000,
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "propertyType": null,
-   "address": "Maison Friquettes, La Rue Des Friquettes, St Saviour",
-   "locality": "Jersey",
-   "parish": "St Saviour",
-   "postcode": "JE2 7UF",
-   "qualification": null,
-   "status": null,
-   "category": "residential",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16"
-  },
-  {
    "id": "indigo-la-rue-des-landes-jersey",
    "agent": "Indigo Estates",
    "url": "https://indigo.je/property/la-rue-des-landes-jersey/",
@@ -4686,26 +4666,6 @@
    "postcode": "JE2 7NS",
    "qualification": null,
    "status": "Under Offer",
-   "category": "residential",
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "id": "indigo-le-mont-a-la-brune-jersey",
-   "agent": "Indigo Estates",
-   "url": "https://indigo.je/property/le-mont-a-la-brune-jersey/",
-   "listingType": "rent",
-   "priceQualifier": "pcm",
-   "price": 2100,
-   "bedrooms": 2,
-   "bathrooms": 1,
-   "propertyType": null,
-   "address": "The Flat La Morne, Le Mont A la Brune, St Brelade",
-   "locality": "Jersey",
-   "parish": "St Brelade",
-   "postcode": "JE3 8FL",
-   "qualification": null,
-   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-16"
@@ -8470,7 +8430,7 @@
    "parish": "St Helier",
    "postcode": null,
    "qualification": null,
-   "status": null,
+   "status": "Let Agreed",
    "category": "residential",
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-16"
@@ -8650,7 +8610,7 @@
    "parish": "St Helier",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16"
@@ -8910,7 +8870,7 @@
    "parish": "St Saviour",
    "postcode": null,
    "qualification": null,
-   "status": "Under Offer",
+   "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16"
@@ -11417,6 +11377,26 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "gaudin-1931",
+   "agent": "Gaudin & Co",
+   "url": "https://www.gaudin.je/property/4-bed-for-sale-in-st-saviour/1931/",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 815000,
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "propertyType": "house",
+   "address": "St. Saviour",
+   "locality": "St Saviour",
+   "parish": "St Saviour",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "gaudin-1787",
    "agent": "Gaudin & Co",
    "url": "https://www.gaudin.je/property/5-bed-apartment-for-sale-in-st-helier/1787/",
@@ -12437,26 +12417,6 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "huelin-46-david-place-st-helier-34288877",
-   "agent": "Huelin Homes",
-   "url": "https://www.huelinhomes.com/property/46-david-place-st-helier-34288877/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 330000,
-   "bedrooms": 2,
-   "bathrooms": 1,
-   "propertyType": "apartment",
-   "address": "46 David Place, St. Helier",
-   "locality": "St Helier",
-   "parish": "St Helier",
-   "postcode": null,
-   "qualification": null,
-   "status": "Sold STC",
-   "category": "residential",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16"
-  },
-  {
    "id": "huelin-aquila-road-st-helier-35046697",
    "agent": "Huelin Homes",
    "url": "https://www.huelinhomes.com/property/aquila-road-st-helier-35046697/",
@@ -13051,7 +13011,7 @@
    "parish": "St Clement",
    "postcode": null,
    "qualification": null,
-   "status": null,
+   "status": "Let Agreed",
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16"
@@ -13208,26 +13168,6 @@
    "bathrooms": 1,
    "propertyType": "cottage",
    "address": "Mont A L'Abbe Manor, St. Helier",
-   "locality": "St Helier",
-   "parish": "St Helier",
-   "postcode": null,
-   "qualification": null,
-   "status": "Sold STC",
-   "category": "residential",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "id": "huelin-mont-millais-st-helier-34749300",
-   "agent": "Huelin Homes",
-   "url": "https://www.huelinhomes.com/property/mont-millais-st-helier-34749300/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 450000,
-   "bedrooms": 2,
-   "bathrooms": 1,
-   "propertyType": "house",
-   "address": "Mont Millais, St. Helier",
    "locality": "St Helier",
    "parish": "St Helier",
    "postcode": null,
@@ -13534,26 +13474,6 @@
    "postcode": null,
    "qualification": null,
    "status": null,
-   "category": "residential",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "id": "huelin-westmount-road-st-helier-34942441",
-   "agent": "Huelin Homes",
-   "url": "https://www.huelinhomes.com/property/westmount-road-st-helier-34942441/",
-   "listingType": "sale",
-   "priceQualifier": "asking",
-   "price": 260000,
-   "bedrooms": 1,
-   "bathrooms": 1,
-   "propertyType": "apartment",
-   "address": "Westmount Road, St. Helier",
-   "locality": "St Helier",
-   "parish": "St Helier",
-   "postcode": null,
-   "qualification": null,
-   "status": "Sold STC",
    "category": "residential",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16"
@@ -17751,7 +17671,7 @@
    "url": "https://www.lerestates.com/sale/la-route-de-beaumont-st-peter-1",
    "listingType": "sale",
    "priceQualifier": "asking",
-   "price": 1795000,
+   "price": 1645000,
    "bedrooms": null,
    "bathrooms": null,
    "propertyType": "land",
@@ -17763,7 +17683,8 @@
    "status": null,
    "category": "land",
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "previousPrice": 1795000
   },
   {
    "id": "lerossignol-la-route-de-genets-st-brelade",
@@ -19309,16 +19230,16 @@
   {
    "id": "propertystore-1608863",
    "agent": "Property Store",
-   "url": "https://propertystorejersey.com/property/la-rue-des-murs-st-lawrence-je3-1eb/1608863/",
+   "url": "https://propertystorejersey.com/property/la-rue-des-murs/1608863/",
    "listingType": "sale",
    "priceQualifier": "asking",
    "price": 1450000,
    "bedrooms": null,
    "bathrooms": 3,
    "propertyType": "house",
-   "address": "La Rue Des Murs, St. Lawrence, JE3 1EB",
-   "locality": "St Lawrence",
-   "parish": "St Lawrence",
+   "address": "La Rue Des Murs",
+   "locality": "",
+   "parish": null,
    "postcode": null,
    "qualification": null,
    "status": null,
@@ -20029,14 +19950,14 @@
   {
    "id": "propertystore-70906",
    "agent": "Property Store",
-   "url": "https://propertystorejersey.com/rentals/st-clements-farm-house/70906/",
+   "url": "https://propertystorejersey.com/rentals/st-clements-bake-house/70906/",
    "listingType": "rent",
    "priceQualifier": "pcm",
    "price": 2995,
    "bedrooms": null,
    "bathrooms": 2,
    "propertyType": "house",
-   "address": "St Clements Farm House",
+   "address": "St Clements Bake House",
    "locality": "",
    "parish": null,
    "postcode": null,
@@ -20524,6 +20445,26 @@
    "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "fineandcountry-3951679",
+   "agent": "Fine & Country Jersey",
+   "url": "https://www.fineandcountry.je/property-sale/2-bedroom-apartment-for-sale-in-a-beautiful-brand-new-development-2-bedroom-apartment/3951679",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 825000,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "propertyType": "apartment",
+   "address": "A Beautiful Brand New Development - 2 Bedroom Apartment",
+   "locality": "",
+   "parish": null,
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -21905,6 +21846,26 @@
    "status": null,
    "category": "residential",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "fineandcountry-3510343",
+   "agent": "Fine & Country Jersey",
+   "url": "https://www.fineandcountry.je/property-sale/4-bedroom-detached-house-for-sale-in-situated-in-a-popular-residential-area-of-st-saviour/3510343",
+   "listingType": "sale",
+   "priceQualifier": "asking",
+   "price": 1350000,
+   "bedrooms": 4,
+   "bathrooms": null,
+   "propertyType": "detached",
+   "address": "Situated In A Popular Residential Area Of St Saviour",
+   "locality": "St Saviour",
+   "parish": "St Saviour",
+   "postcode": null,
+   "qualification": null,
+   "status": null,
+   "category": "residential",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
