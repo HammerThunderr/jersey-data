@@ -19,6 +19,13 @@ jobs:
           echo "Key:     $(curl -s -w ' %{http_code}' https://jersey.hammerlabs.app/30608b6e83ba98678016de2c9d1640b8.txt)"
           dig +short jersey.hammerlabs.app | head -3
           echo "Warnings API: $(curl -s https://jersey.hammerlabs.app/api/wx-warnings | head -c 300)"
+          echo "JN roadworks years: $(curl -s https://jersey.hammerlabs.app/roadworks/ | grep -o 'Fri 22 May 2026 – Tue 9 Mar 2027' | head -1)"
+          echo "JN seasonal tags: $(curl -s https://jersey.hammerlabs.app/visitor/ | grep -o 'Seasonal times' | wc -l)"
+          echo "JN email obfuscated: $(curl -s https://jersey.hammerlabs.app/driving/ | grep -c 'email-protection')"
+          echo "MX Boxing Day pharmacies: $(curl -s https://manxone.hammerlabs.app/pharmacy/ | grep -o 'Hemensley\|Kinrade\|Laxey Chemist\|Kingsley Muti' | sort | uniq -c | tr '\n' ' ')"
+          echo "MX bank hol Boxing: $(curl -s https://manxone.hammerlabs.app/bank-holidays/ | grep -o '26 Dec[^<]*' | head -2 | tr '\n' ' ')"
+          echo "MX bins notice: $(curl -s https://manxone.hammerlabs.app/bins/ | grep -c 'Holiday collection changes')"
+          echo "MX roads stale notice: $(curl -s https://manxone.hammerlabs.app/road-closures/ | grep -c 'id=\"stale\"')"
           echo "Car parks API: $(curl -s https://jersey.hammerlabs.app/api/carparks | head -c 400)"
           echo "Tide status API: $(curl -s https://jersey.hammerlabs.app/api/tide-status | head -c 600)"
           echo "Forecast API: $(curl -s https://jersey.hammerlabs.app/api/forecast | head -c 700)"
