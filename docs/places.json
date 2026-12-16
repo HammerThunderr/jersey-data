@@ -1,12 +1,13 @@
 {
  "success": true,
- "lastUpdated": "2026-12-15T23:33:43.422471+00:00",
+ "lastUpdated": "2026-12-16T09:02:17.336076+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/",
  "totalCount": 443,
  "places": [
   {
    "id": "55217",
+   "seasonal": "",
    "kind": "food",
    "name": "1823 Grill",
    "summary": "Savour tradition and ignite flavour at 1823 Grill, located upstairs at The Mulcaster. Enjoy a premium dining experience featuring fresh seafood from our ice display, and top-quality cuts of beef from state-of-the-art dry-aging fridges. Paired with a bespoke international wine list and exceptional service, it's a culinary journey like no other.",
@@ -44,6 +45,7 @@
   },
   {
    "id": "3886",
+   "seasonal": "",
    "kind": "stay",
    "name": "8 Beresford Street Boutique Hotel",
    "summary": "Located next to St. Helier's historic Market, Beresford House is a restored 10,000 square foot former Victorian Gentlemen's Club. Contained within the building are four individually decorated bedrooms, located on the second floor.",
@@ -80,6 +82,7 @@
   },
   {
    "id": "48591",
+   "seasonal": "",
    "kind": "stay",
    "name": "Agapanthus Gallery Self Catering",
    "summary": "This wonderful 2 bedroom period residence is located in the centre of the island and offers a delightfully spacious and well equipped home from home destination and the perfect base to enjoy a wonderful holiday in Jersey. Suitable for 2 couples or a family and even the family dog!",
@@ -116,6 +119,7 @@
   },
   {
    "id": "6636",
+   "seasonal": "",
    "kind": "food",
    "name": "Aha Café Lounge and Restaurant",
    "summary": "Relaxed dining in the beautiful surroundings of Howard Davis Park. We offer a wide range of foods and beverages, with breakfast, lunch and dinner served from Tuesday to Sunday.",
@@ -156,6 +160,7 @@
   },
   {
    "id": "13963",
+   "seasonal": "",
    "kind": "stay",
    "name": "Aiguebelle Studio",
    "summary": "A spacious one bedroom studio apartment located in a tranquil location with distant sea views and picturesque walks nearby. Gorey Village with its pretty harbour and popular bars and restaurants is approximately 20 minutes' walk away.",
@@ -189,6 +194,7 @@
   },
   {
    "id": "6466",
+   "seasonal": "",
    "kind": "stay",
    "name": "Alister Guest House",
    "summary": "Situated just north of the town centre on a peaceful one-way street. Most rooms have an en suite shower and some have the use of an adjacent bathroom. There is a flat screen TV, hairdryer and tea/coffee facilities in each room as well as a licensed bar providing a relaxed setting for evening drinks.",
@@ -221,6 +227,7 @@
   },
   {
    "id": "5317",
+   "seasonal": "",
    "kind": "stay",
    "name": "Almorah Hotel",
    "summary": "The prestigious Almorah Hotel was built in 1841 and is a listed building of great importance. It is located in an elevated position above the town of St. Helier with magnificent views over the town and its interesting harbour filled with a mixture of fishing boats and private yachts.",
@@ -254,6 +261,7 @@
   },
   {
    "id": "6326",
+   "seasonal": "",
    "kind": "stay",
    "name": "Amani Self-Catering",
    "summary": "Situated just 30 metres from the beach in the beautiful St. Brelade's Bay, consisting of just six two bedroom executive mews houses, two apartments, and one four bedroom house. All stylishly decorated to the highest standard, each having its own identity, with luxury features that will make your stay more memorable.",
@@ -288,6 +296,7 @@
   },
   {
    "id": "48895",
+   "seasonal": "",
    "kind": "stay",
    "name": "Ancrage Self Catering Apartment",
    "summary": "Fabulous boutique style, ground floor studio apartment located in one of the most iconic areas of the island, loved by locals and tourists alike. Nestled in the heart of the picturesque Gorey, Mont Orgueil castle dominates the landscape and breath taking views can be seen from the apartment across the beautiful port.",
@@ -325,6 +334,7 @@
   },
   {
    "id": "53734",
+   "seasonal": "",
    "kind": "stay",
    "name": "Ancrage Self Catering Retreat",
    "summary": "This newly refurbished, luxurious boutique style, 3 bedroom house is located in one of the most iconic areas of the island. Nestled in the heart of the picturesque Gorey, Mont Orgueil castle dominates the landscape and breath-takin views can be seen from the apartment across the beautiful port.",
@@ -363,6 +373,7 @@
   },
   {
    "id": "6039",
+   "seasonal": "",
    "kind": "stay",
    "name": "Anne Port Bay - Port Rest House",
    "summary": "A detached three bedroom house that can sleep up to five adults, overlooking the picturesque Anne Port Bay and only a two minute walk from the beach. The property comprises of a large kitchen, modern shower room and access to the patio and gardens.",
@@ -397,6 +408,7 @@
   },
   {
    "id": "2278",
+   "seasonal": "",
    "kind": "stay",
    "name": "Archirondel Tower",
    "summary": "A coastal tower with wonderful views, the tower is split over four levels with a large terrace at ground level and a roof terrace overlooking the tranquil bay of Archirondel, the Tower is great for those looking for adventure, with the sea on your doorstep.",
@@ -428,6 +440,7 @@
   },
   {
    "id": "44896",
+   "seasonal": "",
    "kind": "food",
    "name": "Arepera La Tricolor",
    "summary": "Offering a delicious full menu of Venezuelan street food and products for you to enjoy.",
@@ -462,6 +475,7 @@
   },
   {
    "id": "6009",
+   "seasonal": "",
    "kind": "stay",
    "name": "Atlantic Studio",
    "summary": "A lovely sunny studio located in a highly sought after location in Jersey. Although the property does not have a sea view, you can hear the waves crashing at high tide, across the road from the beach and a spectacular location to watch the sun set in the evening.",
@@ -499,6 +513,7 @@
   },
   {
    "id": "6013",
+   "seasonal": "",
    "kind": "stay",
    "name": "Au Coin Apartment",
    "summary": "A delightful self-contained ground floor studio apartment attached to the owner's house in a quiet private estate in the parish of St. Brelade. The apartment has an open-plan living, dining and sleeping area, a separate small well-equipped kitchen and a shower room with power shower.",
@@ -531,6 +546,7 @@
   },
   {
    "id": "6014",
+   "seasonal": "",
    "kind": "stay",
    "name": "Aubin Cottage",
    "summary": "This lovely two bedroom cottage dates back to 1776 and has the perfect blend of traditional and modern features. Located in the much sought after parish of St. Brelade, yet just a short stroll from the vibrant St. Aubin's Village with bars, restaurants, shops and the leisure harbour with its yachts and pleasure boats.",
@@ -563,6 +579,7 @@
   },
   {
    "id": "5322",
+   "seasonal": "",
    "kind": "stay",
    "name": "Avoca Villa Guest House",
    "summary": "Offering seven very comfortable rooms; two en-suite double rooms, three family rooms with double bed and single bed en-suite and two single rooms. All rooms are equipped with a TV and tea and coffee making facilities.",
@@ -597,6 +614,7 @@
   },
   {
    "id": "26269",
+   "seasonal": "",
    "kind": "food",
    "name": "Awabi",
    "summary": "Bringing the atmosphere of Asia’s late-night drinking dens to Jersey, Awabi serves modern pan-Asian food within the context of a European wine bar. Think of us as your friendly local Japanese Izakaya, Parisian wine bar, Korean soju tent and British gastropub all rolled into one, but in the centre of St. Helier.",
@@ -638,6 +656,7 @@
   },
   {
    "id": "71542",
+   "seasonal": "",
    "kind": "food",
    "name": "Bacchus",
    "summary": "Bacchus was the Roman God of wine and what better place to enjoy the fruits of his labour than at his namesake. If wine’s not your thing the beer selection is top-notch along with a healthy selection of spirits served up with a smile.",
@@ -674,6 +693,7 @@
   },
   {
    "id": "76105",
+   "seasonal": "",
    "kind": "food",
    "name": "Bar Basso",
    "summary": "Bar Basso brings authentic Italian aperitivo culture to Liberty Wharf, St. Helier. Think cocktails, spritz, and 'la dolce vita'!",
@@ -706,6 +726,7 @@
   },
   {
    "id": "56633",
+   "seasonal": "",
    "kind": "food",
    "name": "Bar Levant",
    "summary": "Bar Levant is more than a place to eat and drink—it's an experience for all the senses. Our space is designed to be comfortable yet vibrant, with textures and colors that evoke the warmth of the Mediterranean. Whether you're celebrating with friends, or hosting a company event, you'll find the perfect setting here.",
@@ -743,6 +764,7 @@
   },
   {
    "id": "2358",
+   "seasonal": "",
    "kind": "stay",
    "name": "Barge Aground",
    "summary": "The iconic Barge Aground is uniquely positioned in the stunning St. Ouen’s Bay with direct access to the beach. Built in the 1930s, this is the last of the seaside follies and chalets which once lined the bay. The décor has a 1930s theme, with walnut wooden floors and some original furniture.",
@@ -777,6 +799,7 @@
   },
   {
    "id": "2277",
+   "seasonal": "",
    "kind": "stay",
    "name": "Bay View Camping Field",
    "summary": "The Bay View Camping Field is part of the JAAC-Hostel based in rural St. Martin, just above the Port of Gorey. The site offers splendid views over the Royal Bay of Grouville and captures the sun most of the day. A quiet, back to basics camping experience you won't forget.",
@@ -817,6 +840,7 @@
   },
   {
    "id": "36899",
+   "seasonal": "",
    "kind": "food",
    "name": "Beach Cafe Jersey (The Hungry Whale)",
    "summary": "We are proud to be the place to stop by and stay. The perfect blend of a chill dog-friendly atmosphere, delicious coffee, and breath taking views of the ocean. Taking over The Hungry Whale in 2022 became a mission in offering good quality coffee, fresh sourdough and healthier menu options for dog walkers, locals and families.",
@@ -860,6 +884,7 @@
   },
   {
    "id": "53607",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beach Hut Self Catering",
    "summary": "This fabulous, bright and airy, purpose built detached 2 bedroom coastal property is set in the heart of the Coastal National Park with spectacular views over the entire bay of St Ouen. Ideal for beach lovers, bird watchers, surfers, walkers or for those who just wish to put their feet up and enjoy the idyllic coastal setting.",
@@ -894,6 +919,7 @@
   },
   {
    "id": "5291",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beachcombers Hotel",
    "summary": "The Beachcombers, a refurbished boutique hotel located on the south east coast of Jersey. Only moments from the Royal Jersey Golf course, Queens Valley reservoir and the beautiful Bay. Gorey has a picturesque harbour, with many amazing restaurants and shops, all sat beneath the historic Mont Orgueil Castle.",
@@ -930,6 +956,7 @@
   },
   {
    "id": "2272",
+   "seasonal": "Brelade’s College during the summer.",
    "kind": "stay",
    "name": "Beachside Residence",
    "summary": "Beachside Residences No. 1 & 2 sit side-by-side at Havre des Pas, a Victorian coastal area on the edge of the main town of St. Helier. Both are run as international student residences for teenage students, taking English courses with St. Brelade’s College during the summer.",
@@ -965,6 +992,7 @@
   },
   {
    "id": "6637",
+   "seasonal": "",
    "kind": "food",
    "name": "Bean Around The World",
    "summary": "Bean Around the World is like no where else on Jersey. Over the past two decades 'The Bean' has gained something of a cult following amongst locals and is a must for any visiting coffee aficionado. We serve fresh fruit smoothies, shakes, infusion teas and a whole lot more.",
@@ -1005,6 +1033,7 @@
   },
   {
    "id": "6640",
+   "seasonal": "",
    "kind": "food",
    "name": "Beau Bistro",
    "summary": "A modern feel with a touch of tradition - we're open for meals, light bites and drinks throughout the day; serving the very best in British and Continental cuisine and, of course, a traditional roast dinner on a Sunday.",
@@ -1042,6 +1071,7 @@
   },
   {
    "id": "3745",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beau Rivage Apart-Hotel",
    "summary": "Enjoy the flexibility of self-catering whilst taking advantage of the full services of a hotel at this popular apartment hotel with direct access onto the sweeping sands of St. Brelade's Bay. Choose from 12 spacious apartments, ranging from one and two bedrooms, many of them with stunning sea views and balconies overlooking the beach.",
@@ -1082,6 +1112,7 @@
   },
   {
    "id": "78677",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beausite Cottage - Gorey",
    "summary": "Perched in one of Jersey's most sought-after coastal locations, Beausite Cottage is a spectacular 2 bedroom, spacious holiday home offering breath-taking views from virtually every room. Overlooking the golden sands, picturesque Gorey Harbour and the magnificent Mont Orgueil Castle.",
@@ -1119,6 +1150,7 @@
   },
   {
    "id": "61334",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beausite Holiday Apartments",
    "summary": "Our apartments give you that additional space, providing you the flexibility and security of true \"home-from-home\" living, which makes them a popular choice with families. Let us welcome you, and help you experience the best that Jersey has to offer, with a relaxed and comfortable stay.",
@@ -1156,6 +1188,7 @@
   },
   {
    "id": "2366",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beausite Hotel",
    "summary": "Located in the heart of the picturesque parish of Grouville, where you'll find a peaceful, 76 bedroom family run hotel surrounded by the beauty and charm of Jersey's stunning south east coast, with views to France. We also offer six self-catering apartments adjacent to the hotel.",
@@ -1199,6 +1232,7 @@
   },
   {
    "id": "6854",
+   "seasonal": "",
    "kind": "stay",
    "name": "Best Western Royal Hotel",
    "summary": "Part of the International Best Western group, the Best Western Royal Hotel is ideally located only a few minutes walk from the quality pedestrian shopping areas of St Helier. This period hotel has been long established in St Helier and has been subject to an on-going investment programme in making it a comfortable place to stay. The hotel is proud",
@@ -1235,6 +1269,7 @@
   },
   {
    "id": "6852",
+   "seasonal": "",
    "kind": "stay",
    "name": "Beuvelande Campsite",
    "summary": "A family-run AA5 Pennant Campsite based in St. Martin. As a well-established campground, our wonderful family team work incredibly hard to provide a friendly welcome and fantastic camping facilities. Beuvelande is a ten acre, level grass site offering Pitches and Glamping for all the family.",
@@ -1272,6 +1307,7 @@
   },
   {
    "id": "3883",
+   "seasonal": "",
    "kind": "stay",
    "name": "Biarritz Hotel",
    "summary": "With unrivalled views and private access to Jersey's premier beach, the hotel commands an elevated position in a peaceful corner of magnificent St. Brelade's Bay. With a well served bus route, with ample parking, and is renowned for the highest level of customer care, excellent food and hospitality.",
@@ -1309,6 +1345,7 @@
   },
   {
    "id": "67718",
+   "seasonal": "By day, enjoy seasonal dishes, fresh flavours, and our signature Sweet Trolley desserts.",
    "kind": "food",
    "name": "Blakes",
    "summary": "Discover the simple pleasures of good food and great company at Blakes. By day, enjoy seasonal dishes, fresh flavours, and our signature Sweet Trolley desserts. As afternoon turns to evening, linger a little longer with a glass of wine or a beautifully mixed cocktail and watch the world go by on King Street.",
@@ -1354,6 +1391,7 @@
   },
   {
    "id": "55880",
+   "seasonal": "",
    "kind": "stay",
    "name": "Blanche Self Catering Apartment, St Brelade's Bay",
    "summary": "Blanche Apartment is a fabulous 2/3 bedroom first floor self-contained apartment just a few moments' walk to the middle of St. Brelade's Bay offering comfort, luxury and location!",
@@ -1391,6 +1429,7 @@
   },
   {
    "id": "6032",
+   "seasonal": "",
    "kind": "stay",
    "name": "Bleue Lune",
    "summary": "This lovely 4 bedroom property includes a 3 bed main house and a 1 bed annex (Maison Lavage). This property has been newly re-built in a sympathetic but modern style to suit the farmstead that it is situated within, which dates back to 1611. The property is surrounded by its own wooded and farm land, making Bleue Lune a quiet and peaceful location",
@@ -1426,6 +1465,7 @@
   },
   {
    "id": "6232",
+   "seasonal": "",
    "kind": "food",
    "name": "Bohemia Bar & Restaurant",
    "summary": "A swish, boutique restaurant and bar offering artistic gastronomy in an elegant, art deco-inspired space. Since opening, Bohemia Restaurant has strived to create one of the leading dining experiences in the UK. Led by Tom Earnshaw our team has one goal, to delight our guests. We were also proud to have held a Michelin star for the last 22 years.",
@@ -1471,6 +1511,7 @@
   },
   {
    "id": "5376",
+   "seasonal": "",
    "kind": "stay",
    "name": "Bon Viveur",
    "summary": "Each of our nineteen bedrooms have en suite facilities. Our front sea view rooms have exceptional views over St. Aubin’s picturesque harbour. All are well furnished, comfortable, bright and cheerful with either twin or double beds and free Wi-Fi.",
@@ -1503,6 +1544,7 @@
   },
   {
    "id": "36183",
+   "seasonal": "Split over two levels with our first floor restaurant serving seasonal modern foods and cosy basement bar serving cocktails, fine wines and beers.",
    "kind": "food",
    "name": "Bond Street Social at No.10",
    "summary": "Nestled in the Hub of St Helier, Bond Street Social invites you to a new independent dining and entertainment experience in Jersey. Split over two levels with our first floor restaurant serving seasonal modern foods and cosy basement bar serving cocktails, fine wines and beers.",
@@ -1543,6 +1585,7 @@
   },
   {
    "id": "5535",
+   "seasonal": "Our classic recipe pastas, pizzas, desserts and seasonal lobster salad are all house specialities, with plenty of other mouth-watering, local produce items on offer.",
    "kind": "food",
    "name": "Bonetti's at The Merton Hotel",
    "summary": "Delicious Italian inspired cuisine. Enjoy lunch or dinner in the light and airy atrium setting, or outside on the sheltered floral terrace - enjoy the garden views. Our classic recipe pastas, pizzas, desserts and seasonal lobster salad are all house specialities, with plenty of other mouth-watering, local produce items on offer.",
@@ -1583,6 +1626,7 @@
   },
   {
    "id": "5958",
+   "seasonal": "",
    "kind": "food",
    "name": "Bonne Nuit Beach Café",
    "summary": "A relaxed style café, using the freshest local seafood and produce. Serving traditional cuisine and Thai food until close, with a takeaway service also available. Located on the slip way at Bonne Nuit Bay Harbour on the north coast.",
@@ -1632,6 +1676,7 @@
   },
   {
    "id": "27627",
+   "seasonal": "",
    "kind": "food",
    "name": "Botana Tapas Bar and Restaurant",
    "summary": "Sharing with family and friends. We're all about the experience. True fine dining with an array of authentic Tapas and Mediterranean-inspired dishes.",
@@ -1669,6 +1714,7 @@
   },
   {
    "id": "6918",
+   "seasonal": "",
    "kind": "stay",
    "name": "Bouley Bay Cottage",
    "summary": "A lovely one bedroom cottage, full of charm. The terrace and Juliet balcony adds to the enjoyment of sunny days, with the bonus of shared pool access and gardens that make this a convenient and enjoyable holiday location. The lounge has extra sleeping facilities for children (five years and over), making this ideal spot for a small family.",
@@ -1704,6 +1750,7 @@
   },
   {
    "id": "6024",
+   "seasonal": "",
    "kind": "stay",
    "name": "Brabant Country House",
    "summary": "A family run listed Victorian Country House surrounded by gardens and fields in the central parish of Trinity. The house has been tastefully decorated and furnished, enjoying very large rooms with a spacious feel.",
@@ -1737,6 +1784,7 @@
   },
   {
    "id": "78196",
+   "seasonal": "",
    "kind": "stay",
    "name": "Bramble Farm Self Catering Cottage",
    "summary": "Bramble Cottage is a beautifully designed three-bedroom holiday cottage set within a charming working care farm on Jersey's spectacular north coast. Combining peaceful countryside surroundings with modern, comfortable accommodation, it offers a truly unique holiday experience for couples, families and walkers alike.",
@@ -1773,6 +1821,7 @@
   },
   {
    "id": "71603",
+   "seasonal": "",
    "kind": "food",
    "name": "BSK",
    "summary": "BSK is a unique café and social enterprise providing education, training and employment for people with learning difficulties and autistic people. Beresford Street Kitchen is a welcoming café, meeting point and social hub located in St. Helier's bustling town centre.",
@@ -1814,6 +1863,7 @@
   },
   {
    "id": "41377",
+   "seasonal": "",
    "kind": "food",
    "name": "Cafe Ouen",
    "summary": "If delicious food, tasty treats and alfresco dining sound like your kind of thing, then head over to Cafe Ouen on the North-west coast; you won't be disappointed.",
@@ -1856,6 +1906,7 @@
   },
   {
    "id": "44879",
+   "seasonal": "",
    "kind": "food",
    "name": "Cafe Spice",
    "summary": "Specialising in contemporary Indian and Bangladesh cuisine",
@@ -1889,6 +1940,7 @@
   },
   {
    "id": "5536",
+   "seasonal": "",
    "kind": "food",
    "name": "Café Bar at The Pomme d'Or Hotel",
    "summary": "Stylish, relaxed and informal - buzzing from morning to night. Breakfast, brunch, lunch, afternoon tea, light bites or dinner. Whatever the time of day, the Café Bar, opposite Liberation Square, serves food and drink to suit you.",
@@ -1935,6 +1987,7 @@
   },
   {
    "id": "6639",
+   "seasonal": "",
    "kind": "food",
    "name": "Café Dodo at Jersey Zoo",
    "summary": "Offering a family-friendly menu and a spacious area to match. Freshly made cakes, sandwiches, and a choice of delicious meals can either be enjoyed in safe view of the indoor children’s play area, or out on the expansive terrace, overlooking Discovery Desert's meerkat residents.",
@@ -1978,6 +2031,7 @@
   },
   {
    "id": "6638",
+   "seasonal": "",
    "kind": "food",
    "name": "Café Firefly at Jersey Zoo",
    "summary": "Situated inside the Visitor Centre, Café Firefly is the perfect place to sit and relax before or after a fun-filled day at the zoo. The coffee shop style cafe offers a selection of grab and go food, warming hot drinks, as well as a variety of freshly baked cakes for a sweet treat.",
@@ -2012,6 +2066,7 @@
   },
   {
    "id": "71574",
+   "seasonal": "",
    "kind": "food",
    "name": "Café Ubé - Jersey Airport",
    "summary": "Situated in the main departures area both before and after security, Café Ubé at Jersey Airport has all you need to fill up before your flight. Enjoy a morning coffee, healthy lunch, or a quick snack, or relax with a glass of wine before you fly. Grab soup, salads, sandwiches and everything in between, all made fresh each day on the island.",
@@ -2051,6 +2106,7 @@
   },
   {
    "id": "5590",
+   "seasonal": "",
    "kind": "food",
    "name": "CaféJac at Jersey Arts Centre",
    "summary": "A relaxed and friendly café, with excellent coffee, fresh juices, and casual dining food and service. With a large breakfast to dinner menu to suit all preferences and dietary requirements, CaféJac is a great place to sit, relax and have a coffee, breakfast, or drinks and dinner with friends.",
@@ -2100,6 +2156,7 @@
   },
   {
    "id": "13965",
+   "seasonal": "",
    "kind": "stay",
    "name": "Carrefour Cottage",
    "summary": "This beautifully presented 1 bedroom cottage, attached to the owners' home, has its own private entrance and idyllic enclosed courtyard, perfect for alfresco dining. Ideally located for walkers and cyclists and only a short distance to some of the islands best beaches.",
@@ -2133,6 +2190,7 @@
   },
   {
    "id": "64605",
+   "seasonal": "",
    "kind": "food",
    "name": "Casa Mia",
    "summary": "Welcome to Casa Mia, where laughter, stories, good food and fine wine come together. We are your local Italian restaurant serving simple, tasty cooking using high-quality ingredients. We source locally from our beautiful island whenever possible and import key ingredients directly from Italy. Great hospitality is at the heart of what we do...",
@@ -2170,6 +2228,7 @@
   },
   {
    "id": "5585",
+   "seasonal": "",
    "kind": "food",
    "name": "Casa Paco",
    "summary": "Offering an authentic selection of Spanish dishes and regularly imported produce. Amazing Spanish home-style cooking, freshly made on the day, to take away.",
@@ -2209,6 +2268,7 @@
   },
   {
    "id": "71568",
+   "seasonal": "",
    "kind": "food",
    "name": "Chambers Sports Bar & Nightclub",
    "summary": "Chambers is your go-to destination for great food, drinks, and non-stop sports action. With a vibrant and welcoming atmosphere, we show all major sports throughout the week, including football, rugby, darts, boxing, tennis, and racing.",
@@ -2251,6 +2311,7 @@
   },
   {
    "id": "6005",
+   "seasonal": "",
    "kind": "stay",
    "name": "Chateau Fontenelles Apartment",
    "summary": "This modern, very well presented two storey apartment can sleep two adults. This fully self contained apartment is attached to the owner's traditional granite house and has a galley kitchen on the ground floor and all other accommodation on the first floor. The popular surfing beach of St. Ouen is just a short drive away.",
@@ -2283,6 +2344,7 @@
   },
   {
    "id": "72300",
+   "seasonal": "",
    "kind": "stay",
    "name": "Chaumière Cottage",
    "summary": "This beautifully restored three-bedroom granite barn is tucked away on a quiet country lane in the picturesque rural parish of St. Martin, offering a peaceful and authentic Jersey countryside self-catering retreat.",
@@ -2317,6 +2379,7 @@
   },
   {
    "id": "6652",
+   "seasonal": "",
    "kind": "food",
    "name": "Cheffins at The Beaumont Inn",
    "summary": "Making quite the impression with its stunning décor, and well thought out menu, in both the restaurant and the inn. Offering a range of sensational cocktails and an impressive wine list. .",
@@ -2362,6 +2425,7 @@
   },
   {
    "id": "5985",
+   "seasonal": "",
    "kind": "stay",
    "name": "Chestnut Cottage",
    "summary": "A detached one bedroom cottage for up to two people, located on a quiet lane on a wooded hillside, only five minutes walk from the beautiful Bouley Bay on the North coast. The cottage is finished to a high standard and is perfect for a couple looking for a relaxing retreat, whilst having the ability to explore the beautiful island of Jersey.",
@@ -2395,6 +2459,7 @@
   },
   {
    "id": "2364",
+   "seasonal": "",
    "kind": "stay",
    "name": "Château La Chaire Hotel",
    "summary": "Château La Chaire is a grade II listed country house in Jersey set on the cliffs of a picturesque green valley by the sea. Now one of the island’s top hotel and restaurants, renowned for its luxurious rooms, fine dining and warm, friendly service. You get a sense of being away from it all as soon as you arrive.",
@@ -2433,6 +2498,7 @@
   },
   {
    "id": "2438",
+   "seasonal": "",
    "kind": "stay",
    "name": "Cider Barn Apartment at Hamptonne",
    "summary": "Nestled amongst the thatch and granite of a 15th Century farmstead, Hamptonne Cider Barn Apartment provides an idyllic family holiday in the heart of Jersey’s countryside. A memorable setting for a relaxing family break or romantic getaway. The Cider Barn apartment is one of two well-appointed apartments which can jointly accommodate 10 people.",
@@ -2465,6 +2531,7 @@
   },
   {
    "id": "6026",
+   "seasonal": "",
    "kind": "stay",
    "name": "Cider Press House",
    "summary": "A three bedroom mid-terrace holiday house accommodating up to six adults. A delightful home for a family holiday but equally perfect for a group of friends sharing. The house is finished to a very high standard, with a lovely sheltered al fresco dining area. The property has a large open-plan living space with kitchen, dining and lounge",
@@ -2500,6 +2567,7 @@
   },
   {
    "id": "16858",
+   "seasonal": "",
    "kind": "food",
    "name": "Coast Bar & Bistro",
    "summary": "Offering contemporary dining, with family favourites and comforting classics. Located within the Ommaroo Hotel with unsurpassed views over the Havre des Pas Beach and Lido, Jersey’s tidal range ensures no two days offer the same view.",
@@ -2544,6 +2612,7 @@
   },
   {
    "id": "6028",
+   "seasonal": "",
    "kind": "stay",
    "name": "Coastal Retreat Apartment",
    "summary": "This newly created beach-style studio apartment is attached to the owners' house, which is situated at the end of an exclusive and quiet 'no through road', with stunning panoramic views over St Ouen's Bay from both the large glazed patio doors and west facing balcony.",
@@ -2578,6 +2647,7 @@
   },
   {
    "id": "6536",
+   "seasonal": "",
    "kind": "food",
    "name": "Cocorico",
    "summary": "Cocorico is a delightful café serving traditional French favourites such as crepes, galettes, quiche and healthy salads. Now located in Central Market in St. Helier.",
@@ -2621,6 +2691,7 @@
   },
   {
    "id": "5959",
+   "seasonal": "",
    "kind": "food",
    "name": "Colleen's Café",
    "summary": "A relaxed and popular family friendly beach café. We are open daily for breakfast, lunch, afternoon tea as well as Friday evenings. The café is licensed and we offer an extensive menu, which has something for everyone.",
@@ -2668,6 +2739,7 @@
   },
   {
    "id": "48594",
+   "seasonal": "",
    "kind": "stay",
    "name": "Connie's Corner - Self Catering Apartment",
    "summary": "Connie's Corner is a wonderful, newly created, stylish 1 bedroom apartment attached to the owners' main residence and just a stroll away from the picturesque surroundings of Gorey village in the east of the island. Stroll down the road, cross the Royal Jersey Golf course to find breath-taking views of the Royal Bay of Grouville and Gorey Harbour.",
@@ -2704,6 +2776,7 @@
   },
   {
    "id": "34442",
+   "seasonal": "",
    "kind": "stay",
    "name": "Conway Tower at Wayside",
    "summary": "The beautifully restored Wayside Tower has been restored to a fabulous, quirky holiday accommodation in 2022, steeped in history and located on arguably one of the best beaches in Jersey, it really is the most perfect setting. Ideal for swimming in St. Brelade's Bay, sunbathe, enjoy the restaurants on your doorstep.",
@@ -2736,6 +2809,7 @@
   },
   {
    "id": "5579",
+   "seasonal": "",
    "kind": "food",
    "name": "Cooper & Co. Jersey",
    "summary": "Today Cooper & Co. trades from three sites in Jersey. 57 Halkett Place is the hub of our roasting, packing and retail operation. We have a café at Castle Quay on the Waterfront and finally a café on the first floor of the Co-Op, Grand Marche, St. Helier. We have a huge range of food, snacks and hot and cold drinks to choose from.",
@@ -2774,6 +2848,7 @@
   },
   {
    "id": "72316",
+   "seasonal": "",
    "kind": "stay",
    "name": "Coquille Self Catering Cottage - Rozel",
    "summary": "La Coquille is a beautifully restored granite fisherman’s cottage dating back to the early 19th century, tucked away in the heart of the picturesque harbour village of Rozel. This beautiful fishing port feels like one of Jersey's best-kept secrets - peaceful, authentic and full of character. La Coquille is an ideal cottage for beach lovers as it i",
@@ -2811,6 +2886,7 @@
   },
   {
    "id": "27629",
+   "seasonal": "",
    "kind": "stay",
    "name": "Corbiere Phare Apartments",
    "summary": "With a stunning position on the south west coast of the island overlooking the world famous Corbiere Lighthouse, the views from the property and nearby are truly magnificent and some of the best in the island.",
@@ -2843,6 +2919,7 @@
   },
   {
    "id": "5954",
+   "seasonal": "",
    "kind": "food",
    "name": "Corbière Phare Restaurant & Bar",
    "summary": "Offering unequalled views, accompanied by superb a la carte dining. Corbière Lighthouse dominates a panoramic view of the Atlantic Ocean and often magnificent sunsets.",
@@ -2887,6 +2964,7 @@
   },
   {
    "id": "71540",
+   "seasonal": "",
    "kind": "food",
    "name": "Costa Coffee - Queen Street",
    "summary": "Discover your perfect drink at Costa Coffee Queen street located in St. Helier. We do great coffee at Costa, but that's not all, we do lots of other great drinks too, why not come in and try something new? As a brand Costa Coffee use the finest beans, equipment and techniques to ensure every cup of coffee makes the grade.",
@@ -2927,6 +3005,7 @@
   },
   {
    "id": "71534",
+   "seasonal": "",
    "kind": "food",
    "name": "Costa Coffee - St. Aubin",
    "summary": "Discover your perfect drink at Costa Coffee located in St. Aubin. We do great coffee at Costa, but that's not all, we do lots of other great drinks too, why not come in and try something new? As a brand Costa Coffee use the finest beans, equipment and techniques to ensure every cup of coffee makes the grade.",
@@ -2967,6 +3046,7 @@
   },
   {
    "id": "6471",
+   "seasonal": "",
    "kind": "stay",
    "name": "Couvent East Wing",
    "summary": "This beautiful property is in the east wing of a large granite house, set in the quiet St. Lawrence countryside, is ideal for those who enjoy scenic country walks and a quiet, relaxing holiday. The south facing apartment overlooks the picturesque garden and delightful countryside. The private balcony is perfect for al fresco dining and sunbathing.",
@@ -2999,6 +3079,7 @@
   },
   {
    "id": "6008",
+   "seasonal": "",
    "kind": "stay",
    "name": "Croix Cottage",
    "summary": "A lovely three bedroom cottage situated on a hill above the beautiful St. Brelade's Bay for up to six adults, one child and one infant. Originally built as a fisherman's cottage in the 17th Century as a single storey thatched house, the cottage has been totally rebuilt into a delightful self-catering property.",
@@ -3033,6 +3114,7 @@
   },
   {
    "id": "2280",
+   "seasonal": "",
    "kind": "stay",
    "name": "Croix Cottage - St. Brelade",
    "summary": "Originally a single storey fisherman's cottage built in the 17th Century and has been extended to provide a spacious three bedroom, two bathroom holiday home, with full amenities. The cottage is in a country and coastal location surrounded by farmland. To the rear is an open garden area and parking.",
@@ -3068,6 +3150,7 @@
   },
   {
    "id": "19066",
+   "seasonal": "",
    "kind": "stay",
    "name": "Croix Maison",
    "summary": "Croix Maison is a unique four bedroom villa, situated moments away from the very popular and beautiful St. Brelade's Bay on the south coast of the island and just a short walk from the more secluded Beauport Bay. Extensive but sympathetic development has created a wonderful, spacious, modern property, whilst keeping many original features.",
@@ -3104,6 +3187,7 @@
   },
   {
    "id": "2317",
+   "seasonal": "",
    "kind": "stay",
    "name": "Croix Maison",
    "summary": "The four bed, three bathroom villa combines a rustic location and convenience, complimented by the untouched beauty of Beauport bay. In contrast the sweeping sands of St. Brelade's bay offers a varied choice of eateries, bars and beach facilities. Supermarkets, shops and sports centre are a short drive.",
@@ -3136,6 +3220,7 @@
   },
   {
    "id": "78501",
+   "seasonal": "",
    "kind": "food",
    "name": "Curfew Speakeasy",
    "summary": "Inspired by Jersey's unique wartime heritage, Curfew offers visitors an authentic taste of the island through creative cocktails, locally sourced ingredients and warm hospitality. A must-visit destination for unforgettable evenings in St Helier.",
@@ -3169,6 +3254,7 @@
   },
   {
    "id": "6010",
+   "seasonal": "",
    "kind": "stay",
    "name": "Dairy Cottage",
    "summary": "A 3-bedroom cottage recently restored from a barn. Attached to the owners' home, the cottage is surrounded by extensive and mature gardens which you are invited to enjoy.",
@@ -3203,6 +3289,7 @@
   },
   {
    "id": "5576",
+   "seasonal": "",
    "kind": "food",
    "name": "Dandy",
    "summary": "A small specialty coffee shop, serving Allpress coffee and T2 Tea. We have a huge passion for great food and quality coffee, prepared and served the way it should be. We will never compromise on quality and our food is prepared under very strict conditions, using only the finest produce available.",
@@ -3241,6 +3328,7 @@
   },
   {
    "id": "2217",
+   "seasonal": "",
    "kind": "stay",
    "name": "De L'Etang Accommodation",
    "summary": "Ideally situated on the seafront at Havre Des Pas, opposite the public bathing pool, stay, eat, drink and relax with us. Offering a friendly establishment, with a homely atmosphere and perfectly located on the outskirts of the town centre.",
@@ -3275,6 +3363,7 @@
   },
   {
    "id": "71605",
+   "seasonal": "",
    "kind": "food",
    "name": "De L'Etang Greek Taverna",
    "summary": "Ideally situated on the sea front at Havre Des Pas opposite the public bathing pool. It is a friendly establishment with a homely atmosphere. The promenade across the road is perfect for a lazy stroll at any time, day or evening.",
@@ -3314,6 +3403,7 @@
   },
   {
    "id": "38185",
+   "seasonal": "",
    "kind": "stay",
    "name": "Debec Apartment",
    "summary": "Designed and decorated by a local artist, this charming 1-bedroom, ground-floor property attached to the owners' main residence in a desirable, tranquil part of the west coast of the island.",
@@ -3346,6 +3436,7 @@
   },
   {
    "id": "44378",
+   "seasonal": "",
    "kind": "food",
    "name": "Deli Board Charcuterie",
    "summary": "A feast for your pallet! Our Deli is situated in the heart of town inside The Beresford Fish Market. We offer a wide range of speciality produce with the emphasis on high quality produce from UK and international producers. We stock items that supermarkets don't supply, with the aim of being as sustainable and environmentally sensitive as possible.",
@@ -3383,6 +3474,7 @@
   },
   {
    "id": "5377",
+   "seasonal": "",
    "kind": "stay",
    "name": "Discovery Bay Self Catering Apartments",
    "summary": "Nestled in the heart of St. Ouen’s Bay, between the sea and National Trust nature reserve and wetlands, we’re the ideal place for a getaway. If you’re looking to be active there’s surfing, great walks, rambles and cycling right on your doorstep. Want to slow the pace down? No problem with the beach a stone’s throw away or relax in Sands Café.",
@@ -3418,6 +3510,7 @@
   },
   {
    "id": "71585",
+   "seasonal": "",
    "kind": "food",
    "name": "Dockyard Restaurant - Marina Metro Hotel",
    "summary": "Located on the promenade at Havre des Pas, serving fantastic food using fresh locally sourced produce and boasting a picturesque al fresco dining area with exceptional views of the south coast. Wide range of hot and cold beverages available including local draught beers, zero alcohol wines, beers and spirits, served all day.",
@@ -3467,6 +3560,7 @@
   },
   {
    "id": "5378",
+   "seasonal": "",
    "kind": "stay",
    "name": "Dolphin Hotel",
    "summary": "The small family run Dolphin Hotel is located on the east side of Jersey in St. Martins, overlooking the harbour and Grouville Bay. Open all year round, the friendly hotel offers en suite bedrooms, many with sea views, and several premier bedrooms with panoramic views across the harbour.",
@@ -3499,6 +3593,7 @@
   },
   {
    "id": "25965",
+   "seasonal": "",
    "kind": "food",
    "name": "Downdog",
    "summary": "Downdog is an independent coffee shop serving up Square Mile Coffee and running alongside their friends at Hotpod Yoga Jersey.",
@@ -3539,6 +3634,7 @@
   },
   {
    "id": "6499",
+   "seasonal": "",
    "kind": "stay",
    "name": "DRIFT Retreat",
    "summary": "DRIFT is a unique wellbeing experience in Jersey. An all-inclusive long weekend retreat package that includes surfing, stand-up paddle boarding, yoga and three delicious healthy meals a day, plus all juices and raw snacks. There is an open-plan kitchen and dining downstairs and open living room and dorm-style sleeping bunks upstairs.",
@@ -3573,6 +3669,7 @@
   },
   {
    "id": "6495",
+   "seasonal": "",
    "kind": "stay",
    "name": "Durrell Wildlife Hostel at Jersey Zoo",
    "summary": "Durrell Wildlife Hostel is a traditional Jersey farmhouse situated in the northwest corner of Jersey Zoo and the ideal place to stay if you want to explore Jersey on a budget!",
@@ -3608,6 +3705,7 @@
   },
   {
    "id": "74198",
+   "seasonal": "",
    "kind": "food",
    "name": "Eddies Fish & Chips",
    "summary": "Located in the heart of Jersey, Eddie’s Fish & Chips is a beloved local spot serving up traditional British fish and chips with a fresh island twist. Known for its perfectly crispy batter, flaky fish, and golden hand-cut chips, Eddie’s has become a go-to destination for both locals and visitors craving authentic comfort food.",
@@ -3644,6 +3742,7 @@
   },
   {
    "id": "55362",
+   "seasonal": "",
    "kind": "food",
    "name": "El Gato Gordo",
    "summary": "Visit El Gato Gordo in Liberty Wharf for Spanish wine and delicious food! We’re talking tapas galore, the classic you know and love, plus our own delicious twists. Think small plates bursting with flavour and larger platters perfect for sharing (or not, we won’t judge).",
@@ -3681,6 +3780,7 @@
   },
   {
    "id": "5652",
+   "seasonal": "",
    "kind": "food",
    "name": "El Tico Beach Cantina",
    "summary": "Visit Jersey’s original beach café, and possibly one of Britain’s original surf schools, hiring out boards since 1948. Perched on the very edge of the beach and in the middle of one of the finest surf bays in Europe. El Tico Beach Cantina, is a world class destination for fabulous food, great wine and glorious beachside sunsets.",
@@ -3730,6 +3830,7 @@
   },
   {
    "id": "2178",
+   "seasonal": "",
    "kind": "stay",
    "name": "Elizabeth Castle Apartment",
    "summary": "Sitting one mile off the coast of Jersey’s main town of St. Helier, the castle apartment sits within one of Jersey’s most iconic locations surrounded by the sea twice a day. The apartment, split over two levels, with a recently refurbished kitchen and shower room on the lower level, the apartment sleeps up to six people.",
@@ -3762,6 +3863,7 @@
   },
   {
    "id": "50678",
+   "seasonal": "",
    "kind": "stay",
    "name": "Elizabeth Castle Retreat",
    "summary": "Cut off from Jersey by the tide every 12 hours, the islet on which Elizabeth Castle stands has been a focus of Island life for over 1,500 years. It is a special place to spend time. An exciting new opportunity for reflection, inspiration and creativity at one of the Island’s most historic sites in the heart of St. Helier.",
@@ -3797,6 +3899,7 @@
   },
   {
    "id": "37975",
+   "seasonal": "",
    "kind": "food",
    "name": "enotèca",
    "summary": "Italian restaurant in the heart of St. Aubin village specialising in fresh pasta making, Italian natural wine, artisan made salumi and formaggi, run by Jersey born Kate and chef Marcello from Modena, Emilia Romangna.",
@@ -3836,6 +3939,7 @@
   },
   {
    "id": "5651",
+   "seasonal": "",
    "kind": "food",
    "name": "Faulkner Fisheries",
    "summary": "Faulkner Fisheries is an independently family-owned group of companies buying and selling live, fresh, cooked, smoked, frozen, dried and preserved seafood in Jersey, Channel Islands and France. The group’s vivier is nestled inside a Second World War German bunker at L’Etacq in St. Ouen.",
@@ -3875,6 +3979,7 @@
   },
   {
    "id": "65822",
+   "seasonal": "",
    "kind": "food",
    "name": "Fenn & Co",
    "summary": "Fenn & Co is a charming small family-owned business located on the newly developed Horizon East at the Waterfront, St. Helier.",
@@ -3914,6 +4019,7 @@
   },
   {
    "id": "6017",
+   "seasonal": "",
    "kind": "stay",
    "name": "Fig Tree House",
    "summary": "A stunning 2 bedroom granite barn conversion in the beautiful parish of St Mary. Having been finished to a very high standard it offers comfortable and stylish accommodation with a modern yet homely feel. It is a perfect base for both a cycling and a walking holiday (walkers having immediate access to the north coast cliff paths) & county pub",
@@ -3950,6 +4056,7 @@
   },
   {
    "id": "64064",
+   "seasonal": "",
    "kind": "stay",
    "name": "Fisherman's Self Catering Cottage",
    "summary": "Built in 1879, Fisherman's Cottage at Seymour has been modernised and refurbished for modern living over the years and offers a fresh, light and airy 1 bedroom cottage. A private walkway leads you directly to a fabulous sandy beach with stunning views towards Mount Orgueil Castle and Seymour Tower.",
@@ -3983,6 +4090,7 @@
   },
   {
    "id": "2367",
+   "seasonal": "",
    "kind": "stay",
    "name": "Fort Leicester",
    "summary": "Stay in your very own fort! Spread over three levels, this magnificent 19th century fort sits above the picturesque harbour of Bouley Bay and has a private garden and terrace. The guardhouse is converted to the main bedroom with one double bed and two single beds, and a wood burning stove.",
@@ -4014,6 +4122,7 @@
   },
   {
    "id": "5382",
+   "seasonal": "",
    "kind": "stay",
    "name": "Franklyn Guest House",
    "summary": "Dating back to 1828 with well stocked mature gardens for you to relax and unwind in, you’ll be guaranteed a warm welcome, ensuring you have an enjoyable and memorable stay. We’re the perfect retreat after a day’s shopping in St Helier.",
@@ -4045,6 +4154,7 @@
   },
   {
    "id": "5937",
+   "seasonal": "",
    "kind": "stay",
    "name": "Freedom Self-Catering Holidays",
    "summary": "We have a wonderful choice of quality self catering apartments, cottages, studios and even towers. A large variety of styles and sizes in town, country, coastal and beach locations are available. Have the Freedom to come and go as you please with super flexible self-catering in Jersey.",
@@ -4091,6 +4201,7 @@
   },
   {
    "id": "72218",
+   "seasonal": "It’s known locally for its friendly atmosphere, quality coffee, freshly prepared seasonal food, and relaxed seaside charm.",
    "kind": "food",
    "name": "Gallery Cafe & Deli",
    "summary": "Gallery Cafe is a beloved independent café nestled in the picturesque village of St Aubin, Jersey. It’s known locally for its friendly atmosphere, quality coffee, freshly prepared seasonal food, and relaxed seaside charm. The café has a strong following on Instagram where it regularly posts highlights of its dishes, seasonal specials, and community",
@@ -4130,6 +4241,7 @@
   },
   {
    "id": "41195",
+   "seasonal": "",
    "kind": "food",
    "name": "Ganache Jersey",
    "summary": "Artisan Chocolatrie and Patisserie in Jersey. Our products are hand made in our atelier in Jersey, using artisanal craftmanship. We produce a range of chocolates, pastries, biscuits and macarons using the finest quality sourced ingredients. We look forward to welcoming you in our shop based at 3 Dumaresq Street St.Helier.",
@@ -4169,6 +4281,7 @@
   },
   {
    "id": "14057",
+   "seasonal": "",
    "kind": "stay",
    "name": "Garden Cottage",
    "summary": "A detached one bedroom open-plan cottage located in a pretty garden in the eastern Parish of Grouville. The picturesque harbour of La Rocque, on the south east tip of the island, is just a short walk away. There is also a pub which serves food and a farm shop selling fresh produce and bread nearby.",
@@ -4201,6 +4314,7 @@
   },
   {
    "id": "6489",
+   "seasonal": "",
    "kind": "stay",
    "name": "Garden View Apartment - Bouley Bay",
    "summary": "The beautiful Bouley Bay is the setting for this bright and modern one bed apartment. A pleasing mix of the traditional architectural features combining well with the modern décor. There is a lounge, kitchen and diner with open archway to a double bedroom and en suite shower room. The windows all overlook the picturesque garden and beyond.",
@@ -4234,6 +4348,7 @@
   },
   {
    "id": "78675",
+   "seasonal": "",
    "kind": "stay",
    "name": "Gardener's Rest",
    "summary": "Gardener’s Rest is a stylish, spacious king-size ensuite room alongside our traditional Jersey farmhouse in rural Trinity, with its own entrance through our beautiful greenhouse. Relax in the garden, explore Jersey’s beaches and country lanes, and enjoy an optional breakfast hamper with homemade bread, granola and jams.",
@@ -4272,6 +4387,7 @@
   },
   {
    "id": "5513",
+   "seasonal": "",
    "kind": "stay",
    "name": "Go Glamping in Jersey",
    "summary": "Go Glamping offer an ideal way to view our beautiful island, with a few days glamorous camping in a classic VW Campervan. You have your house and transport in one, and a big smile on your face. Great for short breaks or simply as transport for watching the ocean rollers crashing in whilst sipping hot tea or a cool glass of wine.",
@@ -4309,6 +4425,7 @@
   },
   {
    "id": "2363",
+   "seasonal": "",
    "kind": "stay",
    "name": "Golden Sands Hotel",
    "summary": "The Golden Sands is a four star hotel, located right in the heart of St. Brelade's Bay; a place celebrated for its clean bathing and watersports. It's an ideal place for those looking for a short break, a romantic 'away-from-it-all' holiday, and of course it's a perfect location for guests with families.",
@@ -4344,6 +4461,7 @@
   },
   {
    "id": "50003",
+   "seasonal": "",
    "kind": "stay",
    "name": "Gorey Self-catering Retreat",
    "summary": "This newly refurbished and luxurious three bedroom self-catering house overlooks the picturesque harbour in Gorey and the ideal property for multiple families with children, multi generation families or groups of friends looking for a fabulous base to enjoy and explore Jersey.",
@@ -4382,6 +4500,7 @@
   },
   {
    "id": "3045",
+   "seasonal": "",
    "kind": "stay",
    "name": "Grand Jersey Hotel and Spa",
    "summary": "Grand Jersey’s bedrooms have been design led, which means that sophistication and comfort go hand in hand. There are 108 bedrooms, including six suites, giving you a choice of spaces. Whether it's a couple or a family, you will find the ideal room for you. Many of the bedrooms offer ocean views and all are fully air conditioned.",
@@ -4428,6 +4547,7 @@
   },
   {
    "id": "5548",
+   "seasonal": "",
    "kind": "food",
    "name": "Green Island Restaurant & Beach Hut",
    "summary": "A popular beachside eatery for locals & visitors in the know, specialising in fresh local seafood. A Mediterranean influence is evident through the décor, the ambiance & the style of cooking.",
@@ -4475,6 +4595,7 @@
   },
   {
    "id": "3033",
+   "seasonal": "",
    "kind": "stay",
    "name": "Greenhills Country House Hotel",
    "summary": "Dating from 1674 and nestled within the 'green lanes' of the countryside, the hotel offers a unique blend of luxury and traditional Jersey charm. Recently refurbished to the highest standards, the bedrooms are oozing charm, character and stunning design using the finest blends of colours, textures and fabrics.",
@@ -4516,6 +4637,7 @@
   },
   {
    "id": "5537",
+   "seasonal": "",
    "kind": "food",
    "name": "Greenhills Country House Restaurant",
    "summary": "Recently awarded 2 AA Rosettes, the restaurant is spacious and beautifully appointed - overlooking the terrace and garden. The great value table d'hote and à la carte menus feature local produce and seafood and are beautifully presented. With great food, expertly cooked and served by friendly waiting staff, there’s no secret to our success.",
@@ -4563,6 +4685,7 @@
   },
   {
    "id": "6022",
+   "seasonal": "",
    "kind": "stay",
    "name": "Greve de Lecq Barracks - The Lieutenant's Lodge",
    "summary": "The 2 bedroom self-catering apartments at the historic Greve de Lecq Barracks are the perfect place to relax and enjoy exploring the stunning north coast of the Island. Owned and beautifully restored by the National Trust for Jersey in 2019 these stylish apartments are luxuriously appointed but with respect for the history of the Barracks",
@@ -4595,6 +4718,7 @@
   },
   {
    "id": "6021",
+   "seasonal": "",
    "kind": "stay",
    "name": "Greve de Lecq Barracks - The Sergeant's Suite",
    "summary": "The 2 bedroom self-catering apartments at the historic Greve de Lecq Barracks are the perfect place to relax and enjoy exploring the stunning north coast of the Island. Owned and beauitfully restored by the National Trust for Jersey in 2019 these stylish apartments are luxuriously appointed but with respect for the history of the Barracks.",
@@ -4627,6 +4751,7 @@
   },
   {
    "id": "30310",
+   "seasonal": "",
    "kind": "stay",
    "name": "Gros Bois Loft House",
    "summary": "Situated in the Grouville countryside in the east of the island, this high quality 2-bedroom detached cottage is set within the grounds of a family property. Mont Orgueil Castle, harbour, beach and restaurants of Gorey are a 5-minute drive away. Set in a fantastic countryside location, which offers fantastic cycling and walking opportunities.",
@@ -4660,6 +4785,7 @@
   },
   {
    "id": "6020",
+   "seasonal": "",
    "kind": "stay",
    "name": "Grosnez Gorse Cottage",
    "summary": "Gorse Cottage and Heather Cottage are two adjacent two bedroom units situated near to the northwest tip of Jersey. These delightful and well furnished units are purpose built conversions of a granite farm building.",
@@ -4693,6 +4819,7 @@
   },
   {
    "id": "27631",
+   "seasonal": "",
    "kind": "stay",
    "name": "Grosnez Heather Cottage",
    "summary": "Heather Cottage and Gorse Cottage are two adjacent two bedroom units situated near to the northwest tip of Jersey. These delightful and well furnished units are purpose built conversions of a granite farm building",
@@ -4725,6 +4852,7 @@
   },
   {
    "id": "6006",
+   "seasonal": "",
    "kind": "stay",
    "name": "Grouville House",
    "summary": "This lovely 3 bedroom house enjoys a coastal position near to the beach of the Royal Bay of Grouville on the east of the island. The harbour village of Gorey is within easy reach (a good walk or catch the frequent bus service along the coast) where there are a great selection of pubs and restaurants. Mont Orgueil Castle overlooks the harbour",
@@ -4758,6 +4886,7 @@
   },
   {
    "id": "5986",
+   "seasonal": "",
    "kind": "stay",
    "name": "Grève de Lecq Barracks - Officer's Quarters",
    "summary": "The Officers Quarters Cottage is a stunning and unique property that can sleep up to six adults. The cottage is set within a Napoleonic barracks within yards of the lovely sandy beach at Greve de Lecq. This high quality, centrally heated holiday accommodation has been carefully created whilst still retaining the historic fabric.",
@@ -4791,6 +4920,7 @@
   },
   {
    "id": "78300",
+   "seasonal": "",
    "kind": "food",
    "name": "Habibi Haus",
    "summary": "Step into the world of Habibi Haus, where tradition meets taste, and every bite feels royal. From bold brews to sweet treats, we serve flavour with flair. Think Middle Eastern warmth, Mediterranean freshness, and Pakistani spice.",
@@ -4827,6 +4957,7 @@
   },
   {
    "id": "68104",
+   "seasonal": "",
    "kind": "stay",
    "name": "Harbour Loft Self Catering Apartments",
    "summary": "Overlooking the picturesque St Aubin's harbour, find 4 beautifully created one bedroom self catering apartments. Each apartment has been thoughtfully designed to offer the perfect accommodation whilst located in a perfect position to explore the island of Jersey.",
@@ -4862,6 +4993,7 @@
   },
   {
    "id": "65656",
+   "seasonal": "",
    "kind": "stay",
    "name": "Harbour Lofts - St. Aubin",
    "summary": "Stay in a choice of 4 beautiful individually styled boutique apartments overlooking the picturesque harbour of St. Aubin.",
@@ -4898,6 +5030,7 @@
   },
   {
    "id": "21003",
+   "seasonal": "",
    "kind": "stay",
    "name": "Harbour View Luxury Self-Catering",
    "summary": "A recently refurbished self-catering haven, offering five brand new, luxury apartments with idyllic views over the beautiful St. Aubin's Harbour. Located in the heart of St. Aubin's, we are perfectly positioned amongst an array of amazing shops, bars and restaurants. There is guest parking, and a beautiful courtyard to sit in and relax.",
@@ -4935,6 +5068,7 @@
   },
   {
    "id": "5518",
+   "seasonal": "",
    "kind": "stay",
    "name": "Havelock Guest House",
    "summary": "Come and enjoy a peaceful stay at the perfectly placed Havelock Guest House. Located by the beach and with the town of St. Helier just a ten minute walk away, from this retreat you can easily plan your exploration of the island.",
@@ -4966,6 +5100,7 @@
   },
   {
    "id": "6488",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hayloft Cottage",
    "summary": "This 17th Century country farmhouse is steeped in history and offers one bedroom cottage with a spacious lounge and diner. Access to outside space with barbecue facilities adds to the enjoyment. The Juliet balcony lets the light stream in. Everything you need for a self catering holiday is provided, and secure bike storage for the active visitors.",
@@ -5000,6 +5135,7 @@
   },
   {
    "id": "79907",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hedgerow House Farm Stay",
    "summary": "Hedgerow House is a working family farm in the heart of Jersey. Stay awhile, cut flowers from the field, collect eggs before breakfast or spend the day at The Sheepshed. There’s always something growing, somewhere to gather or something new taking shape. Six family suites in the heart of a working family farm. Each stay has its own character.",
@@ -5038,6 +5174,7 @@
   },
   {
    "id": "2365",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hideaway Motorhome Stopover",
    "summary": "Situated in St. Peter, Hideaway Stopover is set in a peaceful country area, away from the hustle and bustle, yet only a short distance from beaches, shops, cafés and restaurants. Should you wish to cycle or walk, there are paths and tracks for both nearby. This site is for self-contained motorhomes only and is an adults only site.",
@@ -5070,6 +5207,7 @@
   },
   {
    "id": "5415",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hotel Ambassadeur",
    "summary": "Welcome to The Hotel Ambassadeur, the largest most southerly hotel in the British Isles. The Ambassadeur is an independently run hotel that has been welcoming tourists and locals alike, for over 20 years under the same ownership.",
@@ -5106,6 +5244,7 @@
   },
   {
    "id": "2362",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hotel Cristina",
    "summary": "At the Cristina, you'll always receive a warm welcome; from waiters to managers, the whole team greet new and returning guests every season. Our reviews say we are polite and helpful, we always strive to deliver the best service to our guests.",
@@ -5147,6 +5286,7 @@
   },
   {
    "id": "4873",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hotel de France",
    "summary": "4* Hotel de France offers an extensive choice of facilities. Our luxurious Ayush Wellness Spa is complemented by our award-winning gardens. The Hotels Restaurant, La Terrasse offers spectacular views of the sunset from the al fresco terrace.",
@@ -5187,6 +5327,7 @@
   },
   {
    "id": "5395",
+   "seasonal": "",
    "kind": "stay",
    "name": "Hotel de Normandie",
    "summary": "This wonderful Jersey hotel is great value and ideally located for the perfect holiday. There is a locals' pub adjacent to the hotel. Inside the hotel there is a quiet lounge and a sun terrace, plus an indoor heated swimming pool, jacuzzi and sauna.",
@@ -5230,6 +5371,7 @@
   },
   {
    "id": "3408",
+   "seasonal": "",
    "kind": "food",
    "name": "Hugo's",
    "summary": "Offering a great range of beers, including the locally brewed Liberation Ale. If beer is not your thing we have chilled wines by the glass or bottle, perfect on those sunny days, enjoyed whilst topping up your tan on the al fresco area, “people watching”.",
@@ -5275,6 +5417,7 @@
   },
   {
    "id": "44908",
+   "seasonal": "",
    "kind": "food",
    "name": "Indian Ocean",
    "summary": "Offering diners a unique take on traditional Indian cuisine.With all dishes freshly prepared using only the finest ingredients, we feel sure your dining experience will be a memorable one.",
@@ -5308,6 +5451,7 @@
   },
   {
    "id": "5460",
+   "seasonal": "",
    "kind": "food",
    "name": "Infusion by Tiffin",
    "summary": "Infusion by Tiffin, is the gentle relaxed and 'get away from it all' venue. Serving fresh deli style food, excellent coffee, and divine cakes in a warm and welcoming atmosphere. Popular as the perfect place to rest while shopping or to meet with friends when in town. Enjoy the comfortable, relaxed haven in de Gruchy's famous department store.",
@@ -5349,6 +5493,7 @@
   },
   {
    "id": "55375",
+   "seasonal": "",
    "kind": "food",
    "name": "Izakaya",
    "summary": "Welcome to Izakaya, where Japanese-Peruvian fusion meets modern dining. Perfectly located in the heart of Liberty Wharf, we bring together fresh flavors and a relaxed, contemporary vibe that's ideal for a (quick) lunch or a stylish weekend get-together.",
@@ -5386,6 +5531,7 @@
   },
   {
    "id": "44932",
+   "seasonal": "",
    "kind": "food",
    "name": "Jaipur",
    "summary": "Jaipur, Jersey’s premier Indian restaurant on The Esplanade, brings the essence of the ‘Pink City' to St. Helier.",
@@ -5421,6 +5567,7 @@
   },
   {
    "id": "48834",
+   "seasonal": "",
    "kind": "stay",
    "name": "Jardin au Bas",
    "summary": "Jardin au Bas is a newly constructed, cedar clad, single storey 2 bedroom property with far reaching country views. On the edge of a working farm, the fabulous self contained property is the ideal base for a wonderful holiday in Jersey.",
@@ -5456,6 +5603,7 @@
   },
   {
    "id": "5305",
+   "seasonal": "",
    "kind": "stay",
    "name": "Jaylana Guest House",
    "summary": "Renowned for our excellent hospitality and tastefully decorated rooms, we have established ourselves as a notable place to stay and a relaxing escape for guests. We offer one single, four doubles, three twins and a family room.",
@@ -5487,6 +5635,7 @@
   },
   {
    "id": "2275",
+   "seasonal": "",
    "kind": "stay",
    "name": "Jersey Accommodation and Activity Centre (JAAC)",
    "summary": "Based in the east of the Island just above Gorey we are Jersey's only budget accommodation centre able to take large groups, specialist activity and sports groups in a mixture of single, twin, double and dormitory bedrooms.",
@@ -5525,6 +5674,7 @@
   },
   {
    "id": "71581",
+   "seasonal": "",
    "kind": "food",
    "name": "Jersey Crab Shack - St. Brelade",
    "summary": "Right on the seafront at St. Brelade's Bay, the flagship Jersey Crab Shack restaurant offers relaxed island-inspired dining with spectacular panoramic views. The small and big plate menu provides flexible ordering with plenty choice, from traditional fish and chips to vegan and vegetarian options.",
@@ -5566,6 +5716,7 @@
   },
   {
    "id": "5543",
+   "seasonal": "",
    "kind": "food",
    "name": "Jersey Pearl Café",
    "summary": "Our laid back and lovely café and terrace are light and comfy and brimming with treats. Come and indulge yourself with our Chef’s generous helpings of delicious, traditional food. Fresh, local ingredients are used to delight the taste buds, while warming lunches and cosy cream teas are hugely popular with locals and visitors.",
@@ -5611,6 +5762,7 @@
   },
   {
    "id": "72261",
+   "seasonal": "",
    "kind": "stay",
    "name": "JOY Retreat",
    "summary": "JOY Retreat is a peaceful wellbeing retreat venue located near the coast in St Aubin, Jersey, offering a unique way to experience the island’s natural beauty and slower pace of life. Set within a tranquil landscape, the retreat features beautifully crafted yurts, a dedicated yoga and movement space, and eco-friendly facilities.",
@@ -5649,6 +5801,7 @@
   },
   {
    "id": "3014",
+   "seasonal": "",
    "kind": "stay",
    "name": "Kempt Tower",
    "summary": "This historic Martello Tower has been restored with all modern conveniences. Sleeping up to 12 guests in an open plan living space, this property is a jewel within the bay of St. Ouen. It has a fully equipped kitchen, comfortable lounge area with flat screen TV with Freesat, spacious dining area and a fantastic roof terrace with 360 degree views.",
@@ -5682,6 +5835,7 @@
   },
   {
    "id": "6474",
+   "seasonal": "",
    "kind": "stay",
    "name": "King's Cottage",
    "summary": "This spacious detached granite barn conversion originates back to 1616. The sunning vaulted, beamed ceiling in the living area and two en suite bedrooms make this a fabulous holiday choice. St Aubin's Village and two exceptional beaches are also just a 15 minute walk from the cottage.",
@@ -5713,6 +5867,7 @@
   },
   {
    "id": "6018",
+   "seasonal": "",
    "kind": "stay",
    "name": "King's Cottage",
    "summary": "A modern detached two bedroom accommodation located on a quiet lane in the south west of Jersey and is finished to a very high standard. The cottage has a lovely bright and spacious open plan living area (with a cathedral ceiling) on the upper level and has two double bedrooms, each with ensuite facilities, on the floor below.",
@@ -5745,6 +5900,7 @@
   },
   {
    "id": "6634",
+   "seasonal": "",
    "kind": "food",
    "name": "Krafty J's - Craft Beer & Gin House",
    "summary": "Located at the heart of St. Helier's West Centre (by the cows!), where customers can enjoy a relaxed atmosphere whilst tasting a significant range of craft beers, boutique gins, specially selected wines and unique spirits. Krafty J's is a place where great drinks go down with buzzin' music and a guaranteed good time with friends.",
@@ -5779,6 +5935,7 @@
   },
   {
    "id": "46942",
+   "seasonal": "",
    "kind": "food",
    "name": "Kyoto Prefecture",
    "summary": "Recently opened Japanese Sushi restaurant in the heart of St. Aubin's Village.",
@@ -5813,6 +5970,7 @@
   },
   {
    "id": "44822",
+   "seasonal": "",
    "kind": "food",
    "name": "Kyoto Restobar",
    "summary": "Kyoto is a beautiful sushi restaurant with friendly and attentive staff, offering a great menu in the heart of St. Helier. Along with sushi, we serve a variety of other dishes from our Izakaya menu, plus takeaway is available!",
@@ -5848,6 +6006,7 @@
   },
   {
    "id": "23421",
+   "seasonal": "",
    "kind": "stay",
    "name": "L'Abri Marie Barn - Luxury Self-Catering",
    "summary": "This luxury barn conversion sits in the beautiful country lanes of Trinity & has been lovingly created for the enjoyment of couples & families. Nearby there is a choice of shops & eateries. The barn offers 2 bedrooms, 2 bathrooms plus a wc. The large terrace has table and chairs as well as sun loungers. A truly wonderful holiday experience.",
@@ -5884,6 +6043,7 @@
   },
   {
    "id": "6003",
+   "seasonal": "",
    "kind": "stay",
    "name": "L'Etable - Le Hurel Cottages",
    "summary": "This cottage is one of 6 in a very large newly converted granite outbuilding on a traditional Jersey farmstead which dates back to 1880. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard. The refurbishment of this building has been commended by the Jersey Architectural Design",
@@ -5918,6 +6078,7 @@
   },
   {
    "id": "17068",
+   "seasonal": "",
    "kind": "stay",
    "name": "L'Etacquerel Fort",
    "summary": "A rustic retreat on Jersey's north coast - traverse the winding coastal path, lower the drawbridge and enter your own fort on the stunning, rugged north coast of Jersey. Built in the mid-19th Century on a cliff side overlooking Bouley Bay, L’Etacquerel Fort is a great base for exploring Jersey’s rugged north coast or a camping weekend.",
@@ -5952,6 +6113,7 @@
   },
   {
    "id": "6163",
+   "seasonal": "",
    "kind": "stay",
    "name": "L'Horizon Beach Hotel & Spa",
    "summary": "L'Horizon Beach Hotel & Spa in Jersey has an almost Mediterranean feel, yet the hotel itself is unmistakably British. The interior is calm and elegant, full of space and light, while the outside impresses with the beautiful Terrace boasting an incredible view over golden sand and crystal clear waters.",
@@ -5997,6 +6159,7 @@
   },
   {
    "id": "6002",
+   "seasonal": "",
    "kind": "stay",
    "name": "L'Hôpital",
    "summary": "This stunning three bedroom detached holiday home is majestically perched on the very edge of the island on the east coast, with uninterrupted sea views across to France. The views are equally exceptional from both of the ground floor bedrooms and large open-plan living area, whilst the view from the terrace may be the very best in Jersey.",
@@ -6030,6 +6193,7 @@
   },
   {
    "id": "6633",
+   "seasonal": "",
    "kind": "food",
    "name": "La Bastille Bar & Brasserie",
    "summary": "Located in a stunning 17th century building in the heart of St Helier. It’s the ultimate escape, the perfect spot to enjoy sensational food, wine, and real beers.",
@@ -6070,6 +6234,7 @@
   },
   {
    "id": "6001",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Boulangerie",
    "summary": "La Boulangerie can sleep up to two adults. This cottage is one of six in a very large granite outbuilding on a traditional Jersey farmstead, which dates back to 1880. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard.",
@@ -6103,6 +6268,7 @@
   },
   {
    "id": "47573",
+   "seasonal": "",
    "kind": "food",
    "name": "La Brise Kitchen, Bar & Coffee Shop",
    "summary": "Nestled against the sun-kissed shores of St Brelade’s Bay, La Brise Kitchen, Bar & Coffee Shop is your new go to place for all things indulgent. From the glorious first sip of morning coffee, to the soul-feeding bliss of great food to the soothing kiss of a well mixed drink, it's the start of your day, the end of your day and everything in between.",
@@ -6149,6 +6315,7 @@
   },
   {
    "id": "23393",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Cachette Rose",
    "summary": "A wonderful country setting with a choice of shopping and dining experiences within walking distance. Lovely outdoor terrace with table and chairs plus sun loungers. Adults, children and babies welcome. Parking provided along with extensive island information to help you make the most of this delightful location.",
@@ -6186,6 +6353,7 @@
   },
   {
    "id": "74583",
+   "seasonal": "Helier, offering fresh pasta made in-house, naturally leavened sourdough pizza, and seasonal specials.",
    "kind": "food",
    "name": "La Cantina",
    "summary": "La Cantina is a modern Italian restaurant in St. Helier, offering fresh pasta made in-house, naturally leavened sourdough pizza, and seasonal specials. With a short, focused menu and a bright parkside location, it’s the perfect spot for relaxed, ingredient-led dining in the heart of Jersey.",
@@ -6227,6 +6395,7 @@
   },
   {
    "id": "71599",
+   "seasonal": "",
    "kind": "food",
    "name": "La Capannina Restaurant",
    "summary": "Tradition is a word synonymous with La Capannina Restaurant. Using only the finest quality produce, partnered with the cuisine skills of Head Chef Mauro and his team, the kitchen produces gourmet, classic Italian and French dishes. La Capannina is a haven where it's possible to relax, unwind and recharge for a blissful moment in time.",
@@ -6267,6 +6436,7 @@
   },
   {
    "id": "6000",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Clochette",
    "summary": "Can sleep up to five adults and one infant. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard, with the refurbishment commended by the Jersey Architectural Design Commission.",
@@ -6300,6 +6470,7 @@
   },
   {
    "id": "25848",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Croix Guest House",
    "summary": "A luxury 4 gold star AA rated family friendly bed and breakfast in a unique period residence, idyllically positioned in a countryside setting. Our guest house offers luxury accommodation in six fully refurbished rooms in a unique Victorian, Grade II Listed farmhouse - retaining many original features and decorated in a modern and tasteful style.",
@@ -6339,6 +6510,7 @@
   },
   {
    "id": "3020",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Crête Fort",
    "summary": "Nestling on a headland, this tranquil property is built on Jersey’s rugged north coast and is surrounded on three sides by the sea. La Crête Fort comprises a double or twin bedroom, a single bunkroom and spacious shower room and large lounge/diner with sofa bed. A flight of stone steps will take you up to a large granite room with a vaulted ceiling",
@@ -6370,6 +6542,7 @@
   },
   {
    "id": "6632",
+   "seasonal": "",
    "kind": "food",
    "name": "La Frégate Café",
    "summary": "A family run café, serving all the produce you would expect from a café and more: breakfasts, burgers, pizzas, panini's. Plus chef's specials that include salmon, steak, homemade soups, fresh salads, homemade pastries, cakes and pies. The majority of our products are sourced from local and Genuine Jersey produce.",
@@ -6414,6 +6587,7 @@
   },
   {
    "id": "3011",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Haule Manor",
    "summary": "A stunning Georgian façade dating back to 1796, lovingly restored and tastefully decorated for you to enjoy today. We are pleased to have a five star rating from Quality in Tourism. Just a few minutes walk along the seafront you'll find St. Aubin – our location is ideal for foodies.",
@@ -6450,6 +6624,7 @@
   },
   {
    "id": "71601",
+   "seasonal": "",
    "kind": "food",
    "name": "La Hougue Bie Tearoom",
    "summary": "Overlooking the tranquil and beautiful grounds of the museum, the tearoom offers a wholesome menu, including hearty breakfasts, light lunches, a children’s menu, cakes, afternoon tea and more.",
@@ -6493,6 +6668,7 @@
   },
   {
    "id": "5999",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Laiterie",
    "summary": "La Laiterie can sleep up to four adults and one child. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard. The courtyard is traffic free, sheltered and an ideal place to enjoy al fresco dining. There is also a 1.5 acre grass area for guests use.",
@@ -6526,6 +6702,7 @@
   },
   {
    "id": "5998",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Palma Garden Apartment",
    "summary": "This delightful, purpose built ground floor studio apartment for up to two adults is attached to the owner's house in a small private estate. This is a cosy apartment that has been fitted out to a high standard. The apartment is within walking distance of the shops and facilities at Red Houses and the bus stop to St. Helier.",
@@ -6558,6 +6735,7 @@
   },
   {
    "id": "3041",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Place Luxury Country Cottages",
    "summary": "A select development of 12 luxury self-catering cottages and 4 Terrace Mews Self-Catering in the style of a traditional Jersey Courtyard. Situated in the tranquil heart of the breathtakingly beautiful countryside, the Country Cottages are also just a short stroll from the picturesque harbour in St. Aubin.",
@@ -6593,6 +6771,7 @@
   },
   {
    "id": "5542",
+   "seasonal": "Find them at local events, order their wares online or attend a very special pop-up supper in their country courtyard + barn, La Ciderie, open April-Sept by booking only.",
    "kind": "food",
    "name": "La Robeline Cider & Sausages",
    "summary": "A genuine Jersey secret hidden amongst the fields of St. Ouen, La Robeline are an award-winning family-run artisan cider, distillery & catering team. Find them at local events, order their wares online or attend a very special pop-up supper in their country courtyard + barn, La Ciderie, open April-Sept by booking only. See website for more details.",
@@ -6635,6 +6814,7 @@
   },
   {
    "id": "64063",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Robeline Stable",
    "summary": "La Robeline is a beautiful example of a traditional Jersey farmstead dating back to the 15th Century and set in an idyllic, tranquil location that is a haven for wildlife including bats, swallows and doves. This beautiful, tranquil 3 bedroom property is a fabulous place to enjoy your holiday.",
@@ -6671,6 +6851,7 @@
   },
   {
    "id": "62989",
+   "seasonal": "",
    "kind": "stay",
    "name": "La Rocco Tower",
    "summary": "La Rocco Tower offers an unforgettable and truly off-grid experience, located half a mile offshore in St. Ouen’s Bay, Jersey. Surrounded by the sea twice a day, the tower is only accessible at low tide and must be reached with an accredited guide.",
@@ -6703,6 +6884,7 @@
   },
   {
    "id": "6631",
+   "seasonal": "",
    "kind": "food",
    "name": "La Taverne",
    "summary": "Something of a culinary institution in Jersey. Set on the quaint outer edge of St. Helier's town centre, the little French/Italian La Taverne invites guests to enjoy traditional fine dining in a relaxed atmosphere. Where excellence meets experience; La Taverne is one of the islands' longest standing restaurants.",
@@ -6745,6 +6927,7 @@
   },
   {
    "id": "5088",
+   "seasonal": "",
    "kind": "food",
    "name": "La Terrasse Restaurant & Bar",
    "summary": "La Terrasse at Hotel de France offers a refined yet relaxed dining experience, celebrating the best of modern British cuisine. Our menus are crafted with classical techniques and a contemporary touch, delivering elegant dishes full of depth and flavour.",
@@ -6791,6 +6974,7 @@
   },
   {
    "id": "5525",
+   "seasonal": "",
    "kind": "food",
    "name": "La Vue at Biarritz Hotel",
    "summary": "Boasting stunning sea views of St. Brelade's Bay, our restaurant is open to the public and offers a delicious, varied menu. On Wednesdays and Saturdays, tuck into our mouth-watering carvery. On Sundays, enjoy our popular Grand Cold Buffet. On the remaining days of the week, let our table d'hote menu tantalise your tastebuds.",
@@ -6832,6 +7016,7 @@
   },
   {
    "id": "6116",
+   "seasonal": "",
    "kind": "food",
    "name": "Le Braye",
    "summary": "A family owned beachside bistro offering simple, fresh and delicious food and drink. The food pays homage to British seaside classics whilst Mediterranean influences nod to the more southern geography. The food is always fresh, locally sourced wherever possible, and consistently unfussy and delicious.",
@@ -6873,6 +7058,7 @@
   },
   {
    "id": "78221",
+   "seasonal": "",
    "kind": "food",
    "name": "Le Coin Caché",
    "summary": "Le Coin Caché is a hidden Jersey bistro in the heart of St Aubin, inspired by French cooking, guided by the island’s seasons.",
@@ -6909,6 +7095,7 @@
   },
   {
    "id": "11750",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Câtel Fort",
    "summary": "Situated overlooking Grève de Lecq, this former battery and guardhouse (1789) occupies a peaceful spot on the North Coast. Encircled by a loop-holed wall, the Fort garden is ideal for small private functions and is licensed for weddings. This unique accommodation sleeps 10 and offers unparalleled views across the north coast of Jersey.",
@@ -6944,6 +7131,7 @@
   },
   {
    "id": "11742",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Don Hilton",
    "summary": "For a truly unique experience, escape to Le Don Hilton for a revitalising stay in the great outdoors with the sea right on your doorstep. Enjoy a delicious BBQ whilst admiring the breathtaking and natural beauty of the landscape, take a long walk along the beautiful golden sands or take a dip in St. Ouen’s bay, famous for its impressive waves.",
@@ -6977,6 +7165,7 @@
   },
   {
    "id": "33170",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Grenier - Le Hurel Cottages",
    "summary": "La Grenier can sleep up to six adults and one infant. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard. The courtyard is traffic free, sheltered and an ideal place to enjoy al fresco dining. There is also a 1.5 acre grass area for guests to use.",
@@ -7011,6 +7200,7 @@
   },
   {
    "id": "5997",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Grenier - Le Hurel Cottages",
    "summary": "La Grenier can sleep up to six adults and one infant. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard. The courtyard is traffic free, sheltered and an ideal place to enjoy al fresco dining. There is also a 1.5 acre grass area for guests to use.",
@@ -7044,6 +7234,7 @@
   },
   {
    "id": "71524",
+   "seasonal": "",
    "kind": "food",
    "name": "Le Hocq Inn",
    "summary": "Situated in a beautiful coastal setting, Le Hocq Inn is the most southerly pub in the British Isles. Housing a traditional pub and a recently transformed restaurant the welcoming interior and delicious menu are perfect for the whole family.",
@@ -7089,6 +7280,7 @@
   },
   {
    "id": "6626",
+   "seasonal": "",
    "kind": "food",
    "name": "Le Moulin de Lecq",
    "summary": "Take a break from the hustle and bustle of St. Helier and visit the most picturesque bay in Jersey, where you’ll find Le Moulin de Lecq. Once one of the island's ancient water mills, the Moulin now offers the warmest welcome to both locals and visitors. Serving tasty traditional homemade fayre and a vast array of real ales, wines and spirits.",
@@ -7135,6 +7327,7 @@
   },
   {
    "id": "6646",
+   "seasonal": "",
    "kind": "food",
    "name": "Le Moulin de Quetivel Tea Room",
    "summary": "Come and enjoy a cup of tea and a slice of homemade cake inside the only remaining working watermill on the Island. The tearoom is staffed by volunteers from the National Trust for Jersey, who also bake the homemade cakes. There is a small herb garden on site, together with a National Trust for Jersey gift shop. Cakes and snacks only.",
@@ -7169,6 +7362,7 @@
   },
   {
    "id": "22200",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Petit Geon",
    "summary": "Le Petit Geon is a beautiful, newly created 1 bedroom, ground-floor apartment attached to the owners' main residence in a wonderful, tranquil part of the west coast of the island. This apartment is the ideal base for a couple to enjoy all that the island has to offer and relax with the sounds of the sea in the distance.",
@@ -7204,6 +7398,7 @@
   },
   {
    "id": "5996",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Pressoir - Le Hurel Cottages",
    "summary": "Le Pressoir can sleep up to ten adults, two children and two infants. This cottage is one of six in a very large converted granite outbuilding on a traditional Jersey farmstead which dates back to 1880. The building has been sympathetically restored to provide modern living conditions and is finished to a very high standard.",
@@ -7237,6 +7432,7 @@
   },
   {
    "id": "5995",
+   "seasonal": "",
    "kind": "stay",
    "name": "Le Rondi Garden Apartment",
    "summary": "This delightful one bedroom self-contained ground floor apartment is attached to the owner's house set in a quiet location on a Green Lane (where walkers and cyclists have priority over cars and the speed limit is just 15mph). Patio doors open onto a delightful west facing terrace and lovely shared cottage garden.",
@@ -7269,6 +7465,7 @@
   },
   {
    "id": "5994",
+   "seasonal": "",
    "kind": "stay",
    "name": "Les Cotils Farm Cottage",
    "summary": "This granite cottage that sleeps five people, is located in the heart of the countryside has been carefully restored to include modern facilities whilst retaining many original features. There is a west facing and private grassed area with a table and chairs for guest use. Only a short walk from a number of local attractions and establishments.",
@@ -7302,6 +7499,7 @@
   },
   {
    "id": "71552",
+   "seasonal": "",
    "kind": "food",
    "name": "Les Fontaines Tavern",
    "summary": "Dating back to the 17th century, and affectionately known to the locals as ‘The Northern Office’. Les Fontaines is a fine traditional pub catering for all the family. Original granite features and oak beams contrast with the modern mezzanine gallery with its vaulted wooden ceiling.",
@@ -7345,6 +7543,7 @@
   },
   {
    "id": "6094",
+   "seasonal": "",
    "kind": "food",
    "name": "Les Ormes Bar & Restaurant",
    "summary": "Whether you are looking for quick breakfast, a lazy lunch or a delicious dinner, we have you covered at Les Ormes. With a stylish interior, views overlooking the golf course, a large al fresco dining area, a menu that oozes quality and mouth-watering dishes that will please the whole family.",
@@ -7391,6 +7590,7 @@
   },
   {
    "id": "47927",
+   "seasonal": "",
    "kind": "stay",
    "name": "Les Ormes Coastal Accommodation",
    "summary": "Situated just 2km from our main resort, along St. Ouen’s Bay - one of Jersey’s most spectacular beaches - sit our stunning self-catering coastal properties. Spacious and luxurious, they are perfect for family getaways by the sea!",
@@ -7433,6 +7633,7 @@
   },
   {
    "id": "6805",
+   "seasonal": "",
    "kind": "stay",
    "name": "Les Ormes Resort",
    "summary": "Les Ormes is Jersey's leading family holiday resort hotel, offering stylish self-catering lodges, villas, apartments and coastal cottages. With outstanding leisure facilities, including Jump Jersey, a heated outdoor pool, golf course, and indoor padel centre, it's the perfect base for family holidays, active breaks and island adventures.",
@@ -7474,6 +7675,7 @@
   },
   {
    "id": "5615",
+   "seasonal": "",
    "kind": "food",
    "name": "Liberation Restaurant",
    "summary": "Set against the historic backdrop of the Jersey War Tunnels, Liberation Restaurant is the perfect place to pause, refresh, and refuel. Whether you’re preparing to step back in time through the exhibition or reflecting on your journey afterward, we offer a warm and welcoming setting designed for every visitor.",
@@ -7518,6 +7720,7 @@
   },
   {
    "id": "2179",
+   "seasonal": "",
    "kind": "stay",
    "name": "Liberty Wharf Apartments",
    "summary": "A stylish contemporary building of 63 studio, one and two bedroom serviced apartments located on the Esplanade in the heart of historical St. Helier. The apartments are available for stays from one night upwards. So, if you are looking to stay for a few days, weeks or months, we have an apartment for you.",
@@ -7550,6 +7753,7 @@
   },
   {
    "id": "78792",
+   "seasonal": "",
    "kind": "food",
    "name": "Lifeboat Café",
    "summary": "A proper little harbour café on St Helier’s Albert Pier. Drop in for breakfast rolls, fresh coffee, fish specials, chip-shop favourites and Jersey ice cream, with outdoor seating and great views across the harbour. Popular with locals, harbour workers and visitors alike.",
@@ -7594,6 +7798,7 @@
   },
   {
    "id": "5993",
+   "seasonal": "",
    "kind": "stay",
    "name": "Lighthouse View Apartment",
    "summary": "Lighthouse View Apartment is part of a privately owned property , with stunning views over Corbiere Lighthouse on the south west corner of Jersey extending across the wide sweep of St Ouen's Bay. Located at the western end of the Railway Walk - a pedestrian and cycle path which connects Corbiere with the picturesque harbour and village of St Aubin.",
@@ -7627,6 +7832,7 @@
   },
   {
    "id": "41384",
+   "seasonal": "",
    "kind": "food",
    "name": "Little Gem Beach Cafe",
    "summary": "Welcome to Little Gem Beach Cafe, where fantastic food, a warm smile and the beauty of the sea come together in the heart of St Aubin. As a family run, independent cafe, we are proud of the space and atmosphere we have created. It is the perfect seaside spot to unwind.",
@@ -7666,6 +7872,7 @@
   },
   {
    "id": "6623",
+   "seasonal": "",
    "kind": "food",
    "name": "Locke's Coffee & Grub",
    "summary": "Locke's Coffee & Grub offers a unique atmosphere where you can relax, meet, work or just hang out. A huge selection of coffees, teas, great food and naughty treats. Perfectly located just off King Street in the heart of St. Helier, so stop on by before heading off for a day of exploration. Or at least make sure you come and say hello.",
@@ -7703,6 +7910,7 @@
   },
   {
    "id": "4181",
+   "seasonal": "",
    "kind": "stay",
    "name": "Longueville Manor Hotel",
    "summary": "The most highly rated of all Jersey hotels and the only AA 5 Red Star hotel and Relais & Châteaux member in the Channel Islands. Guests can expect a sophisticated yet relaxed 'home from home' feeling from the moment they arrive and exceptional facilities to enjoy during their stay.",
@@ -7742,6 +7950,7 @@
   },
   {
    "id": "75981",
+   "seasonal": "",
    "kind": "food",
    "name": "Luma Cafe",
    "summary": "Bright, modern and full of feel-good energy! Luma Café is vibrant, arty and bringing a fresh take on all-day brunch and coffee culture to the heart of town. Tucked just off the Central Market on bustling Halkett Street, it’s the kind of spot you’ll drop into for a quick coffee - and end up staying for the rest.",
@@ -7789,6 +7998,7 @@
   },
   {
    "id": "4478",
+   "seasonal": "",
    "kind": "stay",
    "name": "Luxury Jersey Hotels",
    "summary": "Luxury Jersey Hotels is a collection of eight independent four-star luxury hotels offering premium accommodation, the finest dining, and award-winning spas.",
@@ -7833,6 +8043,7 @@
   },
   {
    "id": "76156",
+   "seasonal": "",
    "kind": "stay",
    "name": "Luxury Self-Catering Cottages at La Haule Manor",
    "summary": "For ultimate freedom to come and go as you please and to prepare your own meals, we have 2 luxurious self catering apartments within the grounds of the Manor adjacent to the hotel.",
@@ -7869,6 +8080,7 @@
   },
   {
    "id": "2212",
+   "seasonal": "",
    "kind": "stay",
    "name": "Macole's Self-Catering Holidays",
    "summary": "Specialist self-catering agent offering cottages, villas, apartments and unique historic accommodation options across the islands. Our website offers availability indication and transparent and easily understood pricing display. Our personal service to guide you to the right decision is 5 star rated by our clients.",
@@ -7914,6 +8126,7 @@
   },
   {
    "id": "6547",
+   "seasonal": "",
    "kind": "food",
    "name": "Mad Mary's Beach Café",
    "summary": "Perched at the end of a path just above the sea, Mad Mary's is famous for Hot Chocolate, Bouley Burgers and the larger than life character of the proprietor, Mary Tunney. Located at the very edge of Bouley Bay beach, this wonderful café offers amazing food, drinks and views all day long.",
@@ -7954,6 +8167,7 @@
   },
   {
    "id": "5299",
+   "seasonal": "",
    "kind": "stay",
    "name": "Maison des Landes Hotel",
    "summary": "Maison des Landes is the only hotel in the Channel Islands designed for people with disabilities in mind, which means you can enjoy everything that Jersey has to offer, safe in the knowledge that we’ll have everything you need when you’re here.",
@@ -7992,6 +8206,7 @@
   },
   {
    "id": "5297",
+   "seasonal": "",
    "kind": "stay",
    "name": "Maison Gorey Hotel",
    "summary": "Maison Gorey Hotel located in Gorey Village just a short walk from the picturesque harbour. Each of the hotel rooms, which are all non-smoking, include a TV, a private bathroom, free Wi-Fi, comfortable beds and a mini-bar for our guests' convenience at cost prices.",
@@ -8023,6 +8238,7 @@
   },
   {
    "id": "8070",
+   "seasonal": "",
    "kind": "food",
    "name": "Mano’s Bistro",
    "summary": "This warm and welcoming Portuguese Restaurant is hidden away in the corner of West Centre in St. Helier. Mano's Bistro offer a range of amazing Portuguese cuisine and do a mean espetada along with a varied Mediterranean menu including Continental inspired food.",
@@ -8059,6 +8275,7 @@
   },
   {
    "id": "78765",
+   "seasonal": "",
    "kind": "stay",
    "name": "Marais Cottage",
    "summary": "Marais Cottage is a spacious and beautifully appointed three-bedroom holiday cottage situated in the picturesque parish of Grouville on Jersey's east coast.",
@@ -8093,6 +8310,7 @@
   },
   {
    "id": "2267",
+   "seasonal": "",
    "kind": "stay",
    "name": "Marina Metro Hotel",
    "summary": "The Marina Metro is situated on the seafront at Havre des Pas, guests can enjoy safe bathing at the beach or in the open air lido pool nearby. We are the ideal choice for business travellers who need to be close to town during the day, but want to retreat to our wonderful sea views and hospitality after work, with a variety of rooms on offer.",
@@ -8131,6 +8349,7 @@
   },
   {
    "id": "5545",
+   "seasonal": "",
    "kind": "food",
    "name": "Mark Jordan at The Beach",
    "summary": "Sitting on the island's south coast. close to the capital of St. Helier and just a stone's throw from St. Aubin's Harbour. With unrivalled views of the bay, diners enjoy top quality produce cooked simply and served in a relaxed, casual setting.",
@@ -8170,6 +8389,7 @@
   },
   {
    "id": "3032",
+   "seasonal": "",
    "kind": "stay",
    "name": "Merton Hotel",
    "summary": "The Merton is Jersey's number one family resort hotel with fantastic facilities including indoor and outdoor pools, a fitness centre with steam room and sauna, the FlowRider surf wave, restaurants, bars, live entertainment venue, games zone, kids club and more.",
@@ -8209,6 +8429,7 @@
   },
   {
    "id": "3031",
+   "seasonal": "",
    "kind": "stay",
    "name": "Merton Suites",
    "summary": "Offering the freedom and privacy of an apartment, with the convenience of a hotel. The suites are located adjacent to The Merton Hotel and provide 28 units that present modern, stylish accommodation for visitors to Jersey and locals on staycation.",
@@ -8250,6 +8471,7 @@
   },
   {
    "id": "6304",
+   "seasonal": "",
    "kind": "stay",
    "name": "Millais Cottage",
    "summary": "Steeped in history this traditional two bedroom granite cottage is set in the heart of a farming community. The property has been owned by the same family since it was built in the 1700s. The accommodation offers two large bedrooms, a spacious sitting room with feature window and outside space for those sunny days - the perfect summer getaway spot.",
@@ -8282,6 +8504,7 @@
   },
   {
    "id": "6567",
+   "seasonal": "",
    "kind": "food",
    "name": "Moita's Bistro",
    "summary": "A wonderful Portuguese restaurant serving an array of traditional dishes, such as cataplanas, espetadas, and fish specialities.",
@@ -8320,6 +8543,7 @@
   },
   {
    "id": "3051",
+   "seasonal": "",
    "kind": "stay",
    "name": "Monterey Hotel - BW Signature Collection by BW",
    "summary": "Located just a short stroll away from the Millennium Town Park centre town in St. Helier, the hotel offers a high standard of comfort and service to both the leisure and business traveller. Owned by the local Morvan Hotel Group, the hotel boasts an indoor swimming pool complex, mini gym, along with Gordini's Restaurant and Bar.",
@@ -8359,6 +8583,7 @@
   },
   {
    "id": "38544",
+   "seasonal": "",
    "kind": "stay",
    "name": "Morel Farm - The Bakehouse",
    "summary": "This Grade 2 listed traditional bakehouse has been delightfully refurbished throughout and provides a beautiful one bedroom cottage that would make a delightful holiday cottage for a couple or a couple with an infant.",
@@ -8394,6 +8619,7 @@
   },
   {
    "id": "38543",
+   "seasonal": "",
    "kind": "stay",
    "name": "Morel Farm - The Chapel",
    "summary": "This Grade 2 listed house has recently been converted from a potato store, but has always been called the Chapel due to the ship's bell in the belfry, over the front door. It has been delightfully refurbished throughout and provides a beautiful 1 bedroom home that would make the perfect holiday cottage for a couple or a couple with an infant.",
@@ -8428,6 +8654,7 @@
   },
   {
    "id": "38546",
+   "seasonal": "",
    "kind": "stay",
    "name": "Morel Farm - The Farmhouse",
    "summary": "A beautiful old farmhouse, located in the centre of the island, carefully renovated with great authenticity and charm, surrounded by other farm buildings and a tranquil walled garden. The main Farmhouse is a perfect place to unwind and is steeped in history and charm.",
@@ -8464,6 +8691,7 @@
   },
   {
    "id": "2266",
+   "seasonal": "",
    "kind": "stay",
    "name": "Mornington Hotel",
    "summary": "Family run by the Andersons, since the 1960s, the hotel is a popular base for families, couples and visitors alike, looking for an ideal town location.",
@@ -8498,6 +8726,7 @@
   },
   {
    "id": "6566",
+   "seasonal": "All dishes made to order with local seasonal produce along side amazing daily specials.",
    "kind": "food",
    "name": "Muddy Duck Restaurant",
    "summary": "Family run restaurant, set in the heart of St. Aubin. All dishes made to order with local seasonal produce along side amazing daily specials. Outside is a large decked terrace for al fresco dining and a cost granite style restaurant.",
@@ -8537,6 +8766,7 @@
   },
   {
    "id": "5992",
+   "seasonal": "",
    "kind": "stay",
    "name": "Navigator Beachside Apartment",
    "summary": "This fabulous two bedroom beachside apartment, sleeps up to four adults and two children, located in the pretty Rozel Bay on the Harbour, a firm favourite among locals and visitors. The boutique accommodation has stunning views and offers a fabulous indoor-outdoor atmosphere thanks to the bi-fold doors onto a Juliet balcony.",
@@ -8571,6 +8801,7 @@
   },
   {
    "id": "13940",
+   "seasonal": "",
    "kind": "stay",
    "name": "Nicolle Tower",
    "summary": "Nicolle Tower was built as a folly in 1821 with two floors, with the third floor being added in 1943 during the German Occupation which served as an observation point due to the vast views that the tower enjoys. These modifications have been kept and can still be seen today as they represent the historical fabric of the building.",
@@ -8603,6 +8834,7 @@
   },
   {
    "id": "58180",
+   "seasonal": "",
    "kind": "food",
    "name": "Nomu",
    "summary": "Nomu” [飲む] Translation: to drink\nUnfussy and unpretentious, Nomu offers a laid-back atmosphere perfect for families and those of you seeking a break from the hustle and bustle. No need for formal attire here — just come as you are and enjoy swiftly served, flavoursome dishes in a cool urban setting.",
@@ -8641,6 +8873,7 @@
   },
   {
    "id": "3891",
+   "seasonal": "",
    "kind": "stay",
    "name": "Norfolk Hotel",
    "summary": "This family owned hotel is just a short walk from St. Helier’s town centre, Havre des Pas and the beautiful Howard Davis Park. We offer great value for money, providing the essentials you need as a comfortable base to explore the beautiful island of Jersey.",
@@ -8678,6 +8911,7 @@
   },
   {
    "id": "3052",
+   "seasonal": "",
    "kind": "stay",
    "name": "Norfolk Lodge Hotel",
    "summary": "The Norfolk Lodge is an AA 3 Star Hotel occupying a substantial landmark site in St Helier. Well located, it is one of Jersey's most established hotels having been in the ownership of the Morvan Family for over sixty years.",
@@ -8715,6 +8949,7 @@
   },
   {
    "id": "6564",
+   "seasonal": "",
    "kind": "food",
    "name": "Noya Shapla Indian Restaurant",
    "summary": "An ideal place to enjoy authentic Indian and Bangladeshi cuisine at this family business, perfectly situated in the heart of St. Aubin. Freshly prepared food using the finest ingredients to ensure that customers are given tantalisingly rich signature dishes for both locals and visitors to enjoy.",
@@ -8751,6 +8986,7 @@
   },
   {
    "id": "71607",
+   "seasonal": "",
    "kind": "food",
    "name": "Ocean Restaurant",
    "summary": "An exceptional award-winning luxury dining restaurant, showcasing modern British cooking in a stylish setting with the emphasis on the freshest island produce. Working with a network of Jersey producers, the best local ingredients are sourced whenever possible.",
@@ -8794,6 +9030,7 @@
   },
   {
    "id": "5991",
+   "seasonal": "",
    "kind": "stay",
    "name": "Ocean Walk",
    "summary": "A selection of 12 newly created, luxury apartments located just meters from the sandy bay of St. Aubin. Choose from studio apartments, one bedroom apartments and two bedroom apartments, all perfectly designed to make the ideal base for exploring Jersey.",
@@ -8826,6 +9063,7 @@
   },
   {
    "id": "6594",
+   "seasonal": "",
    "kind": "food",
    "name": "Off The Rails",
    "summary": "Coffee culture, brunch and lunches by day - sourdough pizza and tapas kitchen by night. Fully licensed establishment with a brand spanking new wine list, cocktails, beers and gin of course. We cater for all types of groups and pop up events, with off-site catering available too.",
@@ -8861,6 +9099,7 @@
   },
   {
    "id": "78935",
+   "seasonal": "Join us for unique seasonal events, fine drinks, and an unforgettable atmosphere.",
    "kind": "stay",
    "name": "Old Bank House",
    "summary": "Discover Old Bank House, an iconic landmark in the heart of Gorey Village. Blending historic charm with contemporary elegance, this vibrant venue offers an exceptional setting for dining, social gathering, and boutique stays. Join us for unique seasonal events, fine drinks, and an unforgettable atmosphere. Experience the best of Jersey hospitality.",
@@ -8896,6 +9135,7 @@
   },
   {
    "id": "6558",
+   "seasonal": "",
    "kind": "food",
    "name": "Old Station Café",
    "summary": "Dine in or out at this family owned eatery, where you’ll enjoy glorious views of the stunning south coast of the island. We cater for all the family with a good kids’ menu, high chair and a play area.",
@@ -8937,6 +9177,7 @@
   },
   {
    "id": "6496",
+   "seasonal": "",
    "kind": "stay",
    "name": "Olive Tree Barn Cottage",
    "summary": "A spacious three bedroom holiday home with a lovely outside space. Nestled in the countryside right above Rozel Bay with access to wonderful coastal walks and views to France. Everything for a wonderful stay is provided and even a generous welcome grocery pack. A four bedroom configuration is also available if required.",
@@ -8971,6 +9212,7 @@
   },
   {
    "id": "5987",
+   "seasonal": "",
    "kind": "stay",
    "name": "Olive Tree Cottage",
    "summary": "A stunning 1 bedroom granite barn conversion in the beautiful parish of St Mary. Having been finished to a very high standard, it offers most comfortable and elegant accommodation with a traditional feel. It is a perfect base for both a cycling and a walking holiday (walkers having immediate access to the north coast cliff paths) and a country pub",
@@ -9004,6 +9246,7 @@
   },
   {
    "id": "3560",
+   "seasonal": "",
    "kind": "stay",
    "name": "Ommaroo Hotel",
    "summary": "Winner of Trip Advisors 2025 Travellers' Choice Award, the Ommaroo Hotel has an enviable seaside location, situated directly opposite the beach and Lido swimming pool at Havre des Pas. It is one of the few Jersey hotels offering spectacular sea views from its bedroom balconies.",
@@ -9046,6 +9289,7 @@
   },
   {
    "id": "55897",
+   "seasonal": "",
    "kind": "stay",
    "name": "Orchard View Self Catering",
    "summary": "Escape to the heart of the island and experience the perfect blend of comfort and luxury at this fabulous new detached 3-bedroom self-catering property. Nestled in the island’s centre, this property offers breath-taking rural views across a picturesque orchard, creating the ideal setting for a relaxing getaway.",
@@ -9084,6 +9328,7 @@
   },
   {
    "id": "71576",
+   "seasonal": "",
    "kind": "food",
    "name": "Oyster Box",
    "summary": "Nestled in the heart of St. Brelade's Bay, Oyster Box combines glorious sea views with chic-casual dining. The eclectic menu features the finest local seafood, fresh meat, vegan and vegetarian dishes. Soak up the sun on the terrace on a summer evening, or enjoy a cosy winter escape on a crisp winter's night.",
@@ -9126,6 +9371,7 @@
   },
   {
    "id": "6498",
+   "seasonal": "",
    "kind": "stay",
    "name": "Peterborough House",
    "summary": "St Brelade's College runs an adult student residence in St. Aubin. The newly refurbished Peterborough House residence comprises 12 stylish bedrooms and communal dining areas, kitchen, lounge, sun room and terrace overlooking St. Aubin's bay where guests can socialise or study. It is within 5-10 minutes walk to St. Brelade's College.",
@@ -9161,6 +9407,7 @@
   },
   {
    "id": "5526",
+   "seasonal": "Offering the ultimate outdoor dining experience in the summer.",
    "kind": "food",
    "name": "Petit Port Café at St. Brelade's Bay Hotel",
    "summary": "Offering the ultimate outdoor dining experience in the summer. Overlooking the sparkling waters of our main swimming pool with St. Brelade's Bay in the background, this is the perfect summer spot. An emphasis is placed on the outdoors with most of the offerings being freshly prepared on the outdoor grill.",
@@ -9205,6 +9452,7 @@
   },
   {
    "id": "48935",
+   "seasonal": "",
    "kind": "stay",
    "name": "Pied-à-Terre Self Catering",
    "summary": "This newly created, fabulously spacious and light filled 2 bedroom property is an ideal base to explore the island. Situated in the east and attached to the owners residence, but with its own private entrance, the property is only a short walk from Pontac Beach.",
@@ -9238,6 +9486,7 @@
   },
   {
    "id": "5587",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizza Express - St. Brelade",
    "summary": "We know the importance of good pizza. Dig into the classic you know and love, or try some of the menu's brilliant new dishes - tons of toppings, delicious Dough Ball recipes, gluten-free, vegan options galore, drinks, desserts, and so much more to sink your teeth into. You can dine in the pizzeria, or use the takeaway option on the go.",
@@ -9281,6 +9530,7 @@
   },
   {
    "id": "5588",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizza Express - St. Helier",
    "summary": "We know the importance of good pizza. Dig into the classic you know and love, or try some of the menu's brilliant new dishes - tons of toppings, delicious Dough Ball recipes, gluten-free, vegan options galore, drinks, desserts, and so much more to sink your teeth into. You can dine in the pizzeria, or use the takeaway option on the go.",
@@ -9323,6 +9573,7 @@
   },
   {
    "id": "6551",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizza Quarter Bel Royal",
    "summary": "At Pizza Quarter, we don’t rush our dough. Every batch is proved for 48 hours, giving it time to develop more flavour, a lighter texture and that soft, airy crust with just the right bite. Good dough, good ingredients and no shortcuts. Independent, local and made right here in Jersey.",
@@ -9363,6 +9614,7 @@
   },
   {
    "id": "6550",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizza Quarter Gorey",
    "summary": "At Pizza Quarter, we don’t rush our dough. Every batch is proved for 48 hours, giving it time to develop more flavour, a lighter texture and that soft, airy crust with just the right bite. Good dough, good ingredients and no shortcuts. Independent, local and made right here in Jersey.",
@@ -9406,6 +9658,7 @@
   },
   {
    "id": "6552",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizza Quarter Grève d'Azette",
    "summary": "At Pizza Quarter, we don’t rush our dough. Every batch is proved for 48 hours, giving it time to develop more flavour, a lighter texture and that soft, airy crust with just the right bite. Good dough, good ingredients and no shortcuts. Independent, local and made right here in Jersey.",
@@ -9446,6 +9699,7 @@
   },
   {
    "id": "6554",
+   "seasonal": "",
    "kind": "food",
    "name": "Pizzeria Famosa",
    "summary": "A unique and authentic pizzeria serving gourmet, Neapolitan pizzas prepared by Italian Master Pizzaiolo. The dough is made in house using our own yeast, 72 hours levitation process and stretched by hand.",
@@ -9483,6 +9737,7 @@
   },
   {
    "id": "71579",
+   "seasonal": "",
    "kind": "food",
    "name": "Plémont Beach Café",
    "summary": "A family run business, very popular with both locals and visitors. The café prides itself on using Genuine Jersey produce whenever possible. It boasts incredible views and fabulous food. Located right at the forefront of the beautiful Plémont Bay.",
@@ -9527,6 +9782,7 @@
   },
   {
    "id": "3042",
+   "seasonal": "",
    "kind": "stay",
    "name": "Pomme d'Or Hotel",
    "summary": "Overlooking Liberation Square and St. Helier marina the four-star Pomme d'Or Hotel combines its strong tradition of guest hospitality and care with a contemporary, metropolitan design which is perfect for both the leisure and business traveller.",
@@ -9564,6 +9820,7 @@
   },
   {
    "id": "5293",
+   "seasonal": "",
    "kind": "stay",
    "name": "Pontac House Hotel",
    "summary": "This charming south facing hotel which is currently the most southerly in Jersey is run by the Pinto family. It is situated in an enviable position overlooking St. Clement's Bay, just a stones throw away from Pontac slipway. At high tide the sea itself is sometimes only fifty feet from the hotel's front gate.",
@@ -9598,6 +9855,7 @@
   },
   {
    "id": "6130",
+   "seasonal": "",
    "kind": "food",
    "name": "Portelet Bay Café",
    "summary": "Tucked away on the golden sands of beautiful Portelet Bay, this iconic café offers one of Jersey’s most memorable seaside dining experiences. Portelet Bay Café is a family-run beach cantina with a relaxed atmosphere, it’s the perfect place to slow down, enjoy the view, and savour fresh, locally inspired food by the sea.",
@@ -9641,6 +9899,7 @@
   },
   {
    "id": "48689",
+   "seasonal": "",
    "kind": "stay",
    "name": "Portelet Bay Holiday Lets",
    "summary": "Our apartment and summer house are crafted for your utmost comfort. Revel in spacious living quarters, modern kitchens, and inviting bedrooms. Enhanced by luxurious amenities like private terraces and breathtaking sea views, you'll savor the perfect blend of homey comfort and holiday indulgence.",
@@ -9678,6 +9937,7 @@
   },
   {
    "id": "2205",
+   "seasonal": "",
    "kind": "stay",
    "name": "Porthole Suites",
    "summary": "Ten self-catering studio suites in the heart of St. Aubin's village within close proximity to all the gourmet restaurants, bars and boutique shops the village has to offer. Well connected with an excellent bus service and lock up bike store. Extensive tiered gardens at the rear.",
@@ -9710,6 +9970,7 @@
   },
   {
    "id": "22289",
+   "seasonal": "",
    "kind": "stay",
    "name": "Premier Inn - Bath Street",
    "summary": "Whether you’re planning family holidays in Jersey or romantic breaks, our Premier Inn Jersey (Bath Street) hotel is an ideal base for making the most out of St. Helier breaks. The Premier Inn Bath Street offer 122 fantastic bedrooms in an ideal central location, closely situated to the main shopping streets and more.",
@@ -9745,6 +10006,7 @@
   },
   {
    "id": "5212",
+   "seasonal": "",
    "kind": "stay",
    "name": "Premier Inn - Charing Cross",
    "summary": "You can now look forward to a unforgettable island experience in one of Jersey's newest hotels, The Premier Inn. The 91 bedroom hotel at Charing Cross, is in an excellent location to get to know the beautiful island of Jersey, situated close to the main shopping streets in St. Helier and around the corner from Liberty Bus station.",
@@ -9782,6 +10044,7 @@
   },
   {
    "id": "6524",
+   "seasonal": "",
    "kind": "food",
    "name": "Prince's Bar",
    "summary": "A family friendly, seaside bar with an al fresco patio offering great music, a warm welcome and a relaxed atmosphere for everyone to enjoy. Regular events held at the bar include charity quiz nights, bingo nights, karaoke and live music.",
@@ -9817,6 +10080,7 @@
   },
   {
    "id": "5989",
+   "seasonal": "",
    "kind": "stay",
    "name": "Promenade Cottage",
    "summary": "Set on the south coast between St. Helier and St. Aubin this two storey, well appointed cottage, is attached to the owner's house and has been created to make full use of its seaside position. The cottage sleeps up to four adults and one child, it enjoys an open plan living room, kitchen and dining room with spectacular views over St. Aubin's Bay.",
@@ -9849,6 +10113,7 @@
   },
   {
    "id": "71570",
+   "seasonal": "",
    "kind": "food",
    "name": "Pêtchi Restaurant & Wine Bar",
    "summary": "Pêtchi is a wood-fired grill restaurant and wine bar inspired by the seascapes of the Channel Islands with a nod towards the Basque Country. It’s all about the heady joy of a good meal that draws on our reverence for the produce of our land and sea.",
@@ -9890,6 +10155,7 @@
   },
   {
    "id": "5859",
+   "seasonal": "",
    "kind": "food",
    "name": "Quayside Seafood Restaurant",
    "summary": "Jersey’s largest seafood restaurant, caters for all but specialises in fresh fish dishes. You will find whole crab, Jersey oysters, sea bass, Jersey plaice, Jersey scallops and lobsters on our extensive menu. The décor is simple yet-so-stylish with amazing views. The restaurant offers the perfect ambiance with an extensive wine list.",
@@ -9931,6 +10197,7 @@
   },
   {
    "id": "2279",
+   "seasonal": "",
    "kind": "stay",
    "name": "Radio Tower",
    "summary": "A striking observation tower built during the Second World War converted into excellent self-catering accommodation. Standing on the south west tip of Jersey’s shoreline within Jersey's National Park, the tower has the most amazing views from the lounge, no matter what the weather.",
@@ -9963,6 +10230,7 @@
   },
   {
    "id": "3559",
+   "seasonal": "",
    "kind": "stay",
    "name": "Radisson Blu Waterfront Hotel Jersey",
    "summary": "Located in the attractive waterfront area, this hotel is only a short walk to the town centre of St. Helier. Set directly along the waterfront promenade, the hotel provides immediate access to the marina, cultural attractions and a wide range of shops and boutiques.",
@@ -10004,6 +10272,7 @@
   },
   {
    "id": "75676",
+   "seasonal": "",
    "kind": "food",
    "name": "Rafiki",
    "summary": "Rafiki is a family-run restaurant that brings people together through the vibrant and diverse flavours of Africa. Inspired by the culinary traditions of East, West, and Southern Africa, our menu celebrates bold spices, rich ingredients, and distinctive tastes that showcase the diversity of the continent.",
@@ -10040,6 +10309,7 @@
   },
   {
    "id": "71572",
+   "seasonal": "",
    "kind": "food",
    "name": "Ransoms Tearoom and Restaurant",
    "summary": "A Jersey institution since 1992, Ransoms Tearoom is a delightful lunch spot renowned for its mouthwatering homemade cakes, each crafted with love in their on-site bakery. Ransoms Tearoom isn’t just known for their cakes, they serve a delicious lunch menu and all-day breakfast, brimming with fresh and mostly local ingredients. A must-visit!",
@@ -10085,6 +10355,7 @@
   },
   {
    "id": "44153",
+   "seasonal": "",
    "kind": "food",
    "name": "Red House",
    "summary": "Red House Coffee Bar & Pizzeria serve up freshly ground specially roasted coffee and delicious baked goods from 8am before firing up the pizza oven to serve authentic Neopolitan style pizzas from lunch till late. You'll smell the wonderful aromas of Red House long before you see it so follow your nose and your tummy will thank you!",
@@ -10129,6 +10400,7 @@
   },
   {
    "id": "6473",
+   "seasonal": "",
    "kind": "stay",
    "name": "Reef View Villa - Bouley Bay",
    "summary": "A large, stylish three bedroom, three bathroom villa with access to a swimming pool. There is access to the cliff path network with spectacular views, making this a perfect location for walking and soaking up the landscape. The spacious detached property also has a fully fitted kitchen, three terrace areas and access to the garden.",
@@ -10163,6 +10435,7 @@
   },
   {
    "id": "6621",
+   "seasonal": "",
    "kind": "food",
    "name": "Relish Delicatessen",
    "summary": "Visit the Channel Islands’ best selection of fine foods and wines, luxury food gifts, and personal or corporate hampers for all occasions. Choose from our selection of around 100 European artisan cheeses, which are imported each week. Lauded as one of the prettiest food shops in Jersey, the knowledgeable and friendly staff are happy to help.",
@@ -10202,6 +10475,7 @@
   },
   {
    "id": "10643",
+   "seasonal": "",
    "kind": "food",
    "name": "Restaurant 1840 - Roberto's Jazz Bar",
    "summary": "Our exclusive in house restaurant run by chef Vilanca Rodrigues. Enjoy an ambient atmosphere where you can sit, relax and dine from a wide selection of locally produced mouth-watering dishes. Why not transition to Roberto's Jazz Bar, popular for its vibrant Jazz nights and featuring the largest gin collection in the C.I.",
@@ -10246,6 +10520,7 @@
   },
   {
    "id": "6619",
+   "seasonal": "",
    "kind": "food",
    "name": "RFresh - Charing Cross",
    "summary": "We proudly present exceptional flavours to the people of Jersey! Welcome to R Fresh, your new favourite place for breakfast and lunch. Start your day in style with Fairtrade coffee and a range of breakfast essentials. Later in the day, check out our freshly made hot food, including daily specials, short rib beef, pulled pork and falafels.",
@@ -10285,6 +10560,7 @@
   },
   {
    "id": "6620",
+   "seasonal": "",
    "kind": "food",
    "name": "RFresh - New Street",
    "summary": "We proudly present exceptional flavours to the people of Jersey! Welcome to RFresh, your new favourite place for breakfast and lunch. Start your day in style with Fairtrade coffee and a range of breakfast essentials. Later in the day, check out our freshly made hot food, including daily specials, short rib beef, pulled pork and falafels.",
@@ -10324,6 +10600,7 @@
   },
   {
    "id": "37011",
+   "seasonal": "",
    "kind": "food",
    "name": "Rhona’s at The Beach",
    "summary": "We are a small but busy local beach cafe with a big charitable heart. Established in 2005 we love nothing better than to serve our famous Crab Sandwiches with local Jersey Dairy Ice Cream and do what we can to raise money for local charities along the way. We are perfectly situated near a beautiful beach that overlooks Mont Orgueil Castle.",
@@ -10363,6 +10640,7 @@
   },
   {
    "id": "5648",
+   "seasonal": "",
    "kind": "food",
    "name": "Roberto's Jazz Bar",
    "summary": "You’ll be swept away to the sounds of Charlie Parker and Miles Davies. On Friday and Saturday nights, you will be soothed by the smooth sounds of Jazz & Latin Jazz. Sundays and Wednesdays you will find yourself relaxing to the soulful sound of modern blues. Saturday and Sunday evenings also host visiting artists and groups.",
@@ -10404,6 +10682,7 @@
   },
   {
    "id": "6618",
+   "seasonal": "",
    "kind": "food",
    "name": "Rocco's Restaurant & Bar",
    "summary": "Pop down to Roccos in the heart of St. Ouen’s Bay at Les Mielles Golf & Country Club. We are currently offering breakfast from 8am – 12pm & Lunch 12pm – 3pm / 5pm – 7.30pm, 6 days a week (Tuesday closed) and a bar that can offer you a wide range of drinks and snack 7 days a week.",
@@ -10448,6 +10727,7 @@
   },
   {
    "id": "2318",
+   "seasonal": "",
    "kind": "stay",
    "name": "Rondi Garden Apartment",
    "summary": "A sunny and bright ground floor one bedroom apartment set in a tranquil location. Delightful red squirrels and other wildlife regularly visit the beautiful garden. The furnished terrace and garden are ideal for al fresco meals or general relaxation, with a table, chairs and sun beds provided.",
@@ -10480,6 +10760,7 @@
   },
   {
    "id": "5979",
+   "seasonal": "",
    "kind": "stay",
    "name": "Rose Cottage",
    "summary": "The cottage is attached to the owners' house and is situated near to the northwest tip of Jersey. This charming property gives easy access to the west coast beaches and also to the lovely Greve de Lecq Bay on the beautiful north coast where you will find a sandy beach, restaurants and pubs serving great food.",
@@ -10513,6 +10794,7 @@
   },
   {
    "id": "6487",
+   "seasonal": "",
    "kind": "stay",
    "name": "Rose Lea Cottage",
    "summary": "Located in the beautiful St. Martin's Village, this spacious four bedroom cottage is full of ambience and features a traditional cider press. The delightful garden add to the enjoyment. The well equipped kitchen includes washing machine, tumble dryer and dishwasher as well as full cooking and microwave.",
@@ -10546,6 +10828,7 @@
   },
   {
    "id": "6617",
+   "seasonal": "",
    "kind": "food",
    "name": "Roseville Bistro Seafood Restaurant",
    "summary": "Located by the sea on the outskirts of town, this restaurant specialises in fresh local fish and shellfish. Jersey lobsters, crabs, oysters and lots, lots more. Family run business for over 50 years. Booking is essential as we are very popular amongst locals and visitors.",
@@ -10585,6 +10868,7 @@
   },
   {
    "id": "41479",
+   "seasonal": "",
    "kind": "food",
    "name": "Rosie's Tea Room",
    "summary": "A family run quaint and classic English tea room next to the Victorian Central Market in the heart of St. Helier. Well-known for its delicious home cooked meals, including English Breakfast and traditional fish & chips, coupled with fantastic service from Rosie and her team.",
@@ -10622,6 +10906,7 @@
   },
   {
    "id": "6472",
+   "seasonal": "",
    "kind": "stay",
    "name": "Rozel Barn Cottage",
    "summary": "A beautiful barn conversion offering the highest standards for the perfect holiday. Nestling above the beautiful Rozel Valley that leads to the picturesque harbour and bay. The spacious and stylish accommodation has four bedrooms and four bathrooms, plus a terrace and parking. Children of all ages are welcome.",
@@ -10655,6 +10940,7 @@
   },
   {
    "id": "2356",
+   "seasonal": "",
    "kind": "stay",
    "name": "Rozel Camping Park",
    "summary": "Rozel Camping Park is a well-established family owned and managed park offering exceptional value and service to our clients. It has been run by the Germain family for over 45 years and awarded with five Pennants by the AA with a very high quality score of 89%.",
@@ -10696,6 +10982,7 @@
   },
   {
    "id": "22783",
+   "seasonal": "",
    "kind": "stay",
    "name": "Runnymede Court Hotel",
    "summary": "The Runnymede Court Hotel is a pretty Edwardian property and garden, on the outskirts of St. Helier’s town centre and close to the beachfront at Havre des Pas, offering quality accommodation and service to our guests.",
@@ -10730,6 +11017,7 @@
   },
   {
    "id": "5290",
+   "seasonal": "",
    "kind": "stay",
    "name": "SACO Jersey Merlin House",
    "summary": "Our beautiful serviced apartments are just a short distance from St. Helier's delightful waterfront, town centre and business district. We offer spacious studio, one and two bedroom apartments, all of which are designed with comfort in mind, giving you plenty of space to relax or entertain.",
@@ -10762,6 +11050,7 @@
   },
   {
    "id": "25446",
+   "seasonal": "",
    "kind": "food",
    "name": "Saffron Restaurant",
    "summary": "The finest Indian and Asian Cuisine, right on the seafront at Havre des Pas Beach, St. Helier. Our dishes are cooked combine with Indian ingredients with local produce Vegetables, Meat, Poultry and Seafood. We are able to cater for large parties and offer the option of al fresco dining.",
@@ -10805,6 +11094,7 @@
   },
   {
    "id": "26024",
+   "seasonal": "",
    "kind": "food",
    "name": "Sage",
    "summary": "Sage brings together the charm of timeless dining with a contemporary edge. Using the finest local ingredients, our menus are designed for every occasion – from relaxed lunches to elegant dinners, seven days a week.",
@@ -10846,6 +11136,7 @@
   },
   {
    "id": "31311",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sail Loft Apartment",
    "summary": "Nestling in the beautiful cobbled old High Street of St. Aubin, this wonderfully equipped 1 Bedroom self-catering apartment is ideal for a special visit to Jersey. A short stroll takes you to all the restaurants, bars and shops along with the pretty harbour and beaches.",
@@ -10878,6 +11169,7 @@
   },
   {
    "id": "5858",
+   "seasonal": "",
    "kind": "food",
    "name": "Salty Dog Café, Bar & Bistro",
    "summary": "Since Natalie and her family first opened the original Salty Dog Bar & Bistro in 1998, it’s become a popular go-to spot for many food lovers near and far. Nestled in the heart of St Aubin, the bistro has won the hearts of both locals and visitors with its unbeatable gem of Jersey vibe, feel-good food, and knack for making everyone feel like family.",
@@ -10929,6 +11221,7 @@
   },
   {
    "id": "6064",
+   "seasonal": "",
    "kind": "stay",
    "name": "Samarès Manor Self-Catering Apartments & Cottages",
    "summary": "Three cottages (The Coach House, The Forge and The Barn) and three farmhouse apartments have been tastefully converted from the 19th century farm buildings within Samarès Manor's courtyard. The accommodation is furnished to a high standard and there is access to the Botanic Gardens and the tea rooms.",
@@ -10966,6 +11259,7 @@
   },
   {
    "id": "5857",
+   "seasonal": "",
    "kind": "food",
    "name": "Samphire",
    "summary": "Relaxed yet polished, Samphire is more than just a place for special occasions. Paying homage to fresh produce, the team of dedicated chefs have created a series of contemporary menus and meticulously crafted plates, continuing through to the killer cocktail list with twists on the classics.",
@@ -11008,6 +11302,7 @@
   },
   {
    "id": "63017",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sandringham House",
    "summary": "Discover Jersey from this stylish townhouse in the heart of St Helier. Just a short walk to the beach and surrounded by top restaurants, cafes, and shops, it’s a perfect base for your holiday.",
@@ -11045,6 +11340,7 @@
   },
   {
    "id": "23135",
+   "seasonal": "",
    "kind": "food",
    "name": "Sands Jersey",
    "summary": "Perfectly positioned overlooking the majestic Atlantic Ocean, Sands opened in 2019 with the focus to be a neighbourhood spot in the middle of St. Ouen’s Bay. We are a family run beach café that work hard every day to provide you with good, tasty, honest food and a warm welcome.",
@@ -11087,6 +11383,7 @@
   },
   {
    "id": "6616",
+   "seasonal": "",
    "kind": "food",
    "name": "Sangria Tapas Bar & Restaurant",
    "summary": "Perfectly nestled in Royal Square, we're bringing your favourite Spanish tapas dishes closer to home. We offer a diverse range of entrées, salads, sharing boards, charcuterie, and tapas. Along with array of Spanish wines, beers and sangria (of course).",
@@ -11128,6 +11425,7 @@
   },
   {
    "id": "3746",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sarum Hotel",
    "summary": "The two-star, self-catering Sarum Hotel offers a choice of single, double, twin or treble bedrooms, each with their own mini kitchenette and en suite bathroom. Guests can also opt for room only or bed and breakfast rates.",
@@ -11165,6 +11463,7 @@
   },
   {
    "id": "55886",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sea View Cottage",
    "summary": "This stunning two bedroom detached holiday cottage, which can sleep up to five adults, is situated on the beautiful north coast of Jersey with views to France from both the double bedroom, twin bedroom and open plan living space. There is also a sun lounge to make the most of the early morning light and the beautiful sunsets.",
@@ -11198,6 +11497,7 @@
   },
   {
    "id": "5978",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sea View Cottage",
    "summary": "This charming 2-bedroom detached cottage sits on Jersey’s stunning north coast, offering views of France from both double/twin bedrooms and the open-plan living area. A bright sun lounge captures the morning light and the island’s spectacular sunsets.",
@@ -11231,6 +11531,7 @@
   },
   {
    "id": "36982",
+   "seasonal": "",
    "kind": "food",
    "name": "Seahorse Coffee Co. Limited",
    "summary": "A small, funky, coffee shop at the bottom of the hill in Gorey Harbour. Serving great coffee & cake plus gifts by local artists.",
@@ -11267,6 +11568,7 @@
   },
   {
    "id": "5292",
+   "seasonal": "",
    "kind": "stay",
    "name": "Seascale Hotel",
    "summary": "Seascale Hotel is a small but very friendly and welcoming hotel, which has been refurbished with a modern touch to it. Seascale is situated in a superb location sheltered beneath the imposing ramparts of Mont Orgueil Castle, overlooking the picturesque Gorey Harbour, the beaches of the Royal Bay of Grouville and beyond.",
@@ -11302,6 +11604,7 @@
   },
   {
    "id": "5453",
+   "seasonal": "",
    "kind": "food",
    "name": "Seascale Restaurant",
    "summary": "Our restaurant is small but very friendly and welcoming and has been refurbished with a modern touch to it. We serve breakfast, lunch and dinner together with Sunday lunch and set menus. A snack menu is also available. We are located at Gorey Pier with an excellent regular bus route taking you to the main station in St. Helier.",
@@ -11345,6 +11648,7 @@
   },
   {
    "id": "6505",
+   "seasonal": "",
    "kind": "stay",
    "name": "Seawold Guest House",
    "summary": "Offering accommodation in St. Brelade with free private parking available on site along with free Wi-Fi and a restaurant. Every room is equipped with a private bathroom and a flat screen TV. Guests can relax in the spacious lounge or out on the sun terrace in warmer weather.",
@@ -11378,6 +11682,7 @@
   },
   {
    "id": "64608",
+   "seasonal": "",
    "kind": "stay",
    "name": "Seymour Beach House",
    "summary": "A beautiful, 3 bedroom family-friendly beach house with private walkway to the beach. This terraced property benefits from a safe south facing patio giving guests a wonderful open plan relaxed and homely holiday destination. Three comfortable bedrooms with plenty of storage offer a perfect retreat for couples or a family.",
@@ -11413,6 +11718,7 @@
   },
   {
    "id": "79910",
+   "seasonal": "",
    "kind": "food",
    "name": "Shahrazad Restaurant",
    "summary": "Lebanese & Mediterranean cuisine. Enjoy great food, generous portions at affordable prices in a cosy, welcoming atmosphere for the whole family.",
@@ -11450,6 +11756,7 @@
   },
   {
    "id": "71544",
+   "seasonal": "",
    "kind": "food",
    "name": "So Bar",
    "summary": "Offering al fresco seating, which is always buzzing with the after-work crowd, so make sure you get there early to grab a seat. Located in the heart of Jersey’s business centre, with its modern, spacious and comfortable feel, So Bar on the Esplanade attracts a variety of people, locals and visitors alike.",
@@ -11491,6 +11798,7 @@
   },
   {
    "id": "2210",
+   "seasonal": "",
    "kind": "stay",
    "name": "Somerville Hotel",
    "summary": "The family-owned Somerville Hotel is located on the south west coast of Jersey, overlooking the yachting harbour of St. Aubin. A four-star hotel with 59 elegantly furnished rooms, the hotel has all the modern conveniences to make your holiday comfortable.",
@@ -11526,6 +11834,7 @@
   },
   {
    "id": "41518",
+   "seasonal": "",
    "kind": "food",
    "name": "Sorrento",
    "summary": "Here at Sorrento, we offer gourmet Mediterranean and Italian cuisines, only a few steps from the picturesque port of St. Aubin. Our traditional Italian recipes enhance the flavours and freshness of local fresh fish and shellfish, combined with Mediterranean food, the fragrances of lemons, and the aromas of the Sorrento Peninsula.",
@@ -11568,6 +11877,7 @@
   },
   {
    "id": "7125",
+   "seasonal": "",
    "kind": "stay",
    "name": "South Coast Self-Catering - Millbrook",
    "summary": "A conveniently located one bedroom apartment with its own terrace and access to a sharedpicturesque garden. A great base to explore the island, with all amenities nearby including a supermarket. This apartment nestles between St. Helier and St. Aubin on a main bus route, so your own transport is not essential.",
@@ -11601,6 +11911,7 @@
   },
   {
    "id": "6475",
+   "seasonal": "",
    "kind": "food",
    "name": "Soy Seafood & Sushi Bar",
    "summary": "Locally owned, Asian inspired restaurant with an emphasis on seafood and modern Japanese fusion menu's. Locally sourced fish and seafood from our local fish market whenever possible. Traditional favourites including hot and cold fruits de mer, local 'Grouville Bay Oysters' and much more. We also have an al fresco lounge area for diners.",
@@ -11642,6 +11953,7 @@
   },
   {
    "id": "5555",
+   "seasonal": "",
    "kind": "food",
    "name": "Sprigs Café at Jersey Lavender",
    "summary": "Serving delicious home-prepared food in a unique relaxing setting. Generally the offering is in the style of “light lunches” - quiche, soup, paninis, sandwiches with a wide range of homemade cakes and scones.",
@@ -11684,6 +11996,7 @@
   },
   {
    "id": "5975",
+   "seasonal": "",
    "kind": "stay",
    "name": "Squirrel's Rest Apartment",
    "summary": "A charming and well-appointed granite studio flat in a countryside setting overlooking open fields but only a short stroll to the village of St. John. The accommodation is well positioned for convenient access to the picturesque parish church and amenities which include a local pub which serves food and a collection of small shops.",
@@ -11716,6 +12029,7 @@
   },
   {
    "id": "75579",
+   "seasonal": "",
    "kind": "food",
    "name": "St James",
    "summary": "A lively late-night venue in St. Helier for drinks, entertainment and the home of karaoke and disco bingo in Jersey!",
@@ -11748,6 +12062,7 @@
   },
   {
    "id": "6481",
+   "seasonal": "",
    "kind": "stay",
    "name": "St. Brelade Sea View Apartment",
    "summary": "Stunning views across St. Brelade's Bay are a key feature of this family friendly two bedroom apartment. Stroll down to the beautiful bay and enjoy a further choice of restaurants and other amenities. A wonderful location for a memorable holiday. Short break options and flexible arrival days.",
@@ -11782,6 +12097,7 @@
   },
   {
    "id": "3049",
+   "seasonal": "",
    "kind": "stay",
    "name": "St. Brelade's Bay Hotel",
    "summary": "Standing majestically on St. Brelade’s beachfront and with five acres of stunning gardens, The St. Brelade’s Bay Hotel is the epitome of charm and style. Stay in one of 77 luxurious rooms and suites, choose one of our perfect venues for dining, cocktails or a light meal or energise yourself at the Health Club.",
@@ -11822,6 +12138,7 @@
   },
   {
    "id": "79010",
+   "seasonal": "",
    "kind": "food",
    "name": "St. John's Inn",
    "summary": "Located in the heart of St. John’s Village, right beside the historic parish church, St John’s Inn is a welcoming restaurant, bar and pub offering good food, drinks and entertainment in a relaxed, family-friendly setting.",
@@ -11861,6 +12178,7 @@
   },
   {
    "id": "6480",
+   "seasonal": "",
    "kind": "stay",
    "name": "St. Lawrence Retreat",
    "summary": "This bright and modern one bedroom accommodation, combined with a large garden and a terrace make this the ideal country retreat. The rooms are spacious and well equipped. A couple plus an infant can be accommodated, you can even bring the family dog! This unique holiday choice should not be missed.",
@@ -11894,6 +12212,7 @@
   },
   {
    "id": "6504",
+   "seasonal": "",
    "kind": "stay",
    "name": "St. Magloire",
    "summary": "A charming and friendly guesthouse located in a fabulous position in St. Aubin's village with some of the finest views across the bay. All rooms are en suite with comfortable beds, Sky satellite channels and excellent Wi-Fi throughout. A full English cooked breakfast is included in all tariffs and there is free parking nearby.",
@@ -11926,6 +12245,7 @@
   },
   {
    "id": "36493",
+   "seasonal": "",
    "kind": "stay",
    "name": "St. Martin Country Apartment",
    "summary": "This wonderful family and dog friendly property offers extensive grounds plus added facilities, which distinguish this choice from all others. The 1st floor apartment has views across woods and farmland. A delightful country setting offering beautiful large grounds and sole use lawn area. Bouley Bay and Jersey Zoo are a short drive or winding walk.",
@@ -11961,6 +12281,7 @@
   },
   {
    "id": "71526",
+   "seasonal": "",
    "kind": "food",
    "name": "St. Mary's Country Inn",
    "summary": "From the outside it’s your archetypal country inn. However, when you step inside the main bar and eating area, you are presented with a bespoke contemporary interior, with modern twists, creating a comfortable, relaxed atmosphere. Outside you will find a fabulous al fresco area that is the perfect place to wine and dine on those sunny days.",
@@ -12006,6 +12327,7 @@
   },
   {
    "id": "3009",
+   "seasonal": "",
    "kind": "stay",
    "name": "Stable Apartment at Hamptonne",
    "summary": "A cosy, fully equipped self-catering apartment in the heart of Jersey’s countryside, perfect for a romantic escape or a family holiday. Hamptonne is steeped in rural history with over 45 acres to explore.",
@@ -12040,6 +12362,7 @@
   },
   {
    "id": "71597",
+   "seasonal": "Casual fine dining with seasonally changing menus, plenty of local shellfish and seafood, Fruits de mer platters on offer, as well as meat and vegetarian options.",
    "kind": "food",
    "name": "Sumas Restaurant",
    "summary": "A boutique restaurant located on the east of the island overlooking Mont Orgueil Castle and the picturesque harbour of Gorey. Casual fine dining with seasonally changing menus, plenty of local shellfish and seafood, Fruits de mer platters on offer, as well as meat and vegetarian options.",
@@ -12082,6 +12405,7 @@
   },
   {
    "id": "5977",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sunset Peep Apartment",
    "summary": "This bright and sunny first-floor studio apartment is tucked just off the coast road on Jersey’s peaceful south-east corner. Set in a quiet private drive, it’s the perfect spot to relax and explore the island, with regular public transport right nearby.",
@@ -12114,6 +12438,7 @@
   },
   {
    "id": "5970",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sur La Mer - Apartment One",
    "summary": "This luxurious and spacious three bedroom, ground floor apartment offers the perfect holiday accommodation. Just 50 metres from a vast stretch of golden sand and easy access to the bustling harbour village of St. Aubin where you will find an abundance of amazing bars and restaurants.",
@@ -12147,6 +12472,7 @@
   },
   {
    "id": "5969",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sur La Mer - Apartment Two",
    "summary": "This fabulous, spacious first floor apartment has been refurbished to a very high standard in 2019. Situated just steps away from the Sandy bay of St Aubin and with easy access to the popular harbour and village of St Aubin where there is a large selection of restaurants, including some of the very best that Jersey has to offer.",
@@ -12180,6 +12506,7 @@
   },
   {
    "id": "5968",
+   "seasonal": "",
    "kind": "stay",
    "name": "Sur La Mer - Penthouse",
    "summary": "This two bedroom, second floor penthouse apartment offers a truly luxurious holiday base on the south coast just 50 metres from a vast stretch of golden sand with easy access to the popular harbour village of St. Aubin that offers a large selection of amazing restaurants.",
@@ -12213,6 +12540,7 @@
   },
   {
    "id": "45751",
+   "seasonal": "",
    "kind": "food",
    "name": "Swingers Bar & Cafe",
    "summary": "Located at Roccos Activity Centre in St. Ouen, Swingers serves up fun, food and drinks for everyone. Here we host live music, events, birthdays, team socials, kids parties and more! Join us for a family-friendly golf and outdoor dining experience featuring three 18-hole mini golf courses!",
@@ -12262,6 +12590,7 @@
   },
   {
    "id": "16470",
+   "seasonal": "",
    "kind": "food",
    "name": "Swirl 'n' Twirl",
    "summary": "Swirl 'n' Twirl are an ice cream extravaganza - on wheels. We have an abundance of creamy classics and dreamy delights, and of course, a fan favourite - 'The 99'. So make sure you stop by, whatever the weather, and gorge of a guilt-free treat. You can find us at the gravel carpark on La Rue de Platons in Trinity.",
@@ -12297,6 +12626,7 @@
   },
   {
    "id": "5629",
+   "seasonal": "Offering seasonal and regional dishes made with creativity and served with a touch of flair.",
    "kind": "food",
    "name": "Tassili at Grand Jersey Hotel and Spa",
    "summary": "Grand Jersey’s fine dining 4 AA Rosette restaurant, Tassili, offers an exclusive dining experience . Taking you on a journey of culinary discovery, exploring ingredients from the rich seas surrounding Jersey, to the mountains of the Pyrénées. Offering seasonal and regional dishes made with creativity and served with a touch of flair.",
@@ -12337,6 +12667,7 @@
   },
   {
    "id": "66217",
+   "seasonal": "",
    "kind": "food",
    "name": "Tavola",
    "summary": "Tavola is a modern Italian-inspired restaurant, café, and bar located in St. Helier's Central Market, offering a relaxed, contemporary European dining experience that focuses on simplicity, quality ingredients, and a welcoming atmosphere. Tavola is an ideal spot for casual brunches, business lunches, or relaxed evening meals.",
@@ -12379,6 +12710,7 @@
   },
   {
    "id": "2215",
+   "seasonal": "",
    "kind": "stay",
    "name": "Tea Field Cottages",
    "summary": "Uniquely set amongst one of Jersey’s few tea plantations, this recently renovated, luxury two bedroom, self-catering granite cottage dates back to 1731. Situated in the heart of rural St Lawrence in the centre of the island, the property faces South South East and has stunning views across the countryside.",
@@ -12416,6 +12748,7 @@
   },
   {
    "id": "13959",
+   "seasonal": "",
    "kind": "stay",
    "name": "Tea Field Cottages - Bancha",
    "summary": "Uniquely set amongst one of Jersey’s few tea plantations, this recently renovated, luxury two bedroom granite cottage dates back to 1731. Situated in the heart of rural St. Lawrence, the property faces south east and has stunning views across the countryside. The cottage has its own patio and barbecue, perfect for outside dining.",
@@ -12450,6 +12783,7 @@
   },
   {
    "id": "13961",
+   "seasonal": "",
    "kind": "stay",
    "name": "Tea Field Cottages - Matcha",
    "summary": "Uniquely set amongst one of Jersey’s few tea plantations, this recently renovated, luxury two bedroom granite cottage dates back to 1731. Situated in the heart of rural St. Lawrence, the property faces south east and has stunning views across the countryside. The cottage has its own patio and barbecue, perfect for outside dining.",
@@ -12484,6 +12818,7 @@
   },
   {
    "id": "3879",
+   "seasonal": "",
    "kind": "stay",
    "name": "Thalatta Guest House",
    "summary": "With a personal service and a welcoming atmosphere, we invite our guests to experience the feeling of being home away from home. Located in a very quiet street, we are less than 100 metres from the beach, a 150minute walk to the town centre and we’re open all year.",
@@ -12517,6 +12852,7 @@
   },
   {
    "id": "71550",
+   "seasonal": "",
    "kind": "food",
    "name": "The Adelphi Lounge",
    "summary": "A traditional town pub with an ‘out of town’ warmth and an even warmer welcome. Overlooking Parade Gardens, the Adelphi with its mix of modern and traditional décor and just a stone’s throw from the Opera House is popular for pre-theatre dinner and drinks with both locals and visitors alike.",
@@ -12555,6 +12891,7 @@
   },
   {
    "id": "71556",
+   "seasonal": "",
    "kind": "food",
    "name": "The Admiral Tavern",
    "summary": "A busy traditional pub at the top end of town by St. James’ Church. With its oak beams and bare floorboards, it’s known for its great vibe and warm, friendly welcome.",
@@ -12591,6 +12928,7 @@
   },
   {
    "id": "71564",
+   "seasonal": "",
    "kind": "food",
    "name": "The Anchor Bar & Grill",
    "summary": "Located above St Aubin’s picturesque harbour, The Anchor Bar & Grill is the perfect spot to enjoy incredible food, bespoke cocktails, and a warm, welcoming atmosphere! Whether you’re stopping by for a drink, a laid-back lunch, or a lively evening with friends, our doors are open to all.",
@@ -12634,6 +12972,7 @@
   },
   {
    "id": "2213",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Atlantic Hotel",
    "summary": "One of Jersey's finest luxury hotels combining breathtaking ocean views with the award-winning Ocean Restaurant. The Atlantic Hotel is set within ten acres of beautiful and extensive private grounds, situated in one of the most stunning locations in the Channel Islands.",
@@ -12677,6 +13016,7 @@
   },
   {
    "id": "5860",
+   "seasonal": "",
    "kind": "food",
    "name": "The Bass & Lobster",
    "summary": "We pride ourselves on two things; local food and great service. Our chef has local hidden treasures ready for your latest dining experience.",
@@ -12719,6 +13059,7 @@
   },
   {
    "id": "48879",
+   "seasonal": "",
    "kind": "food",
    "name": "The Bay Restaurant",
    "summary": "At St Brelade’s Bay Hotel we believe that fabulous food starts with fabulous local produce. The Head Chef and his team prepare a wide choice of food from simple, light dishes to modern Jersey inspired dishes using locally sourced, quality produce. We offer a variety of menus to suit every taste.",
@@ -12762,6 +13103,7 @@
   },
   {
    "id": "26520",
+   "seasonal": "",
    "kind": "food",
    "name": "The Beach Club",
    "summary": "Carefully designed to offer relaxed beach vibes all day long, from breakfast and brunch through to sunset drinks and dinner. Whether you’re looking for a place to enjoy a get-together with family and friends, or a relaxed spot for sunset drinks – The Beach Club is the perfect place to be!",
@@ -12810,6 +13152,7 @@
   },
   {
    "id": "17226",
+   "seasonal": "",
    "kind": "food",
    "name": "The Bear",
    "summary": "The Bear is a welcoming Public House and Dining Room, offering three unique spaces under one roof. Balancing lively energy with laid-back charm, The Bear is a go-to spot for a quick refreshment, a weekend lunch or an evening upstairs with friends. Expect warm service, great atmosphere and a stylish yet relaxed vibe right in the heart of St. Helier.",
@@ -12851,6 +13194,7 @@
   },
   {
    "id": "5586",
+   "seasonal": "",
    "kind": "food",
    "name": "The Blind Pig",
    "summary": "Step through the hidden door and discover The Blind Pig - Jersey's secret sanctuary of vintage elegance. Tucked away from the bustle of town, this speakeasy-style hideaway offers space to breathe, relax, and indulge in a touch of 1920s magic.",
@@ -12883,6 +13227,7 @@
   },
   {
    "id": "5883",
+   "seasonal": "",
    "kind": "food",
    "name": "The Blue Note",
    "summary": "A centrally located bar and live music venue in the heart of St. Helier. The Blue Note offers an intimate venue with a diverse range of live music from the local music scene every Friday and Saturday.",
@@ -12916,6 +13261,7 @@
   },
   {
    "id": "71566",
+   "seasonal": "",
    "kind": "food",
    "name": "The Boat House",
    "summary": "A modern bar with an authentic feel. Located in the beautiful St. Aubin's Bay, boasting amazing food with better views. The Main Deck Bar downstairs offers major sports events on our big screens and an extensive range of beers, wines and spirits to match. Or if you’re feeling sassy why not try one of our hand-crafted cocktails?",
@@ -12960,6 +13306,7 @@
   },
   {
    "id": "18736",
+   "seasonal": "",
    "kind": "food",
    "name": "The Breakwater Cafe",
    "summary": "A hidden gem in plain sight. Perfectly located in the picturesque harbour of St. Catherine, this island institution is a favourite amongst locals and visitors alike. Whether you dine indoors or al fresco, you are gifted amazing views over the harbour and beyond as you tuck into amazing food or award-winning ice cream.",
@@ -13006,6 +13353,7 @@
   },
   {
    "id": "71589",
+   "seasonal": "",
    "kind": "food",
    "name": "The Cellar",
    "summary": "Nestled in a quiet area of The Royal Yacht Hotel, The Cellar offers a completely private space that lends itself beautifully to any occasion. Whether it's an intimate dinner with a loved one, a wine tasting event or even a dinner to impress that important client, The Cellar has a spot for you.",
@@ -13044,6 +13392,7 @@
   },
   {
    "id": "5628",
+   "seasonal": "",
    "kind": "food",
    "name": "The Champagne Lounge at Grand Jersey Hotel & Spa",
    "summary": "An elegant space for pre or post dinner drinks with superb views over St. Aubin’s Bay and Elizabeth Castle. With its high ceilings, historic charm and style, the Champagne Lounge at Grand Jersey Hotel & Spa is the perfect place to relax.",
@@ -13089,6 +13438,7 @@
   },
   {
    "id": "6233",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Club Hotel & Spa",
    "summary": "The Club Hotel & Spa is a stylish boutique hotel with Michelin starred Bohemia Bar & Restaurant, the luxurious Club Spa with indoor and outdoor pools plus a thermal suite, Gin-honesty Bar and rooftop cocktail garden. The 38 Deluxe Double Rooms and 8 Suites benefit from plenty of natural light and include crisp white Frette linen and feather beds.",
@@ -13133,6 +13483,7 @@
   },
   {
    "id": "3109",
+   "seasonal": "",
    "kind": "food",
    "name": "The Cock and Bottle",
    "summary": "The perfect place on sunny days to enjoy great food, chilled wines or a beer! And don’t worry, if it’s a bit chilly you can still eat outdoors as we have heaters and complimentary blankets to keep you warm and cosy. Many of the original features have been retained, creating an atmospheric place to eat and drink.",
@@ -13178,6 +13529,7 @@
   },
   {
    "id": "78809",
+   "seasonal": "Inspired by the grand brasseries of the Côte d’Azur, this elegant St Helier restaurant celebrates Jersey seafood, seasonal local produce and fine cuts from the grill, paired with an extensive wine and cocktail list.",
    "kind": "food",
    "name": "The Dining Room at Beresford House",
    "summary": "Victorian architecture meets Mediterranean glamour at The Dining Room, Beresford House. Inspired by the grand brasseries of the Côte d’Azur, this elegant St Helier restaurant celebrates Jersey seafood, seasonal local produce and fine cuts from the grill, paired with an extensive wine and cocktail list.",
@@ -13216,6 +13568,7 @@
   },
   {
    "id": "71587",
+   "seasonal": "",
    "kind": "food",
    "name": "The Drift Bar",
    "summary": "Located at The Royal Yacht Hotel in the heart of St. Helier, The Drift creates an atmosphere of comfort and lavish extravagance, with sumptuous furnishings and cutting edge design. The emphasis here is on unwinding, socialising, watching live entertainment, grabbing some delicious food or dancing the night away.",
@@ -13252,6 +13605,7 @@
   },
   {
    "id": "6565",
+   "seasonal": "",
    "kind": "food",
    "name": "The Driftwood Café",
    "summary": "Archirondel's pretty pebbly beach is home to this popular beach café with views of the Martello Tower and the sprawling French coast. Tucked away down a small road and opening onto Archirondel Beach on Jersey's east coast. This café is a true favourite for locals and visitors alike.",
@@ -13298,6 +13652,7 @@
   },
   {
    "id": "71530",
+   "seasonal": "",
    "kind": "food",
    "name": "The Five Oaks",
    "summary": "Recently refurbished throughout, we're a little bit of luxury. Come in and try our new seating areas, indulge in our fabulous new food menu, or just try a pint of our award winning Liberation Ale. With a new external seating area it’s ideal for some al fresco dining and perfect for all the family.",
@@ -13344,6 +13699,7 @@
   },
   {
    "id": "5553",
+   "seasonal": "",
    "kind": "food",
    "name": "The Forum",
    "summary": "We pride ourselves on our great atmosphere and even greater beers. We are now across two floors, upstairs we have our sports bar with a pool table, football table, darts and an amazing four screens to watch sports.",
@@ -13378,6 +13734,7 @@
   },
   {
    "id": "5547",
+   "seasonal": "",
    "kind": "food",
    "name": "The Good Egg Beach Café",
    "summary": "The perfect location to enjoy our award-winning beach breakfast and pancakes as well as vegan and vegetarian options and a new children's menu, whilst taking in the beautiful surroundings by the sea on Havre des Pas promenade. Fresh, simple, loving food",
@@ -13423,6 +13780,7 @@
   },
   {
    "id": "5578",
+   "seasonal": "",
    "kind": "food",
    "name": "The Good Stone",
    "summary": "Good Stone is a unique mobile wood fired oven, specialising in sour dough pizza, along with lots of other catering options. The dough is handmade and left to prove to give you that sour dough taste and local produce is used as much as possible.",
@@ -13465,6 +13823,7 @@
   },
   {
    "id": "71558",
+   "seasonal": "",
    "kind": "food",
    "name": "The Goose",
    "summary": "Renowned for its fantastic food offering a varied menu, exceptionally good value for money whilst providing some great offers. With its dining area fitted with booth seating and large cosy sofas, it is the ideal place for a quiet meal away from the bustle of the bar.",
@@ -13508,6 +13867,7 @@
   },
   {
    "id": "5626",
+   "seasonal": "",
    "kind": "food",
    "name": "The Grill at L'Horizon Beach Hotel & Spa",
    "summary": "Renowned for its fine, locally caught seafood, carefully prepared by Executive Head Chef Andrew Soddy. Featuring contemporary and stylish décor with an atmosphere of elegance, The Grill has developed a reputation locally and with visitors to the island for serving fresh, locally caught seafood prepared in safe and inventive way.",
@@ -13548,6 +13908,7 @@
   },
   {
    "id": "6532",
+   "seasonal": "",
    "kind": "food",
    "name": "The Grill at The Royal Yacht Hotel",
    "summary": "A long-standing Island favourite, The Grill is known for well-cooked steaks, fresh seafood, and wine in a setting with real history. Dating back to 1807, it has been a benchmark for steak in Jersey for generations. From dry-aged cuts to local seafood and signature dishes, The Grill focuses on simple, high-quality food in the heart of St Helier.",
@@ -13588,6 +13949,7 @@
   },
   {
    "id": "6520",
+   "seasonal": "",
    "kind": "food",
    "name": "The Gunsite Beach Café",
    "summary": "Perfectly located at the centre of St. Aubin's Bay in a repurposed WWII bunker. We offer simple, well priced, good quality food that is a favourite among locals and visitors alike.",
@@ -13628,6 +13990,7 @@
   },
   {
    "id": "3407",
+   "seasonal": "",
    "kind": "food",
    "name": "The Halkett Pub & Dining",
    "summary": "Located close to the Central Market, right in the heart of St. Helier, The Halkett provides a relaxed and comfortable place to eat, drink and be entertained. Serving up a menu which combines traditional British dishes with an essence of further afield, there’s something for everyone.",
@@ -13672,6 +14035,7 @@
   },
   {
    "id": "5534",
+   "seasonal": "The buffet service at breakfast and dinner offers an ever-evolving selection of seasonal dishes, using local produce wherever possible.",
    "kind": "food",
    "name": "The Harbour Room at The Pomme d'Or Hotel",
    "summary": "An elegant, relaxed restaurant, light and airy with magnificent views across Liberation Square to the marina. The buffet service at breakfast and dinner offers an ever-evolving selection of seasonal dishes, using local produce wherever possible.",
@@ -13717,6 +14081,7 @@
   },
   {
    "id": "5462",
+   "seasonal": "",
    "kind": "food",
    "name": "The Hungry Man",
    "summary": "Nestled on the harbour wall in Rozel Bay and offering a wide range of food, from gourmet burgers to crab sandwiches and delicious homemade cakes. All seating is al fresco, so be sure to rug up in the chillier months. The atmosphere is relaxed and unhurried to suit the calm and natural environment of beautiful Rozel Bay.",
@@ -13763,6 +14128,7 @@
   },
   {
    "id": "6635",
+   "seasonal": "",
    "kind": "food",
    "name": "The Kings Bar",
    "summary": "A perfect location for a relaxed drink, in the heart of St. Helier. Whether it be a weekday catch up, pre/post dinner drink or an enjoyable weekend out, this bar has a full range of cocktails, gins, spirits, whisky, brandy and liquors, as well as draught and bottled beers.",
@@ -13796,6 +14162,7 @@
   },
   {
    "id": "78790",
+   "seasonal": "",
    "kind": "food",
    "name": "The Kiosk - Bel Royal",
    "summary": "A Jersey seaside favourite at Bel Royal. Right on the beachfront, The Kiosk serves breakfast rolls, burgers, fish & chips, coffee, milkshakes and ice cream from morning until evening. Grab a table outside and enjoy one of the best spots on the south coast for sea views and sunsets.",
@@ -13843,6 +14210,7 @@
   },
   {
    "id": "6630",
+   "seasonal": "",
    "kind": "food",
    "name": "The Lamplighter Real Ale Pub",
    "summary": "An amazing traditional pub with a fantastic range of beers, real ales, ciders with an exceptional range of whiskeys that you wont find on the island elsewhere. We have amazing, friendly staff ready to serve you great drinks and great conversation all night. The Lamplighter is a very popular town pub, with a lot to offer.",
@@ -13884,6 +14252,7 @@
   },
   {
    "id": "63826",
+   "seasonal": "",
    "kind": "food",
    "name": "The Lawn Bar",
    "summary": "After a day leaving footprints in the sand, join us at the front of the hotel for a relaxed drink at our charming Lawn Bar. Open seven days a week from 2pm to 9pm, this is the perfect spot to unwind, catch the last of the sun, and sip something refreshing surrounded by fantastic company.",
@@ -13918,6 +14287,7 @@
   },
   {
    "id": "6117",
+   "seasonal": "",
    "kind": "food",
    "name": "The Line Up Cafe",
    "summary": "Come on down to St. Ouen's Bay and tuck into our delicious burgers, hot dogs, loaded fries and crepes, whilst you soak up the best view on the island! We are vegetarian and vegan friendly with plenty of parking and seating 😊.",
@@ -13960,6 +14330,7 @@
   },
   {
    "id": "52107",
+   "seasonal": "",
    "kind": "food",
    "name": "The Loft at Strive",
    "summary": "The Loft serves fresh, nutritious meals, smoothies, and snacks to fuel your day. Whether you’re refuelling after a workout or catching up with friends, our café offers simple, high-quality options designed to support your health, energy, and performance.",
@@ -14000,6 +14371,7 @@
   },
   {
    "id": "42983",
+   "seasonal": "",
    "kind": "food",
    "name": "The Loft: Pizzeria & Coffeehouse",
    "summary": "At The Loft, don't expect a meal, expect an experience where each cup of coffee and slice of pizza is served with dedication, expertise, and a warm welcome. Fancy a pizza party? Whether it's a family gathering, a meet-up with friends, or a business meeting, we're here to make it special. Book ahead and let us take care of the rest!",
@@ -14043,6 +14415,7 @@
   },
   {
    "id": "47033",
+   "seasonal": "",
    "kind": "food",
    "name": "The Lookout Beach Cafe & Restaurant",
    "summary": "Really good food prepared with love and presented with style. Breakfast, brunch and lunch, afternoon tea or sunset dinner. Wine, cocktails, or just a mug of tea or a good coffee served in a relaxed and friendly environment. Inside seating with panoramic ocean views and alfresco seating overlooking Elizabeth Castle and the whole of St Aubins Bay.",
@@ -14092,6 +14465,7 @@
   },
   {
    "id": "5624",
+   "seasonal": "",
    "kind": "food",
    "name": "The Lounge at L'Horizon Beach Hotel & Spa",
    "summary": "The Lounge is dedicated to relaxation, whether you are looking for a comfortable space to while away a few hours with a good book and your favourite coffee or the perfect setting for pre-dinner drinks.",
@@ -14137,6 +14511,7 @@
   },
   {
    "id": "41457",
+   "seasonal": "",
    "kind": "food",
    "name": "The Mary Rose Jersey",
    "summary": "Late-license bar in the heart of St Helier, providing all sports and live music.",
@@ -14170,6 +14545,7 @@
   },
   {
    "id": "47969",
+   "seasonal": "",
    "kind": "food",
    "name": "The Melting Pot",
    "summary": "Welcome to the place where dreams come to life and stories mingle among the vibrant colours of the spritz cocktails. Step back to the 1970s at the island’s newest cocktail spritz bar, located in the heart of St. Helier’s Weighbridge Place.",
@@ -14201,6 +14577,7 @@
   },
   {
    "id": "21863",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Moorings Hotel",
    "summary": "Situated in the heart of Gorey Pier on the east coast of Jersey, The Moorings is a year-round hotspot and Jersey's first and only Mr & Mrs Smith Hotel. With three single rooms, and 11 double rooms, The Moorings offers exceptional views of Gorey Harbour and the Castle behind. The a la carte breakfast is popular with locals and staying guests.",
@@ -14238,6 +14615,7 @@
   },
   {
    "id": "17042",
+   "seasonal": "",
    "kind": "food",
    "name": "The Moorings Restaurant",
    "summary": "Welcoming guests since 1851, The Moorings is a local institution at the heart of the most recognisable location in Jersey, Gorey Pier. Following fresh investment in 2021, the restaurant is a firm favourite amongst locals and visitors.",
@@ -14285,6 +14663,7 @@
   },
   {
    "id": "55215",
+   "seasonal": "",
    "kind": "food",
    "name": "The Mulcaster",
    "summary": "The Mulcaster brings the traditional city pub into the 21st century, blending timeless tradition with modern flair. Enjoy cask ales, fine wines, and vibrant cocktails, alongside a menu of traditional classics with a contemporary twist. Whether you're here for a drink or a bite, every visit promises something memorable.",
@@ -14323,6 +14702,7 @@
   },
   {
    "id": "71532",
+   "seasonal": "",
    "kind": "food",
    "name": "The Old Court House Inn",
    "summary": "We’re passionate about great food with a range of dining options available to suit everyone. The Westward pub houses two charming bar areas, one of which is made from the original tender to the famous Westward ship. Here you can relax and unwind with classic pub dishes, washed down with a pint of delicious, locally-brewed ale.",
@@ -14367,6 +14747,7 @@
   },
   {
    "id": "3743",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Old Court House Inn",
    "summary": "With a history dating back to the 15th Century, this stunning and traditional pub with rooms combines old-world charm with modern facilities. We also offer two characterful bar areas, a relaxed restaurant and ten gorgeous, boutique bedrooms.",
@@ -14406,6 +14787,7 @@
   },
   {
    "id": "71537",
+   "seasonal": "",
    "kind": "food",
    "name": "The Old Smugglers Inn",
    "summary": "One of the islands outstanding traditional pub eateries found nestled in the beautiful Ouaisné Bay. Popular with locals and visitors to the island offering a superb selection of real ales, ciders and wines to accompany our delicious menu of pub fare. Beautiful scenery and fantastic wildlife walks; there is always a warm welcome awaiting.",
@@ -14452,6 +14834,7 @@
   },
   {
    "id": "78811",
+   "seasonal": "",
    "kind": "food",
    "name": "The Old Vic at Beresford House",
    "summary": "A characterful free house in the heart of St Helier, serving great food and quality drinks in a warm, relaxed setting. Part of Beresford House, The Old Vic offers a welcoming spot for a casual meal, a perfectly poured pint or cocktails with friends.",
@@ -14496,6 +14879,7 @@
   },
   {
    "id": "7219",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Palms Campsite",
    "summary": "A small, family run, friendly site in beautiful surroundings which accepts motorhomes, campervans, caravans or tents. We do not have hire tents. Our Oasis Café is also open all day for delicious food and drinks. So sit back and relax, or enjoy exploring our beautiful island. The choice is yours.",
@@ -14532,6 +14916,7 @@
   },
   {
    "id": "5294",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Panorama",
    "summary": "Boasting some of the finest sea views in Jersey., wake up and enjoy a full breakfast from our extended menu, with each dish individually cooked to order. To end the day, choose from a selection of bars and restaurants within easy walking distance, many of which offer the best in fresh Jersey produce, from both land and sea.",
@@ -14564,6 +14949,7 @@
   },
   {
    "id": "22468",
+   "seasonal": "Serving fresh seasonal flavours in a relaxed and welcoming space.",
    "kind": "food",
    "name": "The Pavilion",
    "summary": "Set in the heart of St. Helier and offering laidback drinking and dining. Serving fresh seasonal flavours in a relaxed and welcoming space. Cosy up inside or go al fresco when the sun is shining and enjoy our seasonal brunch menu, light bites or sharing plates with great coffee, juices and delicious cocktails.",
@@ -14609,6 +14995,7 @@
   },
   {
    "id": "73336",
+   "seasonal": "",
    "kind": "food",
    "name": "The Peirson",
    "summary": "A cosy pub and restaurant nestled in the corner of Royal Square in St. Helier, The Peirson is named after Major Francis Peirson, who fell during the 1781 Battle of Jersey. Steeped in local history, the venue features subtle historical touches, including musket ball marks still visible in its exterior walls, believed to date back to the battle.",
@@ -14645,6 +15032,7 @@
   },
   {
    "id": "6557",
+   "seasonal": "",
    "kind": "food",
    "name": "The Pembroke",
    "summary": "A warm Jersey welcome, great food and good times, just moments from the coast and Royal Jersey Golf Course in Grouville. The Pembroke is a relaxed, friendly pub and restaurant in a fantastic location, making it a great place to stop for lunch, enjoy a family meal, meet friends for a drink or settle in for an evening out.",
@@ -14698,6 +15086,7 @@
   },
   {
    "id": "6553",
+   "seasonal": "",
    "kind": "food",
    "name": "The Poplars Tea Room",
    "summary": "We’ve been delighting visitors for years. We’ve been up and baking since 1984 and are renowned for our great, simple home cooking. A family run tea room serving homemade snacks, light lunches and afternoon teas.",
@@ -14738,6 +15127,7 @@
   },
   {
    "id": "71562",
+   "seasonal": "",
    "kind": "food",
    "name": "The Portelet Inn",
    "summary": "Jersey's premier family pub, The Portelet Inn is a 16th century inn with real olde-worlde charm. Grab a table in the loft or the alfresco seating for sweeping views out to sea overlooking Portelet Bay. Cosy up in The Granite Bar with its real fireplace, low beams and comfy armchairs whilst sampling a wide range of cask ales, lagers and wines.",
@@ -14783,6 +15173,7 @@
   },
   {
    "id": "22306",
+   "seasonal": "",
    "kind": "food",
    "name": "The Porter's Store",
    "summary": "Serving eclectic cocktails inspired by the stories, characters and inner workings of a bygone era within the hotelier world. A strictly OFF DUTY destination for after work drinks, nightcaps and everything in between. Behind closed doors you’ll find the secrets of The Porter’s Store.",
@@ -14815,6 +15206,7 @@
   },
   {
    "id": "2965",
+   "seasonal": "",
    "kind": "food",
    "name": "The Post Horn",
    "summary": "A warm welcome awaits. Traditional furnishings and cosy corners with a real fire always roaring in the colder months and a fantastic private function room upstairs complete with its own bar. Play pub games whilst enjoying your favourite tipple from the terrific range of beers and lagers that are on offer.",
@@ -14857,6 +15249,7 @@
   },
   {
    "id": "47491",
+   "seasonal": "",
    "kind": "food",
    "name": "The Potato Shack Cafe",
    "summary": "The café at the entrance to Woodlands Farm, a working dairy farm in the heart of Jersey. Serving local food with exciting twists, homemade cakes and Monmouth coffee in a beautiful granite building with plenty of outdoor seating.",
@@ -14894,6 +15287,7 @@
   },
   {
    "id": "5185",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Prince of Wales Guest House",
    "summary": "A family-run guest house overlooking the beach at Greve de Lecq on Jersey's north coast, includes a fabulous restaurant and bar serving seafood from the bay. Known for its beautiful surroundings, informal simplicity and down to earth prices, the team have worked tirelessly to build up the reputation they have today.",
@@ -14931,6 +15325,7 @@
   },
   {
    "id": "71548",
+   "seasonal": "",
    "kind": "food",
    "name": "The Priory Inn",
    "summary": "Situated on the north coast, The Priory Inn is one of Jersey’s oldest inns and is just five minutes’ walk from the historic ‘Devil’s Hole’. This country pub with its open log fire and original granite features oozes rural charm and rustic character.",
@@ -14975,6 +15370,7 @@
   },
   {
    "id": "5087",
+   "seasonal": "It's about celebrating local and seasonal produce and presenting it in an uncluttered yet appetizing way.",
    "kind": "food",
    "name": "The Restaurant at Longueville Manor",
    "summary": "Longueville Manor's food, revolves around the very best of local produce as well as the abundant harvest from its own Victorian kitchen garden. Executive Chef Andrew Baird's style of food is all about simplicity and flavour. It's about celebrating local and seasonal produce and presenting it in an uncluttered yet appetizing way.",
@@ -15013,6 +15409,7 @@
   },
   {
    "id": "55377",
+   "seasonal": "",
    "kind": "food",
    "name": "The Rigatoni",
    "summary": "Nestled in the heart of St Helier, The Rigatoni offers a contemporary twist on classic Italian dining. Our charming al fresco setting brings a slice of the Mediterranean to your table, perfect for any occasion. Indulge in a menu that celebrates the vibrant flavors of Italy, featuring everything from tantalizing starters to artisanal pizzas + pasta.",
@@ -15051,6 +15448,7 @@
   },
   {
    "id": "71546",
+   "seasonal": "",
    "kind": "food",
    "name": "The Royal",
    "summary": "Situated in the heart of St. Martin’s Village and frequented by locals and visitors. Everyone receives a warm welcome; as the saying goes ‘you enter as a stranger, but only once’. In its heyday as a coaching inn, The Royal was a lot smaller than it is today; it now has a large lounge and diner with spacious outside dining area.",
@@ -15093,6 +15491,7 @@
   },
   {
    "id": "6537",
+   "seasonal": "",
    "kind": "food",
    "name": "The Royal Channel Islands Yacht Club",
    "summary": "The sixth oldest Royal Yacht Club in the world, it was granted the designation Royal by Queen Victoria in 1862. Today, its clubroom and restaurant proudly reflects the colours of their ensign and burgee.",
@@ -15129,6 +15528,7 @@
   },
   {
    "id": "2202",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Royal Yacht Hotel & Spa",
    "summary": "Contemporary interiors blend cosmopolitan style with subtle nautical influences throughout the hotel. Discover a collection of distinctive restaurants and bars, unwind in the award-winning spa, and experience the vibrant atmosphere that has made The Royal Yacht one of St Helier's most iconic destinations.",
@@ -15170,6 +15570,7 @@
   },
   {
    "id": "2977",
+   "seasonal": "",
    "kind": "food",
    "name": "The Rozel Pub & Dining",
    "summary": "Traditional country pub, just a two minute stroll from the picturesque Rozel Bay and one of the busiest and best in Jersey. The home cooked traditional style food is superb, the local beer is cold and the service friendly and welcoming.",
@@ -15215,6 +15616,7 @@
   },
   {
    "id": "7182",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Savoy Hotel",
    "summary": "Stylish boutique hotel located at a short distance from the town centre. Famed for its popular Jazz Bar and the largest gin collection in the Channel Islands. The Savoy provides guests with a restaurant that serves locally-sourced food, a sunny courtyard with pool, a quirky pop-up cinema, a modern gym and parking.",
@@ -15253,6 +15655,7 @@
   },
   {
    "id": "6615",
+   "seasonal": "",
    "kind": "food",
    "name": "The Seymour Pub & Restaurant",
    "summary": "A traditional, good old fashioned Jersey pub offering a warm welcome and great grub. One of the best located pubs in the island , with excellent views across to Seymour Tower and beyond. Ample outdoor seating across from the beach, where you can enjoy a plate of fresh oysters with a glass of bubbly and excellent customer service.",
@@ -15298,6 +15701,7 @@
   },
   {
    "id": "2381",
+   "seasonal": "",
    "kind": "food",
    "name": "The Shed",
    "summary": "Our Breakwater days may be behind us, but the journey’s far from over. We’ve rebranded, relocated, and are beyond excited to welcome you to our brand new coastal hangout — The Shed. Tucked just beside St. Catherine’s Bunker, The Shed is your new go-to spot for laid-back island vibes, fresh sea air, and a menu that’s had a little glow-up.",
@@ -15338,6 +15742,7 @@
   },
   {
    "id": "53609",
+   "seasonal": "",
    "kind": "stay",
    "name": "The Shells | Jersey Marina Floating Pods",
    "summary": "New for 2025 - Book now!\nExperience The Shells; beautifully crafted, one bedroom floating pods in St. Helier Marina - the perfect place for couples or families seeking a quirky, eco-friendly getaway!",
@@ -15376,6 +15781,7 @@
   },
   {
    "id": "71554",
+   "seasonal": "",
    "kind": "food",
    "name": "The Sir George Carteret",
    "summary": "Traditional yet wacky, a place to gather your friends for a good old catch up or celebration. The lively mix and match of colours and designs flow through the spacious interior – or head outside to our sun drenched patio at the rear of the building to enjoy your favourite tipples and meals.",
@@ -15415,6 +15821,7 @@
   },
   {
    "id": "71520",
+   "seasonal": "",
    "kind": "food",
    "name": "The Square",
    "summary": "Fronting both Liberation Square and Weighbridge Place in the heart of historic St. Helier, The Square is a chic, industrial-styled space offering eating, drinking and live entertainment all under one roof. You’ll find fresh seafood, delicious steaks and succulent barbeque, with each of our dishes created from the finest, locally-source ingredients.",
@@ -15460,6 +15867,7 @@
   },
   {
    "id": "62938",
+   "seasonal": "",
    "kind": "food",
    "name": "The Sundown",
    "summary": "We bring you a diverse lineup of talented artists and bands from various genres with great food and drink. Come join us at The Sundown and sample something a little different. Our venue offers an unparalleled experience with live music performances, a sophisticated cocktail bar, and a restaurant that serves delectable global dishes.",
@@ -15500,6 +15908,7 @@
   },
   {
    "id": "71560",
+   "seasonal": "",
    "kind": "food",
    "name": "The Tenby",
    "summary": "Somewhere to refresh and recharge, taking in the constant ebb and flow of harbour life as it overlooks the harbour in the picturesque village of St. Aubin. The bright interior is warm and inviting, with stunning turquoises, greens and blues in florals through to geometric designs in an eclectic mix guaranteed to lift the spirits.",
@@ -15542,6 +15951,7 @@
   },
   {
    "id": "5630",
+   "seasonal": "",
    "kind": "food",
    "name": "The Terrace at Grand Jersey Hotel & Spa",
    "summary": "With unparalleled views across the majestic sweep of St Aubin’s Bay, The Terrace at Grand Jersey is a sun swept space with style and a unique place to relax and feel refreshed. The spacious area is perfect for entertaining or simply chilling out - we're sure you'll feel comfortable from the moment you step foot on The Terrace.",
@@ -15582,6 +15992,7 @@
   },
   {
    "id": "5627",
+   "seasonal": "",
    "kind": "food",
    "name": "The Terrace at L'Horizon Beach Hotel & Spa",
    "summary": "With spectacular views of St. Brelade’s Bay, our main Terrace offers an unrivalled al fresco dining experience in Jersey. Fitted with a retractable roof with integrated lighting and heating, The Terrace allows for comfortable outdoor dining in any climate, against a backdrop of the ocean waves.",
@@ -15626,6 +16037,7 @@
   },
   {
    "id": "64311",
+   "seasonal": "",
    "kind": "food",
    "name": "The Terrace at the Ommaroo Hotel",
    "summary": "We’re delighted to welcome both guests and non-residents to enjoy our beautiful Ommaroo Terrace. Located at the front of the hotel, this beautiful space, with spectacular views of the Havre des Pas bay, is open to guests and non-residents daily from 11:00am – 6:00pm.",
@@ -15670,6 +16082,7 @@
   },
   {
    "id": "6591",
+   "seasonal": "",
    "kind": "food",
    "name": "The Tipsy",
    "summary": "Come and join us in our large spacious restaurant, where we serve great food, quality drinks and amazing customer service. We have an al fresco seating area and a large bar area for those wanting to 'drop in' for a drink or two.",
@@ -15712,6 +16125,7 @@
   },
   {
    "id": "37979",
+   "seasonal": "",
    "kind": "food",
    "name": "The Trafalgar Inn",
    "summary": "A proper pub serving up the perfect cocktail of exceptional drinks, beers and ales, friendly staff, outstanding live music, the most extensive selection of televised sport and merrymaking. The result is something special, a pub for everyone with real character. Probably the best pub in Jersey…",
@@ -15747,6 +16161,7 @@
   },
   {
    "id": "55699",
+   "seasonal": "",
    "kind": "food",
    "name": "The Ugly Oyster Seafood Bar",
    "summary": "Welcome to The Ugly Oyster Seafood Bar, a local business based in the beautiful Grève de Lecq, where the sea inspires everything we do. As both farmers and producers, we bring you the freshest, sustainably sourced seafood. A destination for delicious food and great wine by the beach served with passion and dedication to quality.",
@@ -15791,6 +16206,7 @@
   },
   {
    "id": "6588",
+   "seasonal": "",
    "kind": "food",
    "name": "The Vic in The Valley",
    "summary": "A favourite amongst the locals. Famous for its good quality and great value food. Whether you are keeping warm during the Autumn and Winter or relaxing outside on the terrace during the Spring and Summer, this is the perfect place to relax.",
@@ -15834,6 +16250,7 @@
   },
   {
    "id": "5647",
+   "seasonal": "",
    "kind": "food",
    "name": "The Vineyard Café at La Mare Wine Estate",
    "summary": "Come and enjoy beautiful food amongst the natural beauty of Jersey's only vineyard. The Vineyard Café overlooks breathtaking vineyards and offers delicious food from 10.30am - 4.30pm seven days a week. They serve breakfasts, brunches, lunches and afternoon teas and glasses of the wine, cider and spirits produced at the estate.",
@@ -15882,6 +16299,7 @@
   },
   {
    "id": "17223",
+   "seasonal": "",
    "kind": "food",
    "name": "The Watchmaker",
    "summary": "Getting its name from the original use of the 18th Century building, The Watchmaker is an intimate and cosy wine, Champagne and charcuterie bar located in the heart of St. Helier.",
@@ -15923,6 +16341,7 @@
   },
   {
    "id": "5646",
+   "seasonal": "",
    "kind": "food",
    "name": "The Waterfront Bar & Terrace",
    "summary": "A chic venue with a cosmopolitan atmosphere, The Waterfront Bar & Terrace offer premium views of Elizabeth Castle, the marina and St. Aubin's Bay with a cosy yet stylish ambience. Whether you are after a freshly made cocktail, an easy bar snack or to relax after a working day, this is the perfect backdrop for catching up with friends or colleagues.",
@@ -15962,6 +16381,7 @@
   },
   {
    "id": "5643",
+   "seasonal": "",
    "kind": "food",
    "name": "The Waterfront Restaurant at Radisson Blu",
    "summary": "A chic venue with a cosmopolitan atmosphere. The Executive Chef serves up a bold menu for food lovers, including local dishes and fresh and quirky daily specials, such as the Jersey Crab Burger. Sit back and enjoy your time at The Waterfront Restaurant.",
@@ -16009,6 +16429,7 @@
   },
   {
    "id": "5538",
+   "seasonal": "",
    "kind": "food",
    "name": "The Watersplash Beach Bar & Diner",
    "summary": "Come and join us for a cool drink or a delicious meal, and enjoy the magnificent views over St. Ouen's Bay from the terrace of our iconic beach bar. For more than 50 years 'The Splash' has been the home of surfing on the island - this is reflected in the relaxed atmosphere and menu that truly offers something for everyone.",
@@ -16061,6 +16482,7 @@
   },
   {
    "id": "35266",
+   "seasonal": "",
    "kind": "food",
    "name": "The Windmill by Jersey Kitchen",
    "summary": "Run by acclaimed Jersey Kitchen, this stylish “posh café” is a local favourite. Enjoy elegant décor and a modern menu with fresh local produce, homemade cakes and pastries, plus one of the island’s best fry-ups. Fully licensed with excellent house wine, it’s a must-visit, with weekly-changing specials.",
@@ -16109,6 +16531,7 @@
   },
   {
    "id": "13954",
+   "seasonal": "",
    "kind": "food",
    "name": "The Yard",
    "summary": "The Yard is a neighbourhood coffee bar and eatery. Our food is creative, thoughtful and honest and our dishes are centred around the changing seasons. We believe beautiful food is born of beautiful produce. We work closely with our local farmers, growers, artisans and suppliers to bring the very best to each dish and drink we serve.",
@@ -16155,6 +16578,7 @@
   },
   {
    "id": "6590",
+   "seasonal": "",
    "kind": "food",
    "name": "Timmy's Hard Rocque Cafe",
    "summary": "Located on the Harbour at La Rocque, with amazing views and wildlife on show. The kiosk serves up quality beach food at a good price. Bacon rolls, burgers, fish finger rolls, sandwiches, tea, coffee, cakes and ice creams - we have it all.",
@@ -16198,6 +16622,7 @@
   },
   {
    "id": "71528",
+   "seasonal": "",
    "kind": "food",
    "name": "Trinity Arms",
    "summary": "Enjoy reassuring country pub classics, seafood and steaks from the Plancha grill and fantastic Sunday roasts paired with our selection of award-winning beers. With the addition of outside booths you can now enjoy long chilled evenings in the garden. For those colder nights, take a seat around the built in fire pit.",
@@ -16245,6 +16670,7 @@
   },
   {
    "id": "71591",
+   "seasonal": "",
    "kind": "food",
    "name": "TWENTY SEVEN David Place",
    "summary": "Offering a contemporary bistro-style dining environment in which to sample the choice menu with a variety of great value dishes. Offering modern British cuisine with a Jersey twist, Head Chef Rob Scott and his team produce dishes that delight the eye. Located at the Best Western Royal Hotel.",
@@ -16282,6 +16708,7 @@
   },
   {
    "id": "51084",
+   "seasonal": "",
    "kind": "stay",
    "name": "Undercliff Beachside Villa",
    "summary": "The picturesque Bouley Bay makes for the ideal setting for this spacious holiday Villa. Undercliff is a high-spec, detached accommodation offering three double/twin bedrooms, two bathrooms, two terraces, direct shared pool and beach access which is complimented by access to the cliff path network nearby.",
@@ -16317,6 +16744,7 @@
   },
   {
    "id": "2781",
+   "seasonal": "",
    "kind": "stay",
    "name": "Undercliff Guest House",
    "summary": "A self-catering guest house that offer a variety of stylish, modern rooms with doubles, twins and four junior suites, each with its own kitchen. We also have two, three bedroom villas, both with great views, a two bedroom sea view apartment and a one bedroom country view apartment, all with large balconies.",
@@ -16352,6 +16780,7 @@
   },
   {
    "id": "45141",
+   "seasonal": "",
    "kind": "food",
    "name": "Uno",
    "summary": "Serving everything from breakfast, sandwiches, snacks, specials and desserts.",
@@ -16390,6 +16819,7 @@
   },
   {
    "id": "6467",
+   "seasonal": "",
    "kind": "stay",
    "name": "Uplands Apartments",
    "summary": "Offering individual self-catering units in an apartment only complex of twelve, owned and operated by the long established Morvan Hotels Group. Situated in an elevated location within walking distance of the centre of St. Helier it also provides easy access to the countryside for relaxing country walks.",
@@ -16423,6 +16853,7 @@
   },
   {
    "id": "5967",
+   "seasonal": "",
    "kind": "stay",
    "name": "Vallambrosa Annexe",
    "summary": "This beautiful 1 bedroom cottage is attached to the owners' property but is entirely self contained and benefits from its own secure, sunny patio. It is located in a quiet country location in a small hamlet of 6 houses.",
@@ -16456,6 +16887,7 @@
   },
   {
    "id": "63019",
+   "seasonal": "",
    "kind": "food",
    "name": "Veranda",
    "summary": "Come and enjoy the simple things in life in our cozy village atmosphere. We offer homemade pasta, sourdough & baked goods, nice coffee and cocktails.",
@@ -16498,6 +16930,7 @@
   },
   {
    "id": "3896",
+   "seasonal": "",
    "kind": "stay",
    "name": "Villa Nova Guest House",
    "summary": "This warm and welcoming family run guest house is next to the beautiful Howard Davis Park and offers a selection of single, double or twin rooms as well as larger family rooms. All bedrooms are en suite with TV, Wi-Fi, tea and coffee facilities and hairdryers.",
@@ -16531,6 +16964,7 @@
   },
   {
    "id": "6486",
+   "seasonal": "",
    "kind": "stay",
    "name": "Village Cottage Gorey",
    "summary": "The beautiful Gorey Village is the setting for this basic one or two bedroom family cottage. The well kept and expansive gardens are a definite feature at this venue. There is a picnic table in the garden, ideal for breakfast on a sunny day.",
@@ -16564,6 +16998,7 @@
   },
   {
    "id": "6587",
+   "seasonal": "",
    "kind": "food",
    "name": "Vinifera",
    "summary": "Vinifera offers the perfect blend of taste and design. Attention to detail is the keyword and has been applied to everything, from the choice of coffee being served, the expansive variety of wines on sale and the perfectly executed, sophisticated surroundings.",
@@ -16600,6 +17035,7 @@
   },
   {
    "id": "71595",
+   "seasonal": "",
    "kind": "food",
    "name": "Voyager and Tides at the Somerville",
    "summary": "Step back into the splendour and excitement of the Victorian era in the newly refurbished Tides Restaurant and Voyager Curiosity Lounge Bar at the Somerville Hotel in St. Aubin. One of Jersey's best ranked restaurants since 1881.",
@@ -16644,6 +17080,7 @@
   },
   {
    "id": "27636",
+   "seasonal": "",
    "kind": "stay",
    "name": "Water's Edge Apartments",
    "summary": "The Water's Edge apartments at Bouley Bay have 2 bedrooms and enjoy partial sea views from both the double master bedroom suite and the living room balconies.",
@@ -16676,6 +17113,7 @@
   },
   {
    "id": "7594",
+   "seasonal": "",
    "kind": "stay",
    "name": "Waters Edge Chalets",
    "summary": "A family run business with a 5-star location, nestled between the cliffs of Bouley Bay with its quaint harbour and views to the distant French Coast. It is the ideal place to escape the day to day routine, with sea views of Bouley Bay and direct beach access.",
@@ -16708,6 +17146,7 @@
   },
   {
    "id": "5819",
+   "seasonal": "",
    "kind": "stay",
    "name": "Westhill Country Hotel",
    "summary": "The Westhill Country Hotel is a family run hotel, set in five acres of beautifully landscaped gardens on the outskirts of St. Helier. The relaxed, informal atmosphere proves popular with all our guests, many of whom return. We offer guest entertainment, two outdoor heated swimming pools, hot tub, pool bar, a kids pool and play area.",
@@ -16749,6 +17188,7 @@
   },
   {
    "id": "71522",
+   "seasonal": "",
    "kind": "food",
    "name": "White Horse Beach Bar & Eatery",
    "summary": "A smart but eclectic beach bar and eatery with separate drinking and dining areas, both with fantastic al fresco spaces and spectacular views over the bay. The décor has been designed to create a relaxed, beach bar atmosphere with fire stoves for cooler evenings and reclaimed timber providing a cosy atmosphere throughout.",
@@ -16791,6 +17231,7 @@
   },
   {
    "id": "39693",
+   "seasonal": "",
    "kind": "food",
    "name": "Wholly Ground Café",
    "summary": "We are a vibrant coffee shop serving fresh local coffee, other hot and cold drinks, a tempting variety of cakes and pastries and a small lunch menu. At Wholly Ground, we pride ourselves on using Jersey products and suppliers where possible.",
@@ -16830,6 +17271,7 @@
   },
   {
    "id": "5544",
+   "seasonal": "",
    "kind": "food",
    "name": "Yogolicious",
    "summary": "We are Jersey's only frozen yoghurt bar, the largest selection of ice cream and so much more … Bubble waffles, Bubble tea, Milkshakes, Juices & Smoothies, Polish specialities ….\nWhatever tickles your fancy, we have it for you! Come by today and discover all the deliciousness that awaits you at Yogolicious.",
@@ -16871,6 +17313,7 @@
   },
   {
    "id": "71609",
+   "seasonal": "",
    "kind": "food",
    "name": "Zephyr",
    "summary": "Cafe Zephyr is a relaxed dining space in the heart of St Helier and a hub of Jersey’s social scene. With a vibrant terrace and a lively atmosphere, it’s ideal for everything from a quick bite to relaxed dining, as well as a popular spot for late night drinks.",
