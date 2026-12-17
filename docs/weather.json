@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T18:16:18.071439+00:00",
+ "lastUpdated": "2026-12-17T22:42:41.100611+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "9.8°C",
-  "issued": "17:30",
+  "temp": "10.1°C",
+  "issued": "21:25",
   "date": "17 December 2026"
  },
  "days": [
@@ -13,7 +13,7 @@
    "summary": "Sunny periods and the chance of the odd shower.",
    "morningDescripiton": "Sunny periods and the chance of the odd shower.",
    "afternoonDescripiton": "Sunny periods, becoming cloudier by dusk.",
-   "nightDescripiton": "Cloudy. Patchy rain possible this evening, persistent and heavy around midnight, clearing to showers by dawn.",
+   "nightDescripiton": "Cloudy. Patchy rain possible, then persistent and heavy rain after midnight, clearing to showers by dawn.",
    "rainProbMorning": "20",
    "rainProbAfternoon": "15",
    "rainProbEvening": "100",
@@ -291,8 +291,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
-   "issued": "Issued at 14:42 UTC Thursday 17 December 2026",
-   "message": "S wind F7 with gusts to 45kt expected soon.",
+   "issued": "Issued at 20:42 UTC Thursday 17 December 2026",
+   "message": "S wind F7 with gusts to 45kt imminent.",
    "impacts": [
     "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
