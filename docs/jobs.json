@@ -1,29 +1,185 @@
 {
  "success": true,
- "lastUpdated": "2026-12-16T23:28:00.008209+00:00",
+ "lastUpdated": "2026-12-17T11:45:08.551322+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 232,
+ "totalCount": 245,
  "categories": {
   "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 10,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 44,
-  "Building & Construction": 23,
+  "Banking, Finance Legal & Insurance": 46,
+  "Building & Construction": 24,
   "Creative, Crafts & Textiles": 2,
   "Domestic & Security": 13,
   "Education & Childcare": 4,
-  "Engineering, Manufacturing & Motor Trades": 7,
-  "Hair, Beauty & Fitness": 6,
-  "Health & Social Care": 41,
-  "Hospitality & Catering": 35,
+  "Engineering, Manufacturing & Motor Trades": 8,
+  "Hair, Beauty & Fitness": 7,
+  "Health & Social Care": 46,
+  "Hospitality & Catering": 37,
   "IT & Communication": 8,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 20,
+  "Retail, Sales, Warehouse & Fulfilment": 21,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 4
  },
  "jobs": [
+  {
+   "jobId": "150746",
+   "title": "Commis Chef Pastry",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150746",
+   "description": "Our kitchen is looking for an ambitious and enthusiastic individual to become a part of our kitchen team.\nDuties will include developing, implementing, and delivering recipes. Daily preparation of food and ensuring the kitchen is kept hygienically clean.\nOur Chef de Partie will have a passion for preparing and cooking great quality food, have a good working knowledge of the principles of HAACP and be able to maintain an excellent standard of food preparation. You will possess excellent time and people management skills, have the ability to supervise and train others. Be able to work under pressure, be highly motivated, adaptable, flexible and ready to\nlearn.\nExperience: A minimum of 1 year within a similar size operation, ideally within a pastry section.\nWork permit / Visa holders will not be considered for permanent positions.\nStart date March 2027"
+  },
+  {
+   "jobId": "150745",
+   "title": "Chef de Partie",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150745",
+   "description": "Our kitchen is looking for an ambitious and enthusiastic individual to become a part of our kitchen team.\nDuties will include developing, implementing, and delivering recipes. Daily preparation of food and ensuring the kitchen is kept hygienically clean.\nOur Chef de Partie will have a passion for preparing and cooking great quality food, have a good working knowledge of the principles of HAACP and be able to maintain an excellent standard of food preparation. You will possess excellent time and people management skills, have the ability to supervise and train others. Be able to work under pressure, be highly motivated, adaptable, flexible and ready to learn.\nExperience: A minimum of 2 yrs within a similar size operation.\nWork Permit / visa applicants will not be considered for permanent positions.\nThis would be to start at the beginning of February 2027."
+  },
+  {
+   "jobId": "150744",
+   "title": "Experienced Multiskilled Operatives",
+   "employer": "Construction 4 Less",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150744",
+   "description": "Experienced Multi skilled operative required to start in January 2027\nFineLine Construction is expanding, we are looking for experienced multiskilled operatives to join our growing team.\nMust have:\n- General knowledge and experience within the construction industry\n- Minimum of 5 years jersey residency\n- Must have own Transport\n- Must have own tools\n- Must be reliable, hardworking and able to within a team\nWhat we offer:\n- Great rates of pay\n- Paid annual holidays\n- Paid Public holidays\n- Company Uniform\n- Annual performance-based bonuses\n- Overtime opportunities\nTo apply please call Ross Belchamber on 07797 756666 or email rb@finelineconstruction.je"
+  },
+  {
+   "jobId": "150743",
+   "title": "20 Hour Supervisor",
+   "employer": "Peacocks",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": ", Part time",
+   "hours": "Part time",
+   "salary": "£14.09 p/h",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150743",
+   "description": "20 hour supervisor, for evenings and weekends 3:15-7:15pm Monday to Friday, 2:30-6£0pm Staurdays, Sunday 9:45-1615pm every other week.Must be over 18 as the role requires cashing up. Duties include running the store in the managers absence coaching and leading the team. supporting the manager with all tasks.\nExperince in similar role required.\nOvertime avaialable"
+  },
+  {
+   "jobId": "150742",
+   "title": "Front of House Receptionist & Sales",
+   "employer": "Strive",
+   "category": "Hair, Beauty & Fitness",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150742",
+   "description": "We’re looking for an experienced Front of House Receptionist with sales experience to join our team.\nThe ideal candidate will be confident, professional, and approachable, with excellent communication skills and a passion for delivering outstanding customer service. You’ll be the first point of contact for our members and visitors, so a friendly and proactive attitude is essential.\nThis role also requires someone who is comfortable promoting our services and memberships, ensuring every guest receives a warm welcome and a positive experience from the moment they arrive.\nGet in touch today!"
+  },
+  {
+   "jobId": "150741",
+   "title": "Workshop Controller",
+   "employer": "Trust Ford Jersey",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150741",
+   "description": "We share an ambition to be recognised as the benchmark in all of our operations.\nAt TrustFord we keep on growing. From selling electric vehicles in ever greater numbers, to providing more mobile servicing and growing our commercial and fleet vehicles, we’re offering and delivering more choice to our customers every day. Becoming a more diverse and inclusive business will also be vital to our success, but what won’t change is the buzz we get from working in a fast-paced environment that’s 100% customer-focused."
+  },
+  {
+   "jobId": "150740",
+   "title": "Occupational Health Nurse Adviser",
+   "employer": "WorkHealth(Channel Islands) Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150740",
+   "description": "Opportunity to deliver high-quality occupational health support to organisations and employees across the Channel Islands.\nThe role:\n• management referrals and complex case management;\n• health surveillance programmes;\n• safety-critical medicals and fitness-for-work assessments;\n• pre-employment and employment health checks;\n• workplace health promotion and wellbeing initiatives;\n• clear, practical advice to employers and employees;\n• have previous occupational health experience across our core services;\n• have sound clinical judgement; and\n• have strong report-writing.\nNurse applicants must hold current registration with the Nursing and Midwifery Council. Registration on Part 3 of the NMC Register as a Specialist Community Public Health Nurse in Occupational Health, or an appropriate postgraduate specialist qualification in occupational health, is"
+  },
+  {
+   "jobId": "150739",
+   "title": "Senior Accounts Officer - Finance",
+   "employer": "JTC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150739",
+   "description": "To assist the Associate Director/Manager and team with operational tasks. This is an excellent position for an individual which wants to take the next step in their development and has worked within an internal finance role previously and has had experience working with accounting packages and excel, delivering a high-quality output.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3089?c=jtcgroup"
+  },
+  {
+   "jobId": "150738",
+   "title": "Support Worker",
+   "employer": "Tranquil Home Care Ltd",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150738",
+   "description": "An enthusiastic and dedicated support worker is required to join our team\nRole involves working in the community supporting individuals to pursue their interests enabling them to live fulfilling and meaningful lives\nA genuine desire to help other is essential\n25 hours per week\nUse of company cars\nFor an informal chat about the role please give us a call."
+  },
+  {
+   "jobId": "150737",
+   "title": "Head of Fundraising and Supporter Engagement",
+   "employer": "Jersey Hospice Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150737",
+   "description": "Jersey Hospice Care is seeking an experienced and inspiring fundraising leader to join our team as Head of Fundraising and Supporter Engagement, on a full-time, permanent basis. You will be an experienced fundraising leader with a proven track record of generating income, developing successful teams and delivering strategic growth.\nThis role provides strategic leadership across individual giving, trusts and foundations, community fundraising, lottery, events and legacy giving. You'll lead a talented team, develop innovative fundraising approaches and build exceptional supporter experiences that grow sustainable income and long-term relationships.\nAs a member of the Senior Leadership Team, you'll help shape organisational strategy and play a key role in ensuring Hospice remains ambitious, financially resilient and responsive to the needs of our Island community."
+  },
+  {
+   "jobId": "150736",
+   "title": "Out of Hours Community Clinician",
+   "employer": "The Care Hub Jersey Ltd",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150736",
+   "description": "Experienced Nurse or Specialist Paramedic (Days and Out-of-Hours)\nHelp us build a brand-new community care service across Jersey! We need an experienced, autonomous clinician to deliver assessment, symptom management, and reassurance to patients at home across day, evening, night, and weekend shifts.\nWhat we need:\n• Active NMC (Nurse) or HCPC (Specialist Paramedic) registration\n• Proven clinical experience (essential to help shape this new service)\n• Availability for day and out-of-hours shifts\n• Full valid driving licence\nWhat we offer:\n• Competitive pay and emplyment package + unsocial hours rates\n• Flexible rota patterns\n• Full lone-working support and clinical backup\nApply today with your CV or message us for an informal chat.\nAnne.mcconomy@carehub.je"
+  },
+  {
+   "jobId": "150735",
+   "title": "Commercial Manager",
+   "employer": "Normans Ltd",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150735",
+   "description": "The Commercial Manager will lead the commercial operation at Normans, Jersey, driving sales growth, improving margins and maximising profitability. Responsibilities include managing purchasing, supplier negotiations, pricing, rebates, stock levels and product availability.\nWorking closely with Sales, Finance and the wider management team, the role will identify new business opportunities, develop customer relationships, support key quotations and deliver promotional activities.\nA key requirement is understanding Jersey’s trading environment, including imports, customs procedures, GST, freight and associated costs.\nThe ideal candidate will have proven commercial, purchasing or sales management experience, strong negotiation skills and the ability to analyse performance, improve profitability and lead commercial development.\nBased at Five Oaks, Jersey, the role"
+  },
+  {
+   "jobId": "150734",
+   "title": "Receptionist / Treatment Co-ordinator",
+   "employer": "The Jersey Orthodontic Centre",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-17",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150734",
+   "description": "The Jersey Orthodontic Centre is looking for a full-time receptionist for the Practice hours, on average 32.5 hours per week. The candidate should possess good communication and personable skills, organised and capable with details for patient management and Team support. Previous experience within a clinical environment is beneficial. This position is shared with a part-time receptionist who works three days a week.\nIf the applicant has a dental nursing background the role shall include part-time responsibilities and the salary will be adjusted accordingly. We are an integrative team and hope the new joiner will find the role as satisfying and rewarding in the delivery of excellent service and a team player."
+  },
   {
    "jobId": "150733",
    "title": "Cinema Manager",
@@ -1294,7 +1450,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150624",
-   "description": "This role plays an important part in ensuring the smooth day-to-day operation of the JFSC. By coordinating office services, supporting meetings and events, maintaining essential resources and facilitating business travel, the role enables colleagues to focus on delivering the JFSC's objectives while maintaining a high standard of service for stakeholders and visitors. The candidate will deliver the following outcomes:\n• Meetings and other events are organised and facilitated efficiently and smoothly, enabling coloration and engagement.\n• Meeting rooms are consistently stocked with the supplies required to support business activities, with stock levels monitored and replenished in a timely manner.\n• Office access records are accurate and up to date, supporting security and effective office management.\nFor a full job description, please visit the JFSC website"
+   "description": ""
   },
   {
    "jobId": "150623",
@@ -1534,7 +1690,7 @@
    "salary": "£22.46 p/h",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150598",
-   "description": "Are you a passionate and qualified Chef looking for a better work life balance? If you are keen to be part of a company that is driven by quality and high standards, Barchester is the place to be!\nYour Benefits and Rewards\n• Working days and alternate weekends only, across 4/5 days a week\n• ‘Rewarding Excellence’ bonus where you will be financially rewarded up to £500* for a Good or Outstanding CQC inspection\n• Unlimited access to our ‘Refer a Friend’ scheme, earning up to £250 per referral\nAre you\n• A personable and warm approach with a genuine interest in the wellbeing of residents\n• Hold City and Guilds/NVQ/SVQ or equivalent\n• Experience in leading, motivating and inspiring a team\n• Manage the budget for all catering requirements of the home\n• Menu development, tailoring around residents to ensure we deliver person-centred hospitality"
+   "description": ""
   },
   {
    "jobId": "150597",
@@ -1546,7 +1702,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150597",
-   "description": "We are looking for a Finance Assistant to join our friendly and busy Finance team at Woodside Logistics Jersey Head Office.\nThis is a varied, hands-on role and a great opportunity for someone looking to develop their career in finance. Previous accounts or office experience would be beneficial, but you do not need to be fully experienced in all areas of the role as training and support will be provided.\nThe main attributes we are seeking in the successful candidate is a positive attitude, good attention to detail, a willingness to learn and the ability to work successfully as part of our team.\nPlease email for full job description."
+   "description": ""
   },
   {
    "jobId": "150596",
@@ -1558,7 +1714,7 @@
    "salary": "£15.07 p/h",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150596",
-   "description": "Greet passengers and provide friendly, professional assistance throughout their journey.\nAssist passengers with check-in procedures, luggage handling, and boarding processes.\nHandle inquiries and provide accurate information regarding flight schedules, baggage policies, and other relevant details.\nEnsure compliance with airline and airport regulations, including security and safety protocols.\nCollaborate with colleagues and stakeholders to maintain efficient and smooth operations.\nResolve passenger concerns and complaints in a timely and effective manner, demonstrating empathy and understanding.\nPerform administrative tasks, including data entry, documentation, and reporting as required."
+   "description": ""
   },
   {
    "jobId": "150595",
@@ -1570,7 +1726,7 @@
    "salary": "£15.23 p/h",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150595",
-   "description": "Safely and efficiently load and unload baggage, cargo, and mail from aircraft.\nMarshal aircraft to and from gates, ensuring safe and precise positioning.\nOperate ground service equipment, such as tugs, belt loaders, and baggage carts, in a safe and responsible manner.\nPerform aircraft servicing tasks, including cabin cleaning, lavatory servicing, and water replenishment.\nAdhere to all safety and security procedures, including aircraft marshalling signals and hazardous material handling guidelines.\nProvide exceptional customer service to passengers and airline partners."
+   "description": ""
   },
   {
    "jobId": "150594",
@@ -1582,7 +1738,7 @@
    "salary": "£15.00 p/h",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150594",
-   "description": "Trainee Site Manager | Innovate, Jersey\nStart ASAP | Competitive hourly rate plus quarterly profit share\nInnovate is an established, local business with over 10 years’ experience in carpentry and construction. We’re a friendly, growing team that loves to innovate, design and build.\nYou’ll learn how to run a site alongside experienced colleagues, helping coordinate trades and deliveries, track progress and keep the site safe and organised. You’ll take on more responsibility as you gain experience.\nWe’re looking for someone motivated to learn, who takes initiative and works well in a team. You’ll need good spoken and written English and strong communication skills to give clear updates and flag issues early.\nTo apply, send us your CV and tell us why you’re interested and when you can start."
+   "description": ""
   },
   {
    "jobId": "150593",
@@ -1630,7 +1786,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150590",
-   "description": "A vacancy has arisen in our friendly, busy Café for a kitchen porter to assist with daily food preparation and cooking.\nPrevious experience is essential. Additional training will be available.\nHours are between 8am to 5pm Monday to Saturday with a day off mid-week. There are occasional requirements to work on a Sunday in the run up to Christmas.\nWe offer an out-of-town setting with free parking and staff discounts throughout the Garden Centre.\nApplicants MUST be in Jersey and hold a valid Social Security card with andquot;Entitledandquot; or andquot;Entitled to Workandquot; status to work in Jersey.\nPlease apply by email to: recruitmentatlequesnes@hotmail.com attaching an up-to-date C.V."
+   "description": ""
   },
   {
    "jobId": "150589",
@@ -1642,7 +1798,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150589",
-   "description": "Vacancy available in our friendly, busy Cafe.\nDuties will include serving customers and using the till.\nWorking times are 9am to 5pm Monday to Saturday with a day off mid-week, with some flexibility required to help cover holiday absences etc.\nExperience would be beneficial but training will be provided.\nWe offer an out-of-town setting with free parking and staff discounts throughout the Garden Centre.\nApplicants MUST be in Jersey and already hold a valid Social Security card with andquot;Entitledandquot; or andquot;Entitled to Workandquot; status in Jersey.\nPlease apply by email to: recruitmentatlequesnes@hotmail.com enclosing an up to date C.V."
+   "description": ""
   },
   {
    "jobId": "150586",
@@ -1654,7 +1810,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150586",
-   "description": "CI Homecare are looking for a Health Care Assistant to join the team on a Zero-Hour basis, to be responsible for providing a service for people that require all ranges of support and care in the community.\nGeneral Responsibilities;-\nWork as part of a care team to provide high-quality care to our clients, in-line with the highest regulatory standards.\nPersonal development and continued learning towards a fuller understanding and fulfilment of excellent standards of care.\nPersonal Care Responsibilities;-\nTo support our clients and carry out personal care tasks as specified within the Care Plan(s) in order that the tasks are carried out to enhance and support the independence of the Service User.\nDomestic Responsibilities;-\nCarry out domestic tasks within the Service User's home.\nParticipate in any audit cycle relating to domestic tasks."
+   "description": ""
   },
   {
    "jobId": "150585",
@@ -1666,7 +1822,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150585",
-   "description": "CI Homecare are looking for a Health Care Assistant to join the team and be responsible for providing high-quality care to Service Users, in-line with the highest regulatory standards.\nQualifications;-\nRQF Level 3 Medication Unit is required for Health Care Assistants looking to undertake medication administration tasks - full support with training will be given\nPersonal Characteristics;-\nCaring, kind and friendly.\nWilling to be hands-on with Service Users.\nWilling to do personal care tasks (washing, toileting, etc.).\nAble to follow instructions and procedures.\nAble to work in a team but use their own initiative.\nFlexible and reliable.\nIntegrity.\nPaid holiday allowance / employee benefits"
+   "description": ""
   },
   {
    "jobId": "150580",
@@ -1918,7 +2074,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-29",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150539",
-   "description": "Trainee Dental Nurse\nColomberie Clinic is looking for an enthusiastic trainee dental nurse to join our friendly, busy practice.\nNo previous dental experience is needed, training and support will be provided. We’re looking for someone reliable, caring and well organised, with a positive attitude and a willingness to learn.\nYou’ll learn to assist our dentists, prepare treatment rooms, maintain infection control standards and help patients feel comfortable throughout their visits.\nThis is a great opportunity to start a career in dentistry. Good communication, attention to detail and commitment to your training are essential."
+   "description": ""
   },
   {
    "jobId": "150538",
@@ -1930,7 +2086,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-29",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150538",
-   "description": "Qualified Dental Nurse\nColomberie Clinic in St Helier is looking for a qualified dental nurse to join our friendly, busy practice.\nWe’re looking for someone caring, reliable and well organised, who enjoys teamwork and helping patients feel comfortable and supported.\nYou’ll work alongside our dentists across a varied range of treatments, including general dentistry, cosmetic dentistry and implants, with opportunities to develop your skills.\nIf you take pride in your work and bring a positive, professional attitude, we’d love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150529",
@@ -2386,7 +2542,7 @@
    "salary": "£18.00 p/h",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150423",
-   "description": "Purpose of Role:\nProvide compassionate home care that helps individuals maintain their independence, dignity, and quality of life. Often working independently, you deliver person-centred care shaped by each individual's assessed needs and preferences. You need empathy, professionalism, strong communication, and a calm manner while representing Trinity247Care in Jersey.\nKey Responsibilities:\nDeliver safe, respectful, person-centred care that honours each individual's choices and promotes dignity and independence. You may be the only regular visitor an individual sees. Promptly spot and report changes, concerns, or risks to your line manager, and ask for guidance whenever needed to protect their safety and wellbeing.\nMust be entitled/ entitled to work."
+   "description": ""
   },
   {
    "jobId": "150417",
@@ -2398,7 +2554,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150417",
-   "description": "Older Adults Support Worker – Make a Real Difference!\nLooking for a rewarding career where your kindness can brighten someone's day?\nJoin Lifeline Care, one of Jersey's growing care providers, and become part of a friendly, supportive team making a genuine difference to older adults in our community!\nWe're looking for compassionate, enthusiastic and reliable Support Workers to help older adults remain happy, safe and independent in their own homes.\nWhat we offer:\nCompetitive rates of pay\nFlexible working opportunities\nComprehensive training and ongoing support\nCareer progression and professional development\nA welcoming and supportive management team\nMeaningful and rewarding work\nExperience is desirable but not essential – a caring nature and positive attitude matter most!\nApply today and help make someone's day that little bit brighter!"
+   "description": ""
   },
   {
    "jobId": "150416",
@@ -2410,7 +2566,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150416",
-   "description": "Looking for a rewarding career where every day brings something different?\nJoin Lifeline Care, one of Jersey’s growing care providers, and become part of a passionate, supportive team making a genuine difference to people's lives!\nWe're looking for a compassionate, enthusiastic and reliable Female Mental Health Support Worker to support individuals with complex mental health needs, helping them build confidence, independence and achieve their personal goals.\nWhat we offer:\nCompetitive rates of pay\nComprehensive training and ongoing support\nCareer progression and professional development\nA welcoming, supportive management team\nMeaningful, rewarding work\nExperience is desirable but not essential – your attitude and willingness to learn matter most!\nFemale applicants required due to specific individual care needs.\nApply today and start making a difference"
+   "description": ""
   },
   {
    "jobId": "150415",
@@ -2422,7 +2578,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150415",
-   "description": "Looking for a rewarding career where every day brings something different?\nJoin Lifeline Care, one of Jersey’s growing care providers, and become part of a passionate, supportive team making a genuine difference to people's lives!\nWe're looking for a compassionate, enthusiastic and reliable Male Mental Health Support Worker to support individuals with complex mental health needs, helping them build confidence, independence and achieve their personal goals.\nWhat we offer:\nCompetitive rates of pay\nComprehensive training and ongoing support\nCareer progression and professional development\nA welcoming, supportive management team\nMeaningful, rewarding work\nExperience is desirable but not essential – your attitude and willingness to learn matter most!\nMale applicants required due to specific individual care needs.\nApply today and start making a difference!"
+   "description": ""
   },
   {
    "jobId": "150414",
@@ -2590,7 +2746,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150368",
-   "description": "Are you an inspiring Store Manager looking for your next challenge? Join Vision Express, part of the global EssilorLuxottica group, and lead a team delivering exceptional customer experiences while working with leading brands including Ray-Ban, Meta, Oakley, Prada and Nuance.\nWhat You’ll Do\n• Lead, coach and develop a high-performing retail team\n• Deliver outstanding customer service and create memorable experiences\n• Drive store performance, sales growth and key business objectives\n• Support the delivery of eye care services using the latest optical technology\n• Ensure your store is operationally excellent, compliant and customer focused\nEarn More at Vision Express\nAs a Store Manager, you'll benefit from a competitive bonus scheme that rewards strong store performance. Your leadership has a direct impact on results, customer experience and earnings."
+   "description": ""
   },
   {
    "jobId": "150364",
@@ -2602,7 +2758,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150364",
-   "description": "Finance Administrator - Join our team! Support our Jersey and Guernsey offices with high-quality financial administration, accounting and reporting. You'll process supplier invoices and payments, reconcile statements, assist with credit control, resolve client queries and maintain accurate payment records. You'll also support finance projects and help improve internal processes. We're looking for someone with five years' finance administration experience, excellent attention to detail and strong communication and organisational skills. You'll be confident using Microsoft Office, resolving accounting queries and working both independently and as part of a team. If you're proactive, flexible and committed to high-quality client service, we'd love to hear from you. Bring your initiative and problem-solving skills to a role supporting both offices. Join our team now!"
+   "description": ""
   },
   {
    "jobId": "150363",
@@ -2614,7 +2770,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150363",
-   "description": "Tax Manager (UK Taxes) - Join our growing tax team! Manage a diverse client portfolio, deliver UK tax compliance and advisory services, liaise with HMRC and support team development and business growth. We welcome applications at Assistant Manager, Manager and Senior Manager level, with excellent opportunities for career progression. Ideally, you will have five years' relevant experience and a relevant professional qualification: ATT/CTA qualified or part-qualified candidates are particularly welcome. UK private client, inheritance tax, trust, property structure or corporate tax experience is sought after. Less experienced applicants are also welcome. Bring strong communication, organisation and problem-solving skills, attention to detail and a proactive approach to client service. Take the next step in your tax career and help shape the future of a growing team."
+   "description": ""
   },
   {
    "jobId": "150359",
@@ -2626,7 +2782,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150359",
-   "description": "We are seeking an experienced Sous Chef for a busy restaurant. You will assist the Head Chef in all daily kitchen operations, supervising junior staff, managing inventory, and ensuring high-quality food preparation. You will enforce strict food hygiene standards and run the kitchen in the Head Chef's absence.\nEssential Requirements: Proven experience as a Sous Chef or Senior Chef de Partie. A valid Food Hygiene Certificate is mandatory.\nMust provide verifiable references from previous employers. Fluent spoken and written English is essential. Strong leadership and teamwork skills required."
+   "description": ""
   },
   {
    "jobId": "150357",
