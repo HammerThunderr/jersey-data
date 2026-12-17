@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T11:45:16.160071+00:00",
+ "lastUpdated": "2026-12-17T19:06:40.774043+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 63,
+ "totalCount": 64,
  "jobs": [
+  {
+   "id": "1381393555",
+   "title": "English Teacher - Grainville",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2026-12-17",
+   "url": "https://careers.gov.je/job/English-Teacher-Grainville/1381393555/"
+  },
   {
    "id": "1381370455",
    "title": "Teacher - SEMH - Fixed Term",
