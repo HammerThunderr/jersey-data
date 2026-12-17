@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T11:52:27.039909+00:00",
+ "lastUpdated": "2026-12-17T18:36:18.018687+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -61,20 +61,6 @@
    "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
   },
   {
-   "title": "Emergency Activity - St.Saviour - La Grande Route de St Martin - GHA",
-   "parish": null,
-   "road": "St.Saviour",
-   "where": "La Grande Route de St Martin - GHA",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "traffic": "Stop/Go (1 Man) Between AM and PM Peaks",
-   "promoter": "GoJ Civil Works",
-   "contractor": "GoJ Civil Works",
-   "description": "Loose kerb and sink hole along footpath and carriageway."
-  },
-  {
    "title": "St. Helier - Christmas Battle of Flowers Parade,",
    "parish": "St Helier",
    "road": "Christmas Battle of Flowers Parade,",
@@ -86,7 +72,7 @@
    "traffic": "Road Closure After PM Peak",
    "promoter": "The Jersey Battle of Flowers (Events) Limited",
    "contractor": "N/A",
-   "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade."
+   "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade. Access to property will be maintained. For access to the Harbour and Waterfront will be vie the eastbound slip, please follow Ferry Diversion signage."
   },
   {
    "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
