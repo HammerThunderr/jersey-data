@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T23:41:02.719403+00:00",
+ "lastUpdated": "2026-12-18T11:26:43.948035+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 64,
+ "totalCount": 65,
  "jobs": [
+  {
+   "id": "1381540255",
+   "title": "Consultant ENT",
+   "department": "Health and Care Jersey",
+   "area": "ENT",
+   "posted": "2026-12-18",
+   "url": "https://careers.gov.je/job/Consultant-ENT/1381540255/"
+  },
+  {
+   "id": "1369272255",
+   "title": "Housekeeping Assistant ZH",
+   "department": "Health and Care Jersey",
+   "area": "Housekeeping Services",
+   "posted": "2026-12-18",
+   "url": "https://careers.gov.je/job/Housekeeping-Assistant-ZH/1369272255/"
+  },
   {
    "id": "1381393555",
    "title": "English Teacher - Grainville",
@@ -508,14 +524,6 @@
    "area": "Lighthouse and The Bay",
    "posted": "2026-11-20",
    "url": "https://careers.gov.je/job/Teacher-SEMH/1377774455/"
-  },
-  {
-   "id": "1369272255",
-   "title": "Housekeeping Assistant ZH",
-   "department": "Health and Care Jersey",
-   "area": "Housekeeping Services",
-   "posted": "2026-11-19",
-   "url": "https://careers.gov.je/job/Housekeeping-Assistant-ZH/1369272255/"
   }
  ]
 }

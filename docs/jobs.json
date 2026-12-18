@@ -1,29 +1,221 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T23:40:54.972289+00:00",
+ "lastUpdated": "2026-12-18T11:26:36.171974+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 225,
+ "totalCount": 241,
  "categories": {
-  "Agriculture & Fisheries": 7,
+  "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 3,
   "Banking, Finance Legal & Insurance": 43,
-  "Building & Construction": 24,
+  "Building & Construction": 26,
   "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 13,
+  "Domestic & Security": 14,
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 8,
-  "Hair, Beauty & Fitness": 7,
-  "Health & Social Care": 37,
-  "Hospitality & Catering": 35,
-  "IT & Communication": 8,
+  "Hair, Beauty & Fitness": 10,
+  "Health & Social Care": 42,
+  "Hospitality & Catering": 37,
+  "IT & Communication": 9,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 21,
+  "Retail, Sales, Warehouse & Fulfilment": 22,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150762",
+   "title": "Customer Services & Commercial Account Executive",
+   "employer": "ATF Fuels",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150762",
+   "description": "The Customer Services and Commercial Account Executive will be part of a fast-paced team and will play a key role in managing and developing relationships across both commercial and domestic customer bases. The role will involve managing commercial accounts, identifying and generating new business opportunities, while also being heavily involved in the day-to-day management and support of domestic customer services.\nActing as a key point of contact for commercial customers across all areas of the business, including ATF Energy, the role will also take an active responsibility for supporting and managing domestic customer enquiries, requests and account administration across both businesses, ensuring a consistent and high standard of customer service.\nFull Job Description: https://atf.je/%f0%9f%93%a2-were-hiring/"
+  },
+  {
+   "jobId": "150761",
+   "title": "Office Coordinator",
+   "employer": "Freeda (Free from Domestic Abuse)",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "£16.30 p/h",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150761",
+   "description": "The role will provide day-to-day administration and coordination support to ourCounselling and Education services, including keeping referrals, appointments and records organised and provide a calm, sensitive point of contact for clients affected by domestic abuse.\nThe role requires sound judgement with clients who may be distressed or at risk. It supports service data,reporting and provides for ensuring office presence when the Manager is absent and/or when sessions require additional presence.\nThe Manager will agree the weekly work pattern and priorities, taking account of counselling schedules and safeguarding cover. Priorities are counselling administration and client contact, data management and reporting, and support for education as required.\nFor full details and how to apply visit https://freeda.pinpointhq.com/"
+  },
+  {
+   "jobId": "150760",
+   "title": "L1 Service Desk Analyst",
+   "employer": "Carey Olsen",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150760",
+   "description": "Build your technology career with Carey Olsen, providing first-line IT support across our offices.\nYou’ll resolve everyday issues, support colleagues and develop your technical skills with training provided.\nYou’ll log and manage service requests, troubleshoot software, PCs, printers and mobile devices, and keep users updated. You’ll escalate complex issues to Level 2 support and help maintain IT guidance and records.\nYou’ll bring a customer service mindset, clear communication and an interest in technology. Knowledge of Windows and Microsoft Office is an advantage.\nThis office-based role, is a full-time role (37.5 hour per week) and includes occasional paid out-of-hours work.\nBenefits include 25 days’ holiday, discretionary bonus, private medical insurance, permanent health insurance and life assurance.\nApply today to join our Service Desk team."
+  },
+  {
+   "jobId": "150759",
+   "title": "Production Supervisor",
+   "employer": "Caprica Cultivation Co Ltd",
+   "category": "Agriculture & Fisheries",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150759",
+   "description": "Responsible for all activities undertaken within the GMP facility in order to produce high quality medicinal cannabis to specification, optimising resources and facilities to meet the batch manufacturing targets."
+  },
+  {
+   "jobId": "150758",
+   "title": "Plumber / Bathroom Fitter",
+   "employer": "DB Malorey Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150758",
+   "description": "We're hiring!\nMalorey Eco Plumbing and Heating is looking for a Plumber / Bathroom Fitter to join the team.\nHere’s what you get:\n? Competitive salary\n? Paid bank holidays\n? Training provided\n? A long-term, secure role\nIf you take pride in your work and want steady jobs with a trusted local company, we’d love to hear from you.\nClick apply now to get in contact!"
+  },
+  {
+   "jobId": "150757",
+   "title": "Pharmacy Supervisor",
+   "employer": "Channel Island co-op Society",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150757",
+   "description": "Provide proactive frontline customer service in the retail area of the pharmacy\nRespond to queries and offer advice relating to the supply/availability and sale of over the counter medicines of a routine pharmaceutical and/or health nature and knowing when to refer a customer to the responsible Pharmacist.\nApply basic knowledge relevant to their role, with an awareness and understanding of a broad range of relevant work procedures and practices. Ensuring all duties to be carried out in accordance with the business' standard operating procedures.\nMaintaining up to date knowledge of medicines and minor ailments by reading product information and training resources.\nAssist with sale of over the counter medicines, handling cash/cards and account payments in an appropriate manner whilst also operating the till and cashing up each day.\nPlus other duties as needed.."
+  },
+  {
+   "jobId": "150756",
+   "title": "Pharmacist",
+   "employer": "Channel Island co-op Society",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150756",
+   "description": "We're looking for an enthusiastic Pharmacist to join our warm and friendly team in Jersey. We have a genuine, patient orientated approach to our care and we pride ourselves on striving for excellence in all that we do for our patients and community.\nDispensing of medicines, appliances and medical devices as per Code of Ethics.\nIn addition to dispensing drugs, treatments and providing advice, you need to ensure treatments are compatible, liaise with doctors and supervise pharmacy assistants and dispensers, as well as numerous other ad hoc tasks.\nProviding information and advice regarding drug interactions, side effects, dosage and proper medication storage.\nProviding specialised services to help patients manage conditions.\nAdvising patients and selling appropriate OTC medicines.\nAdvising and counselling in treatment of minor ailments\nOther duties as required..."
+  },
+  {
+   "jobId": "150755",
+   "title": "Pharmacy Technician",
+   "employer": "Channel Island co-op Society",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150755",
+   "description": "Support the Pharmacist Manager and Pharmacist to ensure that the pharmacy operates according to all appropriate standards and regulations.\nNo two days are ever entirely the same, but your daily duties include:\nTo assist and coordinate daily dispensary operations, in conjunction with the Pharmacist Manager\nEffectively execute excellent customer service\nDispensing of medicines, appliances and other medical devices as per Code of Ethics.\nOrdering pharmaceutical supplies, medical supplies and drugs, maintaining stock and storing in a correct an appropriate manner.\nMaintaining records such as pharmacy files, patient medication records and registries of controlled drugs.\nMeet all legal compliance and maintain due diligence – General Pharmaceutical Council standards and health and safety.\nDemonstrate to The Society Aims and Value and the Management Charter and more..."
+  },
+  {
+   "jobId": "150754",
+   "title": "Pharmacy Dispenser",
+   "employer": "Channel Island co-op Society",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150754",
+   "description": "To support the Pharmacist Manager and Pharmacist to ensure that the pharmacies operate according to all appropriate standards and regulations.\nNo two days are ever entirely the same, but your daily duties include:\nTo assist in daily dispensary and pharmacy store operations\nEffectively execute excellent customer service\nDispensing of medicines, appliances and other medical devices as per Code of Ethics.\nOrdering pharmaceutical supplies, medical supplies and drugs, maintaining stock and storing in a correct an appropriate manner.\nMaintaining records such as pharmacy files, patient medication records and registries of controlled drugs.\nMeet all legal compliance and maintain due diligence – General Pharmaceutical Council standards and health and safety.\nDemonstrate to The Society Aims and Value and the Management Charter\nPlus other duties as required..."
+  },
+  {
+   "jobId": "150753",
+   "title": "Sales and Duty Manager",
+   "employer": "Fitness First Jersey Ltd.",
+   "category": "Hair, Beauty & Fitness",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150753",
+   "description": "We’re looking for a passionate and driven Sales and Duty Manager\nKey Responsibilities\nLead and motivate the team to achieve sales targets\nExceptional customer service. Manage daily club operations including health and safety\nopening/closing. local marketing initiatives and outreach to grow membership numbers. Provide tours\nand inductions to potential new members. Assist in the supervision and training of team members to\nensure a smooth and efficient sales process is followed. Take full responsibility for the club when\nacting as Duty Manager.\nRequirements\nProven experience in a fitness leisure or retail sales management role\nConfident communicator with strong people and leadership skills. Results-driven with a passion for\nhealth fitness and member engagement. Skills with reporting and understanding data and conversion.\nOrganised reliable and proactive with excellent problem-solving skill"
+  },
+  {
+   "jobId": "150752",
+   "title": "Personal Trainer & Fitness Experience Team member",
+   "employer": "Fitness First Jersey Ltd.",
+   "category": "Hair, Beauty & Fitness",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150752",
+   "description": "We are keen to hear from you if you are looking to start or continue your Personal Training business. At Fitness First we offer the chance to be employed part-time for 10 hours a week as a Fitness Experience team member. And outside of your employed hours, operate a Personal Training business with the use of our clubs and fitness first members.\nWhat you'll be doing....\nImproving the health of our members.\nProviding an excellent member and personal training experience.\nEnsuring a clean, safe and functional gym.\nTeaching FF studio and gym products.\nMust have a REPs L3 PT qualification.\nYou’ll be an entrepreneurial boss braced with agile thinking.\nAbility to teach classes to a high standard.\nBe approachable, friendly and engaging.\nWeekly 1-to-1 business support with your Fitness Manager\nInitial 4 weeks rent free\n9-month sliding rental scale\nMinimum 2 weeks rent free"
+  },
+  {
+   "jobId": "150751",
+   "title": "Domestic - Le Petit Bosquet",
+   "employer": "LV Group",
+   "category": "Domestic & Security",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£14.64 p/h",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150751",
+   "description": "Le Petit Bosquet Nursing and Residential Home is looking for a Domestic to join the team and undertake cleaning duties relating to the provision of high-quality hygiene and cleanliness. The Domestic will undertake routine cleaning duties of the home not limited to vacuuming, mopping, dusting, washing dishes and utensils etc.\nKey Responsibilities include:-\n- Complete routine cleaning tasks in assigned areas\n- Maintain care of residents' personal effects\n- Maintain bedroom and bathroom cleanliness, treating residents with courtesy and respect\n- Sort and wash all household linen and residents' personal clothing in a timely manner\nFor more information about this role, and/or to apply, please follow the link to our Careers page below:-\nhttps://lvcaregroup.pinpointhq.com/en/postings/7ee4e6bb-43d0-4f3e-a125-52f49b3dadbd"
+  },
+  {
+   "jobId": "150750",
+   "title": "Fitness Experience Team Member",
+   "employer": "Fitness First Jersey Ltd.",
+   "category": "Hair, Beauty & Fitness",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150750",
+   "description": "We are looking for a motivated individual to join our Front of House team at Fitness First.\nYour role will include greeting members as they arrive into the club, answering any queries they may have, face to face or over the phone, arranging class bookings, engaging with new members including show around tours and assistance with enrolment.\nExperience in a customer service environment with a keen interest in fitness would be an advantage however full training will be given. Level 2 Fitness Instructor Qualification required and ability and compassion for taking classes (with support and training)\nThis is a permanent position, working on a shift rota basis, including weekends. In return we offer a\ncompetitive salary and a warm and welcoming team."
+  },
+  {
+   "jobId": "150749",
+   "title": "Cleaning Operatives",
+   "employer": "Complete Facilities Limited",
+   "category": "Building & Construction",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "£15.10 p/h",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150749",
+   "description": "Cleaning Operatives required for local Health Centre. Monday to Friday 6.00pm to 8.30pm"
+  },
+  {
+   "jobId": "150748",
+   "title": "Assistance Leisure Manager",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£33,000 p/a",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150748",
+   "description": "Our renowned Ayush Wellness Spa is looking for a friendly, driven courteous, qualified and experienced individual to join our team.\nYou will be expected to work in conjunction with the Ayurvedic Consultant in achieving the highest standards and to ensure targets are met. You will lead and train the team in maintaining the highest level of professionalism in all aspects of Pool/Spa operations and client relationships.\nYou will be a good communicator, have excellent customer care and sales technique. You will be organised with good time management, be adaptable, flexible, eager to learn and be able to work well in a team.\nExperience:2-3 years working in a similar managerial role in a spa / 4* hotel environment. Working with Pools, Sauna, Steam and the Health and Safety requirements."
+  },
+  {
+   "jobId": "150747",
+   "title": "Commis Chef",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "£13.65 p/h",
+   "posted": "2026-12-18",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150747",
+   "description": "Our kitchen is looking for an ambitious and enthusiastic individual to become part of our kitchen team.\nDuties will include assisting with the daily preparation and cooking of food, supporting senior chefs\nacross the various kitchen sections, learning new recipes and cooking techniques, and ensuring the\nkitchen is kept hygienically clean.\nOur Commis Chef will have a passion for preparing and cooking great quality food, a basic\nunderstanding of the principles of HACCP and the ability to maintain a high standard of food\npreparation and presentation.\nYou will possess good organisational and time management skills, have the ability to follow instructions\nand work effectively as part of a team. You will be able to work under pressure, be highly motivated,\nadaptable, flexible and eager to learn.\nStart date: Mar / April 2027."
+  },
   {
    "jobId": "150746",
    "title": "Commis Chef Pastry",
@@ -790,7 +982,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150682",
-   "description": "3D Events is looking for an enthusiastic, organised Assistant Event Manager to join our team. This entry-level role suits someone starting out in events, or moving across from hospitality, tourism, sport, marketing or customer service.\nSupported by an experienced team, you'll help plan and deliver sporting, community, corporate and charity events across Jersey. You'll work with clients, venues and suppliers, coordinate logistics, support event marketing and be on site on event days. As your confidence grows, you'll take ownership of smaller events.\nTo apply, email your CV and a cover letter to enquiries@3d-events.co.uk by Friday 18 December 2026."
+   "description": ""
   },
   {
    "jobId": "150681",
@@ -1414,7 +1606,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150627",
-   "description": "We are seeking a motivated and flexible Relief Operator to join our Concrete Department. This is a multi-skilled role that provides operational support across our precast concrete factory, ready-mixed concrete plant, mobile plant fleet, and transport operations. The successful candidate will assist in maintaining efficient production and delivery operations, ensuring all work is carried out safely, efficiently, and to the highest quality standards. Due to the varied nature of the role, flexibility and a willingness to work across different areas of the business are essential."
+   "description": ""
   },
   {
    "jobId": "150626",
@@ -1534,7 +1726,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150614",
-   "description": "At BSK, we provide life-changing opportunities through structured education, training, and employment for people with learning disabilities and autistic people. This is an exciting opportunity for a passionate person to help us expand our mission, secure sustainable income, and continue our impact. You’ll play a key role in engaging donors, partners, and the public, helping us grow our programmes and supporting the crew in reaching their potential.\nContract: Permanent. Reports to: Community Engagement Lead.\nDownload the full job description https://bsk.je/careers/community-engagement-coordinator/\nApplicants must be Entitled or Entitled to Work. DBS and 2 references required.\nApply by email to recruitment@bsk.je with a cv and covering email."
+   "description": ""
   },
   {
    "jobId": "150612",
@@ -1570,7 +1762,7 @@
    "salary": "£15.00 p/h",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150610",
-   "description": "Chef de Partie – Savoury Kitchen | Dandy, Jersey\nFull-time, 48 hours per week at £15 per hour.\nStandard shift 4am–1.30pm. January 2027 start.\n31 days’ holiday per year, including time off over Christmas and New Year.\nJoin our savoury kitchen and work alongside our Head Chef to make the sandwiches, salads and seasonal specials we serve across our Jersey shops, including our salt beef Reuben.\nYou’ll run your section, organise prep and make fillings, sauces and salads to a consistent standard. You’ll also help develop specials and keep on top of stock rotation, allergens and kitchen hygiene.\nWe’re looking for an experienced Chef de Partie or a confident Commis Chef ready to step up, with strong prep skills, an eye for detail and the ability to work well in a busy team.\nInterested? Email your CV and a short note about your experience to info@dandycoffeeshop.com."
+   "description": ""
   },
   {
    "jobId": "150609",
@@ -1582,7 +1774,7 @@
    "salary": "£15.19 p/h",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150609",
-   "description": "Join us as a Customer Service Assistant and we’ll train you up from day one so you’re fully ready to speak the language of betting to every customer that walks through the door.\nHappy working in a team or on your own you’ll show pride in your work, making sure the shop always looks the part, and be open to taking on more and more responsibility.\nThere’s a whole pack of benefits. An extra day off on your birthday (on the top of 29 days of holidays plus extra holiday provided with length of service) and subsidized travel. We’ve also got access to a whole load of other discounts so you can save plenty of money on high street favourites, and holiday providers. We are paying overtimes while on annual leave. Annual pay review.\nRate of pay start £15.19 will go up to £16.50 after training when open and closing the shops with overtimes available."
+   "description": ""
   },
   {
    "jobId": "150608",
@@ -1594,7 +1786,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150608",
-   "description": "We are looking for an enthusiastic and detail-oriented Assistant Portfolio Manager to join our Investment Services International team in Jersey.\nThis is an excellent opportunity for someone with experience in investment administration who is looking to develop their career within portfolio management and investment services. Working alongside experienced Portfolio Managers, you will support the management of client investment portfolios while delivering a high standard of service to both internal and external stakeholders.\nSupport the day-to-day management and monitoring of client investment portfolios, including equities, bonds and funds, while assisting with discretionary, advisory and other investment accounts.\nProduce portfolio valuations, performance reports and investment proposals, supporting portfolio rebalancing activities and wider portfolio management"
+   "description": ""
   },
   {
    "jobId": "150607",
@@ -1642,7 +1834,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150604",
-   "description": "Bean Café, Quennevais Parade, St Brelade\nWe’re looking for a reliable, experienced chef or café cook to prepare tasty breakfasts, lunches, early dinners and family favourites for our local regulars, families and tradespeople.\nYou’ll prepare and cook food, keep the kitchen clean and organised, maintain food hygiene standards, and help manage stock, ordering and waste. You’ll take pride in consistent portions, good presentation and the food you serve.\nExperience in a café, pub or similar kitchen is essential. You should be confident working independently, keeping service moving at busy times and working well with others. We’d welcome your ideas for simple specials and improvements to our menu.\nWeekend availability is essential.\nDays: Thursday–Sunday.\nCafé opening hours: 10am–5pm. Working hours, including preparation and closing duties, to be agreed."
+   "description": ""
   },
   {
    "jobId": "150601",
@@ -1666,7 +1858,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150599",
-   "description": "We are currently recruiting for the role of a Qualified Hairstylist.\nThis is a fantastic opportunity for passionate individuals who thrive off working in a fast-paced creative environment, and enjoy delivering excellent customer service. The successful candidate must be highly motivated, punctual, and a positive friendly energy is needed. Must be able to work as part of a team. Please apply in writing including current CV to the Studio Manager Danielle at studio@joelenehill.com."
+   "description": ""
   },
   {
    "jobId": "150593",
@@ -1918,7 +2110,7 @@
    "salary": "£32,425 p/a",
    "posted": "2026-11-29",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150543",
-   "description": "The Highways and Waste Operative holds a pivotal role in both the Highways cleaning/maintenance and the Waste Operating teams at the Parish of St Saviour. This position is central to executing tasks for Highways Cleaning and Maintenance and Waste management, ensuring a clean and secure environment for the community while contributing to the overall efficiency and effectiveness of the Parish's broader objectives while enhancing the quality of life for the community it serves"
+   "description": ""
   },
   {
    "jobId": "150542",
@@ -1954,7 +2146,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150529",
-   "description": "Castle Quay Medical Practice is looking for a motivated, organised and proactive Practice Manager to join our friendly and hardworking team. This is an opportunity for someone with strong leadership, financial management and organisational skills who wishes to make a positive difference to the delivery of patient care. Previous healthcare experience would be desirable but is not essential. We welcome applications from candidates with relevant management experience in other sectors.\nStart date: Ideally 1st March 2027, but negotiable depending on the successful candidate's availability"
+   "description": ""
   },
   {
    "jobId": "150523",
@@ -2110,7 +2302,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150487",
-   "description": "We are looking for an experienced General Practitioner to join our team at Indigo Medical Practice in Jersey.\nThis is an excellent opportunity for a GP who is passionate about delivering high-quality, patient-centred care and would like to become part of a collaborative practice with a personal approach to family medicine. We are particularly interested in hearing from GPs with an interest in women’s health, alongside providing comprehensive general practice care.\nYou will manage a varied clinical caseload, providing care to patients across all stages of life. Your responsibilities will include assessing and managing acute illness and long-term conditions, prescribing, arranging and interpreting investigations, making appropriate referrals, and supporting preventative healthcare and screening.\nTo apply or learn more about the role, email recruitment@hrnow.je"
+   "description": ""
   },
   {
    "jobId": "150484",
@@ -2482,7 +2674,7 @@
    "salary": "£18.78 p/h",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150387",
-   "description": "Are you caring, compassionate, and looking for flexible work that makes a genuine difference?\nWe are looking for enthusiastic day and night care assistants to join our friendly team on a zero-hours basis, providing high-quality care and support to older people living in our care home.\nAbout the Role\nAs a Care Assistant, you will support residents with:\nPersonal care and daily living activities\nSupporting residents to maintain independence\nAssisting with meals and hydration\nParticipating in activities and social events\nEnsuring residents feel safe, valued, and respected\nNo two days are the same, and every shift is an opportunity to make a positive impact on someone's life.\nAt our care home, we believe every resident deserves to live with dignity, respect, and joy. We are proud of the warm, family atmosphere we create for both residents and staff."
+   "description": ""
   },
   {
    "jobId": "150386",
@@ -2494,7 +2686,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150386",
-   "description": "Awabi is a small Pan-Asian restaurant in Jersey, in the Michelin Guide. We’re casual, not a chain, and we care a lot about getting things right. We need someone on the floor who’s good with people and actually enjoys the job. Part-time or full-time, whatever suits you.\nYou’ll get to know the regulars, chat to people naturally rather than off a script, and work with a small team that helps each other out on busy nights.\nWe’re after good spoken English, someone who spots what needs doing without being told, and who’s easy to work with. Experience helps but isn’t essential - attitude counts more.\nTrial shift first, competitive pay, staff meals, and a real path to more responsibility if you’re good.\nSend us a CV and a couple of lines about yourself at hello@awabi.je."
+   "description": ""
   },
   {
    "jobId": "150384",
@@ -2506,7 +2698,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150384",
-   "description": "We’re looking for an experienced restaurant manager who genuinely loves hospitality and wants to help make Awabi the best restaurant in Jersey.\nYou’ll be highly organised, obsessive about detail and a self-confessed clean freak. You dine out yourself, so you know what great service feels like from the guest’s side of the table.\nYou’ll lead from the front, set high standards and hold people to them – doing it right matters more to you than being liked. You’re a doer, not just an ideas person: you build SOPs, make them stick and own the day-to-day running of the restaurant.\nSolid hospitality experience, professionalism and a real feel for the Awabi brand and vision are essential.\nYou must live in Jersey with the correct licence. Overseas applicants: exceptional only.\nSound like you? Send us your CV and a little about yourself."
+   "description": ""
   },
   {
    "jobId": "150373",
@@ -2518,7 +2710,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150373",
-   "description": "What we’re looking for;\nExperience in cleaning is helpful, but we’ll train the right person\nYou’re reliable, on time and take pride in your work\nYou can work on your own and as part of a team\nYou can work in Jersey"
+   "description": ""
   },
   {
    "jobId": "150372",
@@ -2530,7 +2722,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150372",
-   "description": "The role;\nThis job is half driving and half cleaning. You’ll drive our HGV to jobs across Jersey, and once you’re there you’ll work with the team to carry out the cleaning. You’ll also be responsible for keeping the vehicle safe and roadworthy.\nWhat you’ll do;\nDrive the company HGV safely to sites across the island\nDo daily vehicle checks and report any defects\nLoad and unload equipment, supplies and waste\nCarry out cleaning work on site, including general, deep and specialist cleans\nUse cleaning machines such as pressure washers and scrubber dryers (we’ll train you)\nFollow health and safety rules, COSHH guidance and site rules\nKeep the vehicle clean and fill in all paperwork correctly"
+   "description": ""
   },
   {
    "jobId": "150371",
@@ -2542,7 +2734,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150371",
-   "description": "Sonnic Support Solutions is a commercial cleaning company based in Jersey. We clean schools, colleges, retail stores, offices and other sites across the island, and we’ve been doing it for 30 years.\nWhat we’re looking for\nExperience in cleaning is helpful, but we’ll train the right person\nYou’re reliable, on time and take pride in your work\nYou can work on your own and as part of a team\nYou can work in Jersey\nThe role\nWe need a reliable, hardworking cleaner to join our team full-time. You’ll keep the sites you’re given clean, safe and tidy, and you’ll do it to the same standard every day."
+   "description": ""
   },
   {
    "jobId": "150357",
