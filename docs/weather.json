@@ -1,23 +1,23 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T02:00:33.006537+00:00",
+ "lastUpdated": "2026-12-18T07:56:33.732797+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10.2°C",
-  "issued": "00:05",
+  "temp": "8.6°C",
+  "issued": "07:00",
   "date": "18 December 2026"
  },
  "days": [
   {
-   "summary": "Cloudy with persistent rain, heavy at times, clearing to sunny periods and showers by dawn, perhaps with hail.",
-   "morningDescripiton": "Cloudy with persistent rain, heavy at times, clearing to sunny periods and showers by dawn, perhaps with hail.",
+   "summary": "Cloudy with heavy rain at first, soon clearing to sunny periods with showers.",
+   "morningDescripiton": "Cloudy with heavy rain at first, soon clearing to sunny periods with showers.",
    "afternoonDescripiton": "Sunny periods, but with a few showers likely, perhaps with hail.",
    "nightDescripiton": "Soon becoming cloudy with rain, heavy at times, clearing to blustery showers by dawn.",
    "rainProbMorning": "100",
    "rainProbAfternoon": "65",
    "rainProbEvening": "100",
-   "windDescription": "South strong F6, perhaps occasionally F7 with gusts to 45mph, veering west moderate F4 to fresh F5 by dawn.",
+   "windDescription": "West to southwest moderate F4 to fresh F5.",
    "windDirection": "WSW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
@@ -42,7 +42,7 @@
    "rainProbMorning": "65",
    "rainProbAfternoon": "75",
    "rainProbEvening": "75",
-   "windDescription": "Southwest strong F6, backing south.",
+   "windDescription": "Southwest fresh F5 to strong F6, backing south.",
    "windDirection": "SSW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
@@ -291,8 +291,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
-   "issued": "Issued at 20:42 UTC Thursday 17 December 2026",
-   "message": "S wind F7 with gusts to 45kt imminent.",
+   "issued": "Issued at 02:34 UTC Friday 18 December 2026",
+   "message": "S wind F7 with gusts to 45kt continuing.",
    "impacts": [
     "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
