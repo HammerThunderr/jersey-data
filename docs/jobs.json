@@ -1,25 +1,25 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T11:26:36.171974+00:00",
+ "lastUpdated": "2026-12-18T18:59:32.052557+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 241,
+ "totalCount": 224,
  "categories": {
-  "Agriculture & Fisheries": 8,
+  "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 43,
-  "Building & Construction": 26,
-  "Creative, Crafts & Textiles": 2,
-  "Domestic & Security": 14,
+  "Banking, Finance Legal & Insurance": 42,
+  "Building & Construction": 25,
+  "Creative, Crafts & Textiles": 1,
+  "Domestic & Security": 11,
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 8,
-  "Hair, Beauty & Fitness": 10,
-  "Health & Social Care": 42,
-  "Hospitality & Catering": 37,
+  "Hair, Beauty & Fitness": 9,
+  "Health & Social Care": 38,
+  "Hospitality & Catering": 33,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 22,
+  "Retail, Sales, Warehouse & Fulfilment": 21,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -973,18 +973,6 @@
    "description": "At Radisson Hotel Group, we are in search of individuals who go beyond the resume – those with character, skills, talents, and a passion for creating memorable experiences.\nAs a Receptionist you bring an unmatched level of dedication, a focus on delivering exceptional service, and a genuine passion for creating positive guest experiences to our dynamic Front Office Team.\nOur Receptionists love the hustle and bustle of life! It’s not just about check-in and check-out. It’s about everything in-between.\nYou will be our guests’ superhero ensuring all aspects of the guest journey and experience are delivered to the highest level.\nYou will exude patience, empathy and have the personality to host the show.\nAs an integral part of the team, you will work proactively to ensure guest satisfaction and the smooth running of the front office department."
   },
   {
-   "jobId": "150682",
-   "title": "Assistant Event Manager",
-   "employer": "3D Performance",
-   "category": "Creative, Crafts & Textiles",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150682",
-   "description": ""
-  },
-  {
    "jobId": "150681",
    "title": "Delivery Driver",
    "employer": "Domino's",
@@ -1597,18 +1585,6 @@
    "description": "Little Oaks Nursery is looking for a qualified member of staff to provide cover on Tuesday and Wednesday mornings in our Pre School. We are a term time only Nursery. We would also consider an unqualified candidate who is working around school hours.\nThis is a fixed term contract until the end of the Summer Term with the possibility of a permanent contract in September.\nExtra hours may be available to cover sickness, holidays and training."
   },
   {
-   "jobId": "150627",
-   "title": "Relief Operator – Concrete Department",
-   "employer": "Ronez Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150627",
-   "description": ""
-  },
-  {
    "jobId": "150626",
    "title": "Labourer",
    "employer": "Signature Spaces Limited",
@@ -1717,18 +1693,6 @@
    "description": "Nestling Day Care Nursery has an exciting opportunity for a Level 3 Nursery Officer and Level 2 Nursery Assistant to join our dynamic and friendly team. This is an opportunity to further a career in Childcare and Education\nWe offer an excellent working environment in a purpose-built Nursery for 47 children from 3 months to school age.\nWe offer a 4 day working week and extra holidays between Christmas and New Year included in your contract.\nWe offer a full induction programme and an appointed mentor during your probationary period for support and guidance throughout.\nWe offer a competitive salary a retirement pension plan and comprehensive training opportunities, a host of other benefits"
   },
   {
-   "jobId": "150614",
-   "title": "Community Engagement Co-ordinator",
-   "employer": "Beresford Street Kitchen",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150614",
-   "description": ""
-  },
-  {
    "jobId": "150612",
    "title": "Customer Experience Representative",
    "employer": "HSBC Bank",
@@ -1751,42 +1715,6 @@
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150611",
    "description": "The Digital Risk Officer will establish and lead JTC’s digital risk capability, providing independent, second-line oversight of the technology, data and Artificial Intelligence (AI) risks arising from the Group’s Genesis Strategy and wider digital transformation agenda. The role provides independent assurance and challenge alongside their programmes, not in place of them, so that innovation and technology-enabled change are delivered at pace and within a robust risk and control framework appropriate to JTC’s regulated, multi-jurisdictional operating environment.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3037?c=jtcgroup"
-  },
-  {
-   "jobId": "150610",
-   "title": "Chef De Partie",
-   "employer": "Dandy Coffee Shop (Jam & Feather Ltd)",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£15.00 p/h",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150610",
-   "description": ""
-  },
-  {
-   "jobId": "150609",
-   "title": "Customer Service Assistant",
-   "employer": "William Hill",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£15.19 p/h",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150609",
-   "description": ""
-  },
-  {
-   "jobId": "150608",
-   "title": "Assistant Portfolio Manager",
-   "employer": "Standard Bank Offshore",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150608",
-   "description": ""
   },
   {
    "jobId": "150607",
@@ -1825,18 +1753,6 @@
    "description": "Roberts Garages is hiring Customer Assistants to work in any of our Roberts Garages locations.\nAre you passionate about delivering excellent customer service? Join our team as a Customer\nAssistant and help us provide a friendly, efficient, and welcoming experience for every customer.\nKey Responsibilities\n- Be the face of the company, greeting customers with a smile\n- Assist with a wide range of duties\n- Promote brand standards\n- Actively encourage sales\nRequirements\n- Fully flexible to work on a rota basis\n- Willingness to work across different Roberts Garages sites\nBenefits for joining us\nCompetitive Pay\nHealth Cash Plan\nStaff Discount\nLife Insurance\nFuel Discount\nIn-store training and development"
   },
   {
-   "jobId": "150604",
-   "title": "CHEF / EXPERIENCED COOK",
-   "employer": "Fresh Dough Company Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150604",
-   "description": ""
-  },
-  {
    "jobId": "150601",
    "title": "Sous Chef - Full time permanent",
    "employer": "Dolan Hotels",
@@ -1847,18 +1763,6 @@
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150601",
    "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. This is a permanent all year round position. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
-  },
-  {
-   "jobId": "150599",
-   "title": "Qualified Hairstylist",
-   "employer": "Joelene Hill - The Studio",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150599",
-   "description": ""
   },
   {
    "jobId": "150593",
@@ -2101,18 +2005,6 @@
    "description": "To assist with administration duties and activities required to support the successful management and completion of Clients reviews.\nAssist in the review and drafting of client profiles and risk assessments including but not limited to i.e. Post client-on-boarding (120 day), Periodic, Reduced Services and PEP reviews for multiple jurisdictions, ensuring that reviews are conducted and administered in accordance with JTC’s policies and procedures, legal and regulatory obligations, client confidentiality and in accordance with the respective review cycle.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3077?c=jtcgroup"
   },
   {
-   "jobId": "150543",
-   "title": "Highways and Waste Operative",
-   "employer": "Parish of St Saviour",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£32,425 p/a",
-   "posted": "2026-11-29",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150543",
-   "description": ""
-  },
-  {
    "jobId": "150542",
    "title": "Assistant Accounts Officer - Accounts Payable",
    "employer": "JTC",
@@ -2135,18 +2027,6 @@
    "posted": "2026-11-29",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150541",
    "description": "The Lead Infrastructure Engineer is the senior hands-on engineer in JTC's infrastructure team. You will design the solution and then build it yourself. Around half of your week is spent at the keyboard. That means building servers and Azure services, writing Terraform, changing firewalls and VPNs, migrating systems and resolving the problems that have beaten everyone else. The other half is planning and design. You will work out how an acquired business, a legacy application or a new AI workload should land on our platform, and what it will take to get it there.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3097?c=jtcgroup"
-  },
-  {
-   "jobId": "150529",
-   "title": "Practice Manager",
-   "employer": "Castle Quay Medical Practice",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150529",
-   "description": ""
   },
   {
    "jobId": "150523",
@@ -2291,18 +2171,6 @@
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150492",
    "description": "The Jersey Oyster Company is seeking to employ an Assistant Mechanic to assist in our very busy workshop. Duties include, but are not limited to, servicing and repairing of tractors and agricultural machinery, maintaining systems and pumps, servicing and maintaining of shellfish grading machinery. Being able to fabricate parts would be desirable, but not essential."
-  },
-  {
-   "jobId": "150487",
-   "title": "General Medical Practitioner (GP)",
-   "employer": "Indigo Medical Practice",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150487",
-   "description": ""
   },
   {
    "jobId": "150484",
@@ -2663,78 +2531,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150388",
    "description": "As the Senior Infrastructure and Cyber Analyst, you will play a critical role in maintaining and evolving Jersey Post's technology infrastructure and cyber security capabilities. Acting as the technical lead for our hybrid environment across Azure, AWS and on-premise platforms, you will be responsible for ensuring our infrastructure is secure, resilient, high-performing and fit for the future.\nYou'll provide expertise across identity management, server and virtualisation platforms, storage solutions and cloud technologies, while driving improvements in automation, monitoring, disaster recovery and cyber security. Working closely with colleagues across the business, you'll help strengthen our security posture, support our journey towards ISO 27001 certification, and deliver infrastructure services that enable Jersey Post to operate effectively and securely."
-  },
-  {
-   "jobId": "150387",
-   "title": "Bank Day Care and Night Care Assistants",
-   "employer": "Parish of St Helier",
-   "category": "Health & Social Care",
-   "contract": ",",
-   "hours": "",
-   "salary": "£18.78 p/h",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150387",
-   "description": ""
-  },
-  {
-   "jobId": "150386",
-   "title": "Part-time or Full-time Front Of House Staff",
-   "employer": "Awabi",
-   "category": "Hospitality & Catering",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150386",
-   "description": ""
-  },
-  {
-   "jobId": "150384",
-   "title": "Restaurant Manager",
-   "employer": "Awabi",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150384",
-   "description": ""
-  },
-  {
-   "jobId": "150373",
-   "title": "Part-time cover cleaning operative",
-   "employer": "Sonnic Support Solutions Ltd",
-   "category": "Domestic & Security",
-   "contract": "Temporary, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150373",
-   "description": ""
-  },
-  {
-   "jobId": "150372",
-   "title": "Full Time HGV-Driver Cleaning Operative",
-   "employer": "Sonnic Support Solutions Ltd",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150372",
-   "description": ""
-  },
-  {
-   "jobId": "150371",
-   "title": "Full Time Cleaning Operative",
-   "employer": "Sonnic Support Solutions Ltd",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-20",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150371",
-   "description": ""
   },
   {
    "jobId": "150357",
