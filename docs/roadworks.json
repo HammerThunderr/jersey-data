@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-17T22:59:52.424578+00:00",
+ "lastUpdated": "2026-12-18T11:33:45.286674+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -33,20 +33,6 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
-   "parish": "St Clement",
-   "road": "La Greve d`Azette",
-   "where": "Between Green Road and Plat Douet Road",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-11-23",
-   "end": "2026-12-22",
-   "traffic": "Portable Signals All Day",
-   "promoter": "Private Individual",
-   "contractor": "Brenwal",
-   "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
-  },
-  {
    "title": "St.Lawrence - La Grande Route de St Laurent - Between La Verte Rue and La Rue de Bas",
    "parish": "St Lawrence",
    "road": "La Grande Route de St Laurent",
@@ -59,6 +45,20 @@
    "promoter": "Jersey Water",
    "contractor": "Jayen",
    "description": "Temporary traffic lights will be in operation to allow Jersey Water to replace a high Risk water main. Expect delays, especially at peak times."
+  },
+  {
+   "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
+   "parish": "St Clement",
+   "road": "La Greve d`Azette",
+   "where": "Between Green Road and Plat Douet Road",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-11-23",
+   "end": "2026-12-22",
+   "traffic": "Portable Signals All Day",
+   "promoter": "Private Individual",
+   "contractor": "Brenwal",
+   "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
    "title": "St. Helier - Christmas Battle of Flowers Parade,",
