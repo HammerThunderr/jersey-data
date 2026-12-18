@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T19:37:07.471054+00:00",
+ "lastUpdated": "2026-12-18T23:28:45.965465+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10.1°C",
-  "issued": "17:30",
+  "temp": "8.8°C",
+  "issued": "21:00",
   "date": "18 December 2026"
  },
  "days": [
@@ -13,7 +13,7 @@
    "summary": "Sunny periods developing with showers likely.",
    "morningDescripiton": "Sunny periods developing with showers likely.",
    "afternoonDescripiton": "Sunny period. A few showers possible.",
-   "nightDescripiton": "Cloudy with rain soon arriving, heavy at times, clearing to blustery showers by dawn, with a risk of hail and thunder.",
+   "nightDescripiton": "Cloudy with rain, heavy for a time, clearing to blustery showers by dawn, with a risk of hail and thunder.",
    "rainProbMorning": "45",
    "rainProbAfternoon": "45",
    "rainProbEvening": "100",
@@ -291,8 +291,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
-   "issued": "Issued at 14:45 UTC Friday 18 December 2026",
-   "message": "S Gale F8 with gusts to 50kt expected soon.",
+   "issued": "Issued at 20:44 UTC Friday 18 December 2026",
+   "message": "S Gale F8 with gusts to 50kt imminent.",
    "impacts": [
     "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
