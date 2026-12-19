@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T15:45:40.330568+00:00",
+ "lastUpdated": "2026-12-19T19:39:46.097311+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10.4°C",
-  "issued": "15:00",
+  "temp": "9°C",
+  "issued": "16:25",
   "date": "19 December 2026"
  },
  "days": [
@@ -18,14 +18,14 @@
    "rainProbAfternoon": "100",
    "rainProbEvening": "100",
    "windDescription": "South to southwest fresh F5 to strong F6.",
-   "windDirection": "S",
-   "windSpeedMPH": "28",
-   "windSpeed": "F6",
+   "windDirection": "WSW",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
    "dayToolTip": "Cloudy with showers",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Cloudy with showers",
-   "dayName": "Today",
+   "dayName": "Tonight",
    "maxTemp": "10°C",
    "minTemp": "7°C",
    "uvIndex": "1",
@@ -291,7 +291,7 @@
   {
    "type": "ThunderWarning",
    "colour": "Yellow",
-   "issued": "Issued at 3:53 a.m. Saturday 19 December 2026.",
+   "issued": "Issued at 4:50 p.m. Saturday 19 December 2026.",
    "message": "",
    "impacts": [
     "Possible localised flooding of roads and/or property.",
