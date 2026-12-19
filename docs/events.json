@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T18:13:22.008316+00:00",
+ "lastUpdated": "2026-12-19T10:54:03.556863+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 126,
+ "totalCount": 122,
  "events": [
   {
    "id": "72677",
@@ -13264,41 +13264,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/seeing-the-light-exhibition/"
   },
   {
-   "id": "41865",
-   "slug": "arm-balancing-inversions-yoga-workshops",
-   "title": "Soulful Fridays | Yin & Meditation Workshop",
-   "summary": "Through long-held Yin postures, mindful breath, and a gentle guided meditation, you’ll create space to release what no longer serves you and return home to yourself. Step into a peaceful sanctuary to unwind, restore your nervous system, and welcome the weekend with a calm heart and a clear mind.",
-   "categories": [
-    "Health & wellbeing"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": "17:30",
-     "end": "19:30"
-    }
-   ],
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "venue": "Kalimukti",
-   "address": "The 31 Parade (2nd Floor), JE2 3QQ",
-   "parish": "St Helier",
-   "lat": 49.1870541,
-   "lng": -2.1096032,
-   "priceFrom": 25.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://kalimukti.com/",
-   "organiser": "Kalimukti",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1786098522/Listings/Kalimukti/6833597214_img_3282.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/arm-balancing-inversions-yoga-workshops/"
-  },
-  {
    "id": "76021",
    "slug": "jack-and-the-beanstalk-2",
    "title": "Jack and the Beanstalk",
@@ -13470,46 +13435,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/jack-and-the-beanstalk-2/"
   },
   {
-   "id": "72545",
-   "slug": "jersey-premier-brass-christmas-concert",
-   "title": "Jersey Premier Brass' Christmas Concert",
-   "summary": "Join Jersey Premier Brass for their annual Christmas Concert on 18 December, featuring a beautifully curated programme of seasonal music, traditional carols, and festive favourites. This special evening promises high-quality musicianship, seasonal atmosphere, and a warm welcome to audiences of all ages. An ideal way to celebrate the festive season.",
-   "categories": [
-    "Arts & cultural",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": "19:30",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "venue": "St. Helier Town Hall",
-   "address": "York Street, JE2",
-   "parish": "St Helier",
-   "lat": null,
-   "lng": null,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://jerseypremierbrass.org.je/event",
-   "organiser": "Jersey Premier Brass",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1770735807/Listings/Jersey%20Premier%20Brass/132277132278_jersey-premier-brass.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/jersey-premier-brass-christmas-concert/"
-  },
-  {
    "id": "64034",
    "slug": "toast-weekend-brunch-the-porters-store",
    "title": "TOAST Weekend Brunch",
@@ -13545,41 +13470,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788424860/Listings/Seymour%20Hotels%20Of%20Jersey/117586117587_porters-store.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/toast-weekend-brunch-the-porters-store/"
-  },
-  {
-   "id": "41875",
-   "slug": "chinese-medicine-yoga-acupuncture-workshop",
-   "title": "Nourish the Kidneys, Nurture the Qi | QiGong",
-   "summary": "As the year draws us inward, join us for a gentle, nourishing Winter Solstice Qigong Workshop to warm the body, replenish our energy and cultivate inner stillness.",
-   "categories": [
-    "Health & wellbeing"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "13:00",
-     "end": "02:30"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "Kalimukti",
-   "address": "The 31 Parade (2nd Floor), JE2 3QQ",
-   "parish": "St Helier",
-   "lat": 49.1870541,
-   "lng": -2.1096032,
-   "priceFrom": 11.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://kalimukti.com/events/",
-   "organiser": "Kalimukti",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796207101/Listings/Kalimukti/68315149575_roxy.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/chinese-medicine-yoga-acupuncture-workshop/"
   },
   {
    "id": "79414",
@@ -13671,51 +13561,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796207227/Listings/Kalimukti/68331149580_sound-1.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/reflect-release-restorative-yoga-workshop/"
-  },
-  {
-   "id": "65581",
-   "slug": "the-chrimbo-bingo-wonderland-show",
-   "title": "The Chrimbo Bingo Show",
-   "summary": "🎄✨ Get ready for a Christmas party with a difference! CHRIMBO BINGO is bringing a whole lot of festive fun, mischief and mayhem to Jersey this December! Taking over the Royal Jersey Showground on Saturday 19th December, FUNHOUSE Events promises a spectacular night of music, entertainment and outrageous festive fun.",
-   "categories": [
-    "Arts & cultural",
-    "Food & drink",
-    "Music",
-    "Seasonal",
-    "Spectator",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "18:00",
-     "end": "00:00"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "Royal Jersey Showground",
-   "address": "A8, JE3 5JP",
-   "parish": "Trinity",
-   "lat": 49.2315788,
-   "lng": -2.0963962,
-   "priceFrom": 45.5,
-   "priceTo": 493.5,
-   "booking": true,
-   "website": "https://livehq.je",
-   "organiser": "Live HQ",
-   "phone": "",
-   "bus": [
-    "4"
-   ],
-   "facilities": [
-    "Indoor",
-    "Catering",
-    "Wheelchair access",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794304511/Listings/Weekender%20Jersey/121868148574_chrimbo.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/the-chrimbo-bingo-wonderland-show/"
   },
   {
    "id": "69254",
