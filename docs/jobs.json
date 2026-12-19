@@ -1,25 +1,25 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T15:57:06.640894+00:00",
+ "lastUpdated": "2026-12-19T20:19:33.191614+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 232,
+ "totalCount": 219,
  "categories": {
   "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 7,
-  "Architecture & Design": 3,
-  "Banking, Finance Legal & Insurance": 42,
-  "Building & Construction": 25,
+  "Architecture & Design": 2,
+  "Banking, Finance Legal & Insurance": 41,
+  "Building & Construction": 21,
   "Creative, Crafts & Textiles": 1,
   "Domestic & Security": 11,
-  "Education & Childcare": 4,
+  "Education & Childcare": 3,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 9,
-  "Health & Social Care": 41,
-  "Hospitality & Catering": 34,
+  "Health & Social Care": 40,
+  "Hospitality & Catering": 31,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 5,
-  "Retail, Sales, Warehouse & Fulfilment": 23,
+  "Retail, Sales, Warehouse & Fulfilment": 21,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -1621,18 +1621,6 @@
    "description": "About the role\nWe are looking for a skilled, reliable Aluminium Window and Door Fitter to join our installation team, working across a diverse range of commercial and high-end residential projects. Fitting premier aluminium systems—including Schüco, Reynaers, and Smart—you will deliver precision installations to the highest standards of craftsmanship and customer care.\nThis role offers more than just a job. Jersey combines excellent earning potential with an enviable island lifestyle, featuring beautiful coastlines, world-class outdoor recreation, a strong sense of community, and the opportunity to be home from work in minutes rather than hours. If you're seeking a fresh challenge in an outstanding location, we'd love to hear from you."
   },
   {
-   "jobId": "150633",
-   "title": "Weekend Waiting Staff",
-   "employer": "El Tico Beach Cantina",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150633",
-   "description": ""
-  },
-  {
    "jobId": "150632",
    "title": "Assistant Manager Accounting",
    "employer": "Project Accountants Ltd",
@@ -1669,90 +1657,6 @@
    "description": "Hotel de France is seeking a reliable, experienced and hard-working Head Gardener and Groundskeeper.\nThis hands-on role involves the upkeep, development and presentation of our gardens and grounds. Duties include seasonal planting, weeding, pruning, lawn care, hedge cutting, clearing debris and general exterior maintenance. You will be responsible for operating and maintaining gardening machinery and tools, including daily fuel, fluid and safety checks.\nYou must have good knowledge of plants and gardening practices, a good standard of English and strong communication, customer service and time management skills. You must be self-motivated, flexible and able to work independently and as part of a team.\nA minimum of 2 years' experience in a similar role and establishment and a driving licence are required.\nOverseas applicants will not be considered."
   },
   {
-   "jobId": "150628",
-   "title": "Nursery Assistant",
-   "employer": "Little Oaks Nursery",
-   "category": "Education & Childcare",
-   "contract": ", Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150628",
-   "description": ""
-  },
-  {
-   "jobId": "150626",
-   "title": "Labourer",
-   "employer": "Signature Spaces Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150626",
-   "description": ""
-  },
-  {
-   "jobId": "150625",
-   "title": "Site Foreman",
-   "employer": "Signature Spaces Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150625",
-   "description": ""
-  },
-  {
-   "jobId": "150623",
-   "title": "Drainage Operative",
-   "employer": "Drain IT Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150623",
-   "description": ""
-  },
-  {
-   "jobId": "150622",
-   "title": "Kitchen Porter - Casual",
-   "employer": "Radisson Blu Waterfront Hotel Jersey",
-   "category": "Hospitality & Catering",
-   "contract": ",",
-   "hours": "",
-   "salary": "£13.59 p/h",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150622",
-   "description": ""
-  },
-  {
-   "jobId": "150621",
-   "title": "Hospitality Assistant",
-   "employer": "Pinewood Residential Home",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150621",
-   "description": ""
-  },
-  {
-   "jobId": "150620",
-   "title": "Driver/Stores Person",
-   "employer": "Jersey Building Supplies",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150620",
-   "description": ""
-  },
-  {
    "jobId": "150619",
    "title": "Carpenter",
    "employer": "Wild & Co Construction Ltd",
@@ -1763,18 +1667,6 @@
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150619",
    "description": "Wild and Co. Construction Ltd is seeking an experienced and reliable Carpenter to join our growing team. We undertake a variety of residential and commercial projects, including new builds, extensions, refurbishments and bespoke carpentry and joinery.\nThe successful candidate must be competent in first and second fix carpentry, able to interpret construction drawings and capable of working independently and as part of a team. A high standard of workmanship, attention to detail, good timekeeping and a positive attitude are essential.\nApplicants should have relevant industry experience, a strong understanding of site health and safety and take pride in delivering quality work.\nCompetitive rates of pay based on experience and ability, with opportunities for professional development."
-  },
-  {
-   "jobId": "150617",
-   "title": "Cafe Front of House",
-   "employer": "Jersey Pearl",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£14.60 p/h",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150617",
-   "description": ""
   },
   {
    "jobId": "150616",
@@ -1835,18 +1727,6 @@
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150606",
    "description": "Roberts Garages Greve D'azette is currently recruiting a Customer Assistant. As our Customer Assistant you are the face of the company delivering excellent customer service, greeting customers with a smile, assisting with a wide range of duties, promoting brand standards, and actively encouraging sales.\nWhat do you need, to be a customer assistant at Roberts Garages?\n• Passion about working in a team\n• Flexibility to adapt to the fast-paced environment\n• Good communication skills\n• Self-motivation, enthusiasm, and professionalism\nBenefits for joining us:\n- Health Cash Plan\n- Staff Discount\n- Life Insurance\n- Fuel Discount\n- In-store training and development"
-  },
-  {
-   "jobId": "150605",
-   "title": "Customer Assistant",
-   "employer": "Roberts Garages Ltd",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "£13.59 p/h",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150605",
-   "description": ""
   },
   {
    "jobId": "150601",
@@ -2543,42 +2423,6 @@
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150433",
    "description": "You are educated to the equivalent of A-Level or University Degree.?\nYou hold a (or will shortly be completing your) professional qualification such as ACCA or ACA or equivalent.?\nYou have a minimum of 3 years relevant experience managing structures of a similar nature (experience with Real Estate clients would be considered highly beneficial however candidates with accounting experience in other alternative asset classes would be considered).?\nYou possess team spirit, the capacity to build strong client relationships, and take initiative to act without waiting for direction when appropriate.?\nYou are ambitious with a high level of energy and commitment.?\nYou can work under pressure and meet a range of deadlines.?\nYou possess excellent communication skills.?\nYou have an adaptable approach to using appropriate software and systems (experience worki"
-  },
-  {
-   "jobId": "150414",
-   "title": "Sales Executive",
-   "employer": "Jersey Inspired",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "£16.00 p/h",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150414",
-   "description": ""
-  },
-  {
-   "jobId": "150410",
-   "title": "Assistant Manager - Private Equity",
-   "employer": "Apex Group",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150410",
-   "description": ""
-  },
-  {
-   "jobId": "150408",
-   "title": "Structural Engineer",
-   "employer": "Hartigan",
-   "category": "Architecture & Design",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-21",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150408",
-   "description": ""
   },
   {
    "jobId": "150391",
