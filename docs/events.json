@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T10:54:03.556863+00:00",
+ "lastUpdated": "2026-12-19T17:43:44.591555+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 122,
+ "totalCount": 118,
  "events": [
   {
    "id": "72677",
@@ -4775,56 +4775,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/santas-enchanted-elevator-at-jersey-zoo/"
   },
   {
-   "id": "79430",
-   "slug": "father-christmas-experience",
-   "title": "Father Christmas Experience",
-   "summary": "This exclusive members-only experience is like no other- meet a traditional Father Christmas at the stunning Georgian House. Expect real foliage Christmas decorations, meet Mrs Christmas in the kitchen, take part in a festive activity before meeting the man himself and receiving your gift.",
-   "categories": [
-    "Family friendly",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "10:00",
-     "end": "16:00"
-    },
-    {
-     "date": "2026-12-18",
-     "start": "17:00",
-     "end": "19:30"
-    },
-    {
-     "date": "2026-12-19",
-     "start": "10:00",
-     "end": "16:00"
-    }
-   ],
-   "start": "2026-12-12",
-   "end": "2026-12-19",
-   "venue": "Georgian House",
-   "address": "16 New Street, JE3 2RA",
-   "parish": "St Helier",
-   "lat": null,
-   "lng": null,
-   "priceFrom": 12.5,
-   "priceTo": 12.5,
-   "booking": true,
-   "website": "https://www.nationaltrust.je/things-to-do/events/?page=1",
-   "organiser": "",
-   "phone": "+44 (0) 1534 483193",
-   "bus": [
-    "21"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793883223/Listings/National%20Trust%20For%20Jersey/148325148308_father-christmas-2.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/father-christmas-experience/"
-  },
-  {
    "id": "23125",
    "slug": "genuine-jersey-simply-christmas-market",
    "title": "Genuine Jersey - Simply Christmas Markets",
@@ -5346,84 +5296,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1786371976/Listings/Kalimukti/142930142924_screenshot.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/a-journey-through-the-yamas-yoga-course/"
-  },
-  {
-   "id": "79017",
-   "slug": "wendy-peter-pan",
-   "title": "Wendy & Peter Pan",
-   "summary": "To the Neverland! Join Wendy, Peter, Tink, Captain Hook and the Croc for this awfully big adventure! Wendy, Tink and Tiger Lily must work together as they lead the Lost Boys to battle with the dastardly Captain Hook and his pitiful Pirates.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "15:00",
-     "end": "17:15"
-    },
-    {
-     "date": "2026-12-12",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-13",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-15",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-16",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-17",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-18",
-     "start": "19:00",
-     "end": "21:15"
-    },
-    {
-     "date": "2026-12-19",
-     "start": "11:00",
-     "end": "13:15"
-    },
-    {
-     "date": "2026-12-19",
-     "start": "15:00",
-     "end": "17:15"
-    }
-   ],
-   "start": "2026-12-12",
-   "end": "2026-12-19",
-   "venue": "Jersey Arts Centre",
-   "address": "Phillips Street, JE2 4SW",
-   "parish": "St Helier",
-   "lat": 49.186065,
-   "lng": -2.1012945,
-   "priceFrom": 23.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://artscentre.je/whats-on/wendy-peter-pan/",
-   "organiser": "Jersey Arts Centre",
-   "phone": "+44 (0) 1534 700444",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1790163215/Listings/Jersey%20Arts%20Centre/145586145583_a26web-homepage-wendy-pp.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/wendy-peter-pan/"
   },
   {
    "id": "53046",
@@ -13435,43 +13307,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/jack-and-the-beanstalk-2/"
   },
   {
-   "id": "64034",
-   "slug": "toast-weekend-brunch-the-porters-store",
-   "title": "TOAST Weekend Brunch",
-   "summary": "Rise and shine – it’s TOAST time! Saturdays are made for slowing down, catching up, and treating yourself – and at TOAST, we’ve got the ultimate brunch waiting for you. Picture generous plates of delicious food, perfectly paired cocktails, and music setting the tone for a laid-back, feel-good afternoon.",
-   "categories": [
-    "Food & drink",
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "11:00",
-     "end": "14:00"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "The Porter's Store",
-   "address": "Wharf Street, JE4 0ZX",
-   "parish": "St Helier",
-   "lat": 49.183092,
-   "lng": -2.1080457,
-   "priceFrom": 25.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.seymourhotels.com/pomme-dor-hotel/upcoming-events/toast-weekend-brunch-the-porters-store/",
-   "organiser": "The Porter's Store",
-   "phone": "+44 (0) 1534 751372",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788424860/Listings/Seymour%20Hotels%20Of%20Jersey/117586117587_porters-store.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/toast-weekend-brunch-the-porters-store/"
-  },
-  {
    "id": "79414",
    "slug": "winter-enchanted",
    "title": "Winter Enchanted",
@@ -13525,42 +13360,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793870848/Listings/148217148218_winter.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/winter-enchanted/"
-  },
-  {
-   "id": "41867",
-   "slug": "reflect-release-restorative-yoga-workshop",
-   "title": "Move & Melt - Pilates & Sound Meditation",
-   "summary": "A little movement, a little stillness, and a whole lot of feel-good energy. Join Imo & Jenna for a dreamy two-hour wellness experience designed to nourish the body, calm the mind and restore your sense of balance.",
-   "categories": [
-    "Health & wellbeing"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "15:15",
-     "end": "15:15"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "Mont Orgueil Castle",
-   "address": "Grouville",
-   "parish": "St Martin",
-   "lat": 49.1997457,
-   "lng": -2.0190859,
-   "priceFrom": 25.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://kalimukti.com/events/",
-   "organiser": "Kalimukti",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Outdoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796207227/Listings/Kalimukti/68331149580_sound-1.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/reflect-release-restorative-yoga-workshop/"
   },
   {
    "id": "69254",
