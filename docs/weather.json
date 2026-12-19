@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T19:39:46.097311+00:00",
+ "lastUpdated": "2026-12-19T22:53:05.670528+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "9°C",
-  "issued": "16:25",
+  "temp": "9.4°C",
+  "issued": "21:00",
   "date": "19 December 2026"
  },
  "days": [
@@ -13,14 +13,14 @@
    "summary": "Sunny spells to finish the morning.",
    "morningDescripiton": "Sunny spells to finish the morning.",
    "afternoonDescripiton": "Cloudy with showers, heavy at times, perhaps with hail and thunder.",
-   "nightDescripiton": "Mainly cloudy with showers or longer spells of rain, heavy at times, perhaps with hail and thunder.",
+   "nightDescripiton": "Cloudy with showers or longer spells of rain, heavy at times until midnight, perhaps with hail and thunder, clearing later.",
    "rainProbMorning": "15",
    "rainProbAfternoon": "100",
-   "rainProbEvening": "100",
+   "rainProbEvening": "90",
    "windDescription": "South to southwest fresh F5 to strong F6.",
-   "windDirection": "WSW",
-   "windSpeedMPH": "22",
-   "windSpeed": "F5",
+   "windDirection": "WNW",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
    "dayToolTip": "Cloudy with showers",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy with showers",
@@ -35,20 +35,20 @@
    "visibility": ""
   },
   {
-   "summary": "Bright or sunny spells, but the odd blustery shower likely.",
-   "morningDescripiton": "Bright or sunny spells, but the odd blustery shower likely.",
-   "afternoonDescripiton": "Bright or sunny spells at first, but the odd blustery shower likely, becoming cloudy.",
-   "nightDescripiton": "Mainly cloudy. The odd shower likely at first.",
-   "rainProbMorning": "65",
+   "summary": "Bright or sunny spells, but the odd blustery shower likely, mainly later.",
+   "morningDescripiton": "Bright or sunny spells, but the odd blustery shower likely, mainly later.",
+   "afternoonDescripiton": "Mainly cloudy with the odd blustery shower likely, perhaps some brighter spells.",
+   "nightDescripiton": "Cloudy with the odd shower likely, especially at first, clearer spells towards dawn.",
+   "rainProbMorning": "60",
    "rainProbAfternoon": "65",
    "rainProbEvening": "60",
-   "windDescription": "North to northwest fresh F5 to strong F6, with gusts to 45mph likely later.",
+   "windDescription": "North to northwest fresh F5 to strong F6, with gusts to 40mph likely later.",
    "windDirection": "NNW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
    "dayToolTip": "Sunshine and showers",
    "iconMorningToolTip": "Sunshine and showers",
-   "iconAfternoonToolTip": "Sunshine and showers",
+   "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Cloudy with showers",
    "dayName": "Sun 20 Dec",
    "maxTemp": "11°C",
@@ -289,22 +289,10 @@
  ],
  "warnings": [
   {
-   "type": "ThunderWarning",
-   "colour": "Yellow",
-   "issued": "Issued at 4:50 p.m. Saturday 19 December 2026.",
-   "message": "",
-   "impacts": [
-    "Possible localised flooding of roads and/or property.",
-    "Possible damage to infrastructure from lightning.",
-    "Standing water affecting low-lying land or roads.",
-    "Possible localised damage with any hail."
-   ]
-  },
-  {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
-   "issued": "Issued at 14:46 UTC Saturday 19 December 2026",
-   "message": "S wind F7 with gusts to 45kt veering NW F7 later.",
+   "issued": "Issued at 20:41 UTC Saturday 19 December 2026",
+   "message": "SW wind F6 veering NW F7 soon with gusts to 45kt later.",
    "impacts": [
     "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
