@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T20:27:57.959570+00:00",
+ "lastUpdated": "2026-12-19T23:58:31.320072+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -33,20 +33,6 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
-   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
-   "parish": "St Clement",
-   "road": "La Grande Route de St Clement",
-   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-19",
-   "end": "2027-01-02",
-   "traffic": "Portable Signals All Day",
-   "promoter": "GoJ Drainage Maintenance and Callouts",
-   "contractor": "Drain-It",
-   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
-  },
-  {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
    "parish": "St Clement",
    "road": "La Greve d`Azette",
@@ -59,6 +45,20 @@
    "promoter": "Private Individual",
    "contractor": "Brenwal",
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
+  },
+  {
+   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
+   "parish": "St Clement",
+   "road": "La Grande Route de St Clement",
+   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-12-19",
+   "end": "2027-01-02",
+   "traffic": "Portable Signals All Day",
+   "promoter": "GoJ Drainage Maintenance and Callouts",
+   "contractor": "Drain-It",
+   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
   },
   {
    "title": "St. Helier - Christmas Battle of Flowers Parade,",
