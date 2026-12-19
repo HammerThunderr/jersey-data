@@ -1,22 +1,22 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T04:43:56.303779+00:00",
+ "lastUpdated": "2026-12-19T10:33:58.661035+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10.5°C",
-  "issued": "03:00",
+  "temp": "9.9°C",
+  "issued": "09:00",
   "date": "19 December 2026"
  },
  "days": [
   {
-   "summary": "Sunny periods with blustery showers likely, perhaps heavy with a risk of hail and thunder.",
-   "morningDescripiton": "Sunny periods with blustery showers likely, perhaps heavy with a risk of hail and thunder.",
-   "afternoonDescripiton": "Mainly cloudy with blustery showers, heavy at times with a risk of hail and thunder.",
-   "nightDescripiton": "Mainly cloudy with showers or longer spells of rain, perhaps heavy with a risk of hail and thunder.",
-   "rainProbMorning": "60",
-   "rainProbAfternoon": "80",
-   "rainProbEvening": "80",
+   "summary": "Sunny periods but the odd heavy shower likely, perhaps with hail and thunder.",
+   "morningDescripiton": "Sunny periods but the odd heavy shower likely, perhaps with hail and thunder.",
+   "afternoonDescripiton": "Mainly cloudy with showers becoming more frequent and heavy, some hail and thunder likely.",
+   "nightDescripiton": "Mainly cloudy with showers or longer spells of rain, heavy at times, with some hail and thunder likely.",
+   "rainProbMorning": "65",
+   "rainProbAfternoon": "95",
+   "rainProbEvening": "100",
    "windDescription": "Southwest fresh F5 to strong F6, backing south.",
    "windDirection": "SSW",
    "windSpeedMPH": "28",
@@ -26,7 +26,7 @@
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Cloudy with showers",
    "dayName": "Today",
-   "maxTemp": "11°C",
+   "maxTemp": "10°C",
    "minTemp": "7°C",
    "uvIndex": "1",
    "sunRise": "07:59",
@@ -35,15 +35,15 @@
    "visibility": ""
   },
   {
-   "summary": "Bright or sunny periods, but blustery showers likely.",
-   "morningDescripiton": "Bright or sunny periods, but blustery showers likely.",
-   "afternoonDescripiton": "Bright or sunny periods, but blustery showers likely.",
-   "nightDescripiton": "Mainly cloudy with showers likely at first.",
-   "rainProbMorning": "70",
+   "summary": "Bright or sunny spells, but the odd blustery shower likely.",
+   "morningDescripiton": "Bright or sunny spells, but the odd blustery shower likely.",
+   "afternoonDescripiton": "Bright or sunny spells, but the odd blustery shower likely.",
+   "nightDescripiton": "Mainly cloudy. The odd shower likely at first.",
+   "rainProbMorning": "65",
    "rainProbAfternoon": "65",
-   "rainProbEvening": "60",
-   "windDescription": "Northwest strong F6, occasionally strong F7 with gusts to 45mph.",
-   "windDirection": "NW",
+   "rainProbEvening": "55",
+   "windDescription": "Northwest to north fresh F5 to strong F6, with gusts to 45mph likely at times.",
+   "windDirection": "NNW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
    "dayToolTip": "Sunshine and showers",
@@ -52,7 +52,7 @@
    "iconEveningToolTip": "Cloudy with showers",
    "dayName": "Sun 20 Dec",
    "maxTemp": "11°C",
-   "minTemp": "9°C",
+   "minTemp": "7°C",
    "uvIndex": "1",
    "sunRise": "08:00",
    "sunSet": "16:12",
@@ -302,13 +302,13 @@
   },
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Yellow",
-   "issued": "Issued at 02:46 UTC Saturday 19 December 2026",
-   "message": "Gale now moderated but warning of SW wind F7 remains in force.",
+   "colour": "Orange",
+   "issued": "Issued at 08:48 UTC Saturday 19 December 2026",
+   "message": "SW wind F7 backing S with gusts to 45kt imminent.",
    "impacts": [
-    "Disruption to sea travel is possible.",
+    "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast."
+    "Check the latest weather forecast and advice from authorities."
    ]
   }
  ]
