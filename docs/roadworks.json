@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T21:17:30.809361+00:00",
+ "lastUpdated": "2026-12-19T00:51:27.193820+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -47,6 +47,20 @@
    "description": "Temporary traffic lights will be in place for various utility connections, kerbs and pavement works associated with a new development. Please allow extra time for your journey."
   },
   {
+   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
+   "parish": "St Clement",
+   "road": "La Grande Route de St Clement",
+   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
+   "type": "Delays",
+   "when": "current",
+   "start": "2026-12-19",
+   "end": "2027-01-02",
+   "traffic": "Portable Signals All Day",
+   "promoter": "GoJ Drainage Maintenance and Callouts",
+   "contractor": "Drain-It",
+   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
+  },
+  {
    "title": "St. Helier - Christmas Battle of Flowers Parade,",
    "parish": "St Helier",
    "road": "Christmas Battle of Flowers Parade,",
@@ -59,20 +73,6 @@
    "promoter": "The Jersey Battle of Flowers (Events) Limited",
    "contractor": "N/A",
    "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade. Access to property will be maintained. For access to the Harbour and Waterfront will be vie the eastbound slip, please follow Ferry Diversion signage."
-  },
-  {
-   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
-   "parish": "St Clement",
-   "road": "La Grande Route de St Clement",
-   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
-   "type": "Delays",
-   "when": "future",
-   "start": "2026-12-19",
-   "end": "2027-01-02",
-   "traffic": "Portable Signals All Day",
-   "promoter": "GoJ Drainage Maintenance and Callouts",
-   "contractor": "Drain-It",
-   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
   }
  ]
 }
