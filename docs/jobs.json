@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-18T23:45:09.059624+00:00",
+ "lastUpdated": "2026-12-19T10:50:56.432667+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 224,
+ "totalCount": 232,
  "categories": {
   "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 7,
@@ -15,15 +15,111 @@
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 9,
-  "Health & Social Care": 38,
-  "Hospitality & Catering": 33,
+  "Health & Social Care": 41,
+  "Hospitality & Catering": 34,
   "IT & Communication": 9,
-  "Marketing, Advertising & Media": 3,
-  "Retail, Sales, Warehouse & Fulfilment": 21,
+  "Marketing, Advertising & Media": 5,
+  "Retail, Sales, Warehouse & Fulfilment": 23,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150773",
+   "title": "Marketing and Events Manager (Maternity Cover)",
+   "employer": "National Trust for Jersey",
+   "category": "Marketing, Advertising & Media",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150773",
+   "description": "We are currently looking to recruit a Marketing and Events Manager for a fixed-term (13 month) contract to cover a period of maternity leave.\nThis is a full-time senior position within the Trust, responsible for its marketing and communications and the planning and delivery of our major organisational events. The role, based at the Elms in St Mary will involve working across various Trust location as well as some evening and weekend working, for which TOIL is offered.\nIf you share our passion for the natural beauty and historic buildings of Jersey, and have the right skills and experience, then this 13-month contract offers a rewarding and challenging opportunity to make a real difference.\nShould you have any questions or wish to apply please contact our Operations Manager (annette.blanchet@nationaltrust.je)\nClosing date Friday 8th January 2027"
+  },
+  {
+   "jobId": "150772",
+   "title": "Sales & Photo Services Assistant - Fotosound",
+   "employer": "Voisins Department Store",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150772",
+   "description": "This cross-functional role covers the shop floor, photo kiosks and photo production area. The role holder delivers excellent customer service, contributes to sales and produces high-quality photo products and technical services, moving confidently between these areas and adapting to customer demand and operational priorities.\nSkills and Qualifications\n- Desirable: Previous experience in retail or customer service\n- Desirable: Previous experience with Adobe Photoshop, photo editing and photographic processing\n- Essential: Strong communication and interpersonal skills\n- Essential: Confident in using digital technology, willing to learn, and ready to take part in training and adapt quickly to new processes and equipment\n- Essential: Able to remain calm, organised, and decisive in a fast-paced environment\n- Essential: Good attention to detail, time management, and the ability to prioritise"
+  },
+  {
+   "jobId": "150771",
+   "title": "Occupational Health Physician",
+   "employer": "WorkHealth(Channel Islands) Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150771",
+   "description": "Opportunity to deliver high-quality occupational health support to organisations and employees across the Channel Islands.\nThe role:\n• management referrals and complex case management;\n• health surveillance programmes;\n• safety-critical medicals and fitness-for-work assessments;\n• pre-employment and employment health checks;\n• workplace health promotion and wellbeing initiatives;\n• clear, practical advice to employers and employees;\n• have previous occupational health experience across our core services;\n• have sound clinical judgement; and\n• have strong report-writing.\nPhysician applicants must hold full registration with the General Medical Council and a current licence to practise. For a specialist-level appointment, applicants must also be included on the GMC Specialist Register in Occupational Medicine and hold MFOM, or an equivalent recognised specialist"
+  },
+  {
+   "jobId": "150770",
+   "title": "Customer Experience Delivery Partner",
+   "employer": "Jersey Electricity PLC",
+   "category": "Marketing, Advertising & Media",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150770",
+   "description": "Jersey Electricity is looking for an enthusiastic, confident and customer focused individual who can engage and influence others, challenge current approaches and help drive positive change. The Customer Experience Delivery Partner plays a key role in crafting and improving how customers interact with Jersey Electricity.\nKey Requirements:\nExperience in customer experience, customer insight, service improvement, change or project delivery, typically gained over three to five years.\nStrong customer journey mapping, facilitation, problem-solving and continuous improvement skills.\nExperience using customer feedback and data to shape recommendations and deliver improvements.\nExperience presenting to and influencing senior leaders, facilitating workshops and constructively challenging decisions."
+  },
+  {
+   "jobId": "150769",
+   "title": "Delivery Driver & Warehouse Assistant",
+   "employer": "MyPad",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150769",
+   "description": "We're looking for a hardworking, reliable and experienced Delivery Driver and Warehouse Assistant to join our small warehouse team at MyPad.\nWe're offering a fantastic package for the right candidate, including:\n- Top rates of pay\n- Paid holidays\n- Paid overtime\n- Permanent employment\n- Guaranteed 5 days a week\nThe role involves delivering and assembling furniture in customers' homes, alongside general warehouse duties.\nPrevious experience and a full, valid driving licence are essential. You must also be physically fit, as the role involves heavy lifting.\nIf you're reliable, hardworking and take pride in what you do, we'd love to hear from you!\nPlease send your application to lauren.clark@mypadci.com"
+  },
+  {
+   "jobId": "150767",
+   "title": "Chiropractic Assistant",
+   "employer": "Human Health Limited",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150767",
+   "description": "The CA ensures every client feels known, welcomed and confidently guided through each stage of their Human Health journey.\nThe role protects the quality of the client experience, diary capacity, continuity of care and appropriate practice revenue by combining excellent live clinic support with disciplined rebooking, cancellation recovery, recall, reactivation and follow-through.\nCAs are expected to take ownership, anticipate what needs to be done and ensure agreed actions are completed rather than waiting to be asked.\nFull job description available upon request. The role is 12 hours a week, split across two shifts and a Thursday team meeting.\nTo apply, send your CV and cover letter to kelly@humanhealth.je"
+  },
+  {
+   "jobId": "150766",
+   "title": "Sous Chef",
+   "employer": "CafeJac - Arts Centre",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150766",
+   "description": "Experienced Sous Chef Vacancy\nWe're looking for a strong, experienced and motivated chef who can hit the ground running, confidently lead a busy service and thrive under pressure. Someone hardworking, reliable and organised, with a real passion for food, high standards and the ability to bring the best out of a team.\nIn return, we offer competitive pay, a good share of tips, a friendly and supportive working environment where everyone pulls together, a great team atmosphere and a fantastic 70% discount on our food and drinks. If you're an experienced chef looking for a great team and your next challenge, we'd love to hear from you and welcome you to Café Jac!\nPlease drop us an Email with your CV to admin@cafejac.co.uk if you'd like to know more.\nPrevious solid employment references will be required prior to an interview.\nCome and join the Café Jac team!"
+  },
+  {
+   "jobId": "150763",
+   "title": "Senior Care and Support Coordinator",
+   "employer": "Family Nursing and Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-19",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150763",
+   "description": "This exciting new opportunity requires the successful candidate to combine care coordination, administration, customer service, and hands-on care while supporting our commitment to helping Islanders and their families start well, live well and age well.\nThe role includes on-call duties and an expectation to act up in the absence of the Deputy Manager. The balance of duties will change in response to operational needs.\nEssentially you will be qualified in minimum RQF Level 3 in Health and Social Care (or equivalent) with experience and ability to provide safe, person - centred support.\nIt’s not all about work at FNHC! We have regular social events, staff awards and offer a Health benefit app\nFor an informal discussion about this role speak to Teri O’Connor on 01534 497607.\nTo apply go online to https://www.fnhc.org.je/careers/senior-care-and-support-coordinator"
+  },
   {
    "jobId": "150762",
    "title": "Customer Services & Commercial Account Executive",
@@ -1534,7 +1630,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150633",
-   "description": "We are currently recruiting for EXPERIENCED weekend part time staff in our busy restaurant with an immediate start. Shifts will be on a Saturday and or Sunday…. days or evenings.\nYou will be an important part of our team and must be experienced, speak fluent English and have a passion for good food and service.\nIn return we offer a great working environment, an excellent salary, Bank holidays double pay, staff meals and drinks on duty, a share of tips, free parking, uniform laundered, staff discount when dining at El Tico, free surfboard and wetsuit hire from the Surfyard, plus discount when shopping at the Surfyard.\nMust be over 18 years old.\nApplications will only be considered if you have enough relevant hospitality experience."
+   "description": ""
   },
   {
    "jobId": "150632",
@@ -1582,7 +1678,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150628",
-   "description": "Little Oaks Nursery is looking for a qualified member of staff to provide cover on Tuesday and Wednesday mornings in our Pre School. We are a term time only Nursery. We would also consider an unqualified candidate who is working around school hours.\nThis is a fixed term contract until the end of the Summer Term with the possibility of a permanent contract in September.\nExtra hours may be available to cover sickness, holidays and training."
+   "description": ""
   },
   {
    "jobId": "150626",
@@ -1594,7 +1690,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150626",
-   "description": "Due to continued expansion and an exciting pipeline of projects, we are now recruiting for Labourers to join our commercial fit out team. At Signature Spaces we don’t just fit out spaces we turn them into dynamic environments where businesses thrive. You will provide general site support, assist tradespeople and help ensure that our sites are kept safe, clean, and organised. If you would like to join our team, please send us your CV."
+   "description": ""
   },
   {
    "jobId": "150625",
@@ -1606,7 +1702,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150625",
-   "description": "Due to continued expansion and an exciting pipeline of projects, we are now recruiting for an experienced Site Foreman to join a commercial fit out team. At Signature Spaces we don’t just fit out spaces we turn them into dynamic environments where businesses thrive. You will balance your time between managing on site operations co-ordinating with sub-contractors and applying your own exceptional craftmanship to ensure that projects are delivered on time and to the highest standards. If you would like to join our team, please send us your CV."
+   "description": ""
   },
   {
    "jobId": "150623",
@@ -1618,7 +1714,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150623",
-   "description": "Drainage operative required to join existing team carrying out various duties from reactive drainage works, cctv drainage surveys, Jet Vac Tanker and high pressure jetting. Medium good license essential however heavy goods preferred."
+   "description": ""
   },
   {
    "jobId": "150622",
@@ -1630,7 +1726,7 @@
    "salary": "£13.59 p/h",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150622",
-   "description": "We are currently seeking a Kitchen Porter to join our vibrant team. At Radisson Hotel Group, we are in search of individuals who go beyond the resume – those with character, skills, talents, and a passion for creating memorable experiences. As a Kitchen Porter, be the backbone of our culinary excellence, creating memorable moments for our guests. Maintains supply of clean dishes, glassware, silverware, pots, etc. for the Kitchen and all outlets in the Hotel. Maintains a clean kitchen environment. Completes work projects as assigned by Senior Manager."
+   "description": ""
   },
   {
    "jobId": "150621",
@@ -1642,7 +1738,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150621",
-   "description": "The role is responsible for providing food and beverage service to residents, visitors, guests, and healthcare professionals within the care home. The position focuses on delivering a high standard of customer service while ensuring residents are treated with dignity, respect, and consideration at all times.\nKey responsibilities include maintaining cleanliness and hygiene in dining areas, serving meals and refreshments, managing catering supplies, replenishing stock, carrying out cleaning duties, and supporting the smooth day-to-day operation of the home. Staff are also expected to communicate professionally with residents, relatives, colleagues, and visitors, maintain confidentiality, follow health and safety procedures, and adhere to company policies and care home standards."
+   "description": ""
   },
   {
    "jobId": "150620",
@@ -1654,7 +1750,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150620",
-   "description": "We are looking for an experienced\nStores/Driver to prepare, deliver and unload goods for customer deliveries. Candidates must be\nable to demonstrate the ability to safely manoeuvre goods and vehicles as necessary to enable\ndeliveries to be completed as required. The ability to lift heavy objects using safe working practices\nis part of the daily routine. A good knowledge of safe loading techniques and of relevant Health\nand Safety at Work are essential. Forklift/HIAB license is desirable but not essential. Good\nknowledge of Jersey roads, strong spoken English and the ability to work independently to tight\ndeadlines are also necessary. Similar experience / good knowledge of building products would be\na solid advantage. Please note that the is a stores and driving duties\nCompetitive terms and conditions, including company pension"
+   "description": ""
   },
   {
    "jobId": "150619",
@@ -1678,7 +1774,7 @@
    "salary": "£14.60 p/h",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150617",
-   "description": "• Delivering the very best customer service to our customers daily.\n• Working closely with the kitchen to ensure service is delivered efficiently.\n• Lead the front of house team when our Restaurant Manager is off.\n• Supporting the Restaurant Manager with administration such as buying, health and safety and front of house stock management.\n• Doing what needs to be done for keeping the café look it’s best and running as it should.\nAbout you\n• A front of house professional.\n• You will be passionate for excellent customer service with a confident out-going personality.\n• Keen to learn and take on relevant food hygiene, barista and service training.\n• Conscientious and reliable to take responsibility when necessary.\n• You can make great things happen whilst having lots of fun along the way."
+   "description": ""
   },
   {
    "jobId": "150616",
@@ -1750,7 +1846,7 @@
    "salary": "£13.59 p/h",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150605",
-   "description": "Roberts Garages is hiring Customer Assistants to work in any of our Roberts Garages locations.\nAre you passionate about delivering excellent customer service? Join our team as a Customer\nAssistant and help us provide a friendly, efficient, and welcoming experience for every customer.\nKey Responsibilities\n- Be the face of the company, greeting customers with a smile\n- Assist with a wide range of duties\n- Promote brand standards\n- Actively encourage sales\nRequirements\n- Fully flexible to work on a rota basis\n- Willingness to work across different Roberts Garages sites\nBenefits for joining us\nCompetitive Pay\nHealth Cash Plan\nStaff Discount\nLife Insurance\nFuel Discount\nIn-store training and development"
+   "description": ""
   },
   {
    "jobId": "150601",
@@ -2458,7 +2554,7 @@
    "salary": "£16.00 p/h",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150414",
-   "description": "Sales Executive – Jersey Inspired\nIs sales your passion? Do you love jewellery and have a great eye for detail? Do you thrive in a busy, fast-paced environment?\nThen come and join our team at Jersey Inspired! We’re looking for a motivated Sales Executive to bring energy and sparkle to our jewellery store.\nYou’ll be a confident, forward-thinking person who loves working with people, with at least two years’ customer service experience. Whether you’re welcoming customers or closing a sale, you’ll do it with warmth and ease. You’ll be fully computer literate and, once trained, able to work on your own initiative.\nIn return, we offer a basic wage plus a rewarding bonus scheme, so the more you achieve, the more you earn. Hours can be flexible for the right candidate.\nIf this sounds like you, we’d love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150410",
@@ -2470,7 +2566,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150410",
-   "description": "Role summary:\nAs an Assistant Manager, you will be reporting to a Manager within the Private Equity Team in Jersey, responsible for the provision of administrative support and relationship management to a client portfolio. Working closely with a Manager to provide quality and efficient services to all customers within the portfolio.\nThe Role and Key Responsibilities:\nMaintenance and development of client relationships for which you are the key client contact;\nEngagement with third parties, client advisors and intermediaries;\nWork with the team manager to ensure development of the underlying administration team;\nMonitor adherence to client service level agreements (SLAs) and implementation of customer specific procedures (CSPs);\nContribute to ad-hoc projects as and when required by the business;\nWork with the Manager to ensure that client responsibilities are"
+   "description": ""
   },
   {
    "jobId": "150408",
@@ -2482,7 +2578,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-21",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150408",
-   "description": "Hartigan is seeking an experienced Structural Engineer, to join our growing Jersey team. This is an excellent opportunity to work on high-profile residential, commercial and public-sector projects across the Island, delivering innovative solutions from concept to construction.\nThe Role\nLead structural design projects from inception to completion\nPrepare calculations, drawings and technical reports\nLiaise with clients, architects and contractors\nManage project budgets and programmes\nAbout You\nChartered or working towards chartership\nStrong structural design experience\nProficient in design and detailing software\nExcellent communication skills and commercial awareness\nWhat We Offer\nCompetitive salary, diverse projects, chartership support, career progression opportunities and a collaborative working environment.\nWe'd love to hear from you by phone or email."
+   "description": ""
   },
   {
    "jobId": "150391",
