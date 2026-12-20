@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-20T19:11:03.128513+00:00",
+ "lastUpdated": "2026-12-20T23:16:50.072487+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "9.7°C",
-  "issued": "18:25",
+  "temp": "8.5°C",
+  "issued": "21:25",
   "date": "20 December 2026"
  },
  "days": [
@@ -13,10 +13,10 @@
    "summary": "Bright or sunny intervals, but the odd shower likely.",
    "morningDescripiton": "Bright or sunny intervals, but the odd shower likely.",
    "afternoonDescripiton": "Mainly cloudy with occasional showers.",
-   "nightDescripiton": "Mainly cloudy with a few light showers possible until late-evening, then again towards dawn.",
+   "nightDescripiton": "Mainly cloudy. A few light showers possible.",
    "rainProbMorning": "60",
    "rainProbAfternoon": "85",
-   "rainProbEvening": "35",
+   "rainProbEvening": "40",
    "windDescription": "North to northwest fresh F5, perhaps occasionally strong F6 later.",
    "windDirection": "NW",
    "windSpeedMPH": "22",
@@ -37,12 +37,12 @@
   {
    "summary": "Bright at first, becoming cloudy with rain by midday.",
    "morningDescripiton": "Bright at first, becoming cloudy with rain by midday.",
-   "afternoonDescripiton": "Cloudy with rain, perhaps heavy, clearing to showers around dusk.",
+   "afternoonDescripiton": "Cloudy with rain, perhaps heavy with a risk of mist, clearing to showers around dusk.",
    "nightDescripiton": "Clear periods and blustery showers, likely heavy at times, with a risk of hail and thunder.",
-   "rainProbMorning": "80",
-   "rainProbAfternoon": "95",
+   "rainProbMorning": "85",
+   "rainProbAfternoon": "100",
    "rainProbEvening": "75",
-   "windDescription": "West to northwest light F3 to moderate F4, backing south to southwest fresh F5, perhaps strong F6 later.",
+   "windDescription": "West light F3 to moderate F4, backing south to southwest fresh F5, perhaps strong F6 later.",
    "windDirection": "WSW",
    "windSpeedMPH": "22",
    "windSpeed": "F5",
@@ -290,13 +290,13 @@
  "warnings": [
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Orange",
-   "issued": "Issued at 14:45 UTC Sunday 20 December 2026",
-   "message": "N to NW wind F7 with gusts to 45kt continuing.",
+   "colour": "Yellow",
+   "issued": "Issued at 20:45 UTC Sunday 20 December 2026",
+   "message": "Gale now moderated but warning of NW wind F7 continuing.",
    "impacts": [
-    "Disruption to travel is likely.",
+    "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast and advice from authorities."
+    "Check the latest weather forecast."
    ]
   }
  ]
