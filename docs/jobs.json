@@ -1,29 +1,173 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T20:19:33.191614+00:00",
+ "lastUpdated": "2026-12-20T10:54:35.818351+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 219,
+ "totalCount": 231,
  "categories": {
-  "Agriculture & Fisheries": 7,
+  "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 41,
-  "Building & Construction": 21,
+  "Banking, Finance Legal & Insurance": 42,
+  "Building & Construction": 22,
   "Creative, Crafts & Textiles": 1,
-  "Domestic & Security": 11,
+  "Domestic & Security": 12,
   "Education & Childcare": 3,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 9,
-  "Health & Social Care": 40,
-  "Hospitality & Catering": 31,
+  "Health & Social Care": 43,
+  "Hospitality & Catering": 33,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 5,
-  "Retail, Sales, Warehouse & Fulfilment": 21,
-  "Secretarial & Administrative": 2,
+  "Retail, Sales, Warehouse & Fulfilment": 23,
+  "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150785",
+   "title": "Housekeeping Attendant",
+   "employer": "Pomme D'Or Hotel",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150785",
+   "description": "We're seeking a Housekeeping Attendant to join our team and deliver outstanding service to our hotel guests. To succeed in this role, you should be highly organised, energetic, friendly, and experienced in addressing guest inquiries and concerns.\nAs part of our housekeeping team, you'll be responsible for maintaining guest rooms, public spaces like our restaurants and bars, employee areas, and the linen room. If you're looking for a dynamic role that keeps you active, this could be the perfect opportunity for you.\nDoes the below sound like you?\nA passion for delivering exceptional customer service and creating magical memories for both our guests and colleagues.\nGenuinely friendly and caring.\nEnjoys working as part of a team.\nAmbitious and hard working.\nAt least 2 years previous experience in a similar role within the hospitality industry."
+  },
+  {
+   "jobId": "150784",
+   "title": "Supporter Experience Officer",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Secretarial & Administrative",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£16 p/a",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150784",
+   "description": "To support the Fundraising Team to deliver excellent service to Durrell supporters, including donors, members and prospective supporters. This role is central to building strong and loyal relationships with supporters through high-quality written and verbal communication, efficient administration, accurate donation acknowledgement, and maintenance of supporter database records.\nA full JD and application form can be found: https://api.occupop.com/job/application/supporter-experience-officer-ede34"
+  },
+  {
+   "jobId": "150783",
+   "title": "Assistant Restaurant Manager",
+   "employer": "El Tico Beach Cantina",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150783",
+   "description": "The ideal candidate will be charismatic, well presented and hands on. They will have at least two years previous experience working at supervisory or management level within a high volume restaurant operation. The successful applicant will be an important part of our team, have a passion for the industry, speak fluent English, and above all “love what they do”.\nIn addition to running shifts brilliantly, the role involves the responsibility of a team of up to 35 full and part time staff and will therefore involve :-\n• Delegation of roles on shift as well as training, development and motivation of front of house team;\n• Roster and labour management as well as weekly wage preparation;\n• Stock management and ordering;\n• Cashing up and till management; knowledge of Stocklink system would be useful but not essential as training will be given;\n• Office administration"
+  },
+  {
+   "jobId": "150782",
+   "title": "Sales Consultant",
+   "employer": "Goldsmiths",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150782",
+   "description": "Sales Consultant – Goldsmiths\nDo you have a passion for luxury watches and jewellery? Do you enjoy building relationships and creating memorable client experiences?\nAs a Sales Consultant at Goldsmiths, you'll help clients celebrate life's special moments, offering expert advice and exceptional service. You'll build lasting relationships, develop your product knowledge and contribute to showroom success.\nAbout You\nPassionate about delivering excellent client service\nConfident communicator with strong people skills\nSales-focused and motivated to achieve targets\nPositive, enthusiastic team player\nEager to learn and develop\nAbout Us\nGoldsmiths is one of the UK's leading luxury watch and jewellery retailers, known for its prestigious brands, beautiful collections and exceptional service. We're proud to be part of the Watches of Switzerland Group."
+  },
+  {
+   "jobId": "150781",
+   "title": "Sales Consultant",
+   "employer": "Goldsmiths",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150781",
+   "description": "Supervisor – Goldsmiths\nDo you have experience leading a team and a passion for luxury retail? Are you confident building lasting client relationships and delivering exceptional service?\nAs a Supervisor at Goldsmiths, you'll support the management team, inspire colleagues and lead by example. You'll help drive success through excellent client experiences, achieving targets and sharing your passion for luxury watches and jewellery.\nAbout You\n- Experience leading or supervising a team\n- Strong sales and client relationship skills\n- Positive, can-do attitude\n- Excellent communication skills\n- Passion for luxury retail\n- Flexible team player, eager to learn and grow\nAbout Us\nGoldsmiths is one of the UK's leading luxury watch and jewellery retailers, bringing together prestigious brands, exceptional craftsmanship and memorable client experiences. We're proud to b"
+  },
+  {
+   "jobId": "150780",
+   "title": "Stock and Office Coordinator - Full or part-time",
+   "employer": "Seymour Hotels",
+   "category": "Health & Social Care",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150780",
+   "description": "You’ll handle day-to-day admin and stock control for our Group housekeeping department, including lifting and moving uniforms, guest amenities and other supplies.\nWhat you’ll do\n• Update office records, enter data, file and scan documents, respond to calls and emails, and prepare stock reports.\n• Monitor stock, run audits and investigate discrepancies.\n• Place purchase orders, process deliveries and invoices, and liaise with suppliers.\nWhat you’ll bring\n• Experience in admin and some stock control or coordination.\n• Organised, accurate and confident with numbers. Working knowledge of Outlook and Excel for day-to-day admin.\n• Comfortable lifting and moving stock, with training and equipment.\nHow to apply\nPlease apply via our website. Tell us whether you’re looking for full-time or part-time hours."
+  },
+  {
+   "jobId": "150779",
+   "title": "Experienced Cleaning Operatives",
+   "employer": "Zeal Clean",
+   "category": "Domestic & Security",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150779",
+   "description": "Zeal Clean is expanding and seeks experienced, reliable and hardworking Cleaning Operatives for residential and commercial cleaning across Jersey. Full-time and zero-hours opportunities are available, with flexible working arrangements Monday to Sunday. Duties include general and deep cleaning, end-of-tenancy cleaning, kitchens, bathrooms, communal areas, floors, windows and appliances, and carpet and upholstery cleaning where required. Previous professional cleaning experience is essential. Applicants should be punctual, organised, attentive to detail and able to work independently and as part of a team. A driving licence and own transport are advantageous but not essential. Applicants must hold Permanent Entitled, Entitled or Entitled for Work status. Please send your CV and brief introduction to Katie Bridges at hello@zealclean.je."
+  },
+  {
+   "jobId": "150778",
+   "title": "Support Worker",
+   "employer": "Orchid Care Services Ltd",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150778",
+   "description": "Orchid Care Services are looking for a Support Worker, specialising in Learning Disabilities and Autism, to join the\nOrchid Team. The role involves supporting individuals by adapting to their unique needs, delivering holistic care that supports wellbeing, safety and independence within their own homes and respite services.\nEmpathy, a caring nature, dedication and a sense of humour are requirements for this role, a minimum of 3 years experience working with individuals with a LD and Autism in Jersey is desired.\nWhat we offer\n-Work mobile\n-Paid travel time\n-Paid mileage\n-Excellent training opportunities\n-Open-door policy\n-Paid GP visits (in line with company policy)\n-Paid Dental visits (in line with company policy)\n-Recognition of great care\n-Wellbeing support\n-Paid holiday\nBe valued, supported, and rewarded"
+  },
+  {
+   "jobId": "150777",
+   "title": "Healthcare Support Worker (Community)",
+   "employer": "Island Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150777",
+   "description": "New Year, New Start!\nWe're expanding our teams across our community services in January 2027, with opportunities in old age care and additional needs.\nLooking for a rewarding care role where you feel valued? Join one of Jersey's leading home care providers, offering what we believe are the best employment terms and conditions in the industry.\nWe offer a variety of working patterns, including live-in care, 12-hour days, waking nights, sleeping nights and 24-hour shifts.\nWhat makes us different?\n• Full 12-hour shifts paid, including travel and breaks\n• Rotas published up to 12 months ahead\n• Every other weekend off on rolling rotas\n• Regular clients and continuity of care\n• Generous fuel allowance\n• Double pay on Bank Holidays\n• 6 weeks' holiday\nIf you have previous care or support work experience, we'd love to hear from you!"
+  },
+  {
+   "jobId": "150776",
+   "title": "MARINE ENGINEER",
+   "employer": "Morris Marine & Motors Ltd",
+   "category": "Agriculture & Fisheries",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150776",
+   "description": "We require another fully qualified marine engineer to join our busy team. We would also consider a fully qualified motor or commercial vehicle technician who would like to progress into the marine industry. You will be required to work as part of a busy successful team on a variety of different makes and models of inboard and outboard engines, commercial vessels and auxiliary equipment. The role will entail servicing and repairs to petrol and diesel engines, transmissions, outdrives and outboards, diagnostics, electrical repairs and hoisting. We also offer further training/development with main dealer courses for the brands we represent.\nExcellent package with benefits as follows.\nExcellent rates of pay\nPension scheme\nHoliday scheme\nParts and services discounts\nLots of overtime if interested\nMon-Fri 40hr per week"
+  },
+  {
+   "jobId": "150775",
+   "title": "Senior Compliance Manager",
+   "employer": "Harneys Legal Shared Services Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150775",
+   "description": "The role holder will be responsible for:\nDeveloping, maintaining, and overseeing AML/CTF/CPF and sanctions policies and procedures in line with global standards and applicable local laws and regulations\n• Developing and maintaining policies and procedures relevant to the Jersey office, as part of the Firm’s global Compliance Policy programme\n• Evaluating and monitoring adequacy of anti-money laundering policies and procedures and internal controls to ensure full compliance with all enactments relating to AML/CFT\n• Acting as the first point of contact for AML, Business Acceptance and regulatory queries for the Jersey team\n• Remain abreast of regulatory developments relevant to the jurisdiction\n• Discharging the statutory responsibilities of MLRO\nPlease visit Harneys.com/careers for full JD"
+  },
+  {
+   "jobId": "150774",
+   "title": "Site Manage/Foreman",
+   "employer": "Signature Spaces Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-20",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150774",
+   "description": "Due to continued expansion and an exciting pipeline of projects, we are now recruiting for an experienced Site Manager/Foreman to join a commercial fit out team. At Signature Spaces we don’t just fit out spaces we turn them into dynamic environments where businesses thrive. You will balance your time between managing on site operations co-ordinating with sub-contractors and applying your own exceptional craftmanship to ensure that projects are delivered on time and to the highest standards. If you would like to join our team, please send us your CV."
+  },
   {
    "jobId": "150773",
    "title": "Marketing and Events Manager (Maternity Cover)",
@@ -1354,7 +1498,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150656",
-   "description": "We are looking for a reliable, hardworking and detail-oriented Part-Time Housekeeping Assistant to join our team. Responsibilities include cleaning and maintaining rooms and common areas, making beds, changing linens, dusting, vacuuming, mopping floors, cleaning bathrooms and replenishing supplies. The successful candidate should have good time management skills, a positive attitude, and the ability to work independently and as part of a team. Previous housekeeping or cleaning experience is preferred but not essential. Flexible working hours available."
+   "description": ""
   },
   {
    "jobId": "150655",
@@ -1582,7 +1726,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150637",
-   "description": "The ideal candidate for this role will bring experience in managing enterprise risk management (ERM)\nactivities, including risks, controls, issues, and incident management. They will possess analytical skills,\nwith the ability to interpret risk information and translate it into clear, actionable insights. With a naturally\ncurious mindset, they will be confident in constructively challenging assumptions and practices to drive\ncontinuous improvement.\nYou will add value to the organisation by:\nYou will strengthen the JFSC’s risk management maturity by developing and embedding effective,\nproportionate and forward-looking risk management processes across the organisation. Using data\nanalysis and insights, you will play a key role enhancing risk understanding and supporting better\ndecision making."
+   "description": ""
   },
   {
    "jobId": "150636",
@@ -1678,7 +1822,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150616",
-   "description": "Nestling Day Care Nursery has an exciting opportunity for a Level 3 Nursery Officer and Level 2 Nursery Assistant to join our dynamic and friendly team. This is an opportunity to further a career in Childcare and Education\nWe offer an excellent working environment in a purpose-built Nursery for 47 children from 3 months to school age.\nWe offer a 4 day working week and extra holidays between Christmas and New Year included in your contract.\nWe offer a full induction programme and an appointed mentor during your probationary period for support and guidance throughout.\nWe offer a competitive salary a retirement pension plan and comprehensive training opportunities, a host of other benefits"
+   "description": ""
   },
   {
    "jobId": "150612",
@@ -1726,7 +1870,7 @@
    "salary": "£14.68 p/h",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150606",
-   "description": "Roberts Garages Greve D'azette is currently recruiting a Customer Assistant. As our Customer Assistant you are the face of the company delivering excellent customer service, greeting customers with a smile, assisting with a wide range of duties, promoting brand standards, and actively encouraging sales.\nWhat do you need, to be a customer assistant at Roberts Garages?\n• Passion about working in a team\n• Flexibility to adapt to the fast-paced environment\n• Good communication skills\n• Self-motivation, enthusiasm, and professionalism\nBenefits for joining us:\n- Health Cash Plan\n- Staff Discount\n- Life Insurance\n- Fuel Discount\n- In-store training and development"
+   "description": ""
   },
   {
    "jobId": "150601",
@@ -2230,7 +2374,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150463",
-   "description": "Exciting Career Opportunity in Jersey!\nJoin Project Accountants Ltd. as an Assistant Manager - Accounting Services. We’re looking for a qualified accountant (CA/CPA/ACCA/ICAEW/ACA) with relevant firm experience to assist in managing accounting services for a diverse client portfolio, with strong knowledge of IFRS and UK GAAP.\nResponsibilities:\n- Assist in managing financial reporting projects and advisory services\n- Supervise and mentor junior staff and trainees\n- Build and maintain client relationships\n- Support in managing client engagements and deadlines\nWhy Join Us?\n- Competitive salary, professional growth opportunities, and a supportive work environment\nApply:\n- Send your CV to careers@projectaccountants.co.uk\nTo learn more about us, visit www.projectaccountants.co.uk"
+   "description": ""
   },
   {
    "jobId": "150462",
@@ -2242,7 +2386,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150462",
-   "description": "Exciting Opportunity in Jersey!\nProject Accountants Ltd. is hiring a Manager – Compliance. We’re looking for a professional with a Bachelor's/Master’s in Law, Risk, Audit, or Finance, with strong experience in compliance. You’ll lead compliance functions, ensuring regulatory standards are met across all client portfolios and internal operations.\nKey Responsibilities:\nLead compliance oversight and regulatory adherence\nReview compliance reports, risk assessments and facilitate compliance audits\nManage client relationships and advise clients on compliance and governance matters\nWhy Join Us?\nCompetitive salary\nCareer growth potential\nSupportive, dynamic team culture\nApply Today:\nSend your CV to careers@projectaccountants.co.uk\nVisit www.projectaccountants.co.uk for more info"
+   "description": ""
   },
   {
    "jobId": "150461",
@@ -2254,7 +2398,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150461",
-   "description": "Exciting Career Opportunity in Jersey!\nJoin Project Accountants Ltd. as an Associate Manager - Compliance. We’re looking for a candidate with a Bachelor's/Master’s degree in Law, International Relations, Risk Management, Forensic Audit, or Accounting and Finance, with relevant firm experience. You will support in managing compliance functions, ensuring regulatory requirements are met across client portfolios and internal operations.\nResponsibilities:\n- Oversee and monitor compliance with relevant regulations\n- Prepare and review compliance reports, audits, and internal assessments\n- Manage client relationships and assist with compliance-related inquiries\nWhy Join Us?\n- Competitive salary, professional growth opportunities, and a supportive work environment\nApply:\n- Send your CV to careers@projectaccountants.co.uk"
+   "description": ""
   },
   {
    "jobId": "150460",
@@ -2266,7 +2410,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150460",
-   "description": "Exciting Career Opportunity in Jersey!\nJoin Project Accountants Ltd. as an Assistant Manager - Compliance. We’re looking for a candidate with a Bachelor's/Master’s degree in Law, International Relations, Risk Management, Forensic Audit, or Accounting and Finance, with relevant firm experience. You will assist in managing compliance functions and ensuring regulatory requirements are met across client portfolios and internal operations.\nResponsibilities:\n- Assist in monitoring and ensuring compliance with regulations\n- Prepare compliance reports, audits, and internal assessments\n- Support client relationships and assist with compliance-related inquiries\nWhy Join Us?\n- Competitive salary, professional growth opportunities, and a supportive work environment\nApply:\n- Send your CV to careers@projectaccountants.co.uk"
+   "description": ""
   },
   {
    "jobId": "150458",
@@ -2278,7 +2422,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150458",
-   "description": "The purpose of the role is to support the department in regular and ad hoc reporting, assisting with project work and collaborating with various business areas across the Group. JTC’s Group Commercial Office enables sustainable, diversified growth by identifying opportunities through MandA, existing clients, and innovation, as well as driving data strategy and ensuring appropriate commercial governance.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/6/home/requisition/3081?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150454",
@@ -2290,7 +2434,7 @@
    "salary": "£13.59 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150454",
-   "description": "About the role\nHousekeeper\nFull Time - alternate weekends required\n£13.59 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nWe have an excellent opportunity for a Housekeeper that takes great pride in maintaining high standards of cleanliness and infection prevention control throughout our home. If you take pride in creating a clean and welcoming home for our residents to live in, a housekeeping role at Aria care is for you. Join our team of dedicated care professionals and make a real impact in the lives of those who need it most.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt w"
+   "description": ""
   },
   {
    "jobId": "150453",
@@ -2302,7 +2446,7 @@
    "salary": "£16.60 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150453",
-   "description": "About the role\nLifestyle Co-ordinator\nFull time - 5 days per week - flexible days - 9am - 5.30pm - Alternate weekends required\nPrevious experience in organising and delivering activities ideally within a care home or a similar setting would also be an advantage\nGood computer skills are essential - eg Microsoft Word, Excel\n£16.60 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nWe are looking for someone with passion and enthusiasm to enlighten our residents’ lives with activities that will be fun and stimulating! The key ingredients to being a successful Activities Lead is the interpersonal and preparation abilities that will ensure every resident is making the most of every day, delivering activities and ideas that bring out the best in those we passiona"
+   "description": ""
   },
   {
    "jobId": "150452",
@@ -2314,7 +2458,7 @@
    "salary": "£34,846 p/a",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150452",
-   "description": "About the role\nAdministrator\n37.5 Hours per week\n£34,846 per annum\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nA great opportunity for a caring Administrator to join our friendly community, supporting with all general administrative duties. If you are organised, an excellent team player and have great attention to detail this could be the perfect opportunity to join our family today!\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150451",
@@ -2326,7 +2470,7 @@
    "salary": "£14.10 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150451",
-   "description": "About the role\nKitchen Assistant\nFull time hours working alternate weekends\n£14.10 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nAre you a passionate and a fast learner, looking for a place where you can grow in hospitality? We have a great opportunity for a Kitchen Assistant so why not get in touch!\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150447",
@@ -2338,7 +2482,7 @@
    "salary": "£17.56 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150447",
-   "description": "About the role\nTeam Leader Care\nFull Time - Day Shifts\n£17.56 per hour\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nWe are looking for a compassionate Team Leader Care to support both residents and staff in their everyday lives. If you are someone who enjoys taking a leadership role and encouraging development and growth within your team, a senior care assistant position at Care UK is the role for you.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150446",
@@ -2350,7 +2494,7 @@
    "salary": "£16.20 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150446",
-   "description": "About the role\nCare Assistant - Day shifts\nFull Time and Part Time hours available - 12 hour shifts - Alternate weekends required\n£16.20 per hour\nRQF qualification (or equivalent) preferred; however, we welcome applications from candidates willing to work towards achieving this qualification.\nWhat will Care UK Offer you?\nBlue Light Discount Card\nHoliday and days out discounts\nLong service awards\nRecognition programme\nAnd much more!\nWe are looking for a compassionate care assistant to support residents in their everyday lives. If you are passionate about making a difference in people’s lives, Care UK will offer a supportive and nurturing environment to grow, both professionally and personally.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have"
+   "description": ""
   },
   {
    "jobId": "150445",
@@ -2362,7 +2506,7 @@
    "salary": "£25.85 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150445",
-   "description": "About the role\nRegistered Nurse\nNMC Pin Required\nFull Time\n£25.85 per hour\nWhat will Care uk Offer you?\nLong Service Awards\nEmployee Discount Scheme\nBlue Light Discount Card\nPlenty of opportunities to develop your career\nAnd much more!\nAs a caring Registered Nurse at Care UK, you will lead an amazing care team that promote independence and dignity, enriching the lives of those individuals in your care.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150444",
@@ -2374,7 +2518,7 @@
    "salary": "£25.85 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150444",
-   "description": "About the Home\nL'Hermitage, La Route de Beaumont, St Peter, Jersey, JE3 7HH\n42 bedded Residential, Nursing and Dementia care Home\nRated 9.3 On Carehome.co.uk\nAbout the role\nRegistered Nurse\nNMC Pin Required\nFull Time - Night Shifts\n£25.85 per hour\nWhat will Care UK Offer you?\nLong Service Awards\nEmployee Discount Scheme\nBlue Light Discount Card\nPlenty of opportunities to develop your career\nAnd much more!\nAs a caring Registered Nurse at Care UK, you will lead an amazing care team that promote independence and dignity, enriching the lives of those individuals in your care.\nWe are proud to be a diverse and inclusive employer and thrive on learning from each other’s cultures, beliefs, and experiences. If you are empathetic, respectful and have a growth mindset, Care UK is the perfect place for you.\nIt would be great to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150443",
@@ -2386,7 +2530,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150443",
-   "description": "A Charlotte Tilbury Retail Artist is the true heart of where all the magic happens. You are responsible for encompassing our mission of empowering our customers to be the most beautiful version of themselves, so they have the confidence to achieve their dreams.\n- You can work at a fast pace to achieve and exceed KPIs\n- “Teamwork makes the dream work” is your working motto\n- You champion the art of world-class artistry and an impeccable customer experience\n- You easily adapt your approach to activities, customers and opportunities\n- You follow the company grooming standards to a tee\n- Ideally an NVQ Level 3 in Beauty Therapy.\n- You will ideally have had some experience as a Sales Advisor\n- You will have experience in applying makeup and knowing how to adapt your style to different customers with different needs\n- You champion positivity."
+   "description": ""
   },
   {
    "jobId": "150438",
@@ -2398,7 +2542,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150438",
-   "description": "SAWYER WANTED – Eco-Space Offsite Ltd, Five Oaks\nWe’re an established timber frame and roof truss manufacturer, and we need an experienced sawyer to run our cutting operation.\n£36,500 – £40,500 depending on experience\n39 hours, Monday to Friday, 6am to 2pm (1pm finish on Friday)\nTruss, timber frame or joinery experience preferred\nHelping with Posi-Joist, truss and panel making as needed, alongside our factory foreman\nEntitled status preferred, and a work permit can be supported for the right candidate. Start in the new year."
+   "description": ""
   },
   {
    "jobId": "150434",
@@ -2410,7 +2554,7 @@
    "salary": "£15.93 p/h",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150434",
-   "description": "As a Head Spa Therapist, you will help support the team of Spa Therapists, making sure that they feel valued, engaged and ready to consistently deliver exceptional service, putting the guest at the heart of all activities.\nNurturing and inspiring others to deliver outstanding Spa treatments and develop their knowledge to ensure they feel confident in delivering positive recommendations for our guests.\nMindfulness and well-being is your top priority, so you will be passionate about maintaining high standards and delivering memorable guest experiences to ensure that all clients leave feeling on top of the world and with a clear mind.\nYou will be helping to lead the team in the effective delivery of department goals, planning and organising work activities, seeking to continuously improve ways of working and engaging the team to do the same."
+   "description": ""
   },
   {
    "jobId": "150433",
@@ -2422,7 +2566,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150433",
-   "description": "You are educated to the equivalent of A-Level or University Degree.?\nYou hold a (or will shortly be completing your) professional qualification such as ACCA or ACA or equivalent.?\nYou have a minimum of 3 years relevant experience managing structures of a similar nature (experience with Real Estate clients would be considered highly beneficial however candidates with accounting experience in other alternative asset classes would be considered).?\nYou possess team spirit, the capacity to build strong client relationships, and take initiative to act without waiting for direction when appropriate.?\nYou are ambitious with a high level of energy and commitment.?\nYou can work under pressure and meet a range of deadlines.?\nYou possess excellent communication skills.?\nYou have an adaptable approach to using appropriate software and systems (experience worki"
+   "description": ""
   },
   {
    "jobId": "150391",
@@ -2590,7 +2734,7 @@
    "salary": "Negotiable",
    "posted": "2026-05-14",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=147501",
-   "description": "As a Senior Data and AI Consultant, you will be an integral member of our Data and AI practice, responsible for the high-quality delivery of modern data platforms and AI solutions. You will lead client engagements end-to-end: shaping requirements, designing architectures, guiding build teams, and ensuring solutions are secure, well-governed, and ready for production. You will combine strong engineering fundamentals (data modelling, integration, analytics) with practical Generative AI delivery (for example, retrieval-augmented generation), and you will communicate clearly with both technical and non-technical stakeholders."
+   "description": ""
   },
   {
    "jobId": "146325",
