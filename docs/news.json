@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-20T08:06:20.992890+00:00",
+ "lastUpdated": "2026-12-20T14:31:28.958420+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 19
+   "count": 20
   },
   {
    "source": "Channel 103",
@@ -72,6 +72,30 @@
   }
  ],
  "items": [
+  {
+   "title": "New health kiosk to open in library",
+   "summary": "Ed Jewell says the non-clinical hub would look to \"empower people\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2r24l4e5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T11:14:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b3/live/64e88300-faff-11f1-ab45-c5c33df3b5a5.jpg"
+  },
+  {
+   "title": "Tribe hits Jersey record in Italy World Cup qualifier win",
+   "summary": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T10:14:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ae6/live/d673fad0-fc59-11f1-9f6d-4559d999607c.jpg"
+  },
+  {
+   "title": "Jersey primary school wins national award",
+   "summary": "A LOCAL primary school has won a prestigious national award for its mediation scheme. Plat Douet claimed the Peer Mediation Scheme of the Year title at the National Mediation Awards in London. It was one of three schools shortlisted in the category, with students and teachers tra",
+   "link": "https://jerseyeveningpost.com/news/2026/12/20/jersey-primary-school-wins-national-award/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-20T09:01:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/The-Resolution-Centre-and-Plat-Douet-celebrate-their-success-scaled.jpg?fit=1024%2C576&ssl=1"
+  },
   {
    "title": "Charity tackles Christmas loneliness with community",
    "summary": "The Salvation Army is inviting people on their own to join in on carols, games and lunch.",
@@ -203,20 +227,28 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/TV-remote-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
+   "title": "Sarah Groves murder trial finally resumes after five year stalemate",
+   "summary": "The trial of the man accused of murdering Sarah Groves has resumed – more than five years after the last scheduled hearing took place in Kashmir. The Judge now overseeing the trial has determined that Richard de Wit – who denies murder – is fit to stand trial. This decision meant",
+   "link": "https://www.bailiwickexpress.com/news/sarah-groves-murder-trial-finally-resumes-after-five-year-stalemate/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T11:47:56+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sarah-Groves.jpg"
+  },
+  {
+   "title": "Coop apologises after family discovered mother’s ashes had never been scattered",
+   "summary": "The Coop has apologised after a family discovered their mother’s ashes were never scattered, five years after believing they had laid their parents to rest together. Bob and Mary Welsh were contacted by Coop Funeral Care by Argent earlier this year and told they still had Bob’s m",
+   "link": "https://www.bailiwickexpress.com/news/coop-apologises-after-family-discovered-mothers-ashes-had-never-been-scattered/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T11:41:43+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2504910605-scaled.jpg"
+  },
+  {
    "title": "Pub’s capacity increased after pledge to address parishioners’ concern",
    "summary": "A PUB company has pledged to address concerns expressed by residents about a St Saviour pub at a hearing of the Licensing Assembly. The licensing panel, sitting for the last time before the Island’s new Licensing Law comes into force early next year, heard that parishioners had s",
    "link": "https://jerseyeveningpost.com/news/2026/12/18/pubs-capacity-increased-after-pledge-to-address-parishioners-concern/",
    "source": "Jersey Evening Post",
    "published": "2026-12-18T11:38:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/bagot.jpg?fit=1024%2C672&ssl=1"
-  },
-  {
-   "title": "First woman appointed to lead island's brass band",
-   "summary": "Julie Soudain takes over from Chris Le Maistre as director of The Band of the Island of Jersey.",
-   "link": "https://www.bbc.co.uk/news/articles/c6jeq5j21814o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T11:05:08+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc11/live/8848fa60-f950-11f1-b36e-f5b06db2f034.png"
   },
   {
    "title": "Jersey still without technology strategy as fears over AI-led cyber-attacks mount",
@@ -251,12 +283,28 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/caroling-26-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Lack of trained interpreters 'undermining justice'",
-   "summary": "Claudia Alves says she saw a case end with someone in custody because of a mistranslation.",
-   "link": "https://www.bbc.co.uk/news/articles/c35y1vyzplx4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T10:01:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c48/live/96343160-faba-11f1-ae35-e9a3296410f4.jpg"
+   "title": "Islanders face further wait for long-awaited no-fault divorce reforms",
+   "summary": "Islanders will have to wait until next year for the introduction of no-fault divorce – more than a decade after politicians first agreed to overhaul Jersey’s divorce laws. The long-awaited reforms, which are designed to reduce conflict between separating couples and strengthen pr",
+   "link": "https://www.bailiwickexpress.com/news/islanders-face-further-wait-for-long-awaited-no-fault-divorce-reforms/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T10:12:46+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2019/04/divorce.jpg"
+  },
+  {
+   "title": "ART FIX: Christmas Carols, Battle of Flowers Parade and Santa Bike Ride",
+   "summary": "Every weekend, Express presents a selection of exhibitions, performances, workshops and more to help islanders get their weekly dose of culture. Here’s this week’s offering… Jersey Santa Bike Ride 2026 Islanders can expect to see a convoy of Santas taking to Jersey’s roads as the",
+   "link": "https://www.bailiwickexpress.com/news/art-fix-christmas-carols-battle-of-flowers-parade-and-santa-bike-ride/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T10:05:36+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Santa-Riders-scaled.jpg"
+  },
+  {
+   "title": "Guernsey scoops top two prizes in Channel Islands Christmas Lottery",
+   "summary": "Two lucky Guernsey ticket holders are in for an extra special Christmas after scooping the top two prizes in this year’s Channel Islands Christmas Lottery. Both the first and second prize-winning tickets were sold in Guernsey, after Jersey secured both of the top prizes last year",
+   "link": "https://www.bailiwickexpress.com/news/guernsey-scoops-top-two-prizes-in-channel-islands-christmas-lottery/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T09:59:52+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2020/12/lottery.jpg"
   },
   {
    "title": "NOTICE OF ROAD CLOSURE – LA RUE DU PONTERRIN",
@@ -267,6 +315,14 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
+  },
+  {
+   "title": "WATCH: CCTV released after charity collection box damaged and cash stolen",
+   "summary": "Police have released CCTV footage of a man they would like to identify after a charity collection box was damaged and around £50 is believed to have been stolen from the Wetlands Centre. The incident took place at around 4.50pm on Friday 2 October, when a man entered the centre a",
+   "link": "https://www.bailiwickexpress.com/news/watch-cctv-released-after-charity-collection-box-damaged-and-cash-stolen/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T09:37:28+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-09.35.29.png"
   },
   {
    "title": "Jersey Bulls sign Okwara on loan from Stevenage",
@@ -293,14 +349,6 @@
    "source": "Channel 103",
    "published": "2026-12-18T09:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b242201cb03cd5b69d.jpg"
-  },
-  {
-   "title": "Jersey Water records increase in profits",
-   "summary": "Jersey Water has recorded a rise in profits that the utility company says will help fund its £48 million investment programme as part of efforts to protect the Island’s long-term water security. Published yesterday, the business’s annual report and financial statements for the ye",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/jersey-water-records-increase-in-profits/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T07:46:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/08/Jersey-Water-2-scaled.jpg?fit=1024%2C682&ssl=1"
   },
   {
    "title": "Women's Health Strategy launched to support women and girls at every stage of life",
@@ -656,14 +704,6 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-10.png"
   },
   {
-   "title": "DFDS warns of potential disruption to Christmas ferry sailings",
-   "summary": "Islanders travelling to and from Jersey for Christmas have been warned that their ferry journeys could be disrupted by adverse weather later this week and over the weekend. DFDS has placed three Portsmouth sailings under review and is scheduling an additional service between Jers",
-   "link": "https://www.bailiwickexpress.com/news/dfds-warns-of-potential-disruption-to-christmas-ferry-sailings/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T08:41:08+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/09/DFDS-boat-scaled.jpeg"
-  },
-  {
    "title": "Jersey students launch skate magazine",
    "summary": "A group of Jersey students and skaters have gained sponsorship and published the first issue of 'Censored', a skate magazine for the island.",
    "link": "https://www.channel103.com/news/jersey/jersey-students-launch-skate-magazine/",
@@ -698,14 +738,6 @@
    "local": true
   },
   {
-   "title": "GALLERY: Festive tractors bring Christmas cheer to Jersey",
-   "summary": "A convoy of tractors decked out in Christmas lights and festive decorations made its way through all 12 parishes yesterday as part of one of Jersey’s quirkiest festive traditions. The annual Christmas Tractor Run saw illuminated agricultural vehicles travel through Gorey, along t",
-   "link": "https://www.bailiwickexpress.com/news/gallery-festive-tractors-bring-christmas-cheer-to-jersey/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-14T11:40:29+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/COVER.jpg"
-  },
-  {
    "title": "Public Hall – Christmas & New Year Opening Times",
    "summary": "Please note the following operating hours for the Public Hall over the Christmas period as…",
    "link": "https://stmartin.je/public-hall-christmas-new-year-opening-times/",
@@ -714,30 +746,6 @@
    "image": "",
    "parish": "St Martin",
    "local": true
-  },
-  {
-   "title": "More than 3,000 shoeboxes arrive safely in Eastern Europe in time for Christmas",
-   "summary": "More than 3,000 Christmas shoeboxes packed by islanders have arrived safely in Romania, with some destined for Ukraine as part of an annual charity appeal. Mustard Seed Jersey has praised islanders for their generosity after collecting 3,057 shoeboxes filled with gifts and essent",
-   "link": "https://www.bailiwickexpress.com/news/more-than-3000-shoeboxes-arrive-safely-in-eastern-europe-in-time-for-christmas/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-14T11:34:37+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/mustard-seed-cover-.jpg"
-  },
-  {
-   "title": "Injured sailor rescued after yacht drifts close to rocks off La Hocq",
-   "summary": "An injured sailor whose yacht was believed to be drifting dangerously close to rocks off La Hocq was brought to safety by Jersey’s lifeboat crews over the weekend. Both St Helier lifeboats were called out on Saturday night after Jersey Coastguard received reports of a sailor who ",
-   "link": "https://www.bailiwickexpress.com/news/injured-sailor-rescued-after-yacht-drifts-close-to-rocks-off-la-hocq/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-14T10:25:35+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/933409169_3019084485156962_800250096532520172_n.jpeg"
-  },
-  {
-   "title": "“No, go go go”: Plane scraped runway after co-pilot overruled captain’s order to abort take-off",
-   "summary": "A passenger plane carrying 60 people scraped its tail on the runway at Jersey Airport after a co-pilot ignored the captain’s instruction to abort take-off – with the same aircraft forced to return to the island twice in one day after experiencing a recurring technical fault. An i",
-   "link": "https://www.bailiwickexpress.com/news/no-go-go-go-plane-scraped-runway-after-co-pilot-overruled-captains-order-to-abort-take-off/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-14T10:11:34+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-10.06.36.png"
   },
   {
    "title": "Battle of Flowers launches festive Battle Star Trail and Winter Parade celebrations",
@@ -915,71 +923,6 @@
    "source": "Channel 103",
    "published": "2026-12-10T17:21:50+00:00",
    "image": "https://mmo.aiircdn.com/277/6abbc3c382b0e855fb3.jpg"
-  },
-  {
-   "title": "New survey reveals what drugs islanders are taking",
-   "summary": "A survey has found that the most commonly-taken drugs in Jersey are strong painkillers such as morphine and fentanyl, and other opioids.",
-   "link": "https://www.channel103.com/news/jersey/new-survey-reveals-what-drugs-islanders-are-taking/",
-   "source": "Channel 103",
-   "published": "2026-12-10T14:16:59+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1985a81581cde374e.png"
-  },
-  {
-   "title": "Boring or prudent? States approve 2027 budget",
-   "summary": "It has been called 'boring, unimaginative and uncreative', but the Government of Jersey's 2027 budget has been approved by the States Assembly.",
-   "link": "https://www.channel103.com/news/jersey/boring-or-prudent-states-approve-2027-budget/",
-   "source": "Channel 103",
-   "published": "2026-12-10T12:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1a989a7dc67f702b7.png"
-  },
-  {
-   "title": "Inscribed 17th century ring found in Guernsey rock pool",
-   "summary": "A ring found in a Guernsey rockpool has been identified as a 'post-medieval posy ring' gifted between lovers or friends between 1625 and 1750.",
-   "link": "https://www.channel103.com/news/jersey/17th-century-ring-found-in-guernsey-rock-pool/",
-   "source": "Channel 103",
-   "published": "2026-12-10T11:40:18+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1a8f1c11b3f47fe28.png"
-  },
-  {
-   "title": "Record amount raised for Jersey Poppy Appeal",
-   "summary": "It was a record year for the Jersey Poppy Appeal, with islanders donating £220,712.",
-   "link": "https://www.channel103.com/news/jersey/record-amount-raised-for-jersey-poppy-appeal/",
-   "source": "Channel 103",
-   "published": "2026-12-10T11:30:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6aeccdb149f8032ad30.jpg"
-  },
-  {
-   "title": "Winter Art Market offers unique and handmade-on-island gifts",
-   "summary": "Islanders are invited to discover unique gifts and support local artists and makers at ArtHouse Jersey’s Winter Art Market: Future Festive.",
-   "link": "https://www.channel103.com/news/jersey/winter-art-market-offers-unique-and-handmade-on-island-gifts/",
-   "source": "Channel 103",
-   "published": "2026-12-10T11:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1811205fad118e907.jpg"
-  },
-  {
-   "title": "New Freeda CEO announced",
-   "summary": "Freeda has confirmed its new CEO.",
-   "link": "https://www.channel103.com/news/jersey/new-freeda-ceo-announced/",
-   "source": "Channel 103",
-   "published": "2026-12-10T10:41:02+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1a7fb1a46adbbf3b5.jpg"
-  },
-  {
-   "title": "Call for legislation on political movements ahead of 2030 election",
-   "summary": "A report into Jersey's 2026 election says a gap in the law needs closing for political movements that do not register as political parties.",
-   "link": "https://www.channel103.com/news/jersey/call-for-legislation-on-political-movements-ahead-of-2030-election/",
-   "source": "Channel 103",
-   "published": "2026-12-10T09:06:28+00:00",
-   "image": "https://mmo.aiircdn.com/277/6a426453f40da555978.jpg"
-  },
-  {
-   "title": "Planning application submitted for work at the desalination plant",
-   "summary": "We’ve submitted a planning application for some demolition work at our desalination plant near Corbière. The work would allow us to remove old structures that are no longer in use and tidy up parts of the site. It’s something we need to do regardless of our future plans for the p",
-   "link": "https://www.jerseywater.je/planning-application-submitted-for-work-at-the-desalination-plant/",
-   "source": "Jersey Water",
-   "published": "2026-12-10T09:06:06+00:00",
-   "image": "",
-   "local": true
   }
  ]
 }
