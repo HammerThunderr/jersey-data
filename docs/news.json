@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-20T14:31:28.958420+00:00",
+ "lastUpdated": "2026-12-20T20:02:41.889185+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 20
+   "count": 19
   },
   {
    "source": "Channel 103",
@@ -73,6 +73,14 @@
  ],
  "items": [
   {
+   "title": "Rare bird seen on island may have channel-hopped",
+   "summary": "An American bittern spotted in Jersey may have been the same bird seen in France for the first time.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3003n40p3go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T16:12:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ac/live/175b5560-fc79-11f1-a601-dfcf3c550564.jpg"
+  },
+  {
    "title": "New health kiosk to open in library",
    "summary": "Ed Jewell says the non-clinical hub would look to \"empower people\".",
    "link": "https://www.bbc.co.uk/news/articles/cmx2r24l4e5no?at_medium=RSS&at_campaign=rss",
@@ -129,6 +137,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc3/live/f3713ba0-fbb6-11f1-9e45-9b61e08bd868.jpg"
   },
   {
+   "title": "American Bittern makes historic first appearance in Jersey after crossing Atlantic",
+   "summary": "A rare American Bittern has made history after being spotted in Jersey for the first time, attracting birdwatchers hoping to catch a glimpse of the unusual visitor. The sighting at Le Bouillon Farm is only the second recorded in the Channel Islands, following one which was shot i",
+   "link": "https://www.bailiwickexpress.com/news/american-bittern-makes-historic-first-appearance-in-jersey-after-crossing-atlantic/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-19T11:33:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-69.jpg"
+  },
+  {
    "title": "Designs sought for new public art trail",
    "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
    "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
@@ -151,6 +167,14 @@
    "source": "Jersey Evening Post",
    "published": "2026-12-19T10:39:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/42675806-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Portraits of world-renowned artists to feature in major new Jersey exhibition",
+   "summary": "Portraits of David Hockney and Sir Frank Bowling, works previously displayed at London’s National Portrait Gallery and sculptures by a former Spitting Image artist are among the pieces set to go on display in Jersey next month. ArtHouse Jersey’s first exhibition of 2027, Facing N",
+   "link": "https://www.bailiwickexpress.com/news/portraits-of-world-renowned-artists-to-feature-in-major-new-jersey-exhibition/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-19T10:16:21+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sir-Frank-Bowling-in-Rachels-Chair-by-Brenda-Zlamany.jpeg"
   },
   {
    "title": "Festive advice issued as Jersey Airport enters “one of its busiest weekends of the year”",
@@ -201,6 +225,14 @@
    "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Christmas-Windows-Competition-Awards-20263.png",
    "parish": "St Helier",
    "local": true
+  },
+  {
+   "title": "Jersey couple launch free website to bring Island’s music scene together",
+   "summary": "A free online platform has been launched to bring the Island’s music scene together and make it easier for Islanders to discover local bands, musicians and live performances. Brett and Gemma Muldoon created gigzhub.je after noticing how difficult it could be for people to find ou",
+   "link": "https://www.bailiwickexpress.com/news/jersey-couple-launch-free-website-to-bring-islands-music-scene-together/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T15:29:49+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-70.jpg"
   },
   {
    "title": "GALLERY: 72 live firearms surrendered in dangerous weapons amnesty",
@@ -323,14 +355,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-18T09:37:28+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-09.35.29.png"
-  },
-  {
-   "title": "Jersey Bulls sign Okwara on loan from Stevenage",
-   "summary": "Jersey Bulls sign defender Divine Okwara on loan from League One side Stevenage.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c67822pyvydko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T09:31:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5728/live/bce7bfe0-fac2-11f1-ae35-e9a3296410f4.jpg"
   },
   {
    "title": "Annual Returns for 2027",
@@ -672,38 +696,6 @@
    "local": true
   },
   {
-   "title": "Is Jersey’s £20m living wage support package delivering value for money?",
-   "summary": "Jersey’s spending watchdog has been unable to establish whether a £20 million financial support package designed to help businesses adapt to rising wages is delivering the best possible value for taxpayers. A report published today by Comptroller and Auditor General Lynn Pamment ",
-   "link": "https://www.bailiwickexpress.com/news/is-jerseys-20m-living-wage-support-package-delivering-value-for-money/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T11:25:45+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-11.png"
-  },
-  {
-   "title": "Court spells out background to dismiss challenge to air ambulance contract",
-   "summary": "Jersey’s Royal Court has issued details behind the decision to dismiss the challenge by Gama Aviation to the decision to award the Island’s new air ambulance contract to a rival bidder. Gama Aviation had its application for a judicial review dismissed in Jersey last month after c",
-   "link": "https://www.bailiwickexpress.com/news/court-spells-out-background-to-dismiss-challenge-to-air-ambulance-contract/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T11:18:46+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-12.24.48.png"
-  },
-  {
-   "title": "GALLERY: Festive village brings joy to families of children with additional needs",
-   "summary": "Christmas is often described as the most wonderful time of the year – but for families of children with additional needs and disabilities, the festive season can come with challenges that mean they miss out on experiences others take for granted. Crowds, loud music, long queues a",
-   "link": "https://www.bailiwickexpress.com/news/gallery-festive-village-brings-joy-to-families-of-children-with-additional-needs/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T10:30:47+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/happy-heroes-xmas-village-scaled.jpg"
-  },
-  {
-   "title": "REVEALED: Hey big spenders! Who are the government’s biggest suppliers?",
-   "summary": "A community healthcare charity, a construction firm and Jersey Electricity were the three biggest suppliers to the government last year, collectively receiving more than £30 million. A newly published procurement report has revealed where £219.3 million of government expenditure ",
-   "link": "https://www.bailiwickexpress.com/news/revealed-hey-big-spenders-who-are-the-governments-biggest-suppliers/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T09:37:23+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-10.png"
-  },
-  {
    "title": "Jersey students launch skate magazine",
    "summary": "A group of Jersey students and skaters have gained sponsorship and published the first issue of 'Censored', a skate magazine for the island.",
    "link": "https://www.channel103.com/news/jersey/jersey-students-launch-skate-magazine/",
@@ -915,14 +907,6 @@
    "published": "2026-12-11T01:01:00+00:00",
    "image": "",
    "local": true
-  },
-  {
-   "title": "Aquasplash reopening delayed",
-   "summary": "The reopening of Aquasplash has been delayed.",
-   "link": "https://www.channel103.com/news/jersey/aquasplash-reopening-delayed/",
-   "source": "Channel 103",
-   "published": "2026-12-10T17:21:50+00:00",
-   "image": "https://mmo.aiircdn.com/277/6abbc3c382b0e855fb3.jpg"
   }
  ]
 }
