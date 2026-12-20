@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T23:58:31.320072+00:00",
+ "lastUpdated": "2026-12-20T11:04:13.714948+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -33,6 +33,20 @@
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
+   "title": "St. Helier - Christmas Battle of Flowers Parade,",
+   "parish": "St Helier",
+   "road": "Christmas Battle of Flowers Parade,",
+   "where": "",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "traffic": "Road Closure After PM Peak",
+   "promoter": "The Jersey Battle of Flowers (Events) Limited",
+   "contractor": "N/A",
+   "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade. Access to property will be maintained. For access to the Harbour and Waterfront will be vie the eastbound slip, please follow Ferry Diversion signage."
+  },
+  {
    "title": "St.Clement - La Greve d`Azette - Between Green Road and Plat Douet Road",
    "parish": "St Clement",
    "road": "La Greve d`Azette",
@@ -59,20 +73,6 @@
    "promoter": "GoJ Drainage Maintenance and Callouts",
    "contractor": "Drain-It",
    "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
-  },
-  {
-   "title": "St. Helier - Christmas Battle of Flowers Parade,",
-   "parish": "St Helier",
-   "road": "Christmas Battle of Flowers Parade,",
-   "where": "",
-   "type": "Road closures",
-   "when": "future",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "traffic": "Road Closure After PM Peak",
-   "promoter": "The Jersey Battle of Flowers (Events) Limited",
-   "contractor": "N/A",
-   "description": "La Route du Port Elizabeth, Castle Street, slip roads to and from the overpass and the Esplanade between Mulcaster Street and Gloucester Street will be closed from 4:30pm to 7:30pm for the Christmas Battle of Flowers Parade. Access to property will be maintained. For access to the Harbour and Waterfront will be vie the eastbound slip, please follow Ferry Diversion signage."
   }
  ]
 }
