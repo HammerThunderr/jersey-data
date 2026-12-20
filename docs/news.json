@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-19T21:14:55.487870+00:00",
+ "lastUpdated": "2026-12-20T00:55:59.519567+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 20
+   "count": 19
   },
   {
    "source": "Channel 103",
@@ -696,14 +696,6 @@
    "local": true
   },
   {
-   "title": "Is Jersey’s £20m living wage support package delivering value for money?",
-   "summary": "Jersey’s spending watchdog has been unable to establish whether a £20 million financial support package designed to help businesses adapt to rising wages is delivering the best possible value for taxpayers. A report published today by Comptroller and Auditor General Lynn Pamment ",
-   "link": "https://www.bailiwickexpress.com/news/is-jerseys-20m-living-wage-support-package-delivering-value-for-money/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-15T11:25:45+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christies-covers-3-11.png"
-  },
-  {
    "title": "Jersey students launch skate magazine",
    "summary": "A group of Jersey students and skaters have gained sponsorship and published the first issue of 'Censored', a skate magazine for the island.",
    "link": "https://www.channel103.com/news/jersey/jersey-students-launch-skate-magazine/",
@@ -996,14 +988,6 @@
    "source": "Channel 103",
    "published": "2026-12-10T06:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b1821255adffbbd33f.jpg"
-  },
-  {
-   "title": "Council of Ministers welcomes approval of Budget",
-   "summary": "The Council of Ministers welcomes today’s decision by the States Assembly to approve Budget 2027",
-   "link": "https://www.gov.je/News/2026/Pages/BudgetApprovalWelcomed.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-10T00:00:00+00:00",
-   "image": ""
   }
  ]
 }
