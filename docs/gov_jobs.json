@@ -1,17 +1,17 @@
 {
  "success": true,
- "lastUpdated": "2026-12-20T20:36:29.728478+00:00",
+ "lastUpdated": "2026-12-21T13:08:13.509087+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 62,
+ "totalCount": 58,
  "jobs": [
   {
-   "id": "1377774455",
-   "title": "Teacher - SEMH",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Lighthouse and The Bay",
-   "posted": "2026-12-19",
-   "url": "https://careers.gov.je/job/Teacher-SEMH/1377774455/"
+   "id": "1381852155",
+   "title": "Social Worker",
+   "department": "Health and Care Jersey",
+   "area": "Discharge Support",
+   "posted": "2026-12-21",
+   "url": "https://careers.gov.je/job/Social-Worker/1381852155/"
   },
   {
    "id": "1381540255",
@@ -262,14 +262,6 @@
    "url": "https://careers.gov.je/job/Leisure-Assistant-Standard-%28Dry-Facilities%29/1380502755/"
   },
   {
-   "id": "1380501655",
-   "title": "Leisure Assistant Standard",
-   "department": "Infrastructure and Environment",
-   "area": "Sport Dryside",
-   "posted": "2026-12-10",
-   "url": "https://careers.gov.je/job/Leisure-Assistant-Standard/1380501655/"
-  },
-  {
    "id": "1380446055",
    "title": "Business Support Officer",
    "department": "Children, Young People, Edu & Skills",
@@ -308,14 +300,6 @@
    "area": "Youth Service",
    "posted": "2026-12-10",
    "url": "https://careers.gov.je/job/St-Helier-Sessional-Youth-Worker-PT-Scale-A-JE/1371418055/"
-  },
-  {
-   "id": "1380106655",
-   "title": "Occupational Therapy Asst. Equip. Servs.",
-   "department": "Health and Care Jersey",
-   "area": "OT - Management & Admin.",
-   "posted": "2026-12-08",
-   "url": "https://careers.gov.je/job/Occupational-Therapy-Asst_-Equip_-Servs_/1380106655/"
   },
   {
    "id": "1380078255",
@@ -422,14 +406,6 @@
    "url": "https://careers.gov.je/job/SCBU-Sister/1379210555/"
   },
   {
-   "id": "1379206755",
-   "title": "Head of Intermediate Care Services",
-   "department": "Health and Care Jersey",
-   "area": "HCS24",
-   "posted": "2026-12-01",
-   "url": "https://careers.gov.je/job/Head-of-Intermediate-Care-Services/1379206755/"
-  },
-  {
    "id": "1379061255",
    "title": "Internship 2027",
    "department": "People Services",
@@ -460,14 +436,6 @@
    "area": "CCA - Prison Prisoner Activity",
    "posted": "2026-11-27",
    "url": "https://careers.gov.je/job/Prison-Vocational-Trainer-Horticulture/1364496055/"
-  },
-  {
-   "id": "1378657855",
-   "title": "Social Worker",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Children's Services",
-   "posted": "2026-11-26",
-   "url": "https://careers.gov.je/job/Social-Worker/1378657855/"
   },
   {
    "id": "1362112955",
