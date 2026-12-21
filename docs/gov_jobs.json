@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T13:08:13.509087+00:00",
+ "lastUpdated": "2026-12-21T22:07:53.858556+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 58,
+ "totalCount": 59,
  "jobs": [
+  {
+   "id": "1381888855",
+   "title": "Trainee Psychological Wellbeing Practitioner",
+   "department": "Health and Care Jersey",
+   "area": "Jersey Talking Therapies",
+   "posted": "2026-12-21",
+   "url": "https://careers.gov.je/job/Trainee-Psychological-Wellbeing-Practitioner/1381888855/"
+  },
   {
    "id": "1381852155",
    "title": "Social Worker",

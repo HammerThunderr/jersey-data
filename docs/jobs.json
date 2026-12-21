@@ -1,20 +1,20 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T13:08:08.665341+00:00",
+ "lastUpdated": "2026-12-21T22:07:49.297387+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 209,
+ "totalCount": 207,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 2,
   "Banking, Finance Legal & Insurance": 34,
   "Building & Construction": 21,
-  "Domestic & Security": 11,
+  "Domestic & Security": 10,
   "Education & Childcare": 2,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 8,
-  "Health & Social Care": 37,
+  "Health & Social Care": 36,
   "Hospitality & Catering": 32,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 5,
@@ -23,6 +23,18 @@
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150799",
+   "title": "Seasonal Commis Chef",
+   "employer": "L'Horizon Hotel and Spa",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "£13.82 p/h",
+   "posted": "2026-12-21",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150799",
+   "description": "Commis Chef – L’Horizon Beach Hotel and Spa\nLocation: St Brelade, Jersey, JE3 8EF\nSalary: Starting at £13.82 per hour + service charge + excellent colleague benefits\nJob Type: Full-time | Seasonal | 5 days out of 7\nAs a Commis Chef in a luxury hotel, you will play a key role in delivering exceptional culinary experiences by working with fresh, high-quality ingredients to produce refined dishes for both the hotel and its fine dining restaurant. This hands-on role goes far beyond basic food preparation, offering the opportunity to develop lifelong culinary skills while working as part of a dynamic, professional kitchen team where no two days are the same. You will be enthusiastic, eager to learn, and able to operate confidently within strict food hygiene standards, with prior kitchen experience in a quality-driven hotel, restaurant, or hospitality environment."
+  },
   {
    "jobId": "150785",
    "title": "Housekeeping Attendant",
@@ -2304,18 +2316,6 @@
    "description": "Join Mountain Warehouse as an Assistant Store Manager and help lead a high-performing team while delivering a great experience for our customers.\nWorking alongside the Store Manager, you’ll support the day-to-day running of the store, coach and develop the team, drive sales and KPIs, maintain excellent merchandising standards and ensure stock, safety and operational processes run smoothly.\nWe’re looking for an experienced retail leader who is energetic, approachable and results-focused, with strong communication skills and a genuine passion for customer service.\nWhat’s in it for you?\n• Monthly bonus scheme\n• 50% colleague discount\n• Twice-yearly uniform allowance\n• 1 weekend off per month\n• 28 days’ annual leave including Bank Holidays\n• Pension, EAP and referral incentives"
   },
   {
-   "jobId": "150464",
-   "title": "Medical Receptionist (Phlebotomy Skills Desirable",
-   "employer": "Medilab Ltd",
-   "category": "Health & Social Care",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150464",
-   "description": ""
-  },
-  {
    "jobId": "150391",
    "title": "Senior Data Engineer",
    "employer": "Jersey Post",
@@ -2460,18 +2460,6 @@
    "description": "This is a great opportunity for a driven and talented individual to make a real difference as part of a dedicated and professional team. The Manager will work on a range of matters providing administration, management and secretarial services for established and new Real Estate and/or Private Equity Funds. Which are typically Limited Partnerships, Fund Company’s and SPVs.\nThere will be a number of interesting and varied ad hoc projects which will give the individual exposure to a wide variety of high quality clients.\nThis position is best suited to a commercial yet technically minded individual who enjoys the challenge of providing technical and operational solutions to our clients."
   },
   {
-   "jobId": "141868",
-   "title": "Cleaners and Housekeepers Domestic & Commercial",
-   "employer": "Natural Clean Jersey Ltd",
-   "category": "Domestic & Security",
-   "contract": ",",
-   "hours": "",
-   "salary": "£17.00 p/h",
-   "posted": "2026-09-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=141868",
-   "description": ""
-  },
-  {
    "jobId": "146325",
    "title": "Sales Associate",
    "employer": "Catherine Best Jewellery",
@@ -2494,18 +2482,6 @@
    "posted": "2026-03-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146242",
    "description": "We are looking for a part time cleaner to work in St Helier for 2 hours Monday to Friday 18:30-20:30. £15 p/h"
-  },
-  {
-   "jobId": "146175",
-   "title": "SECOND CHEF/ SOUS CHEF",
-   "employer": "Globebites Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-02-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146175",
-   "description": ""
   },
   {
    "jobId": "120680",
