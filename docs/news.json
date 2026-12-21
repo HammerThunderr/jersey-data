@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T15:10:38.649680+00:00",
+ "lastUpdated": "2026-12-21T23:01:01.123885+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -73,6 +73,65 @@
  ],
  "items": [
   {
+   "title": "Education Minister breaks silence on Reform Jersey split",
+   "summary": "THE Education Minister has revealed that her position within Reform Jersey had become “untenable” after months of tensions with party colleagues who she claims failed to support her in her ministerial role. Deputy Catherine Curtis, who quit the party earlier this month, has also ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/education-minister-breaks-silence-on-reform-jersey-split/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T19:45:18+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/03/Img37644340-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Town Hall opening hours over Christmas and New Year",
+   "summary": "Planning a visit to St Helier Town Hall over the festive period? St Helier Town…",
+   "link": "https://sthelier.je/town-hall-opening-hours-over-christmas-and-new-year/",
+   "source": "Parishes",
+   "published": "2026-12-21T17:07:08+00:00",
+   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Christmas-NY-Opening-Hours-1024x663.png",
+   "parish": "St Helier",
+   "local": true
+  },
+  {
+   "title": "'More flexible approach' to pub opening hours",
+   "summary": "The Council of Ministers publishes its new Alcohol Policy Framework.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7885y65vpyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T16:45:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77d3/live/39cefef0-fd3f-11f1-ad09-436e17b59a2d.jpg"
+  },
+  {
+   "title": "Government seeks to explain ‘shocking’ statistics on food and beverage spending",
+   "summary": "FIGURES showing that more than 99% of the government’s food and beverage spending with its leading suppliers goes to businesses outside of Jersey have been slammed as “shocking” by a senior figure in the hospitality industry. Published by the Treasury Department, the Top 100 Supp",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/government-seeks-to-explain-shocking-statistics-on-food-and-beverage-spending/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T16:31:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5833065.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "St Lawrence water mains upgrade: Works update",
+   "summary": "Our work to upgrade the water mains network on La Grande Route de St Laurent, near Clos des Ormes, has paused for the Christmas period. The temporary traffic lights have been removed, and traffic can now flow as normal. Preparatory work will continue on La Verte Rue until Wednesd",
+   "link": "https://www.jerseywater.je/st-lawrence-water-mains-upgrade-works-update/",
+   "source": "Jersey Water",
+   "published": "2026-12-21T15:47:27+00:00",
+   "image": "",
+   "local": true
+  },
+  {
+   "title": "Value of the Island’s digital sector analysed by impact economics firm",
+   "summary": "JERSEY’S digital sector contributes £415 million to the local economy each year, according to analysis by an impact economics firm. The research was undertaken by Derros on behalf of Digital Jersey, which described the subsequent report as “the most comprehensive and detailed ana",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/value-of-the-islands-digital-sector-analysed-by-impact-economics-firm/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T15:12:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Derros-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Gaps in long-awaited women’s health strategy highlighted",
+   "summary": "THE omission of any commitment to reinstating Jersey’s home-birth service from the Island’s first Women’s Health Strategy has been branded a “huge oversight”, amid calls for ministers to explain how they intend to fund the promised improvements. While the publication of the long-",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/gaps-in-long-awaited-womens-health-strategy-highlighted/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T15:10:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/05/Img38083982-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
    "title": "Christmas Cake Raffle Result",
    "summary": "",
    "link": "https://stclement.je/christmas-cake-raffle-result/",
@@ -105,6 +164,14 @@
    "source": "Jersey Evening Post",
    "published": "2026-12-21T14:25:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/08/SCOOP-POJ.jpg?fit=1024%2C575&ssl=1"
+  },
+  {
+   "title": "Private pilot offers to fly stranded Ridunians home for Christmas",
+   "summary": "A private pilot has offered to fly stranded passengers from Guernsey to Alderney free of charge in a bid to reunite families in time for Christmas. The offer comes after a number of Ridunians reported being stuck in Guernsey until after Christmas due to transport difficulties. Th",
+   "link": "https://www.bailiwickexpress.com/news/private-pilot-offers-to-fly-stranded-ridunians-home-for-christmas/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-21T13:31:59+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2850331731.jpg"
   },
   {
    "title": "Airport issues Christmas presents security warning",
@@ -165,6 +232,14 @@
    "image": "https://mmo.aiircdn.com/277/6aab8e3de349a22b312.jpg"
   },
   {
+   "title": "First women’s health strategy launched after patients report feeling “dismissed”",
+   "summary": "Islanders suffering from pelvic pain could receive earlier diagnoses, families experiencing pregnancy loss could benefit from faster access to bereavement support, and gynaecology waiting lists could be cut under Jersey’s first women’s health strategy. The four-year plan has been",
+   "link": "https://www.bailiwickexpress.com/news/first-womens-health-strategy-launched-after-patients-report-feeling-dismissed/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-21T10:30:43+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-10.24.45.png"
+  },
+  {
    "title": "Storage solution lined up after concern over hazardous batteries",
    "summary": "A LOCATION where damaged and potentially hazardous batteries from electric vehicles can be disposed of has been secured by government officials following concern about the Island’s lack of provision in this area. The issue was raised with Infrastructure Minister Jonathan Renouf a",
    "link": "https://jerseyeveningpost.com/news/2026/12/21/storage-solution-lined-up-after-concern-over-hazardous-batteries/",
@@ -181,20 +256,28 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/skate-magazine-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
+   "title": "Rush to sign hospital contract before election created ‘avoidable risks’, watchdog finds",
+   "summary": "The rush to sign Jersey’s new hospital contract before June’s election left insufficient time for crucial checks and exposed the government to “avoidable risks”, the Island’s spending watchdog has found. In a report published today, Comptroller and Auditor General Lynn Pamment al",
+   "link": "https://www.bailiwickexpress.com/news/rush-to-sign-hospital-contract-before-election-created-avoidable-risks-watchdog-finds/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-21T09:30:27+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/07/christie-covers-2-31.png"
+  },
+  {
+   "title": "REVEALED: St Helier’s best-dressed Christmas windows",
+   "summary": "From a giant prawn dressed as Father Christmas to a fairytale gingerbread house, St Helier’s businesses have been competing to impress shoppers with their festive window displays – with more than 1,600 Islanders casting votes for their favourites. More than 30 businesses and orga",
+   "link": "https://www.bailiwickexpress.com/news/revealed-st-heliers-best-dressed-christmas-windows/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-21T08:43:30+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Christmas-Windows-Competition-Awards-20265-Group-Photo.png"
+  },
+  {
    "title": "Jersey Bulls look for help to fund Ritzema knee surgery",
    "summary": "Jersey Bulls will look for help to fund knee surgery for injured forward Toby Ritzema.",
    "link": "https://www.bbc.co.uk/sport/football/articles/c8kggw1qvyyxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-21T08:36:09+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b3b/live/30ef72b0-fd17-11f1-adc9-23e6e114da34.jpg"
-  },
-  {
-   "title": "Jersey’s Ukraine support surpasses £5 million in humanitarian assistance",
-   "summary": "JERSEY has provided over £5 million in humanitarian assistance to help those affected by the war in Ukraine since the the conflict began nearly five years ago. International Development Minister Carolyn Labey cited the figure as she highlighted the “immense” need for support in t",
-   "link": "https://jerseyeveningpost.com/news/2026/12/21/international-development-minister-ukraine-support-surpasses-5-million/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-21T07:50:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/04/Img37789984.jpg?fit=1000%2C667&ssl=1"
   },
   {
    "title": "Plan for improving women's health services published",
@@ -261,14 +344,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ae6/live/d673fad0-fc59-11f1-9f6d-4559d999607c.jpg"
   },
   {
-   "title": "Jersey primary school wins national award",
-   "summary": "A LOCAL primary school has won a prestigious national award for its mediation scheme. Plat Douet claimed the Peer Mediation Scheme of the Year title at the National Mediation Awards in London. It was one of three schools shortlisted in the category, with students and teachers tra",
-   "link": "https://jerseyeveningpost.com/news/2026/12/20/jersey-primary-school-wins-national-award/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-20T09:01:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/The-Resolution-Centre-and-Plat-Douet-celebrate-their-success-scaled.jpg?fit=1024%2C576&ssl=1"
-  },
-  {
    "title": "New guided coastal walks allow Islanders to explore history of Jersey’s coastline",
    "summary": "Islanders are invited to explore more than 600 million years of Jersey’s history during three new guided walks launching next year. The walks – launched by Jersey Island Geopark and run in association with the Jersey National Park – will see trained guides take participants to th",
    "link": "https://www.bailiwickexpress.com/news/new-guided-coastal-walks-allow-islanders-to-explore-history-of-jerseys-coastline/",
@@ -299,30 +374,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-19T11:33:00+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-69.jpg"
-  },
-  {
-   "title": "Designs sought for new public art trail",
-   "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-   "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T11:22:34+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f42/live/d0581400-fad4-11f1-9a3b-5d1eca5dc5f4.jpg"
-  },
-  {
-   "title": "Long-awaited women’s health strategy aims to end culture of ‘putting up with’ pain",
-   "summary": "WOMEN and girls in Jersey who have had their symptoms dismissed, endured lengthy waits for diagnoses or been left to manage debilitating conditions alone are at the heart of the Island’s first Women’s Health Strategy. Reducing gynaecology waiting lists, improving support followin",
-   "link": "https://jerseyeveningpost.com/news/2026/12/19/long-awaited-womens-health-strategy-aims-to-end-culture-of-putting-up-with-pain/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-19T10:43:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/02/Andy-Howell.jpg?fit=640%2C480&ssl=1"
-  },
-  {
-   "title": "Homegrown talent takes centre stage in Opera House’s first professional panto",
-   "summary": "JERSEY performers who left the Island to pursue careers in the arts have returned home this Christmas to take part in the Opera House’s first professional pantomime – with hopes that the production will pave the way for more opportunities for homegrown talent. The theatre’s first",
-   "link": "https://jerseyeveningpost.com/news/2026/12/19/homegrown-talent-takes-centre-stage-in-opera-houses-first-professional-panto/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-19T10:39:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/42675806-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Portraits of world-renowned artists to feature in major new Jersey exhibition",
@@ -650,38 +701,6 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
-  },
-  {
-   "title": "“Honoured and excited”: New president appointed for Jersey branch of Royal British Legion",
-   "summary": "The local branch of the Royal British Legion has appointed a former submariner with “an intimate understanding” of the challenges veterans and their families face to serve as its president. RBL Jersey yesterday announced that Rear Admiral Nick Wheeler’s appointment was made at th",
-   "link": "https://www.bailiwickexpress.com/news/honoured-and-excited-new-president-appointed-for-jersey-branch-of-royal-british-legion/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-16T13:17:31+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Nick-Wheeler-2.jpg"
-  },
-  {
-   "title": "EXPLAINED: How Jersey’s iconic puffins were restored to their former glory",
-   "summary": "It didn’t take long for couples to start kissing beneath the mistletoe hanging between Plémont’s newly restored giant puffins yesterday. The much-loved seabird sculptures disappeared from the headland this summer after four years of battling the elements – and even having parts o",
-   "link": "https://www.bailiwickexpress.com/news/explained-how-jerseys-iconic-puffins-were-restored-to-their-former-glory/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-16T13:06:36+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/42669033-scaled.jpg"
-  },
-  {
-   "title": "WATCH: Panto performers surprise late-night shoppers with festive flash mob",
-   "summary": "Shoppers browsing the beauty counters at de Gruchy got more than they bargained for last week when a group of pantomime performers broke into an impromptu dance routine. Six cast members from Jersey Opera House’s upcoming production of Jack and the Beanstalk appeared around the d",
-   "link": "https://www.bailiwickexpress.com/news/watch-panto-performers-surprise-late-night-shoppers-with-festive-flash-mob/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-16T12:05:55+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/jack-and-beanstalk-1.jpg"
-  },
-  {
-   "title": "INSIGHT: More over-65s in work as Jersey’s workforce continues to age",
-   "summary": "The number of over-65s working in Jersey has risen by almost a third in the space of three years – while the number of workers in their late twenties has dropped by around 10%, according to new figures. More than a quarter of the island’s workforce is now aged 55 or over, with th",
-   "link": "https://www.bailiwickexpress.com/news/insight-more-over-65s-in-work-as-jerseys-workforce-continues-to-age/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-16T11:33:32+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_4259119117-scaled.jpg"
   },
   {
    "title": "Christmas services at St Mary’s church",
