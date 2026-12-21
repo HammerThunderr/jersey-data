@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-20T17:51:23.698538+00:00",
+ "lastUpdated": "2026-12-21T13:19:04.707515+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 116,
+ "totalCount": 108,
  "events": [
   {
    "id": "76390",
@@ -1929,52 +1929,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1786346987/Listings/Arthouse%20Jersey/138102142730_art-in-the-arches-project-visit-two.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/art-in-the-arches-safe-haven/"
-  },
-  {
-   "id": "53046",
-   "slug": "christmas-lights-sing-a-long-tour",
-   "title": "Christmas Light Sing-a-Long Tour",
-   "summary": "Join us onboard Le Petit Train for a festive Christmas sing-a-long tour around the streets of St. Helier! Marvel at the twinkling Christmas lights while singing along to all your favourite Christmas classics.",
-   "categories": [
-    "Family friendly",
-    "Music",
-    "Seasonal",
-    "Outdoor"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-20",
-     "start": "",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "venue": "Le Petit Train",
-   "address": "Liberation Square, JE2 3NA",
-   "parish": "St Helier",
-   "lat": 49.1826919,
-   "lng": -2.1091238,
-   "priceFrom": 25.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.littletrain.co.uk/christmas-lights-sing-a-long-tour",
-   "organiser": "Le Petit Train",
-   "phone": "+44 (0) 1534 633443",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Outdoor",
-    "Family friendly",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794390385/Listings/Le%20Petit%20Train/9809298093_823.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-lights-sing-a-long-tour/"
   },
   {
    "id": "43440",
@@ -12151,51 +12105,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/secret-bear-workshop-with-father-christmas/"
   },
   {
-   "id": "79410",
-   "slug": "future-festive-winter-market",
-   "title": "Future Festive Winter Market",
-   "summary": "Returning this December, Future Festive transforms ArtHouse Jersey at Capital House into a festive celebration of creativity, community and thoughtful gift-giving.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "12:00",
-     "end": "18:00"
-    },
-    {
-     "date": "2026-12-20",
-     "start": "12:00",
-     "end": "18:00"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "venue": "ArtHouse Jersey at Capital House",
-   "address": "JE2 3NN",
-   "parish": "St Helier",
-   "lat": 49.1837284,
-   "lng": -2.1065065,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.arthousejersey.je/",
-   "organiser": "ArtHouse Jersey",
-   "phone": "+44 (0) 1534 851442",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793803731/Listings/Arthouse%20Jersey/148049148040_25-12-09_0378_25-12-09-arthouse-jersey-x-winter-markets_x1vi5720_a-max-burnett.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/future-festive-winter-market/"
-  },
-  {
    "id": "13304",
    "slug": "winter-domes-at-grand-jersey",
    "title": "Winter Domes at Grand Jersey",
@@ -12294,61 +12203,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1792589612/Listings/Grand%20Jersey%20Hotel%20Spa/2068520667_01-07-grand-hotel-pods-101-resized-3.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/winter-domes-at-grand-jersey/"
-  },
-  {
-   "id": "79414",
-   "slug": "winter-enchanted",
-   "title": "Winter Enchanted",
-   "summary": "Experience the magic as West End vocalists singing the songs from all your favourite Christmas classics! A heart-warming journey through the worlds of film, stage and animation, this enchanting production is filled with soaring vocals, exquisite ballet and festive wonder.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Music",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "13:30",
-     "end": ""
-    },
-    {
-     "date": "2026-12-19",
-     "start": "17:30",
-     "end": ""
-    },
-    {
-     "date": "2026-12-20",
-     "start": "12:00",
-     "end": ""
-    },
-    {
-     "date": "2026-12-20",
-     "start": "16:00",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "venue": "Freedom Centre",
-   "address": "94 Bath Street, JE2 4SU",
-   "parish": "St Helier",
-   "lat": 49.187261,
-   "lng": -2.102734,
-   "priceFrom": 24.54,
-   "priceTo": 29.96,
-   "booking": false,
-   "website": "https://www.eventbrite.co.uk/cc/winter-enchanted-jersey-4885616/",
-   "organiser": "",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793870848/Listings/148217148218_winter.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/winter-enchanted/"
   },
   {
    "id": "76021",
@@ -12515,209 +12369,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1777373042/Listings/Jersey%20Opera%20House%20Limited/136789136786_jack-and-the-beanstalk.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/jack-and-the-beanstalk-2/"
-  },
-  {
-   "id": "69254",
-   "slug": "motorcycle-trials",
-   "title": "Motorcycle Trials",
-   "summary": "The Motorcycle Trials series, organised by the Jersey Motorcycle & Light Car Club, showcases one of the most technical and skill-based forms of motorcycle sport. Set across a variety of rural and coastal locations around the island, these events challenge riders to navigate natural and man-made obstacles with precision, balance and control.",
-   "categories": [
-    "Sports",
-    "Outdoor",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "Multiple Locations",
-   "address": "Check Website for Details",
-   "parish": null,
-   "lat": null,
-   "lng": null,
-   "priceFrom": 0.0,
-   "priceTo": 0.0,
-   "booking": false,
-   "website": "http://www.jerseymotorsport.com/",
-   "organiser": "Jersey Motorcycle & Light Car Club",
-   "phone": "+44 (0) 1534 852952",
-   "bus": [],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1768406058/Listings/Jersey%20Motor%20Cycle%20Light%20Car%20Club/129268129265_download.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/motorcycle-trials/"
-  },
-  {
-   "id": "79822",
-   "slug": "winter-solstice-dreamtime-retreat",
-   "title": "Winter Solstice: Dreamtime Retreat",
-   "summary": "An invitation to soften, surrender and dream on the longest night of the year. As winter reaches its deepest point, join Maria, Alexander and Laura for a special Winter Solstice gathering – a beautiful opportunity to slow down, turn inward and reconnect with yourself, nature and the changing seasons.",
-   "categories": [
-    "Arts & cultural",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "14:00",
-     "end": "19:30"
-    }
-   ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "Frances le Sueur Centre",
-   "address": "La Grande Route des Mielles, JE3",
-   "parish": "St Ouen",
-   "lat": 49.2261129,
-   "lng": -2.22829,
-   "priceFrom": 60.29,
-   "priceTo": 68.42,
-   "booking": true,
-   "website": "https://www.eventbrite.co.uk/e/winter-solstice-dreamtime-retreat-tickets-2004548240749",
-   "organiser": "Soul Ground",
-   "phone": "",
-   "bus": [
-    "22",
-    "X22"
-   ],
-   "facilities": [
-    "Indoor",
-    "Outdoor",
-    "Couples",
-    "Catering",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796814405/Listings/150199150200_winter.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/winter-solstice-dreamtime-retreat/"
-  },
-  {
-   "id": "66365",
-   "slug": "battle-of-flowers-christmas-parade",
-   "title": "Battle of Flowers Christmas Parade",
-   "summary": "It’s back – brighter, and more magical than ever! The beloved Battle of Flowers Christmas Parade will once again light up the streets this festive season. Join us as beautifully decorated floats, dazzling performers, twinkling lights, and festive music fill the night with Christmas cheer ✨🎄🎅",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "16:45",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "Start/Finish: Maritime House",
-   "address": "See Route Below",
-   "parish": null,
-   "lat": null,
-   "lng": null,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.facebook.com/JerseyBattleofFlowers",
-   "organiser": "Battle of Flowers",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796719524/Listings/Jersey%20Battle%20Of%20Flowers/123894124200_battle.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/battle-of-flowers-christmas-parade/"
-  },
-  {
-   "id": "79500",
-   "slug": "a-white-christmas-concert-with-harmonious-friends",
-   "title": "A White Christmas Concert with Harmonious Friends",
-   "summary": "For those who cherish the magic of a traditional Christmas, join us for a truly enchanting evening of festive music with the Harmonious Friends. Celebrating the timeless charm of White Christmas, this special concert will feature excerpts from the much-loved festive favourite, bringing the warmth, nostalgia and joy of the season to life.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "18:00",
-     "end": "19:00"
-    }
-   ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "16 New Street",
-   "address": "New Street, JE3 2RA",
-   "parish": "St Helier",
-   "lat": 49.1852098,
-   "lng": -2.1067813,
-   "priceFrom": 15.0,
-   "priceTo": 20.0,
-   "booking": true,
-   "website": "https://www.nationaltrust.je/things-to-do/events/",
-   "organiser": "National Trust for Jersey",
-   "phone": "+44 (0)  1534 483193",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794320524/Listings/National%20Trust%20For%20Jersey/148513148510_https___cdn-evbuc-com_images_1196671892_276102731129_1_original-1.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/a-white-christmas-concert-with-harmonious-friends/"
-  },
-  {
-   "id": "79345",
-   "slug": "jersey-symphony-orchestra-40th-anniversay-concert",
-   "title": "Jersey Symphony Orchestra: 40th Anniversay Concert",
-   "summary": "Jersey Symphony Orchestra celebrates its 40th Anniversary with a concert at Les Quennevais School Concert Hall, St Brelade, on Sunday 20th December at 7.30pm. The programme includes The Thieving Magpie (Rossini), Mighty River (Errollyn Wallen, Master of the King's Music) and Shostakovich Symphony No.5",
-   "categories": [
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "19:30",
-     "end": "21:45"
-    }
-   ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "Les Quennevais School",
-   "address": "JE3 8LG",
-   "parish": "St Brelade",
-   "lat": 49.1996342238,
-   "lng": -2.19874083996,
-   "priceFrom": 30.0,
-   "priceTo": 30.0,
-   "booking": true,
-   "website": "https://www.jso.org.je",
-   "organiser": "Jersey Symphony Orchestra",
-   "phone": "+44 (0) 7797 757445",
-   "bus": [
-    "12A",
-    "15"
-   ],
-   "facilities": [
-    "Indoor",
-    "Wheelchair access",
-    "Parking",
-    "Hearing loop"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793176733/Listings/Jersey%20Symphony%20Orchestra/147660147657_jso-40th-anniversary-concert-rsey-com.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/jersey-symphony-orchestra-40th-anniversay-concert/"
   },
   {
    "id": "79757",
@@ -17910,6 +17561,11 @@
    ],
    "dates": [
     {
+     "date": "2027-03-12",
+     "start": "",
+     "end": ""
+    },
+    {
      "date": "2027-03-13",
      "start": "",
      "end": ""
@@ -17920,16 +17576,16 @@
      "end": ""
     }
    ],
-   "start": "2027-03-13",
+   "start": "2027-03-12",
    "end": "2027-03-14",
-   "venue": "Jersey Museum and Art Gallery",
-   "address": "The Weighbridge, JE2 3NG",
+   "venue": "Société Jersiaise",
+   "address": "7 Pier Road, JE2 4XW",
    "parish": "St Helier",
-   "lat": 49.1825186,
-   "lng": -2.1072614,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
+   "lat": 49.1825917,
+   "lng": -2.1071025,
+   "priceFrom": 60.29,
+   "priceTo": 71.13,
+   "booking": true,
    "website": "https://www.millenium.fr/en/language-event-2027-jersey#/search@49.1818500,-2.1080300,15.00",
    "organiser": "MILLENIUM – 2027 European Year of the Normans",
    "phone": "",
@@ -17938,7 +17594,7 @@
     "Indoor",
     "Family friendly"
    ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1795772610/Listings/141947142300_the-language-event-2027-jersey.png",
+   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797854216/Listings/141947142300_the-language-event-2027-jersey.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/the-language-event-2027-jersey/"
   },
   {
