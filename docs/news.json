@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T05:34:44.285281+00:00",
+ "lastUpdated": "2026-12-21T15:10:38.649680+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,11 +16,11 @@
   },
   {
    "source": "Channel 103",
-   "count": 69
+   "count": 67
   },
   {
    "source": "Government of Jersey",
-   "count": 10
+   "count": 11
   },
   {
    "source": "Jersey Water",
@@ -72,6 +72,162 @@
   }
  ],
  "items": [
+  {
+   "title": "Christmas Cake Raffle Result",
+   "summary": "",
+   "link": "https://stclement.je/christmas-cake-raffle-result/",
+   "source": "Parishes",
+   "published": "2026-12-21T15:07:21+00:00",
+   "image": "",
+   "parish": "St Clement",
+   "local": true
+  },
+  {
+   "title": "More than 70 weapons handed in during amnesty",
+   "summary": "Organisers say they collected far more weapons than originally anticipated.",
+   "link": "https://www.bbc.co.uk/news/articles/cj200ryn4zpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T14:53:37+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/498f/live/fd85f5c0-fd4d-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "New Alcohol Policy Framework proposes more flexible opening hours",
+   "summary": "Pubs, bars, and nightclubs in Jersey are set to be able to apply to extend or vary their opening hours.",
+   "link": "https://www.channel103.com/news/jersey/new-alcohol-policy-framework-proposes-more-flexible-opening-hours/",
+   "source": "Channel 103",
+   "published": "2026-12-21T14:43:43+00:00",
+   "image": "https://mmo.aiircdn.com/277/610d53d201bae.jpg"
+  },
+  {
+   "title": "Jersey flour producers exempt from new UK folic acid rules",
+   "summary": "FLOUR producers in Jersey will not be required to add folic acid to their products under new rules introduced in the UK to reduce the risk of serious birth defects – although some food imported into the Island will be affected. Legislation requiring the fortification of non-whole",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/jersey-flour-producers-exempt-from-new-uk-folic-acid-rules/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T14:25:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/08/SCOOP-POJ.jpg?fit=1024%2C575&ssl=1"
+  },
+  {
+   "title": "Airport issues Christmas presents security warning",
+   "summary": "Passengers are told to keep any gifts in hand luggage unwrapped, and to not travel with crackers.",
+   "link": "https://www.bbc.co.uk/news/articles/c9lyynp53446o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T12:21:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e510/live/8a2e45c0-fd2d-11f1-bbf3-2f61110603a9.jpg"
+  },
+  {
+   "title": "‘AI must not become another digital divide’",
+   "summary": "ARTIFICIAL intelligence “must not become another digital divide” between generations, the chief executive of Digital Jersey has said. Tony Moretta’s comments come as recent figures showed that 53% of Islanders use AI tools daily or weekly – but that for those aged 65 or above, th",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/ai-must-not-become-another-digital-divide/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T12:19:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2737162965-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "More than 3,000 shoeboxes from Jersey reach Romania and Ukraine",
+   "summary": "MORE than 3,000 shoeboxes packed in Jersey with Christmas gifts and essential supplies have arrived safely in Romania and Ukraine. Mustard Seed Jersey praised Islanders for their generosity after collecting 3,057 shoeboxes for those in need across the two countries. Although fewe",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/more-than-3000-shoeboxes-from-jersey-reach-romania-and-ukraine/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T11:35:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-10.48.45.png?fit=1024%2C576&ssl=1"
+  },
+  {
+   "title": "Community choir thanks",
+   "summary": "St Mary’s Community Choir would like to thank all who contributed to the collection for…",
+   "link": "https://stmary.je/community-choir-thanks/",
+   "source": "Parishes",
+   "published": "2026-12-21T11:31:58+00:00",
+   "image": "",
+   "parish": "St Mary",
+   "local": true
+  },
+  {
+   "title": "Curfews and phone inspections proposed for young offenders released from custody",
+   "summary": "YOUNG offenders could be placed under curfews, have their mobile phones inspected and be banned from contacting certain individuals following their release from custody under new proposals designed to protect the public and prevent reoffending. Children’s Minister Richard Vibert ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/curfews-and-phone-inspections-proposed-for-young-offenders-released-from-custody/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T10:50:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/10/greeny-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey get ODI status & move closer to World Cup",
+   "summary": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T10:37:25+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c9d/live/d7a62310-fd26-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Jersey Cricket secure World Cup qualifier and ODI status",
+   "summary": "Jersey Cricket have made history, progressing to the final stage of World Cup qualification and securing one-day international status for the first time.",
+   "link": "https://www.channel103.com/news/jersey/wait-for-confirmation-jersey-cricket-secure-odi-status/",
+   "source": "Channel 103",
+   "published": "2026-12-21T10:33:25+00:00",
+   "image": "https://mmo.aiircdn.com/277/6aab8e3de349a22b312.jpg"
+  },
+  {
+   "title": "Storage solution lined up after concern over hazardous batteries",
+   "summary": "A LOCATION where damaged and potentially hazardous batteries from electric vehicles can be disposed of has been secured by government officials following concern about the Island’s lack of provision in this area. The issue was raised with Infrastructure Minister Jonathan Renouf a",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/storage-solution-lined-up-after-concern-over-hazardous-batteries/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T09:47:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5835524.png?fit=582%2C395&ssl=1"
+  },
+  {
+   "title": "New magazine launched covering local skate scene",
+   "summary": "A NEW magazine providing coverage of the Island’s skate scene has been launched by a group of Jersey students with the support of local businesses and skateboarding enthusiasts. Publication of the first issue of ‘Censored’ was recently celebrated with a launch event at Consume sk",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/its-really-refreshing-to-have-a-tangible-piece-of-skate-media-censored-launched/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T09:32:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/skate-magazine-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey Bulls look for help to fund Ritzema knee surgery",
+   "summary": "Jersey Bulls will look for help to fund knee surgery for injured forward Toby Ritzema.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8kggw1qvyyxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T08:36:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b3b/live/30ef72b0-fd17-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Jersey’s Ukraine support surpasses £5 million in humanitarian assistance",
+   "summary": "JERSEY has provided over £5 million in humanitarian assistance to help those affected by the war in Ukraine since the the conflict began nearly five years ago. International Development Minister Carolyn Labey cited the figure as she highlighted the “immense” need for support in t",
+   "link": "https://jerseyeveningpost.com/news/2026/12/21/international-development-minister-ukraine-support-surpasses-5-million/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-21T07:50:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/04/Img37789984.jpg?fit=1000%2C667&ssl=1"
+  },
+  {
+   "title": "Plan for improving women's health services published",
+   "summary": "The government has made public its long-awaited plan for improving the health of women.",
+   "link": "https://www.channel103.com/news/jersey/plan-for-improving-womens-health-services-published/",
+   "source": "Channel 103",
+   "published": "2026-12-21T07:30:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
+  },
+  {
+   "title": "Pest controllers report rise in rat calls in 2026",
+   "summary": "Ensuring food is packed away and housing secured reduces the chance of rats in homes says an expert.",
+   "link": "https://www.bbc.co.uk/news/articles/cqjd7vpydkl5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T06:20:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509d/live/40a6baa0-fd22-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Hospital contract signed without oversight",
+   "summary": "A report says there was insufficient time to scrutinise a deal signed days before an election.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3ege884yw4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T06:18:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7910/live/cbb40600-fd06-11f1-bd47-ebe0da71615c.jpg"
+  },
+  {
+   "title": "Jersey applications open for Franco-British Young Leaders scheme",
+   "summary": "The Government of Jersey is seeking outstanding candidates aged under 40 to represent the Island in the Franco-British Council Young Leaders Programme",
+   "link": "https://www.gov.je/News/2026/Pages/FrancoBritishCouncilYoungLeaders2027applications.aspx",
+   "source": "Government of Jersey",
+   "published": "2026-12-21T00:00:00+00:00",
+   "image": ""
+  },
   {
    "title": "Rare bird seen on island may have channel-hopped",
    "summary": "An American bittern spotted in Jersey may have been the same bird seen in France for the first time.",
@@ -137,22 +293,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c23/live/9aff13b0-d9a3-11f0-adaa-f3e2bb1c1ebb.png"
   },
   {
-   "title": "Jersey Bulls secure draw at leaders Southall",
-   "summary": "James Sunley's superb strike rescues a point for Jersey Bulls as they drew 1-1 in their top-of-the-table clash at Southall.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm15e50988yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T15:45:38+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9455/live/37d842e0-fbdd-11f1-b5f9-8b264c658e18.jpg"
-  },
-  {
-   "title": "Guernsey cruise to 26-0 win over Jersey at Footes Lane",
-   "summary": "Guernsey beat Jersey 26-0 as the two islands meet in their second National Two East encounter this season.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck9d7dv5g62po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T15:42:40+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc3/live/f3713ba0-fbb6-11f1-9e45-9b61e08bd868.jpg"
-  },
-  {
    "title": "American Bittern makes historic first appearance in Jersey after crossing Atlantic",
    "summary": "A rare American Bittern has made history after being spotted in Jersey for the first time, attracting birdwatchers hoping to catch a glimpse of the unusual visitor. The sighting at Le Bouillon Farm is only the second recorded in the Channel Islands, following one which was shot i",
    "link": "https://www.bailiwickexpress.com/news/american-bittern-makes-historic-first-appearance-in-jersey-after-crossing-atlantic/",
@@ -193,46 +333,6 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sir-Frank-Bowling-in-Rachels-Chair-by-Brenda-Zlamany.jpeg"
   },
   {
-   "title": "Festive advice issued as Jersey Airport enters “one of its busiest weekends of the year”",
-   "summary": "ISLANDERS getting ready to travel during the festive period are being encouraged to allow plenty of time for check-in and security as Jersey Airport braces for “one of its busiest weekends of the year”. The reminder from Ports of Jersey also advised those travelling with Christma",
-   "link": "https://jerseyeveningpost.com/news/2026/12/19/festive-advice-issued-as-jersey-airport-enters-one-of-its-busiest-weekends-of-the-year/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-19T08:09:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/Departure-Loungee.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Exhibition to focus on how people see themselves",
-   "summary": "The Facing Now exhibiton will open at ArtHouse Jersey on 29 January.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn1vpqynjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T07:25:31+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd24/live/78ed4a80-f946-11f1-91f0-89536d3253f4.jpg"
-  },
-  {
-   "title": "Sprouts 'resilient' as drought hits Christmas veg",
-   "summary": "Farmers in the South West say their potatoes, carrots and parsnips struggled in the heat.",
-   "link": "https://www.bbc.co.uk/news/articles/cr2kley24we3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T07:18:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0a7/live/80c00710-fae1-11f1-9a3b-5d1eca5dc5f4.png"
-  },
-  {
-   "title": "RNLI warning ahead of festive swims",
-   "summary": "The RNLI says it wants people to enjoy being at the coast in the festive season, but do it safely.",
-   "link": "https://www.bbc.co.uk/news/articles/c9n703xne3lyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-19T07:17:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec05/live/28ee34f0-fa30-11f1-b7e9-fba478f7680d.jpg"
-  },
-  {
-   "title": "Health strategy to ensure women 'are listened to'",
-   "summary": "The strategy admits the area has not always been addressed well, but aims to give women better care.",
-   "link": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T16:49:22+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58e7/live/a4154600-fb02-11f1-a65e-c357c97eeb8b.jpg"
-  },
-  {
    "title": "St Helier’s 2026 Christmas windows competition winners revealed",
    "summary": "From a giant prawn dressed as Father Christmas to a magical gingerbread house, St Helier’s…",
    "link": "https://sthelier.je/st-heliers-2026-christmas-windows-competition-winners-revealed/",
@@ -259,22 +359,6 @@
    "image": "https://mmo.aiircdn.com/277/6b253ebca838c377090.jpg"
   },
   {
-   "title": "New law brings end of era for Licensing Assembly",
-   "summary": "AFTER more than four centuries of dealing with matters relating to licensing and alcohol duty, Jersey’s Bailiff and a panel of Jurats have staged their final scheduled meeting before the Island’s new Licensing Law is introduced. With the new legislation having been passed by the ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/new-law-brings-end-of-era-for-licensing-assembly/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T14:23:22+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/11/states-assmebly-scaled-1.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Concerns raised over proposed changes to UK TV licensing model",
-   "summary": "ISLANDERS could be left facing “a tax from a foreign jurisdiction” depending on how the UK government’s plans to alter the BBC’s TV licence funding model progress, according to a local advocate who raised concerns about the potential constitutional impact of the move. This week, ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/concerns-raised-over-proposed-changes-to-uk-tv-licensing-model/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T12:58:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/TV-remote-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Sarah Groves murder trial finally resumes after five year stalemate",
    "summary": "The trial of the man accused of murdering Sarah Groves has resumed – more than five years after the last scheduled hearing took place in Kashmir. The Judge now overseeing the trial has determined that Richard de Wit – who denies murder – is fit to stand trial. This decision meant",
    "link": "https://www.bailiwickexpress.com/news/sarah-groves-murder-trial-finally-resumes-after-five-year-stalemate/",
@@ -291,44 +375,12 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2504910605-scaled.jpg"
   },
   {
-   "title": "Pub’s capacity increased after pledge to address parishioners’ concern",
-   "summary": "A PUB company has pledged to address concerns expressed by residents about a St Saviour pub at a hearing of the Licensing Assembly. The licensing panel, sitting for the last time before the Island’s new Licensing Law comes into force early next year, heard that parishioners had s",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/pubs-capacity-increased-after-pledge-to-address-parishioners-concern/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T11:38:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/bagot.jpg?fit=1024%2C672&ssl=1"
-  },
-  {
-   "title": "Jersey still without technology strategy as fears over AI-led cyber-attacks mount",
-   "summary": "JERSEY’S government still has no published technology strategy despite repeated warnings from auditors dating back around eight years, the Island’s outgoing spending watchdog has revealed amid mounting international concerns about the dangers posed by artificial intelligence. Com",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/jersey-still-without-technology-strategy-as-fears-over-ai-led-cyber-attacks-mount/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T11:02:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/03/Img35448824-scaled.jpg?fit=1024%2C681&ssl=1"
-  },
-  {
    "title": "Jersey's food-allergy laws to come in to effect in March",
    "summary": "New food-allergen legislation, including mandatory labelling, will come into effect in Jersey in March 2027.",
    "link": "https://www.channel103.com/news/jersey/jersey-food-allergy-laws-to-come-in-to-effect-in-march/",
    "source": "Channel 103",
    "published": "2026-12-18T11:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/67f38de77d77f.jpg"
-  },
-  {
-   "title": "Aviation company mulls over air ambulance contract appeal",
-   "summary": "THE company which is set to relinquish the contract for providing Jersey’s air ambulance has yet to decide whether to make a final legal challenge against the Health Department’s decision to choose a rival bidder for the service. Gama Aviation had sought to have the decision to a",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/aviation-company-mulls-over-air-ambulance-contract-appeal/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T10:49:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/royal-court-2.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Islanders invited to attend free public carol service",
-   "summary": "ISLANDERS are being invited to gather in the Royal Square next week for a free Christmas carol service. Taking place on Tuesday 22 December, local churches will take over the Simply Christmas marquees for the evening event. The service is expected to last around one hour and will",
-   "link": "https://jerseyeveningpost.com/news/2026/12/18/islanders-invited-to-attend-free-public-carol-service/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-18T10:44:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/caroling-26-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Islanders face further wait for long-awaited no-fault divorce reforms",
@@ -804,100 +856,6 @@
    "source": "Channel 103",
    "published": "2026-12-12T07:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b197d380b38dcadeb2.png"
-  },
-  {
-   "title": "Parish Clean-up Walk – Saturday 12th December",
-   "summary": "Th Parish Clean Up Walk with Olivia Nobes Details: Picker-uppers will be provided, so just…",
-   "link": "https://stsaviour.je/parish-clean-up-walk-saturday-12th-december/",
-   "source": "Parishes",
-   "published": "2026-12-11T15:09:43+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "Pine processionary caterpillar outbreak – St Ouens",
-   "summary": "",
-   "link": "https://stouen.je/pine-processionary-caterpillar-outbreak-st-ouens/",
-   "source": "Parishes",
-   "published": "2026-12-11T13:34:54+00:00",
-   "image": "",
-   "parish": "St Ouen",
-   "local": true
-  },
-  {
-   "title": "Community Update from the GOJ",
-   "summary": "Enable Jersey – Hidden Disabilities Voice Group – today Friday 11th December Our Hidden Disabilities Group…",
-   "link": "https://stbrelade.je/community-update-from-the-goj-2/",
-   "source": "Parishes",
-   "published": "2026-12-11T13:02:42+00:00",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c5.png",
-   "parish": "St Brelade",
-   "local": true
-  },
-  {
-   "title": "Infrastructure and Environment",
-   "summary": "Parish of St Ouen-Rue de la Forge, Rue Militaire and Le Chemin de L’Eglise Resurfacing…",
-   "link": "https://stpeter.je/infrastructure-and-environment/",
-   "source": "Parishes",
-   "published": "2026-12-11T12:47:19+00:00",
-   "image": "",
-   "parish": "St Peter",
-   "local": true
-  },
-  {
-   "title": "Parish of St Lawrence – Christmas Refuse Collections",
-   "summary": "",
-   "link": "https://stlawrence.je/parish-of-st-lawrence-christmas-refuse-collections/",
-   "source": "Parishes",
-   "published": "2026-12-11T12:39:32+00:00",
-   "image": "https://stlawrence.je/wp-content/uploads/sites/7/2026/12/image-1.png",
-   "parish": "St Lawrence",
-   "local": true
-  },
-  {
-   "title": "Christmas Office Opening Hours",
-   "summary": "",
-   "link": "https://stclement.je/christmas-office-opening-hours/",
-   "source": "Parishes",
-   "published": "2026-12-11T11:35:24+00:00",
-   "image": "",
-   "parish": "St Clement",
-   "local": true
-  },
-  {
-   "title": "Christmas Refuse Collection Dates",
-   "summary": "",
-   "link": "https://stclement.je/christmas-refuse-collection-dates/",
-   "source": "Parishes",
-   "published": "2026-12-11T11:34:09+00:00",
-   "image": "",
-   "parish": "St Clement",
-   "local": true
-  },
-  {
-   "title": "New winter air link between Alderney, Jersey and France",
-   "summary": "The States of Alderney is to subsidise a triangular, twice weekly service by Breton operator Finistair.",
-   "link": "https://www.channel103.com/news/guernsey/new-winter-air-link-between-alderney-jersey-and-france/",
-   "source": "Channel 103",
-   "published": "2026-12-11T10:20:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1bc6e9074ffe609f3.jpg"
-  },
-  {
-   "title": "Postage prices to rise in January",
-   "summary": "It will cost more to post letters and parcels from Jersey next year.",
-   "link": "https://www.channel103.com/news/jersey/postage-price-to-rise-in-january/",
-   "source": "Channel 103",
-   "published": "2026-12-11T09:41:38+00:00",
-   "image": "https://mmo.aiircdn.com/277/5e6238c13fe29.jpg"
-  },
-  {
-   "title": "Latest tests 'confirm high quality' of Jersey drinking water",
-   "summary": "Jersey Water says its latest results provide strong reassurance about the quality of the island's drinking water.",
-   "link": "https://www.channel103.com/news/jersey/latest-tests-confirm-high-quality-of-jersey-drinking-water/",
-   "source": "Channel 103",
-   "published": "2026-12-11T08:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/69970d67875a8.jpg"
   }
  ]
 }
