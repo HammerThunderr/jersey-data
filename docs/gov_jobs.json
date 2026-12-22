@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-22T12:46:46.131262+00:00",
+ "lastUpdated": "2026-12-22T20:28:02.687582+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 59,
+ "totalCount": 61,
  "jobs": [
+  {
+   "id": "1382052655",
+   "title": "Senior Staff Nurse 4 - Renal Unit",
+   "department": "Health and Care Jersey",
+   "area": "Renal Unit Nursing",
+   "posted": "2026-12-22",
+   "url": "https://careers.gov.je/job/Senior-Staff-Nurse-4-Renal-Unit/1382052655/"
+  },
   {
    "id": "1382036855",
    "title": "Healthcare Assistant - Aubin Ward",
@@ -476,6 +484,14 @@
    "area": "LDS Staffing - Ass'mnt & Care",
    "posted": "2026-11-26",
    "url": "https://careers.gov.je/job/Senior-Healthcare-Assistant-Learning-Disability-Service/1360477855/"
+  },
+  {
+   "id": "1365040255",
+   "title": "Consultant Neurologist",
+   "department": "Health and Care Jersey",
+   "area": "Neurology",
+   "posted": "2026-08-19",
+   "url": "https://careers.gov.je/job/Consultant-Neurologist/1365040255/"
   }
  ]
 }

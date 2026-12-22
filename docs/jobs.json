@@ -1,14 +1,14 @@
 {
  "success": true,
- "lastUpdated": "2026-12-22T12:46:41.692241+00:00",
+ "lastUpdated": "2026-12-22T20:27:56.434644+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 208,
+ "totalCount": 207,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 35,
+  "Banking, Finance Legal & Insurance": 34,
   "Building & Construction": 21,
   "Domestic & Security": 10,
   "Education & Childcare": 2,
@@ -1365,7 +1365,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150671",
-   "description": "We are looking to recruit a part time Team Manager with a social work qualification to join our team at the Gower Centre.\nWe are a specialist child sexual abuse service who offer direct support to children and their families and work to raise awareness with professionals and the wider community to enable everyone to understand, support and protect children.\nIf you have experience of working in child protection and safeguarding and feel you have the skills and experience to apply for this exceptional post, we would love to hear from you.\nFor an informal discussion please contact Katherine McGovern, Partnerships Service Manager - Tel: 01534 760800 or email katherine.mcgovern@nspcc.org.uk"
+   "description": "We are looking to recruit a part time Team Manager (trained social worker) with a social work qualification to join our team at the Gower Centre.\nWe are a specialist child sexual abuse service who offer direct support to children and their families and work to raise awareness with professionals and the wider community to enable everyone to understand, support and protect children.\nIf you have experience of working in child protection and safeguarding and feel you have the skills and experience to apply for this exceptional post, we would love to hear from you.\nFor an informal discussion please contact Katherine McGovern, Partnerships Service Manager - Tel: 01534 760800 or email katherine.mcgovern@nspcc.org.uk\nPlease note salary is Pro-Rata"
   },
   {
    "jobId": "150670",
@@ -2218,18 +2218,6 @@
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150503",
    "description": "Are you friendly, organised, and creative? Do you enjoy customer service, administration and social media? We want to hear from you!\nAt Evolution Cycles, we're passionate about bikes, great service, and helping people explore Jersey. We're seeking an enthusiastic team member for shop and behind the scenes tasks\nYour Role:\nAssist with bike sales, rentals and enquiries\nOffer friendly customer service\nHandle administration and stock\nManage and update social media\nCreate engaging content\nKeep the shop tidy and welcoming\nWhat We’re Looking For:\nExcellent communication and organisation\nComfort with customers and admin tasks\nSocial media savvy with an eye for content\nExperience in sales, admin or social media\nReliability and proactivity. Interest in cycling is a plus\nWe offer additional trening, a frendly, energetic team, oprtunity to work with modern high end bikes"
-  },
-  {
-   "jobId": "150502",
-   "title": "Audit Senior Associate",
-   "employer": "BDO Limited",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150502",
-   "description": ""
   },
   {
    "jobId": "150501",
