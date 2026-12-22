@@ -1,44 +1,19 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T21:36:13.201735+00:00",
+ "lastUpdated": "2026-12-22T03:11:19.979203+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "8.1°C",
-  "issued": "21:00",
-  "date": "21 December 2026"
+  "temp": "8°C",
+  "issued": "03:00",
+  "date": "22 December 2026"
  },
  "days": [
   {
-   "summary": "Cloudy, with rain or drizzle.",
-   "morningDescripiton": "Cloudy, with rain or drizzle.",
-   "afternoonDescripiton": "Cloudy with rain, heavy at times, clearing to showers by late afternoon.",
-   "nightDescripiton": "Clear periods and blustery showers, likely heavy at times with a risk of hail and thunder.",
-   "rainProbMorning": "100",
-   "rainProbAfternoon": "100",
-   "rainProbEvening": "75",
-   "windDescription": "South to southwest moderate F4 to fresh F5, perhaps strong F6 later.",
-   "windDirection": "NW",
-   "windSpeedMPH": "22",
-   "windSpeed": "F5",
-   "dayToolTip": "Fair periods and showers",
-   "iconMorningToolTip": "Cloudy with showers",
-   "iconAfternoonToolTip": "Cloudy with showers",
-   "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Tonight",
-   "maxTemp": "11°C",
-   "minTemp": "7°C",
-   "uvIndex": "1",
-   "sunRise": "08:01",
-   "sunSet": "16:12",
-   "frost": "",
-   "visibility": ""
-  },
-  {
    "summary": "Sunny periods and the odd shower possible, especially at first.",
    "morningDescripiton": "Sunny periods and the odd shower possible, especially at first.",
-   "afternoonDescripiton": "Sunny periods and the small chance of a shower.",
-   "nightDescripiton": "Clear spells, becoming cloudy with a little rain or drizzle possible from midnight.",
+   "afternoonDescripiton": "Sunny periods and the chance of a shower.",
+   "nightDescripiton": "Clear periods, becoming cloudy with a little rain or drizzle possible by midnight.",
    "rainProbMorning": "40",
    "rainProbAfternoon": "20",
    "rainProbEvening": "30",
@@ -50,7 +25,7 @@
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Sunny periods",
    "iconEveningToolTip": "Fair",
-   "dayName": "Tue 22 Dec",
+   "dayName": "Today",
    "maxTemp": "10°C",
    "minTemp": "7°C",
    "uvIndex": "1",
@@ -60,15 +35,15 @@
    "visibility": ""
   },
   {
-   "summary": "Mainly sunny",
+   "summary": "Sunny periods.",
    "morningDescripiton": "Sunny periods.",
    "afternoonDescripiton": "Mainly sunny.",
-   "nightDescripiton": "Clear periods.",
+   "nightDescripiton": "Mainly clear, becoming cloudier towards dawn.",
    "rainProbMorning": "10",
    "rainProbAfternoon": "5",
    "rainProbEvening": "10",
-   "windDescription": "",
-   "windDirection": "SW",
+   "windDescription": "West to northwest moderate F4 to fresh F5.",
+   "windDirection": "W",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Mainly sunny",
@@ -87,10 +62,10 @@
   {
    "summary": "Cloudy",
    "morningDescripiton": "Mainly cloudy with the small chance of rain.",
-   "afternoonDescripiton": "Mainly cloudy with the chance of a little rain.",
-   "nightDescripiton": "Mainly cloudy with the chance of a little rain.",
-   "rainProbMorning": "10",
-   "rainProbAfternoon": "20",
+   "afternoonDescripiton": "Mainly cloudy with the small chance of rain.",
+   "nightDescripiton": "Mainly cloudy with the chance of patchy rain.",
+   "rainProbMorning": "15",
+   "rainProbAfternoon": "15",
    "rainProbEvening": "25",
    "windDescription": "",
    "windDirection": "SW",
@@ -111,11 +86,11 @@
   },
   {
    "summary": "Cloudy",
-   "morningDescripiton": "Mainly cloudy with the chance of a little rain.",
-   "afternoonDescripiton": "Mainly cloudy with the chance of a little rain.",
+   "morningDescripiton": "Mainly cloudy with the small chance of rain.",
+   "afternoonDescripiton": "Mainly cloudy with the small chance of rain.",
    "nightDescripiton": "Cloudy with rain possible.",
-   "rainProbMorning": "25",
-   "rainProbAfternoon": "25",
+   "rainProbMorning": "15",
+   "rainProbAfternoon": "15",
    "rainProbEvening": "45",
    "windDescription": "",
    "windDirection": "SW",
@@ -126,7 +101,7 @@
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
    "dayName": "Fri 25 Dec",
-   "maxTemp": "11°C",
+   "maxTemp": "12°C",
    "minTemp": "7°C",
    "uvIndex": "1",
    "sunRise": "08:02",
@@ -135,18 +110,18 @@
    "visibility": ""
   },
   {
-   "summary": "Cloudy, a few brighter spells",
-   "morningDescripiton": "Cloudy with rain possible, sunny periods developing later.",
-   "afternoonDescripiton": "Sunny periods.",
-   "nightDescripiton": "Clear periods.",
+   "summary": "Cloudy a.m. Sunny p.m.",
+   "morningDescripiton": "Cloudy with rain possible.",
+   "afternoonDescripiton": "Cloudy with the chance of rain at first, then sunny periods and  showers.",
+   "nightDescripiton": "Clear periods and the chance of showers.",
    "rainProbMorning": "45",
-   "rainProbAfternoon": "15",
-   "rainProbEvening": "15",
+   "rainProbAfternoon": "30",
+   "rainProbEvening": "35",
    "windDescription": "",
    "windDirection": "WNW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
-   "dayToolTip": "Cloudy, a few brighter spells",
+   "dayToolTip": "Cloudy a.m. Sunny p.m.",
    "iconMorningToolTip": "Cloudy",
    "iconAfternoonToolTip": "Sunny periods",
    "iconEveningToolTip": "Fair",
@@ -158,35 +133,34 @@
    "sunSet": "16:15",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Cloudy",
+   "morningDescripiton": "Sunny periods and the chance of a shower.",
+   "afternoonDescripiton": "Mainly cloudy.",
+   "nightDescripiton": "Cloudy with the chance of a shower.",
+   "rainProbMorning": "20",
+   "rainProbAfternoon": "15",
+   "rainProbEvening": "25",
+   "windDescription": "",
+   "windDirection": "W",
+   "windSpeedMPH": "28",
+   "windSpeed": "F6",
+   "dayToolTip": "Cloudy",
+   "iconMorningToolTip": "Sunny periods",
+   "iconAfternoonToolTip": "Cloudy",
+   "iconEveningToolTip": "Cloudy",
+   "dayName": "Sun 27 Dec",
+   "maxTemp": "10°C",
+   "minTemp": "7°C",
+   "uvIndex": "1",
+   "sunRise": "08:03",
+   "sunSet": "16:16",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-21",
-   "label": "Monday 21 December",
-   "tides": [
-    {
-     "time": "03:16",
-     "height": 9.1,
-     "type": "HW"
-    },
-    {
-     "time": "09:59",
-     "height": 3.2,
-     "type": "LW"
-    },
-    {
-     "time": "15:48",
-     "height": 9.3,
-     "type": "HW"
-    },
-    {
-     "time": "22:29",
-     "height": 2.8,
-     "type": "LW"
-    }
-   ]
-  },
   {
    "date": "2026-12-22",
    "label": "Tuesday 22 December",
@@ -282,6 +256,32 @@
     {
      "time": "19:31",
      "height": 11.0,
+     "type": "HW"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "label": "Saturday 26 December",
+   "tides": [
+    {
+     "time": "02:08",
+     "height": 1.4,
+     "type": "LW"
+    },
+    {
+     "time": "07:48",
+     "height": 11.3,
+     "type": "HW"
+    },
+    {
+     "time": "14:39",
+     "height": 1.1,
+     "type": "LW"
+    },
+    {
+     "time": "20:20",
+     "height": 10.9,
      "type": "HW"
     }
    ]
