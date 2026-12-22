@@ -1,14 +1,14 @@
 {
  "success": true,
- "lastUpdated": "2026-12-21T22:07:49.297387+00:00",
+ "lastUpdated": "2026-12-22T12:46:41.692241+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 207,
+ "totalCount": 208,
  "categories": {
   "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 7,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 34,
+  "Banking, Finance Legal & Insurance": 35,
   "Building & Construction": 21,
   "Domestic & Security": 10,
   "Education & Childcare": 2,
@@ -23,6 +23,18 @@
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150808",
+   "title": "Non Executive Directors",
+   "employer": "Jersey Office Of The Information Commissioner",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-22",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150808",
+   "description": "Are you our next Authority Member?\nWe’re seeking two experienced and forward-thinking individuals with contrasting backgrounds to join the highly experienced Jersey Data Protection Authority (JDPA) and work closely with the Information Commissioner and Executive team. Specifically, we’re seeking:\n• An individual with deep data protection experience and knowledge from the private sector combined with commercial acumen.\n• A Jersey based individual with an in-depth understanding of Jersey business, the political landscape and political processes.\nThe JDPA is an independent regulatory authority responsible for overseeing Jersey’s data protection laws across both the public and private sectors.\nWe are an equal opportunities organisation, committed to diversity and inclusion in our recruitment and appointment processes."
+  },
   {
    "jobId": "150799",
    "title": "Seasonal Commis Chef",
@@ -2217,7 +2229,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150502",
-   "description": "BDO is seeking to recruit an Audit Senior Associate to complement our existing audit team. You must be a qualified ACA, ACCA or equivalent, ideally educated up to degree level with a background in financial services gained in practice. Your primary responsibility is to manage the on-site audit delivery, liaising between the audit engagement team and the client to ensure that assignments are delivered to a high quality and within agreed timescales."
+   "description": ""
   },
   {
    "jobId": "150501",
