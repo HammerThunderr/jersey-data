@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-22T15:51:44.079115+00:00",
+ "lastUpdated": "2026-12-22T21:27:28.795008+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 64
+   "count": 65
   },
   {
    "source": "Government of Jersey",
@@ -72,6 +72,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Man found in road with serious injuries",
+   "summary": "A 41-year-old man has been flown to Southampton for treatment after being found in the road on St Saviour's Hill with serious injuries.",
+   "link": "https://www.channel103.com/news/jersey/man-found-in-road-with-serious-injuries/",
+   "source": "Channel 103",
+   "published": "2026-12-22T17:20:20+00:00",
+   "image": "https://mm.aiircdn.com/508/5beaf15c0b2d1.jpg"
+  },
   {
    "title": "The Mansell Collection building for sale",
    "summary": "THE Mansell Collection building is on the market with an asking price of £5,500,000. The commercial listing by estate agent Broadlands describes the “prominent” property on St Aubin’s Road as “an Art Deco era building that provides a substantial ground floor showroom with sliding",
