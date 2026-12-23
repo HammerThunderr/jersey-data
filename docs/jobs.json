@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T12:25:39.532508+00:00",
+ "lastUpdated": "2026-12-23T20:00:11.833712+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 229,
+ "totalCount": 216,
  "categories": {
-  "Agriculture & Fisheries": 9,
+  "Agriculture & Fisheries": 7,
   "Apprentices & Trainees": 8,
   "Architecture & Design": 2,
   "Banking, Finance Legal & Insurance": 37,
-  "Building & Construction": 24,
-  "Domestic & Security": 10,
+  "Building & Construction": 22,
+  "Domestic & Security": 9,
   "Education & Childcare": 3,
   "Engineering, Manufacturing & Motor Trades": 8,
-  "Hair, Beauty & Fitness": 8,
+  "Hair, Beauty & Fitness": 6,
   "Health & Social Care": 39,
-  "Hospitality & Catering": 37,
+  "Hospitality & Catering": 33,
   "IT & Communication": 12,
   "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 22,
+  "Retail, Sales, Warehouse & Fulfilment": 20,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
@@ -1308,18 +1308,6 @@
    "description": "Join the Prospero Team in Jersey!\nWe are looking for reliable, punctual and hardworking individuals who can work independently and as part of a team.\nWe have several part-time cleaning shifts available:\n- 05:00 – 07:00\n- 15:30 – 17:30\n- 15:30 – 19:30\nWorking Days: Monday to Friday.\nInterested? Contact us today!\n?? milton@prospero.je\n?? 07700 722068"
   },
   {
-   "jobId": "150699",
-   "title": "Carpenter Improver",
-   "employer": "J Baudains Carpenter and Builders Limited",
-   "category": "Building & Construction",
-   "contract": "Negotiable, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150699",
-   "description": ""
-  },
-  {
    "jobId": "150698",
    "title": "Manager/Senior Manager Accounting",
    "employer": "Avega Jersey Services Limited",
@@ -1632,18 +1620,6 @@
    "description": "The Finance Officer is responsible for supporting the financial management of the organisation by maintaining accurate records, processing transactions, preparing reports and ensuring compliance with financial policies and regulatory requirements. Duties will include processing the weekly payroll. The Finance Team are the main point of contact for financial related matters for our clients, suppliers and colleagues, applicants are required to have good interpersonal skills with a high level of professionalism and customer care. Internally, they also provide financial support and advice to all areas of the business.\nPlease visit www.amalgamatedfm.co./careers/jersey for more information.\nWe offer a competitive salary, pension and healthcare schemes and a great working environment.\nTo apply please forward your CV to hr@amalgamatedfm.com"
   },
   {
-   "jobId": "150669",
-   "title": "Sales & Events Executive",
-   "employer": "Grand Jersey Hotel and Spa",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£15.46 p/h",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150669",
-   "description": ""
-  },
-  {
    "jobId": "150668",
    "title": "Metering Technician",
    "employer": "Jersey Water",
@@ -1716,30 +1692,6 @@
    "description": "The Homecare Administrator plays a key role in supporting the smooth running of homecare operations. They will be responsible for delivering high-quality administrative support, ensuring effective recruitment, and assisting with financial administration tasks when required. This role ensures that service users receive consistent and well-coordinated care, while supporting compliance, accuracy, and efficiency across the service.\nThey will be required to maintain the highest standards of professional conduct and adherence to relevant policies, procedures, and legislation.\nKey Responsibilities include:-\n- General administration duties\n- Rostering and Scheduling\n- Financial administration\nFor more information about this role, and/or to apply, please follow the link to our Careers page below:-\nhttps://lvcaregroup.pinpointhq.com/en/postings/4a3ecaaa-a50c-4e7a-b57c-c0371d6a5ed1"
   },
   {
-   "jobId": "150661",
-   "title": "Alarm Service Engineer",
-   "employer": "Computer Protec Systems ltd",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150661",
-   "description": ""
-  },
-  {
-   "jobId": "150660",
-   "title": "Roofer single ply",
-   "employer": "Amber Roofs",
-   "category": "Building & Construction",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "£19.00 p/h",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150660",
-   "description": ""
-  },
-  {
    "jobId": "150659",
    "title": "Accounts Assistant",
    "employer": "Building Renovations Ltd",
@@ -1762,42 +1714,6 @@
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150658",
    "description": "You must live in Jersey to apply and must hold a current Jersey driving licence. Seasonal or full-time positions available, seasonal the five year rule does not apply, full-time it does. Hours 6.30am-12.30pm Mon-Friday, paid weekly straight into your bank account. Immediate start, but will wait for the right persons as there may be two positions of the enclosed available. Full training given, ability to read Jersey Almanac and advantage. You must have a medium goods licence or above, just a car licence will not do. You will be delivering coal/charcoal etc to domestic and commercial customers and picking up chep blue pallet boards and delivering them down to port in St. Helier. Please call Trevor on 483899, or email him. If you get a voicemail you will be called back the same day, no matter what time, weekends included, you can also just pop up to my yard to apply if that suits."
-  },
-  {
-   "jobId": "150655",
-   "title": "Kitchen Porter",
-   "employer": "Randalls Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£13.59 p/h",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150655",
-   "description": ""
-  },
-  {
-   "jobId": "150654",
-   "title": "Chef De Partie",
-   "employer": "Hotel De Normandie",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150654",
-   "description": ""
-  },
-  {
-   "jobId": "150653",
-   "title": "Sous Chef",
-   "employer": "Hotel De Normandie",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150653",
-   "description": ""
   },
   {
    "jobId": "150652",
@@ -2376,18 +2292,6 @@
    "description": "The Lead Infrastructure Engineer is the senior hands-on engineer in JTC's infrastructure team. You will design the solution and then build it yourself. Around half of your week is spent at the keyboard. That means building servers and Azure services, writing Terraform, changing firewalls and VPNs, migrating systems and resolving the problems that have beaten everyone else. The other half is planning and design. You will work out how an acquired business, a legacy application or a new AI workload should land on our platform, and what it will take to get it there.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3097?c=jtcgroup"
   },
   {
-   "jobId": "150523",
-   "title": "Vineyards, Orchards & Estate Supervisor",
-   "employer": "La Mare Wine Estate",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150523",
-   "description": ""
-  },
-  {
    "jobId": "150517",
    "title": "Assistant Administrator - BD & Marketing",
    "employer": "JTC",
@@ -2496,18 +2400,6 @@
    "description": "General Shellfish Farm Workers are employed by Jersey Oyster to oversee the husbandry of the Oysters and Mussels grown on the beach in the South East of the island. Shellfish Farm Workers work at the farm grading and packing shellfish for export. Shellfish Farm Workers also work on the beach to ensure that husbandry is maintained to the highest of standards. The role is physical and therefore a good level of fitness is required."
   },
   {
-   "jobId": "150492",
-   "title": "Assistant Mechanic",
-   "employer": "Jersey Oyster",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150492",
-   "description": ""
-  },
-  {
    "jobId": "150484",
    "title": "Ayurvedic Therapist",
    "employer": "Hotel de France",
@@ -2530,42 +2422,6 @@
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150481",
    "description": "Our renowned Ayush Wellness Spa is looking for a friendly and confident therapist who is driven to use both their skills and knowledge to exceed our guests expectations.\nYou will carry out spa treatments to our high standard maintaining the highest of professionalism in all aspects of Spa operations. You will also be required to cover the Spa Reception when needed, offering a warm and welcoming experience for our guests. You will ensure the pool area is manned at peak times, providing guests with information about the pool, gym and the spa in a friendly and professional manner and ensuring all areas of the are Spa kept clean and stocked.\n1-2 years working in a Spa environment.\nA recognised qualification in massage, beauty and holistic therapies."
-  },
-  {
-   "jobId": "150478",
-   "title": "Beautician",
-   "employer": "Envy Limited",
-   "category": "Hair, Beauty & Fitness",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150478",
-   "description": ""
-  },
-  {
-   "jobId": "150477",
-   "title": "Nail Technician",
-   "employer": "Envy Limited",
-   "category": "Hair, Beauty & Fitness",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150477",
-   "description": ""
-  },
-  {
-   "jobId": "150476",
-   "title": "Assistant Store Manager - Jersey",
-   "employer": "Mountain Warehouse",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-25",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150476",
-   "description": ""
   },
   {
    "jobId": "150391",
@@ -2722,18 +2578,6 @@
    "posted": "2026-03-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=140449",
    "description": "Gardener/Handy Person\nSt John's Manor is looking to employ permanent Full time and Part time Gardeners/Handy persons.\nHours Full time 8.00am - 4.00pm, Part time hours negotiable. Wages will depend on experience. Training where neccessary will be given in all aspects of gardening and maintenance.\nThe positions available would suit someone that is conscientious and prefers working outside in a lovely enviroment.\nApplicants must be living in Jersey."
-  },
-  {
-   "jobId": "146325",
-   "title": "Sales Associate",
-   "employer": "Catherine Best Jewellery",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-03-07",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146325",
-   "description": ""
   },
   {
    "jobId": "146242",

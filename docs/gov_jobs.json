@@ -1,10 +1,34 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T12:25:47.141369+00:00",
+ "lastUpdated": "2026-12-23T20:00:19.769654+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 65,
+ "totalCount": 68,
  "jobs": [
+  {
+   "id": "1382241955",
+   "title": "Administrative Assistant",
+   "department": "Non-executives and legislature",
+   "area": "States Greffe",
+   "posted": "2026-12-23",
+   "url": "https://careers.gov.je/job/Administrative-Assistant/1382241955/"
+  },
+  {
+   "id": "1382225655",
+   "title": "Programme Officer - Time to Win",
+   "department": "Department of External Relations",
+   "area": "Department of External Relations",
+   "posted": "2026-12-23",
+   "url": "https://careers.gov.je/job/Programme-Officer-Time-to-Win/1382225655/"
+  },
+  {
+   "id": "1382224355",
+   "title": "Programme Manager",
+   "department": "Department of External Relations",
+   "area": "Department of External Relations",
+   "posted": "2026-12-23",
+   "url": "https://careers.gov.je/job/Programme-Manager/1382224355/"
+  },
   {
    "id": "1382193455",
    "title": "Senior Staff Nurse - Aubin Ward",
