@@ -1,23 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T01:40:02.282875+00:00",
+ "lastUpdated": "2026-12-23T12:37:19.804567+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
-  {
-   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
-   "parish": "St Helier",
-   "road": "La Grande Route de St Jean",
-   "where": "Between Le Vert Chemin and La Fredee Lane",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-05-22",
-   "end": "2027-03-09",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Drainage Capital Works",
-   "contractor": "Geomarine",
-   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
-  },
   {
    "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
    "parish": "Trinity",
@@ -31,6 +17,20 @@
    "promoter": "GoJ Drainage Capital Works",
    "contractor": "Techno Groundworks",
    "description": "Northern Sewer Network Upgrades project - Works area 8"
+  },
+  {
+   "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
+   "parish": "St Helier",
+   "road": "La Grande Route de St Jean",
+   "where": "Between Le Vert Chemin and La Fredee Lane",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-05-22",
+   "end": "2027-03-09",
+   "traffic": "Road Closure All Day",
+   "promoter": "GoJ Drainage Capital Works",
+   "contractor": "Geomarine",
+   "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
   },
   {
    "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
