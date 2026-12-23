@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T12:30:41.686672+00:00",
+ "lastUpdated": "2026-12-23T19:39:11.193352+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 108,
+ "totalCount": 107,
  "events": [
   {
    "id": "76390",
@@ -2283,69 +2283,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1790670182/Listings/124365124369_christmas.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/the-ultimate-festive-menu-guide/"
-  },
-  {
-   "id": "79342",
-   "slug": "santas-enchanted-elevator-at-jersey-zoo",
-   "title": "Santa's Enchanted Elevator at Jersey Zoo",
-   "summary": "Step inside and be transported to a world of wonder and joy, where the magic of Santa's Elevator whisks you away on a journey straight to the heart of the North Pole.",
-   "categories": [
-    "Family friendly",
-    "Seasonal",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "09:30",
-     "end": "18:00"
-    },
-    {
-     "date": "2026-12-20",
-     "start": "09:30",
-     "end": "18:00"
-    },
-    {
-     "date": "2026-12-21",
-     "start": "09:30",
-     "end": "18:00"
-    },
-    {
-     "date": "2026-12-22",
-     "start": "09:30",
-     "end": "18:00"
-    },
-    {
-     "date": "2026-12-23",
-     "start": "09:30",
-     "end": "18:00"
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-23",
-   "venue": "Jersey Zoo",
-   "address": "",
-   "parish": "Trinity",
-   "lat": 49.2292569547,
-   "lng": -2.07366943359,
-   "priceFrom": 4.95,
-   "priceTo": 19.95,
-   "booking": true,
-   "website": "https://www.durrell.org/events/santa/",
-   "organiser": "Jersey Zoo",
-   "phone": "+44 (0) 1534860000",
-   "bus": [
-    "3",
-    "13",
-    "23",
-    "33"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793175912/Listings/Durrell%20Wildlife%20Conservation%20Trust/147643147640_santas-enchanted-elevator-2026-website-graphics-2000x1333-aw-2-1.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/santas-enchanted-elevator-at-jersey-zoo/"
   },
   {
    "id": "72688",
