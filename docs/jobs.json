@@ -1,28 +1,268 @@
 {
  "success": true,
- "lastUpdated": "2026-12-22T20:27:56.434644+00:00",
+ "lastUpdated": "2026-12-23T12:25:39.532508+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 207,
+ "totalCount": 229,
  "categories": {
-  "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 7,
+  "Agriculture & Fisheries": 9,
+  "Apprentices & Trainees": 8,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 34,
-  "Building & Construction": 21,
+  "Banking, Finance Legal & Insurance": 37,
+  "Building & Construction": 24,
   "Domestic & Security": 10,
-  "Education & Childcare": 2,
+  "Education & Childcare": 3,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 8,
-  "Health & Social Care": 36,
-  "Hospitality & Catering": 32,
-  "IT & Communication": 9,
-  "Marketing, Advertising & Media": 5,
-  "Retail, Sales, Warehouse & Fulfilment": 21,
+  "Health & Social Care": 39,
+  "Hospitality & Catering": 37,
+  "IT & Communication": 12,
+  "Marketing, Advertising & Media": 6,
+  "Retail, Sales, Warehouse & Fulfilment": 22,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150804",
+   "title": "Senior Shop Coordinator",
+   "employer": "Jersey Hospice Care",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150804",
+   "description": "Jersey Hospice Care is looking for a Senior Shop Coordinator to support the management team in the day to day running of Jersey Hospice Care’s East fundraising shop to maintain a high level of customer service and maximise revenue.\nThe Senior Shop Coordinator will also be required to provide cover in the absence of the Shop Manager and work in partnership with other Jersey Hospice Care Shops, staff and volunteers.\nThe post holder will be based at the East Shop and is required to work between the core retail hours (8am – 5pm) which includes alternate weekends to suit the needs of the business. The post holder is entitled to the equivalent time off during the week which is allocated by the management team via the electronic rostering system."
+  },
+  {
+   "jobId": "150803",
+   "title": "Team Leader/Level 3 Nursery Officer",
+   "employer": "Centrepoint",
+   "category": "Education & Childcare",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150803",
+   "description": "Centrepoint has an opportunity for a Team Leader or Level 3 Nursery Officer to join our friendly team. Our ideal candidate should have a good knowledge of child development and child led play. Knowledge of Famly would also be desirable but training can be provided.\nQualification required: Level 3 Diploma in Child Care and Education\nCentrepoint offers a welcoming and inclusive working environment, with the opportunity to work with our babies, toddlers and pre-school children. We are looking for a candidate who would enjoy outdoor and indoor play opportunities, trips out on our minibus and someone who will encourage our children to explore the environments around them.\nWe offer a variety of learning, wellbeing initiatives, your birthday day off and free onsite parking. As part of CEYS Safer Recruitment initiative, we require a DBS registered on the update service."
+  },
+  {
+   "jobId": "150802",
+   "title": "Service Desk Analyst",
+   "employer": "C5 Alliance Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150802",
+   "description": "We have an opportunity available for a Service Desk Analyst to join our Jersey team.\nWe're welcoming applications from individuals who are ready to launch their journey into the world of technology or take their existing career to the next level.\nThe role involves providing first-line support to C5 clients, ensuring that Service Level Agreements are met and offering a point of contact to log and manage reported issues. This includes both reactive support and proactive problem management and trending to identify common issues for root cause resolution. Additionally, the role involves reporting and auditing calls logged within the Service Desk system to guarantee clarity, timely updates, and quality."
+  },
+  {
+   "jobId": "150801",
+   "title": "IT Services Engineer",
+   "employer": "C5 Alliance Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150801",
+   "description": "The IT Services Engineer delivers technical support, implementation and maintenance services to both internal and external clients. The role is responsible for maintaining secure, reliable, and high-performing IT environments across cloud, on-premises and hybrid infrastructures.\nWorking as part of a managed services and project delivery team, the Engineer provides technical expertise across Microsoft 365, Azure, security, endpoint management, networking and infrastructure platforms, while delivering an excellent customer experience.\nThe role requires a commitment to continuous learning, professional development and the adoption of emerging technologies to support customer outcomes and business objectives."
+  },
+  {
+   "jobId": "150800",
+   "title": "Consultant, IT Services",
+   "employer": "C5 Alliance Limited",
+   "category": "IT & Communication",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150800",
+   "description": "As a Consultant, you will deliver hands-on Microsoft 365 and Azure services across managed support and project delivery. You will take ownership of assigned incidents, changes and work packages, contribute to discovery and design, and implement well-documented solutions that are secure, resilient and supportable. This is a customer-facing role requiring practical technical capability, good judgement, clear communication and a commitment to learning and continuous improvement."
+  },
+  {
+   "jobId": "150798",
+   "title": "Seasonal Food & Beverage Assistant",
+   "employer": "Grand Jersey Hotel and Spa",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "£13.82 p/h",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150798",
+   "description": "Seasonal Food and Beverage Assistant – Grand Jersey Hotel and Spa\nLocation: St Helier, Jersey JE2 3QA\nSalary: £13.82 per hour + service charge + excellent staff benefits\nJob Type: Full-time | Seasonal | 5 days out of 7\n?\nWhat will the role involve?\n?\nAs a Food and Beverage Assistant, you will help create an exceptional impression from the moment our guests dine with us, delivering service that reflects true luxury and sophistication. With impeccable attention to detail, you’ll present our dining areas to the highest standards, serve premium food and beverages with confidence and warmth, and ensure every table is perfectly set. You’ll support the smooth running of our restaurants, bars, and lounges, from preparing curated drink selections to maintaining an elegant and welcoming atmosphere throughout each service.\n?"
+  },
+  {
+   "jobId": "150797",
+   "title": "Philatelic Manager",
+   "employer": "Jersey Post",
+   "category": "Marketing, Advertising & Media",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150797",
+   "description": "Help shape the future of Jersey Stamps! In this exciting leadership role, you'll oversee the development of innovative stamp collections that celebrate Jersey's rich culture and heritage, while driving sales, customer engagement and business growth.\nYou'll work with talented colleagues, artists and international partners to bring creative ideas to life. We're looking for an enthusiastic, commercially minded leader who enjoys developing teams, building relationships and delivering exceptional customer experiences."
+  },
+  {
+   "jobId": "150796",
+   "title": "General Tradesman",
+   "employer": "W. Horn Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150796",
+   "description": "Applicants must be able to undertake small areas of blockwork, plastering, sundry roof works plus general andquot;wet tradesandquot; operations"
+  },
+  {
+   "jobId": "150795",
+   "title": "Trainee Solicitor",
+   "employer": "Walkers",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150795",
+   "description": "Our Trainee Solicitors undertake a comprehensive structured training programme that provides practical legal experience across a range of practice areas, supporting lawyers in delivering high-quality legal services to clients while developing the skills and competencies required for qualification as a solicitor. During the fixed-term Traineeship, the successful candidate(s) will move through a rotation of practice areas whilst studying for the Solicitors Qualifying Examinations (SQEs) or the Jersey Law Course. Trainees are supported with course preparation, coverage of exam fees, paid study leave, and qualifying work experience.\nPlease follow the link below for more information and how to apply."
+  },
+  {
+   "jobId": "150794",
+   "title": "Customer Experience Representative",
+   "employer": "HSBC Bank",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150794",
+   "description": "Working as a Customer Experience Representative you will be the first point of contact for our customers, delivering a personalised and friendly service. Primary responsibility is to service customers with a variety of needs, this can range from educating customers to use our digital platforms, giving them a choice of how they wish to bank with us, identifying products and services to meet customers’ needs, actively raising fraud awareness and identifying customers who may be in vulnerable situations to determine the best way we can support them.\nRequirements:\nWhat we’re looking for someone who:\nDemonstrates excellent communication skills and ability to engage in effective conversations to build strong connections with our customers.\nTakes ownership of customer enquires through to resolution and delivers personalize, friendly and efficient service."
+  },
+  {
+   "jobId": "150793",
+   "title": "Customer Service Advisor",
+   "employer": "HSBC Bank",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150793",
+   "description": "We are currently seeking an experienced individual to join this team in the role of Customer Service Advisor, based in Jersey\nAs a Customer Service Advisor you will be holding face to face appointments with potential and existing clients. Opening new accounts and products as well as servicing their needs. Delivering a personalized and friendly service every day. You will be the first point of contact for our customers; educating them to use our digital platforms, giving them a choice of how they wish to bank with us. Actively raising fraud awareness and identifying customers who may be in vulnerable situations – determining the best was we can to support them.\nTimings: 35 hours a week between - 9:00 am to 5:00 pm Monday to Friday and 9:30 am to 2:30 pm - Saturday"
+  },
+  {
+   "jobId": "150792",
+   "title": "Dental Hygienist",
+   "employer": "The Dental Studio",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150792",
+   "description": "We’re looking for a Dental Hygienist to join our five-surgery practice at The Dental Studio. You’ll care for an established patient base and help us offer more hygiene and periodontal appointments.\nWe’ll agree the working pattern with you and discuss percentage-based remuneration at interview.\nWhat you’ll do\nProvide routine hygiene care, periodontal assessments, non-surgical periodontal treatment and ongoing maintenance.\nGive patients practical advice on brushing, interdental cleaning and looking after their gums between visits.\nWork with our dentists and wider clinical team to coordinate care and refer patients where appropriate.\nKeep accurate clinical records in EXACT and follow the practice’s infection prevention and control procedures."
+  },
+  {
+   "jobId": "150791",
+   "title": "Contracts Manager",
+   "employer": "Fox Contracts Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150791",
+   "description": "- Experience in a Contracts Manager or similar construction management role.\n- Strong commercial awareness and project management skills.\n- The ability to manage multiple projects, budgets and programmes.\n- Confident managing client relationships, subcontractors and site teams.\n- A proactive approach, with great communication and leadership skills"
+  },
+  {
+   "jobId": "150790",
+   "title": "Trainee Polyroof Applicator",
+   "employer": "Building Renovations Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150790",
+   "description": "We have an exciting opportunity for two enthusiastic and hardworking individuals to join our busy team of Polyroof applicators.\nThis is an ideal opportunity for anyone looking to learn a skilled trade without following the traditional route of formal education. You will receive hands-on training, working alongside our experienced applicators and developing the practical skills required to install specialist liquid roofing and waterproofing systems.\nWhat We Offer\nHands-on training from experienced tradespeople.\nThe opportunity to earn while you learn.\nDevelopment of valuable, specialist trade skills.\nA supportive and experienced team environment.\nVaried and rewarding work across a range of projects.\nOpportunities for career progression as your skills develop.\nCompany pension scheme.\nDeath in Service (DIS) benefit scheme.\nCritical Illness cover."
+  },
+  {
+   "jobId": "150789",
+   "title": "Food and bar attendant",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150789",
+   "description": "Waiting and bar staff to support the team January onwards"
+  },
+  {
+   "jobId": "150788",
+   "title": "Chef all levels",
+   "employer": "Hotel de France",
+   "category": "Hospitality & Catering",
+   "contract": "Temporary, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150788",
+   "description": "Looking for chefs all levels to support the team from January."
+  },
+  {
+   "jobId": "150787",
+   "title": "Food & Beverage Attendant",
+   "employer": "Pomme D'Or Hotel",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150787",
+   "description": "Step into a team of hospitality enthusiasts and join us as a Food and Beverage Attendant, where you will have the chance to shine in your field and truly make an impact.\nIn this role, you will be an excellent team player, dedicated to delivering exceptional guest experiences. With a passion for personalised service, you will interact confidently with guests, creating magical memories. Whether you are creating innovative cocktails, serving timeless classics, or providing service with a warm smile, you will play a key role in ensuring every guest has a memorable experience.\nYou'll deliver excellent service from the initial greeting and order-taking to making recommendations and processing payments, all while maintaining the highest standards of cleanliness and safety."
+  },
+  {
+   "jobId": "150786",
+   "title": "Chef De Partie",
+   "employer": "Pomme D'Or Hotel",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150786",
+   "description": "We are seeking a talented and enthusiastic Chef de Partie to join our dynamic kitchen team. As a Chef de Partie, you will play a pivotal role in ensuring the high standards of food preparation and presentation are maintained. You will work closely with our Head Chef and Sous Chefs to execute our vibrant and diverse menu, contributing to an outstanding culinary experience for our guests.\nYou will thrive under pressure, maintaining a level head in a fast-paced environment. As an excellent team player, you will go the extra mile for culinary excellence and exceptional service. With your talent and passion for creating unique, unforgettable dishes, you will collaborate with the entire culinary team to ensure consistently high-quality food and seamless service. Join our team of excellence and help us continue to create exceptional dining experiences."
+  },
+  {
+   "jobId": "150765",
+   "title": "Senior Care and Support Coordinator",
+   "employer": "Family Nursing and Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150765",
+   "description": "This exciting new opportunity requires the successful candidate to combine care coordination, administration, customer service, and hands-on care while supporting our commitment to helping Islanders and their families start well, live well and age well.\nThe role includes on-call duties and an expectation to act up in the absence of the Deputy Manager. The balance of duties will change in response to operational needs.\nEssentially you will be qualified in minimum RQF Level 3 in Health and Social Care (or equivalent) with experience and ability to provide safe, person - centred support.\nIt’s not all about work at FNHC! We have regular social events, staff awards and offer a Health benefit app\nFor an informal discussion about this role speak to Teri O’Connor on 01534 497607.\nTo apply go online to https://www.fnhc.org.je/careers/senior-care-and-support-coordinator"
+  },
+  {
+   "jobId": "150764",
+   "title": "Senior Care and Support Coordinator",
+   "employer": "Family Nursing and Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-23",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150764",
+   "description": "This exciting new opportunity requires the successful candidate to combine care coordination, administration, customer service, and hands-on care while supporting our commitment to helping Islanders and their families start well, live well and age well.\nThe role includes on-call duties and an expectation to act up in the absence of the Deputy Manager. The balance of duties will change in response to operational needs.\nEssentially you will be qualified in minimum RQF Level 3 in Health and Social Care (or equivalent) with experience and ability to provide safe, person - centred support.\nIt’s not all about work at FNHC! We have regular social events, staff awards and offer a Health benefit app\nFor an informal discussion about this role speak to Teri O’Connor on 01534 497607.\nTo apply go online to https://www.fnhc.org.je/careers/senior-care-and-support-coordinator"
+  },
   {
    "jobId": "150808",
    "title": "Non Executive Directors",
@@ -34,6 +274,18 @@
    "posted": "2026-12-22",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150808",
    "description": "Are you our next Authority Member?\nWe’re seeking two experienced and forward-thinking individuals with contrasting backgrounds to join the highly experienced Jersey Data Protection Authority (JDPA) and work closely with the Information Commissioner and Executive team. Specifically, we’re seeking:\n• An individual with deep data protection experience and knowledge from the private sector combined with commercial acumen.\n• A Jersey based individual with an in-depth understanding of Jersey business, the political landscape and political processes.\nThe JDPA is an independent regulatory authority responsible for overseeing Jersey’s data protection laws across both the public and private sectors.\nWe are an equal opportunities organisation, committed to diversity and inclusion in our recruitment and appointment processes."
+  },
+  {
+   "jobId": "150257",
+   "title": "Trade Counter Assistant",
+   "employer": "Jersey Building Supplies",
+   "category": "Apprentices & Trainees",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-22",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150257",
+   "description": "We are looking for a motivated,\ncustomerfocused\nindividual to join our trade counter team. The ideal person will be a friendly and reliable\nprofessional with a positive attitude who works well as part of a small team. You will need to be\nwell\norganised and be able to work accurately to tight deadlines with strong all round communication\nskills. A knowledge of building and building materials would be an advantage but full training will be\ngiven.\n• Assisting both trade and non-trade customers in person and over the phone\n• Processing orders on our system and booking customer deliveries\n• Handling stock, deliveries, and paperwork\n• Replenishing the trade centre\nWe offer Competitive terms and conditions, including company pension will be offered to suitable\ncandidates. Immediate start available. 5 years residency required"
   },
   {
    "jobId": "150799",
@@ -1065,7 +1317,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150699",
-   "description": "We are looking for a Carpenter Improver to join our friendly team\nGood rate of pay dependent on experience\nFull driving licence required\nCompany van provided\n*****5 Years Jersey Residency Required*****"
+   "description": ""
   },
   {
    "jobId": "150698",
@@ -1389,7 +1641,7 @@
    "salary": "£15.46 p/h",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150669",
-   "description": "Sales and Events Executive – Grand Jersey Hotel and Spa\nLocation: St Helier, Jersey JE2 3QA\nSalary: £15.46 per hour + service charge + excellent colleague benefits\nJob Type: Full-time | Permanent | 5 days out of 7\nYou will support the delivery of weddings and events by managing enquiries, converting leads into bookings and helping to achieve sales targets and KPIs. The role involves overseeing all Sales and Events administration, including maintaining accurate records, processing invoices, issuing contracts and following up on enquiries. You will have previous experience working in a sales and events environment, preferably within a luxury hotel. Working knowledge of opera is desirable. Having a good local knowledge of competitors, local information and attractions will be an advantage."
+   "description": ""
   },
   {
    "jobId": "150668",
@@ -1473,7 +1725,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150661",
-   "description": "CPS has a vacancy for an alarm service engineer within the company. This would best suit someone with previous experience in the maintenance and repair of all types of alarm systems, plus door access and CCTV.\nThe position will also include some administration works for booking of maintenance visits etc this to be done in conjunction with office staff.\nApplicants should be residentially qualified, have a clean driving licence with the ability to work on their own initiative and unsupervised.\nThis is a permanent full time position covering a 40 hour week. There will be some overtime working, plus being required to be on call (currently once every 5 weeks. (this subject to equipment and familiarisation training first)\nThe position comes with a company vehicle and phone, paid holiday and sick leave.\nSalary and terms are negotiable subject to experience and knowledge."
+   "description": ""
   },
   {
    "jobId": "150660",
@@ -1485,7 +1737,7 @@
    "salary": "£19.00 p/h",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150660",
-   "description": "Experienced Single Ply Roofer – SILTEC Certified Installer\nAmber Roofs is looking for an experienced and qualified Single Ply Roofer to join our growing roofing company in Jersey.\nRequirements:\n• Valid SILTEC Single Ply Installer Certificate (ticket).\n• Proven experience in single-ply roofing systems.\n• Excellent hot-air welding skills.\n• Experience installing fully adhered and mechanically fixed roofing systems.\n• Ability to carry out complex waterproofing details independently.\n• Ability to read and understand architectural drawings.\n• High standards of workmanship, reliability and professionalism.\n• Good understanding of health and safety requirements.\nWhat we offer:\n• Full-time employment.\n• Competitive salary based on experience and qualifications.\n• Long-term employment opportunities.\n• A variety of residential and commercial roofing projects."
+   "description": ""
   },
   {
    "jobId": "150659",
@@ -1521,7 +1773,7 @@
    "salary": "£13.59 p/h",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150655",
-   "description": "We are looking for a full-time team member to join our fantastic team at the Boat House in St Aubins. The successful candidate will ideally have previous kitchen porter experience and ideally live on the island; however we will consider people who need a permit.\nThe roles main responsibilities will include cleanliness of all kitchen areas, service time cleaning and any additional cleaning from the Head Chef.\nWe offer a competitive rate of pay, meals on duty, a share of tips and staff accommodation at an additional cost."
+   "description": ""
   },
   {
    "jobId": "150654",
@@ -1533,7 +1785,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150654",
-   "description": "Hotel De Normandie is seeking an experienced and enthusiastic Chef de Partie to join our busy kitchen team. The successful candidate will be responsible for managing their designated kitchen section, preparing and cooking high-quality dishes and maintaining excellent standards of food presentation, hygiene and safety.\nDuties include assisting the Head Chef and Sous Chef, supervising junior kitchen staff, monitoring stock levels, minimising food waste and ensuring efficient service.\nPrevious experience as a Chef de Partie is essential. Candidates must have good organisational and communication skills, knowledge of food safety and the ability to work under pressure. Flexibility to work evenings, weekends and bank holidays is required. Applicants must provide a CV and employment references."
+   "description": ""
   },
   {
    "jobId": "150653",
@@ -1545,7 +1797,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150653",
-   "description": "supervising staff, preparing high-quality dishes and maintaining excellent standards of food presentation, hygiene and safety.\nResponsibilities include menu planning, stock control, minimising food waste, training junior chefs and ensuring smooth kitchen operations.\nPrevious experience as a Sous Chef or Junior Sous Chef is essential. Candidates must have excellent organisational and leadership skills, a good understanding of food safety and the ability to work under pressure. Flexibility to work evenings, weekends and bank holidays is required. Applicants must provide a CV and employment references."
+   "description": ""
   },
   {
    "jobId": "150652",
@@ -2133,7 +2385,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-28",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150523",
-   "description": "Come and look after the land behind Jersey’s award-winning wines, ciders and spirits.\nWe are now looking for a practical, motivated Estate Manager to take charge of the day-to-day running of our vineyard, orchards and estate grounds. This is a truly hands-on role for someone who is happiest outdoors, is confident on a tractor, takes pride in keeping things working, and enjoys leading a small team.\nThe Role\nWorking closely with the Winemaker / Distiller and the wider estate team, you will keep our vineyard, orchards and grounds in excellent condition throughout the seasons, making sure the work is done well, safely and at the right time. You will drive much of the fieldwork yourself, look after our machinery and infrastructure, and guide our seasonal staff and contractors."
+   "description": ""
   },
   {
    "jobId": "150517",
@@ -2253,7 +2505,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150492",
-   "description": "The Jersey Oyster Company is seeking to employ an Assistant Mechanic to assist in our very busy workshop. Duties include, but are not limited to, servicing and repairing of tractors and agricultural machinery, maintaining systems and pumps, servicing and maintaining of shellfish grading machinery. Being able to fabricate parts would be desirable, but not essential."
+   "description": ""
   },
   {
    "jobId": "150484",
@@ -2289,7 +2541,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150478",
-   "description": "WE’RE HIRING! | BEAUTICIAN\nWe’re looking for a skilled and enthusiastic Beautician to join our team at Envy Jersey!\nWe’re searching for someone who is passionate about beauty, takes pride in delivering exceptional treatments and enjoys creating a welcoming experience for every client.\nWhat we’re looking for:\n* Proven experience in beauty treatments\n* Good knowledge and practical experience in relevant beauty services\n* Excellent attention to detail and high standards of work\n* Friendly, confident and professional approach with great customer service\n* Reliable, organised and able to work well within a team\nInterested in joining us?\nPlease send your CV\n?? Envy.jersey@gmail.com"
+   "description": ""
   },
   {
    "jobId": "150477",
@@ -2301,7 +2553,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150477",
-   "description": "WE’RE HIRING! | NAIL TECHNICIAN\nWe’re looking for a talented and passionate Nail Technician to join our team at Envy Jersey!\nIf you have a keen eye for detail, take pride in your work and love making clients feel their best, we’d love to hear from you.\nWhat we’re looking for:\n* Proven experience in gel nails, BIAB, manicures and pedicures\n* Excellent attention to detail and a passion for nails\n* Friendly and professional approach with great customer service\n* Reliable, organised and able to work well within a team\nInterested in joining us?\nWe’d love to see your work! Please send your CV along with photos of your nail sets to:\n?? Envy.jersey@gmail.com\nWe look forward to hearing from you!"
+   "description": ""
   },
   {
    "jobId": "150476",
@@ -2313,7 +2565,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-25",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150476",
-   "description": "Join Mountain Warehouse as an Assistant Store Manager and help lead a high-performing team while delivering a great experience for our customers.\nWorking alongside the Store Manager, you’ll support the day-to-day running of the store, coach and develop the team, drive sales and KPIs, maintain excellent merchandising standards and ensure stock, safety and operational processes run smoothly.\nWe’re looking for an experienced retail leader who is energetic, approachable and results-focused, with strong communication skills and a genuine passion for customer service.\nWhat’s in it for you?\n• Monthly bonus scheme\n• 50% colleague discount\n• Twice-yearly uniform allowance\n• 1 weekend off per month\n• 28 days’ annual leave including Bank Holidays\n• Pension, EAP and referral incentives"
+   "description": ""
   },
   {
    "jobId": "150391",
@@ -2460,6 +2712,18 @@
    "description": "This is a great opportunity for a driven and talented individual to make a real difference as part of a dedicated and professional team. The Manager will work on a range of matters providing administration, management and secretarial services for established and new Real Estate and/or Private Equity Funds. Which are typically Limited Partnerships, Fund Company’s and SPVs.\nThere will be a number of interesting and varied ad hoc projects which will give the individual exposure to a wide variety of high quality clients.\nThis position is best suited to a commercial yet technically minded individual who enjoys the challenge of providing technical and operational solutions to our clients."
   },
   {
+   "jobId": "140449",
+   "title": "Gardener/Handy Person",
+   "employer": "St John's Manor Ltd",
+   "category": "Agriculture & Fisheries",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-03-09",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=140449",
+   "description": "Gardener/Handy Person\nSt John's Manor is looking to employ permanent Full time and Part time Gardeners/Handy persons.\nHours Full time 8.00am - 4.00pm, Part time hours negotiable. Wages will depend on experience. Training where neccessary will be given in all aspects of gardening and maintenance.\nThe positions available would suit someone that is conscientious and prefers working outside in a lovely enviroment.\nApplicants must be living in Jersey."
+  },
+  {
    "jobId": "146325",
    "title": "Sales Associate",
    "employer": "Catherine Best Jewellery",
@@ -2469,7 +2733,7 @@
    "salary": "Negotiable",
    "posted": "2026-03-07",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=146325",
-   "description": "Sales Associate,\nWe are seeking an exceptional Sales Associate to join our Jersey showroom, an individual who understands that luxury is not simply sold, it is experienced.\nThis is a unique opportunity to represent a respected luxury brand where craftsmanship, heritage and client relationships are central to everything we do.\nYou will deliver refined, highly personalised experiences, guiding clients through meaningful purchases while building long-term relationships founded on trust, and exceptional service.\nResponsibilities\n• Create an elevated client journey from first interaction to aftercare\n• Build and nurture lasting client relationships\n• Demonstrate strong product knowledge and storytelling\n• Maintain impeccable showroom presentation\nIf you are polished, professional and passionate about luxury service, we invite you to apply\nlee@catherinebest.com"
+   "description": ""
   },
   {
    "jobId": "146242",
