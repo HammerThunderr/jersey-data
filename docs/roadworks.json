@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T12:37:19.804567+00:00",
+ "lastUpdated": "2026-12-23T19:41:08.456004+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
@@ -31,20 +31,6 @@
    "promoter": "GoJ Drainage Capital Works",
    "contractor": "Geomarine",
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
-  },
-  {
-   "title": "St.Clement - La Grande Route de St Clement - Between La Rue de la Chapelle and La Rue du Presbytere",
-   "parish": "St Clement",
-   "road": "La Grande Route de St Clement",
-   "where": "Between La Rue de la Chapelle and La Rue du Presbytere",
-   "type": "Delays",
-   "when": "current",
-   "start": "2026-12-19",
-   "end": "2027-01-02",
-   "traffic": "Portable Signals All Day",
-   "promoter": "GoJ Drainage Maintenance and Callouts",
-   "contractor": "Drain-It",
-   "description": "Temporary traffic lights will be in place, by Le Rocquier School, to replace a collapsed surface water main. Please allow extra time for your journey."
   },
   {
    "title": "St.Brelade - La Route de la Pulente - Between Le Mont de la Pulente and Le Chemin des Basses Mielles",
