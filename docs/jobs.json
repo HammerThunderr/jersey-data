@@ -1,28 +1,208 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T00:28:42.551461+00:00",
+ "lastUpdated": "2026-12-24T12:34:41.495325+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 216,
+ "totalCount": 231,
  "categories": {
-  "Agriculture & Fisheries": 7,
+  "Agriculture & Fisheries": 8,
   "Apprentices & Trainees": 8,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 37,
-  "Building & Construction": 22,
-  "Domestic & Security": 9,
-  "Education & Childcare": 3,
+  "Banking, Finance Legal & Insurance": 44,
+  "Building & Construction": 23,
+  "Domestic & Security": 10,
+  "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 8,
   "Hair, Beauty & Fitness": 6,
-  "Health & Social Care": 39,
-  "Hospitality & Catering": 33,
+  "Health & Social Care": 40,
+  "Hospitality & Catering": 35,
   "IT & Communication": 12,
-  "Marketing, Advertising & Media": 6,
+  "Marketing, Advertising & Media": 7,
   "Retail, Sales, Warehouse & Fulfilment": 20,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150820",
+   "title": "Group CFO",
+   "employer": "Torfan Aero Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150820",
+   "description": "Chief Financial Officer (CFO)\nRokk Aerospace Group is seeking a commercially astute, strategically minded Chief Financial Officer to join its senior leadership team at a pivotal moment in the Group's growth. Based in Jersey and operating across the aerospace sector, the Group is entering its next phase of expansion, and this role will be instrumental in shaping and executing that strategy.\nThis is a senior, Board-facing appointment suited to a Finance Director or Partner-level professional with a strong track record in leading finance functions through periods of significant growth, complexity, and change. Reporting to a member of the Board, the successful candidate will act as a true strategic partner, while also retaining oversight of the Group's core financial operations.\nIf you require further information on the role, please contact info@rokk.aero."
+  },
+  {
+   "jobId": "150819",
+   "title": "Data, Systems and AI Lead",
+   "employer": "Fiduchi Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150819",
+   "description": "Lead the effective use of data, business systems and AI across Fiduchi, combining hands-on technical expertise with proven project delivery skills. Identify and implement improvements to data quality, reporting, workflows and operational efficiency.\nLead data analysis, turning operational data into clear management information, dashboards and KPIs that help teams spot trends, set priorities and make better decisions.\nBuild confidence in the data that teams rely on by setting clear standards, validating and reconciling records, and addressing recurring quality issues at source.\nImprove workflows, configuration and reporting, including testing, guidance, training and adoption.\nIdentify, evaluate and implement practical AI and automation opportunities, including Microsoft Copilot, within agreed governance and approval arrangements"
+  },
+  {
+   "jobId": "150818",
+   "title": "Head of Communications & Marketing",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Marketing, Advertising & Media",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150818",
+   "description": "As we embark on an ambitious new chapter, we are looking for an exceptional Head of Communications and Marketing to shape our voice, elevate our international profile and help establish Durrell as one of the most recognised and influential names in global conservation.\nFrom the rainforests of Madagascar to the islands of Mauritius, from the grasslands of India to the Scottish Highlands, our stories span continents, cultures and generations. They are stories of discovery, determination, hope and remarkable achievement.\nWe need someone with the vision and creativity to bring these stories to life, reach new audiences and inspire people around the world to become part of our mission.\nThis is a rare opportunity to lead the communications and marketing agenda for an internationally respected conservation organisation and help shape how the world sees Durrell."
+  },
+  {
+   "jobId": "150817",
+   "title": "Support Worker - Zero Hours",
+   "employer": "Autism Jersey",
+   "category": "Health & Social Care",
+   "contract": ",",
+   "hours": "",
+   "salary": "£20.72 p/h",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150817",
+   "description": "Role: To provide support for individuals and to assist in the planning, preparation, and delivery of services for clients with Autism.\nUnqualified rate: £19.63 Qualified: £20.72 (RQF 2 or 3 in Health and Social Care)\nEssential:\nExperience in a support / care role\nUse of personal vehicle with passenger seating\nDesired:\nRQF 2 or 3 in Health and Social Care\nExperience working with behaviours of concern\nMinimum of 2 years’ experience in a support/care role\nIn depth working knowledge and understanding of Autism Spectrum Conditions.\nAutism Jersey is committed to safeguarding and promoting the welfare of children and adults at risk - Successful applicants will be\nrequired to complete the relevant safeguarding checks.\nNO SPONSORSHIP AVAILABLE - Applicants must hold entitled or entitled to work status in Jersey."
+  },
+  {
+   "jobId": "150816",
+   "title": "Lounge Chef",
+   "employer": "No1 Lounges (JER) Ltd",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£16.56 p/h",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150816",
+   "description": "PURPOSE\nYou are a key player in the team. You pride yourself on being spotlessly clean, whilst ensuring that the cleanliness of the kitchen area is always pristine. You play a key part in delivering No1 Lounges food offering to a great standard every time.\nRESPONSIBILITIES\n• Preparing and cooking No1’s food offering\n• Ensure the kitchen is always exceptionally clean\n• Monitoring food stock levels\n• Ensure equipment is of good working order, conducting any required maintenance or cleaning schedules and reporting any defects.\n• Following SOP’s in line with Health and Safety guidelines\n• The promotion of a clean and hygienic kitchen following all company and legal food safety requirements.\n• Ensure the Kitchen is clean at all times by completing regular cleaning"
+  },
+  {
+   "jobId": "150815",
+   "title": "Associate Director - Finance Operations - FTC",
+   "employer": "JTC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150815",
+   "description": "The role holder leads the Group Consolidation and Technical team, ensuring accurate and timely financial reporting and compliance with regulatory and banking requirements. They manage a team of two, act as the main point of contact for the Group’s financial reporting, and report directly to the Head of Group Finance, working closely with the Head of Financial Reporting.\nFor more information and to apply, please visit : https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3168?c=jtcgroup"
+  },
+  {
+   "jobId": "150814",
+   "title": "Senior Manager - Finance - 12 Month FTC",
+   "employer": "JTC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150814",
+   "description": "The role holder will be a key member of the Group Consolidation and Technical team, taking responsibility for co-ordinating the delivery of accurate, timely consolidated financial information for the JTC Group. This includes acting as a primary point of contact for financial controllers globally on Group-related matters including technical accounting support.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3166?c=jtcgroup"
+  },
+  {
+   "jobId": "150813",
+   "title": "Skilled Grounds Maintenance Operative",
+   "employer": "Parish of St Helier",
+   "category": "Agriculture & Fisheries",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£19.86 p/h",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150813",
+   "description": "The Parish of St Helier is looking for an experienced Skilled Grounds Maintenance Operative to help maintain our parks, gardens, cemeteries and public spaces.\nThis varied, hands-on role involves grounds maintenance, planting, pruning, grass cutting and operating specialist vehicles and machinery, including tractors, HGVs and JCB equipment. You'll also support excavation, landscaping, cemetery operations and seasonal maintenance activities.\nWe're looking for someone with substantial practical grounds maintenance experience, a full driving licence, an appropriate HGV licence and recognised competence in operating specialist plant.\nIf you enjoy working outdoors, take pride in your work and want to make a visible difference to the local community, we'd love to hear from you."
+  },
+  {
+   "jobId": "150812",
+   "title": "Refuse Collector",
+   "employer": "Parish of St Helier",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£16.97 p/h",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150812",
+   "description": "Looking for an active, outdoor role where your work makes a real difference?\nThe Parish of St Helier is recruiting a Refuse Collector to help deliver an essential service to our community. You'll join a dedicated team collecting waste from homes and businesses, helping keep our streets clean and our Parish running smoothly.\nThis is a physically demanding role involving early starts, manual handling and working outdoors throughout the year. You'll need to be dependable, safety conscious and comfortable working as part of a busy team.\nPrevious experience is helpful but not essential. What matters most is a positive attitude, willingness to work hard and pride in providing a reliable service to the public."
+  },
+  {
+   "jobId": "150811",
+   "title": "Senior Client Accountant (6 month contract)",
+   "employer": "CSC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150811",
+   "description": "Senior Client Accountant (6-month contract)\nLocation: Jersey or Guernsey\nDepartment: Shared Client Services\nJoin our experienced Shared Client Services team, supporting a varied portfolio of companies, trusts, pensions and partnerships across Private Wealth, Corporate Services and Executive Compensation Services.\nYour responsibilities\n- Prepare and review annual accounts in line with UK GAAP/IFRS.\n- Review bookkeeping and supporting workpapers.\n- Track deliverables and ensure deadlines are met.\n- Collaborate with colleagues to maintain accurate client records.\nYour profile\n- Strong technical accounting and UK GAAP/IFRS knowledge.\n- Experience in relevant client accounting sectors desirable.\n- ACA/ACCA or equivalent qualification desirable.\n- Proactive, organised and comfortable working independently."
+  },
+  {
+   "jobId": "150810",
+   "title": "Finance Assistant",
+   "employer": "CT Plus Jersey Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150810",
+   "description": "Join our team: Finance Assistant\nAre you great with numbers and have an eye for detail? LibertyBus is looking for a Finance Assistant to join our Head Office team at La Collette Bus Depot, St Helier.\nYou'll help keep our finances running smoothly, from matching invoices and supporting supplier payments to assisting with weekly payroll, reconciliations and month-end.\nWe're looking for someone with:\n- Practical experience in a finance or accounts support role\n- Excellent Excel skills, including formulas, look ups and pivot tables\n- Strong attention to detail and good organisation\n- A proactive approach and discretion with confidential information\nAn accounting or bookkeeping qualification such as AAT (or working towards one) is a bonus, but not essential.\nSound like you? Send your CV and Cover Letter to HR.Jersey@towertransit.com"
+  },
+  {
+   "jobId": "150809",
+   "title": "Hospitality Assistant",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150809",
+   "description": "We are seeking a Hospitality Assistant to join the team at Jersey Zoo. To provide a warm, friendly, and high-quality food and beverage service that creates a positive and memorable experience for every guest at Jersey Zoo. The Hospitality Assistant supports the smooth daily running of the hospitality operation while working as part of an enthusiastic team in a unique, conservation-focused environment.\nPlease apply via our website: https://api.occupop.com/job/application/hospitality-assistant-2e35b"
+  },
+  {
+   "jobId": "150807",
+   "title": "Domestic Cleaners",
+   "employer": "Clean and Shine Limited",
+   "category": "Domestic & Security",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150807",
+   "description": "Only apply if you are currently on island.\nClean and Shine Housekeeping Solutions is a trusted, fully insured local cleaning company providing high quality domestic, Airbnb, commercial,\nand end of tenancy cleaning services across Jersey. Due to continued growth, we are looking for a reliable and motivated Domestic Cleaner with a valid drivers license to join our team."
+  },
+  {
+   "jobId": "150806",
+   "title": "Playworker - Centrepoint East",
+   "employer": "Centrepoint",
+   "category": "Education & Childcare",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "£15.00 p/h",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150806",
+   "description": "We’re looking for a Playworker to join our team at Centrepoint East, based at Grouville School, working with children aged 4–12. You’ll be part of a supportive team, helping to create a fun and engaging environment where every child feels valued and supported as an individual. A good sense of fun is a must! You’ll be expected to work in a caring, professional way at all times and respect confidentiality. Reliability and timekeeping is important, and whilst experience in a Playcare setting is helpful, it’s not essential. Our service is open from 3-6pm for after school club during term time and up to 37.5 hours during school holidays. A Level 3 Playwork or Childcare qualification is desirable, but not essential. As part of our Safer Recruitment Campaign, a DBS listed on the update service is essential and other training can be provided."
+  },
+  {
+   "jobId": "150805",
+   "title": "Trainee Fund Administrator",
+   "employer": "Langham Hall",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-24",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150805",
+   "description": "This is a great opportunity for a driven and talented individual to make a real difference as part of a dedicated and professional team. The Trainee Administrator will work on a range of matters providing administration, management and secretarial services for established and new Real Estate and Private Equity Funds. Which are typically Limited Partnerships, Fund Company’s and SPVs.\nThere will be a number of interesting and varied ad hoc projects which will give the individual exposure to a wide variety of high quality clients.\nThis is a position best suited to an enthusiastic individual who is eager to progress a career in fund administration and works well in a team with a willingness to commit to professional qualifications when required."
+  },
   {
    "jobId": "150804",
    "title": "Senior Shop Coordinator",
@@ -789,7 +969,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-17",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150742",
-   "description": "We’re looking for an experienced Front of House Receptionist with sales experience to join our team.\nThe ideal candidate will be confident, professional, and approachable, with excellent communication skills and a passion for delivering outstanding customer service. You’ll be the first point of contact for our members and visitors, so a friendly and proactive attitude is essential.\nThis role also requires someone who is comfortable promoting our services and memberships, ensuring every guest receives a warm welcome and a positive experience from the moment they arrive.\nGet in touch today!"
+   "description": ""
   },
   {
    "jobId": "150741",
@@ -1029,7 +1209,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-16",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150722",
-   "description": "At Van Mossel Jacksons, we are looking for an experienced, proactive and commercially focused Group Risk and Compliance Manager to join our Senior Leadership Team.\nBased at our Head Office in Jersey, this senior leadership role will have responsibility for risk, compliance, data protection and regulatory frameworks across our operations in Jersey, Guernsey and the Isle of Man.\nAs part of a major international automotive group, you will play a key role in ensuring our business operates responsibly, effectively and in line with applicable legal and regulatory requirements, while supporting our commercial objectives.\nReporting to the Group Company Secretary, you will act as our registered Compliance Officer (CO) and Money Laundering Reporting Officer (MLRO), providing independent advice, oversight and constructive challenge to senior leaders and Boards."
+   "description": ""
   },
   {
    "jobId": "150721",
@@ -1473,7 +1653,7 @@
    "salary": "£28,267 p/a",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150683",
-   "description": "At Radisson Hotel Group, we are in search of individuals who go beyond the resume – those with character, skills, talents, and a passion for creating memorable experiences.\nAs a Receptionist you bring an unmatched level of dedication, a focus on delivering exceptional service, and a genuine passion for creating positive guest experiences to our dynamic Front Office Team.\nOur Receptionists love the hustle and bustle of life! It’s not just about check-in and check-out. It’s about everything in-between.\nYou will be our guests’ superhero ensuring all aspects of the guest journey and experience are delivered to the highest level.\nYou will exude patience, empathy and have the personality to host the show.\nAs an integral part of the team, you will work proactively to ensure guest satisfaction and the smooth running of the front office department."
+   "description": ""
   },
   {
    "jobId": "150681",
@@ -1497,7 +1677,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150680",
-   "description": "We are looking for a full-time team Sous Chef to join our fantastic team at the Boat House in St Aubins. The successful candidate will ideally have previous Sous Chef experience and ideally lives on the island.\nThe Sous Chef is accountable for food quality, food safety, allergen controls, team supervision, ordering, stock, wastage, GP support, system compliance and the effective operation of the kitchen in the Head Chef’s absence.\nWe offer a competitive rate of pay, meals on duty, a share of tips and staff accommodation at an additional cost.\nA full job description is available upon request."
+   "description": ""
   },
   {
    "jobId": "150679",
@@ -1545,7 +1725,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150676",
-   "description": "We have an exciting opportunity for an experienced Project Manager to join our Projects team in Jersey. Working across multiple business areas and jurisdictions, you will play a key role in delivering projects within Carey Olsen's Group change programme, supporting business transformation, operational improvements and strategic initiatives.\nThis is an excellent opportunity for a proactive and commercially minded Project Manager who enjoys driving change, building strong stakeholder relationships and delivering meaningful improvements within a dynamic, international environment.\nIf you have a minimum of five year's experience as a Project Manager and are looking for an opportunity to deliver impactful change within an international professional services environment, we would welcome your application."
+   "description": ""
   },
   {
    "jobId": "150675",
@@ -1557,7 +1737,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150675",
-   "description": "Your Focus:\n- Lead client transactions from start to end process\n- Lead the process for opening and closing of bank accounts\n- Lead the communications with client contacts, lawyers, auditors, investors, bankers and other third parties\n- Review company records, minutes, registers, notices, investor statements, payments and any administration outputs prepared by junior colleagues\n- Accurately review all workflows and check-sheets for tasks in real-time, as tasks are completed.\n- Supervise and mentor junior colleagues.\n?\nYour experience:\n- Holds ICSA Certificates (or equivalent)\n- 2 years + relevant experience\n- Able to demonstrate excellent communication skills providing clear direction around delivery and able to delegate effectively\n- Demonstrate a collaborate style working with others\n- Be able to analyse complex information to effectively solve problems"
+   "description": ""
   },
   {
    "jobId": "150674",
@@ -2181,7 +2361,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150562",
-   "description": "We’re looking for a reliable and friendly\nCleaning Operative to join our lovely team.\nThe role includes:\n-Working independently across various cleaning jobs.\n-A friendly and supportive team environment.\n-Full training and support provided.\nWhat we’re looking for:\n-A full driving licence is essential\n-Previous cleaning experience is preferred but not essential.\n-Ability to work independently\nIf you’re looking for flexible work with a great team, we’d love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150561",
@@ -2193,7 +2373,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150561",
-   "description": "We’re looking for a reliable and friendly\nCleaning Operative to join our lovely team.\nThe role includes:\n-Working independently across various cleaning jobs.\n-A friendly and supportive team environment.\n-Full training and support provided.\nWhat we’re looking for:\n-A full driving licence is essential\n-Previous cleaning experience is preferred but not essential.\n-Ability to work independently\nIf you’re looking for flexible work with a great team, we’d love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150560",
@@ -2205,7 +2385,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-02",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150560",
-   "description": "We’re looking for a reliable and friendly Cleaning Operative to join our lovely team.\nThe role includes:\n-Working independently across various cleaning jobs.\n-A friendly and supportive team environment.\n-Full training and support provided.\nWhat we’re looking for:\n-A full driving licence is essential\n-Previous cleaning experience is preferred but not essential.\n-Ability to work independently\nIf you’re looking for flexible work with a great team, we’d love to hear from you!"
+   "description": ""
   },
   {
    "jobId": "150559",
@@ -2361,7 +2541,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-27",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150504",
-   "description": "TCA Digital, the company behind InsiderList, is seeking an experienced SaaS Account Executive to manage the sales process from qualified demonstrations through to contract signature.\nYou will lead consultative discovery, deliver product demonstrations, manage multiple stakeholders, negotiate commercial terms and maintain accurate pipeline forecasts.\nCandidates should have at least five years of B2B SaaS closing experience, a proven record of achieving revenue targets and excellent communication skills.\nWe offer a competitive salary, comprehensive benefits, private medical insurance, generous annual leave and professional development opportunities, with onsite or remote working options."
+   "description": ""
   },
   {
    "jobId": "150503",
@@ -2373,7 +2553,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150503",
-   "description": "Are you friendly, organised, and creative? Do you enjoy customer service, administration and social media? We want to hear from you!\nAt Evolution Cycles, we're passionate about bikes, great service, and helping people explore Jersey. We're seeking an enthusiastic team member for shop and behind the scenes tasks\nYour Role:\nAssist with bike sales, rentals and enquiries\nOffer friendly customer service\nHandle administration and stock\nManage and update social media\nCreate engaging content\nKeep the shop tidy and welcoming\nWhat We’re Looking For:\nExcellent communication and organisation\nComfort with customers and admin tasks\nSocial media savvy with an eye for content\nExperience in sales, admin or social media\nReliability and proactivity. Interest in cycling is a plus\nWe offer additional trening, a frendly, energetic team, oprtunity to work with modern high end bikes"
+   "description": ""
   },
   {
    "jobId": "150501",
@@ -2385,7 +2565,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150501",
-   "description": "Do you have experience working with bikes and enjoy getting hands-on in a workshop? Join our energetic team of bike lovers at Evolution Cycles!\nWe are looking for an experienced bike mechanic to help with servicing, repairs, maintenance and preparing our bikes for customers and rentals. The more experience you have, the better! Additional training will be provided to help you develop your skills further.\nWhat we are looking for:\nPrevious experience in bike/ E-bike mechanics and repairs\nGood knowledge of bike servicing and maintenance\nExcellent attention to detail\nA positive attitude and a reliable approach to work\nThe ability to work independently and as part of a team\nSalary: Negotiable depending on experience.\nOvertime opportunities for those interested\nDriving licence is essential.\n*No 5 years residency required / registered position."
+   "description": ""
   },
   {
    "jobId": "150493",
@@ -2397,7 +2577,7 @@
    "salary": "Negotiable",
    "posted": "2026-11-26",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150493",
-   "description": "General Shellfish Farm Workers are employed by Jersey Oyster to oversee the husbandry of the Oysters and Mussels grown on the beach in the South East of the island. Shellfish Farm Workers work at the farm grading and packing shellfish for export. Shellfish Farm Workers also work on the beach to ensure that husbandry is maintained to the highest of standards. The role is physical and therefore a good level of fitness is required."
+   "description": ""
   },
   {
    "jobId": "150484",
