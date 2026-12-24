@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T00:19:43.879756+00:00",
+ "lastUpdated": "2026-12-24T08:49:24.634861+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 64
+   "count": 66
   },
   {
    "source": "Government of Jersey",
@@ -73,6 +73,78 @@
  ],
  "items": [
   {
+   "title": "Christmas miracle as seven of the world’s rarest ducklings hatched",
+   "summary": "THE Durrell team in Madagascar are celebrating this Christmas after seven of the world’s rarest ducklings were successfully hatched. The arrival of the Madagascar pochards – a species once thought extinct – comes as Durrell marks 40 years of conservation work in Madagascar. Membe",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/christmas-miracle-as-seven-of-the-worlds-rarest-ducklings-hatched/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T08:19:32+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Pochard-Egg-Press-Release-Credit-Durrell-Wildlife-Trust-6-scaled.jpg?fit=1024%2C768&ssl=1"
+  },
+  {
+   "title": "Fancy a festive dip or run? Here’s what’s happening across Jersey this festive period",
+   "summary": "FROM bracing Christmas Day sea swims to fancy-dress running events, there are plenty of ways for Islanders to get outdoors and embrace the festive spirit over the Christmas period. Whether you’re keen to take the plunge, enjoy a morning run or simply cheer on those taking part, h",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/fancy-a-festive-dip-or-run-heres-whats-happening-across-jersey-this-festive-period/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T08:19:22+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Havre-Des-Pas-Swim-Christmas-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Spreading festive joy as Islanders return home for Christmas",
+   "summary": "THERE were smiling faces and plenty of hugs as Islanders returning home for Christmas were greeted with flowers, chocolates and welcome home signs. Families and friends waiting at the Airport were given the chance to surprise their loved ones as part of a festive initiative organ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/love-actually-festive-surprises-for-islanders-returning-home-for-christmas/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T08:18:21+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/airport-suprises-scaled-1.jpg?fit=1024%2C768&ssl=1"
+  },
+  {
+   "title": "Dreaming of a mild Christmas",
+   "summary": "ISLANDERS hoping for a white Christmas this year are likely to be disappointed – with Jersey Met instead anticipating a mild and cloudy day tomorrow. Senior meteorologist Robert Plummer also said it would be “a bit breezy”. Southwesterly winds of Force 4 to Force 5 and a maximum ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/dreaming-of-a-mild-christmas/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T08:10:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/weather-standalone-scaled.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Police appeal for four drivers who passed scene where man was seriously injured",
+   "summary": "Jersey Police are looking for the drivers of four cars as part of their investigation of a man found in the road on St Saviour's Hill.",
+   "link": "https://www.channel103.com/news/jersey/police-appeal-for-four-drivers-who-passed-scene-where-man-was-seriously-injured/",
+   "source": "Channel 103",
+   "published": "2026-12-24T08:09:13+00:00",
+   "image": "https://mmo.aiircdn.com/277/628c998de7f49.jpg"
+  },
+  {
+   "title": "Merry Duckmas for Durrell!",
+   "summary": "Durrell conservationists in Madagascar have helped create a Christmas miracle - with seven of the world's rarest ducklings hatching!",
+   "link": "https://www.channel103.com/news/jersey/merry-duckmas-for-durrell/",
+   "source": "Channel 103",
+   "published": "2026-12-24T07:00:00+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b2ae4a5c5555a03e4e.jpg"
+  },
+  {
+   "title": "Gifts from home give patients 'the boost they need'",
+   "summary": "Christmas hamper initiative is in its third year but the momentum keeps on building, says founder.",
+   "link": "https://www.bbc.co.uk/news/articles/cw777l5n6551o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T06:15:50+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abec/live/feb2eca0-fec4-11f1-b629-6b90790b66f4.jpg"
+  },
+  {
+   "title": "Women's refuge founder dies aged 91",
+   "summary": "Rozelle Sutherland, who is praised for her compassion, helped establish Jersey Women's Refuge in 1986.",
+   "link": "https://www.bbc.co.uk/news/articles/crp33nn9p4xvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T06:10:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ece5/live/51b4a870-ff1b-11f1-abfc-1be80c242d8d.png"
+  },
+  {
+   "title": "IN NUMBERS: Autumn 2026 was milder, wetter and sunnier than average",
+   "summary": "Jersey Met has released a range of figures outlining the autumn weather experienced this year – which was wetter, sunnier and milder than average. The period followed Jersey’s warmest summer on record, with the average temperature across June, July and August marked at 20.5°C. Th",
+   "link": "https://www.bailiwickexpress.com/news/in-numbers-autumn-2026-was-milder-wetter-and-sunnier-than-average/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T16:45:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/weather-pic-scaled.jpg"
+  },
+  {
    "title": "One-day essential roadworks planned for Commercial Street",
    "summary": "Motorists, residents and businesses are being advised of a temporary road closure on Commercial Street,…",
    "link": "https://sthelier.je/one-day-essential-roadworks-planned-for-commercial-street/",
@@ -119,6 +191,14 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38259671-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
+   "title": "Jersey applications open for Franco-British Young Leaders scheme",
+   "summary": "Young professionals with connections to Jersey are being invited to apply for the opportunity to join a network of emerging leaders from across the UK and France. The Government of Jersey is seeking candidates aged under 40 to represent the Island as part of the 2027 Franco-Briti",
+   "link": "https://www.bailiwickexpress.com/news/jersey-applications-open-for-franco-british-young-leaders-scheme/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T14:35:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Image-11.jpeg"
+  },
+  {
    "title": "Call to restore full Social Security Fund payments a year earlier than planned",
    "summary": "MINISTERS have been urged to take “bold action” to restore full government contributions to the Social Security Fund after almost half a billion pounds was withheld over a period of seven years. Deputy Max Andrews lodged a proposition calling for the annual States grant to the fu",
    "link": "https://jerseyeveningpost.com/news/2026/12/23/call-to-restore-full-social-security-fund-payments-a-year-earlier-than-planned/",
@@ -143,6 +223,30 @@
    "image": "https://mmo.aiircdn.com/277/6b2ba15060e2945f4e1.jpg"
   },
   {
+   "title": "Pubs and bars could stay open later under plans to boost Jersey’s nightlife",
+   "summary": "Pubs, bars and nightclubs seeking to extend their opening hours by up to an hour will be given a presumption in favour of approval under plans to revitalise Jersey’s night-time economy. Ministers also want to make it easier for venues to host live bands and DJs, expand their outd",
+   "link": "https://www.bailiwickexpress.com/news/pubs-and-bars-could-stay-open-later-under-plans-to-boost-jerseys-nightlife/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T10:27:40+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/12/alcohol_pub.webp"
+  },
+  {
+   "title": "Work begins on £7.3m sexual assault centre",
+   "summary": "Work has begun on a £7.3 million centre in St Saviour that will bring support for survivors of sexual violence and abuse under one roof, reducing the need for them to repeat what happened to different services. Crews are creating an entrance to the site at the junction of Bagatel",
+   "link": "https://www.bailiwickexpress.com/news/work-begins-on-7-3m-sexual-assault-centre/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T10:24:31+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Dewberry-House.jpg"
+  },
+  {
+   "title": "Love Actually? Festive surprises for islanders returning home for Christmas",
+   "summary": "There were scenes reminiscent of Christmas classic Love Actually at Jersey Airport last week as Islanders returning home for the festive season were greeted with roses, chocolates and personalised welcome home signs. Families and friends waiting in the arrivals hall were given th",
+   "link": "https://www.bailiwickexpress.com/news/love-actually-festive-surprises-for-islanders-returning-home-for-christmas/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T09:55:51+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/airport-suprises-scaled.jpg"
+  },
+  {
    "title": "Police appeal after man found injured in middle of road on St Saviour’s Hill",
    "summary": "POLICE are appealing for information after a man was found injured in the middle of the road in the early hours of Tuesday morning. Emergency services were called to St Saviour’s Hill at approximately 3am on 22 December, following reports of a 41-year-old man in the road with “se",
    "link": "https://jerseyeveningpost.com/news/2026/12/23/police-appeal-after-man-found-injured-in-middle-of-road-on-st-saviours-hill/",
@@ -159,28 +263,20 @@
    "image": "https://mmo.aiircdn.com/277/6b2ae1973379c9226ed.jpg"
   },
   {
+   "title": "Man found in middle of road with “serious injuries” flown to Southampton Hospital",
+   "summary": "A man found in the middle of the road in the early hours of Tuesday morning has been flown to Southampton Hospital for treatment. Police are appealing for witnesses after emergency services were called to St Saviour’s Hill at approximately 3am on Tuesday 22 December, following re",
+   "link": "https://www.bailiwickexpress.com/news/man-found-in-middle-of-road-with-serious-injuries-flown-to-southampton-hospital/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T08:55:21+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/11/police-pic.jpg"
+  },
+  {
    "title": "Plans submitted to build holiday lets, toilets and food kiosk at former bar",
    "summary": "PLANS have been submitted to build holiday cottages, public toilets and a food kiosk at the site of a once-popular night-time venue. Milano Holdings Ltd is seeking approval to turn the former site of Milano Bars – which was a major part of the Island’s nightlife in the 1970s and ",
    "link": "https://jerseyeveningpost.com/news/2026/12/23/plans-submitted-to-build-holiday-lets-toilets-and-food-kiosk-at-former-bar/",
    "source": "Jersey Evening Post",
    "published": "2026-12-23T08:14:58+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/milano-bars-1.jpg?fit=1024%2C767&ssl=1"
-  },
-  {
-   "title": "Tributes paid to “highly respected” St Clement Constable",
-   "summary": "TRIBUTES have been paid to “kind”, “hardworking” and “highly respected” St Clement Constable Marcus Troy following his death. Chief Minister Lyndon Farnham said that he was “deeply saddened” to learn of Mr Troy’s passing and that “although we knew Marcus had been unwell for some ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/tributes-paid-to-highly-respected-st-clement-constable/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T08:14:50+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/04/Marcus-Troy-scaled.jpg?fit=1024%2C734&ssl=1"
-  },
-  {
-   "title": "Autumn 2026 was wetter, sunnier and milder than average",
-   "summary": "AUTUMN in Jersey this year was wetter, sunnier and milder than average, according to newly-released figures from Jersey Met. Total rainfall of 338.3mm was documented across September, October and November, while just over 474 hours of sunshine were recorded throughout the period ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/autumn-2026-was-wetter-sunnier-and-milder-than-average/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T08:14:43+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5841773.jpg?fit=1024%2C684&ssl=1"
   },
   {
    "title": "'Exceptionally mild' Channel Islands Christmas",
@@ -229,22 +325,6 @@
    "source": "Channel 103",
    "published": "2026-12-22T17:20:20+00:00",
    "image": "https://mm.aiircdn.com/508/5beaf15c0b2d1.jpg"
-  },
-  {
-   "title": "The Mansell Collection building for sale",
-   "summary": "THE Mansell Collection building is on the market with an asking price of £5,500,000. The commercial listing by estate agent Broadlands describes the “prominent” property on St Aubin’s Road as “an Art Deco era building that provides a substantial ground floor showroom with sliding",
-   "link": "https://jerseyeveningpost.com/news/2026/12/22/mansell-collection-building-for-sale/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-22T14:50:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Mansell-Collection-building.jpg?fit=881%2C587&ssl=1"
-  },
-  {
-   "title": "Islanders continue to drive to work, survey finds",
-   "summary": "ENVIRONMENTAL pushes to encourage Islanders to take public transport to and from work have not had an significant impact with the number of people driving remaining “fairly static”, recent figures have revealed. However, new statistics have suggested that Islanders are recycling ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/22/islanders-continue-to-drive-to-work-survey-finds/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-22T12:55:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/02/4813581-scaled.jpg?fit=1024%2C680&ssl=1"
   },
   {
    "title": "Constable was 'valued and treasured' part of parish",
@@ -484,30 +564,6 @@
    "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
   },
   {
-   "title": "Hospital contract signed without oversight",
-   "summary": "A report says there was insufficient time to scrutinise a deal signed days before an election.",
-   "link": "https://www.bbc.co.uk/news/articles/cr3ege884yw4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-21T06:18:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7910/live/cbb40600-fd06-11f1-bd47-ebe0da71615c.jpg"
-  },
-  {
-   "title": "Jersey applications open for Franco-British Young Leaders scheme",
-   "summary": "The Government of Jersey is seeking outstanding candidates aged under 40 to represent the Island in the Franco-British Council Young Leaders Programme",
-   "link": "https://www.gov.je/News/2026/Pages/FrancoBritishCouncilYoungLeaders2027applications.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-21T00:00:00+00:00",
-   "image": ""
-  },
-  {
-   "title": "Rare bird seen on island may have channel-hopped",
-   "summary": "An American bittern spotted in Jersey may have been the same bird seen in France for the first time.",
-   "link": "https://www.bbc.co.uk/news/articles/cw3003n40p3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-20T16:12:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ac/live/175b5560-fc79-11f1-a601-dfcf3c550564.jpg"
-  },
-  {
    "title": "Government officials warned against ‘tick-box’ consultations",
    "summary": "Civil servants have been warned against carrying out “tick-box” consultations and told that Islanders should only be asked for their views on government proposals where there is a genuine opportunity to influence the outcome. Updated government guidance also advises officials aga",
    "link": "https://www.bailiwickexpress.com/news/government-officials-warned-against-tick-box-consultations/",
@@ -566,52 +622,12 @@
    "image": "https://mmo.aiircdn.com/277/6b253ebca838c377090.jpg"
   },
   {
-   "title": "Sarah Groves murder trial finally resumes after five year stalemate",
-   "summary": "The trial of the man accused of murdering Sarah Groves has resumed – more than five years after the last scheduled hearing took place in Kashmir. The Judge now overseeing the trial has determined that Richard de Wit – who denies murder – is fit to stand trial. This decision meant",
-   "link": "https://www.bailiwickexpress.com/news/sarah-groves-murder-trial-finally-resumes-after-five-year-stalemate/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T11:47:56+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sarah-Groves.jpg"
-  },
-  {
-   "title": "Coop apologises after family discovered mother’s ashes had never been scattered",
-   "summary": "The Coop has apologised after a family discovered their mother’s ashes were never scattered, five years after believing they had laid their parents to rest together. Bob and Mary Welsh were contacted by Coop Funeral Care by Argent earlier this year and told they still had Bob’s m",
-   "link": "https://www.bailiwickexpress.com/news/coop-apologises-after-family-discovered-mothers-ashes-had-never-been-scattered/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T11:41:43+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2504910605-scaled.jpg"
-  },
-  {
    "title": "Jersey's food-allergy laws to come in to effect in March",
    "summary": "New food-allergen legislation, including mandatory labelling, will come into effect in Jersey in March 2027.",
    "link": "https://www.channel103.com/news/jersey/jersey-food-allergy-laws-to-come-in-to-effect-in-march/",
    "source": "Channel 103",
    "published": "2026-12-18T11:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/67f38de77d77f.jpg"
-  },
-  {
-   "title": "Islanders face further wait for long-awaited no-fault divorce reforms",
-   "summary": "Islanders will have to wait until next year for the introduction of no-fault divorce – more than a decade after politicians first agreed to overhaul Jersey’s divorce laws. The long-awaited reforms, which are designed to reduce conflict between separating couples and strengthen pr",
-   "link": "https://www.bailiwickexpress.com/news/islanders-face-further-wait-for-long-awaited-no-fault-divorce-reforms/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T10:12:46+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2019/04/divorce.jpg"
-  },
-  {
-   "title": "ART FIX: Christmas Carols, Battle of Flowers Parade and Santa Bike Ride",
-   "summary": "Every weekend, Express presents a selection of exhibitions, performances, workshops and more to help islanders get their weekly dose of culture. Here’s this week’s offering… Jersey Santa Bike Ride 2026 Islanders can expect to see a convoy of Santas taking to Jersey’s roads as the",
-   "link": "https://www.bailiwickexpress.com/news/art-fix-christmas-carols-battle-of-flowers-parade-and-santa-bike-ride/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T10:05:36+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Santa-Riders-scaled.jpg"
-  },
-  {
-   "title": "Guernsey scoops top two prizes in Channel Islands Christmas Lottery",
-   "summary": "Two lucky Guernsey ticket holders are in for an extra special Christmas after scooping the top two prizes in this year’s Channel Islands Christmas Lottery. Both the first and second prize-winning tickets were sold in Guernsey, after Jersey secured both of the top prizes last year",
-   "link": "https://www.bailiwickexpress.com/news/guernsey-scoops-top-two-prizes-in-channel-islands-christmas-lottery/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T09:59:52+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2020/12/lottery.jpg"
   },
   {
    "title": "NOTICE OF ROAD CLOSURE – LA RUE DU PONTERRIN",
@@ -622,14 +638,6 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
-  },
-  {
-   "title": "WATCH: CCTV released after charity collection box damaged and cash stolen",
-   "summary": "Police have released CCTV footage of a man they would like to identify after a charity collection box was damaged and around £50 is believed to have been stolen from the Wetlands Centre. The incident took place at around 4.50pm on Friday 2 October, when a man entered the centre a",
-   "link": "https://www.bailiwickexpress.com/news/watch-cctv-released-after-charity-collection-box-damaged-and-cash-stolen/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T09:37:28+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-09.35.29.png"
   },
   {
    "title": "Annual Returns for 2027",
