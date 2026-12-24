@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T12:34:41.495325+00:00",
+ "lastUpdated": "2026-12-24T20:00:50.896645+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 231,
+ "totalCount": 218,
  "categories": {
-  "Agriculture & Fisheries": 8,
-  "Apprentices & Trainees": 8,
+  "Agriculture & Fisheries": 7,
+  "Apprentices & Trainees": 5,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 44,
+  "Banking, Finance Legal & Insurance": 41,
   "Building & Construction": 23,
   "Domestic & Security": 10,
   "Education & Childcare": 4,
-  "Engineering, Manufacturing & Motor Trades": 8,
-  "Hair, Beauty & Fitness": 6,
+  "Engineering, Manufacturing & Motor Trades": 7,
+  "Hair, Beauty & Fitness": 5,
   "Health & Social Care": 40,
-  "Hospitality & Catering": 35,
+  "Hospitality & Catering": 33,
   "IT & Communication": 12,
-  "Marketing, Advertising & Media": 7,
-  "Retail, Sales, Warehouse & Fulfilment": 20,
+  "Marketing, Advertising & Media": 6,
+  "Retail, Sales, Warehouse & Fulfilment": 19,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
@@ -960,18 +960,6 @@
    "description": "20 hour supervisor, for evenings and weekends 3:15-7:15pm Monday to Friday, 2:30-6£0pm Staurdays, Sunday 9:45-1615pm every other week.Must be over 18 as the role requires cashing up. Duties include running the store in the managers absence coaching and leading the team. supporting the manager with all tasks.\nExperince in similar role required.\nOvertime avaialable"
   },
   {
-   "jobId": "150742",
-   "title": "Front of House Receptionist & Sales",
-   "employer": "Strive",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-17",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150742",
-   "description": ""
-  },
-  {
    "jobId": "150741",
    "title": "Workshop Controller",
    "employer": "Trust Ford Jersey",
@@ -1198,18 +1186,6 @@
    "posted": "2026-12-16",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150723",
    "description": "** Please make sure you have the correct Right to Work Permissions **\n**This role needs someone who is available to work afternoons, working 5 days out of 7 **\nYou already know MandS for amazing food and uncompromising quality, but we need to keep on surprising our customers with all the ways we can support them in store – could this be you?\nWith experience in providing friendly, efficient customer service in a fast-paced food retail environment. Skilled in handling cash transactions, restocking shelves, maintaining high standards of cleanliness and food hygiene, and assisting customers with product selection with a positive attitude always working towards making welcome recommendations and improving sales. . Reliable, approachable, and able to work well both independently and as part of a team to ensure a positive shopping experience and meet sales targets."
-  },
-  {
-   "jobId": "150722",
-   "title": "Group Risk & Compliance Manager",
-   "employer": "Van Mossel Jersey limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150722",
-   "description": ""
   },
   {
    "jobId": "150721",
@@ -1644,18 +1620,6 @@
    "description": "As a Manager in the Management Consulting team, you will play a key role in delivering strategic, transformation, and advisory services to our clients. This is a management role requiring a combination of broad consulting expertise and knowledge.\nThis role offers opportunities for career growth, with relevant training and exposure to diverse industries which includes, financial services, public sector, private client and not for profit organisations. International work could include working with colleagues from other BDO Member Firms.\nWe are accepting applications from Managers and experienced Assistant Managers."
   },
   {
-   "jobId": "150683",
-   "title": "Receptionist",
-   "employer": "Radisson Blu Waterfront Hotel Jersey",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£28,267 p/a",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150683",
-   "description": ""
-  },
-  {
    "jobId": "150681",
    "title": "Delivery Driver",
    "employer": "Domino's",
@@ -1666,18 +1630,6 @@
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150681",
    "description": "Delivery Drivers Wanted!\nJoin our Domino’s teams in St Helier and St Brelade. Full time and part time positions available.\nEnjoy working in a fast paced team, delivering great customer service and making sure our customers receive their pizzas hot, fresh and on time. Full training is provided.\nWe offer:\nUp to £15.50 per hour\nAn additional £1.25 per delivery\n50% staff discount, even when you’re not working\nFree pizza while on shift\nHoliday pay\nUniform provided\nRequirements:\nYou must have access to your own car, a valid driving licence and appropriate insurance. Company motorbikes are also available for delivery use if you hold the appropriate motorcycle licence.\nTo apply: Visit your nearest Domino’s in St Helier or St Brelade and ask for an application form, or email S28994@dominos.co.uk.\nCome and join the team!"
-  },
-  {
-   "jobId": "150680",
-   "title": "Sous Chef",
-   "employer": "Randalls Limited",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150680",
-   "description": ""
   },
   {
    "jobId": "150679",
@@ -1714,30 +1666,6 @@
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150677",
    "description": "Programme\nOur training programme is underpinned by a development framework that broadens and deepens your knowledge. You'll learn from hands-on coaching and an outstanding variety of work, picking up business, personal and technical skills you can use across the network, and throughout your career.\nWhat you’ll do\nWe are looking for ambitious, creative thinkers, who want to get their career off to a great start, working in an environment that will challenge and reward you as you progress.\nThe Risk and Reg / FinTech team forms the largest and most prominent part of our Advisory business with the broadest range of projects and client diversity across a variety of industry sectors but primarily focused on financial services. You’ll be providing market leading services to an unprecedented range of global clients."
-  },
-  {
-   "jobId": "150676",
-   "title": "Project Manager",
-   "employer": "Carey Olsen",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150676",
-   "description": ""
-  },
-  {
-   "jobId": "150675",
-   "title": "Senior Fund Administrator",
-   "employer": "Saltgate Group",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150675",
-   "description": ""
   },
   {
    "jobId": "150674",
@@ -2352,42 +2280,6 @@
    "description": "if great standards and being able to help customers whilst on the shop floor during trading sounds like something you can do then we would love to here from you. We require a cleaning assistant to present a tidy and hygienic store and salon for our customers and colleagues and to complete the cleaning to the specification. The hours are 10 per week across 5 days. This can be either morning 6am-8am or evenings 5pm-7pm (cannot be the evening and then the following morning and no more than two trading days between cleans. The shifts will be uploaded four weeks in advance so ability to manage your schedule is required. Late changes to shifts are not permitted). You will receive staff discount and a holiday allowance of approximately six calendar weeks. We are open every day except christmas day so bank holidays would be taken from the allowance."
   },
   {
-   "jobId": "150562",
-   "title": "Cleaning Operative",
-   "employer": "The Clean Club",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150562",
-   "description": ""
-  },
-  {
-   "jobId": "150561",
-   "title": "Domestic Cleaner",
-   "employer": "The Clean Club",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150561",
-   "description": ""
-  },
-  {
-   "jobId": "150560",
-   "title": "Cleaner",
-   "employer": "The Clean Club",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150560",
-   "description": ""
-  },
-  {
    "jobId": "150559",
    "title": "Junior Service & Maintenance Engineer",
    "employer": "Office Solutions (Jersey) Limited",
@@ -2530,54 +2422,6 @@
    "posted": "2026-11-27",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150508",
    "description": "Responsible for the day-to-day operation of the hotel laundry, ensuring all linen, towels, uniforms and guest laundry are cleaned and presented to a high standard.\nKey Responsibilities:\nSort, wash, dry, iron and fold laundry.\nOperate laundry machinery safely and correctly.\nCheck linen for stains, damage and wear.\nMaintain clean linen stocks and organised storage.\nProcess guest laundry with care and accuracy.\nKeep laundry areas clean, tidy and hygienic.\nFollow health, safety and hygiene procedures.\nWork effectively with housekeeping and other departments.\nRequirements: Reliable, hardworking and organised, with good attention to detail. Previous laundry experience desirable but not essential. Ability to work in a team and undertake physical duties."
-  },
-  {
-   "jobId": "150504",
-   "title": "Account Executive (Sales)",
-   "employer": "TCA Digital Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150504",
-   "description": ""
-  },
-  {
-   "jobId": "150503",
-   "title": "SALES, ADMINISTRATION & SOCIAL MEDIA Evolution",
-   "employer": "Evolution Cycles Limited",
-   "category": "Marketing, Advertising & Media",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150503",
-   "description": ""
-  },
-  {
-   "jobId": "150501",
-   "title": "Bike Mechanic Evolution Cycles",
-   "employer": "Evolution Cycles Limited",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150501",
-   "description": ""
-  },
-  {
-   "jobId": "150493",
-   "title": "General Shellfish Farm Worker",
-   "employer": "Jersey Oyster",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-26",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150493",
-   "description": ""
   },
   {
    "jobId": "150484",
