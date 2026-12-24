@@ -1,48 +1,23 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T19:51:46.364987+00:00",
+ "lastUpdated": "2026-12-24T00:05:49.426494+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
   "temp": "11.9°C",
-  "issued": "17:30",
-  "date": "23 December 2026"
+  "issued": "00:05",
+  "date": "24 December 2026"
  },
  "days": [
   {
-   "summary": "Cloudy with a few sunny spells, especially in the east.",
-   "morningDescripiton": "Cloudy with a few sunny spells, especially in the east.",
-   "afternoonDescripiton": "Cloudy with a few sunny spells, especially in the east.",
-   "nightDescripiton": "Rather cloudy but with clear spells, especially in the east.",
-   "rainProbMorning": "5",
-   "rainProbAfternoon": "0",
-   "rainProbEvening": "0",
-   "windDescription": "Westerly moderate F4, perhaps occasionally fresh F5 in places.",
-   "windDirection": "W",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
-   "dayToolTip": "Fair",
-   "iconMorningToolTip": "Sunny periods",
-   "iconAfternoonToolTip": "Sunny periods",
-   "iconEveningToolTip": "Fair",
-   "dayName": "Tonight",
-   "maxTemp": "13°C",
-   "minTemp": "9°C",
-   "uvIndex": "1",
-   "sunRise": "08:02",
-   "sunSet": "16:13",
-   "frost": "",
-   "visibility": ""
-  },
-  {
-   "summary": "Sunny spells at first, increasingly cloudy later.",
-   "morningDescripiton": "Sunny spells at first, increasingly cloudy later.",
+   "summary": "Sunny spells periods, becoming cloudy late morning.",
+   "morningDescripiton": "Sunny spells periods, becoming cloudy late morning.",
    "afternoonDescripiton": "Mainly cloudy.",
-   "nightDescripiton": "Mainly cloudy.",
+   "nightDescripiton": "Cloudy, a chance of some patchy rain or drizzle later.",
    "rainProbMorning": "5",
    "rainProbAfternoon": "10",
-   "rainProbEvening": "15",
-   "windDescription": "Southwest moderate F4, perhaps occasionally fresh F5 in places.",
+   "rainProbEvening": "20",
+   "windDescription": "Southwest moderate F4, perhaps occasionally fresh F5 later.",
    "windDirection": "SW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
@@ -50,7 +25,7 @@
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Cloudy",
-   "dayName": "Thu 24 Dec",
+   "dayName": "Today",
    "maxTemp": "12°C",
    "minTemp": "10°C",
    "uvIndex": "1",
@@ -158,30 +133,34 @@
    "sunSet": "16:17",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Sunny a.m. Rain p.m.",
+   "morningDescripiton": "Bright or sunny spells with the chance of showers.",
+   "afternoonDescripiton": "Mainly cloudy with showers likely.",
+   "nightDescripiton": "Mainly cloudy with showers likely.",
+   "rainProbMorning": "30",
+   "rainProbAfternoon": "55",
+   "rainProbEvening": "60",
+   "windDescription": "",
+   "windDirection": "WSW",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
+   "dayToolTip": "Sunny a.m. Rain p.m.",
+   "iconMorningToolTip": "Sunny periods",
+   "iconAfternoonToolTip": "Cloudy with showers",
+   "iconEveningToolTip": "Cloudy with showers",
+   "dayName": "Tue 29 Dec",
+   "maxTemp": "10°C",
+   "minTemp": "7°C",
+   "uvIndex": "1",
+   "sunRise": "08:03",
+   "sunSet": "16:18",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-23",
-   "label": "Wednesday 23 December",
-   "tides": [
-    {
-     "time": "05:12",
-     "height": 10.3,
-     "type": "HW"
-    },
-    {
-     "time": "11:59",
-     "height": 1.9,
-     "type": "LW"
-    },
-    {
-     "time": "17:45",
-     "height": 10.4,
-     "type": "HW"
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "label": "Thursday 24 December",
@@ -285,6 +264,32 @@
      "type": "HW"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Monday 28 December",
+   "tides": [
+    {
+     "time": "03:44",
+     "height": 1.7,
+     "type": "LW"
+    },
+    {
+     "time": "09:21",
+     "height": 10.9,
+     "type": "HW"
+    },
+    {
+     "time": "16:13",
+     "height": 1.6,
+     "type": "LW"
+    },
+    {
+     "time": "21:51",
+     "height": 10.3,
+     "type": "HW"
+    }
+   ]
   }
  ],
  "warnings": [
@@ -303,8 +308,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Yellow",
-   "issued": "Issued at 09:00 UTC Wednesday 23 December 2026",
-   "message": "W wind F6 especially in the north of the area backing SW later",
+   "issued": "Issued at 20:43 UTC Wednesday 23 December 2026",
+   "message": "W wind F6 especially in the north backing SW soon.",
    "impacts": [
     "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
