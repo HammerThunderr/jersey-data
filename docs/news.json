@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T17:15:41.690850+00:00",
+ "lastUpdated": "2026-12-24T22:50:55.104580+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 64
+   "count": 63
   },
   {
    "source": "Government of Jersey",
@@ -227,6 +227,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ece5/live/51b4a870-ff1b-11f1-abfc-1be80c242d8d.png"
   },
   {
+   "title": "IN NUMBERS: Autumn 2026 was milder, wetter and sunnier than average",
+   "summary": "Jersey Met has released a range of figures outlining the autumn weather experienced this year – which was wetter, sunnier and milder than average. The period followed Jersey’s warmest summer on record, with the average temperature across June, July and August marked at 20.5°C. Th",
+   "link": "https://www.bailiwickexpress.com/news/in-numbers-autumn-2026-was-milder-wetter-and-sunnier-than-average/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T16:45:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/weather-pic-scaled.jpg"
+  },
+  {
    "title": "One-day essential roadworks planned for Commercial Street",
    "summary": "Motorists, residents and businesses are being advised of a temporary road closure on Commercial Street,…",
    "link": "https://sthelier.je/one-day-essential-roadworks-planned-for-commercial-street/",
@@ -271,6 +279,14 @@
    "source": "Jersey Evening Post",
    "published": "2026-12-23T14:38:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38259671-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Jersey applications open for Franco-British Young Leaders scheme",
+   "summary": "Young professionals with connections to Jersey are being invited to apply for the opportunity to join a network of emerging leaders from across the UK and France. The Government of Jersey is seeking candidates aged under 40 to represent the Island as part of the 2027 Franco-Briti",
+   "link": "https://www.bailiwickexpress.com/news/jersey-applications-open-for-franco-british-young-leaders-scheme/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T14:35:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Image-11.jpeg"
   },
   {
    "title": "Call to restore full Social Security Fund payments a year earlier than planned",
@@ -598,14 +614,6 @@
    "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
   },
   {
-   "title": "Jersey applications open for Franco-British Young Leaders scheme",
-   "summary": "The Government of Jersey is seeking outstanding candidates aged under 40 to represent the Island in the Franco-British Council Young Leaders Programme",
-   "link": "https://www.gov.je/News/2026/Pages/FrancoBritishCouncilYoungLeaders2027applications.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-21T00:00:00+00:00",
-   "image": ""
-  },
-  {
    "title": "Government officials warned against ‘tick-box’ consultations",
    "summary": "Civil servants have been warned against carrying out “tick-box” consultations and told that Islanders should only be asked for their views on government proposals where there is a genuine opportunity to influence the outcome. Updated government guidance also advises officials aga",
    "link": "https://www.bailiwickexpress.com/news/government-officials-warned-against-tick-box-consultations/",
@@ -662,22 +670,6 @@
    "source": "Channel 103",
    "published": "2026-12-18T15:20:47+00:00",
    "image": "https://mmo.aiircdn.com/277/6b253ebca838c377090.jpg"
-  },
-  {
-   "title": "Sarah Groves murder trial finally resumes after five year stalemate",
-   "summary": "The trial of the man accused of murdering Sarah Groves has resumed – more than five years after the last scheduled hearing took place in Kashmir. The Judge now overseeing the trial has determined that Richard de Wit – who denies murder – is fit to stand trial. This decision meant",
-   "link": "https://www.bailiwickexpress.com/news/sarah-groves-murder-trial-finally-resumes-after-five-year-stalemate/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T11:47:56+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sarah-Groves.jpg"
-  },
-  {
-   "title": "Coop apologises after family discovered mother’s ashes had never been scattered",
-   "summary": "The Coop has apologised after a family discovered their mother’s ashes were never scattered, five years after believing they had laid their parents to rest together. Bob and Mary Welsh were contacted by Coop Funeral Care by Argent earlier this year and told they still had Bob’s m",
-   "link": "https://www.bailiwickexpress.com/news/coop-apologises-after-family-discovered-mothers-ashes-had-never-been-scattered/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T11:41:43+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2504910605-scaled.jpg"
   },
   {
    "title": "Jersey's food-allergy laws to come in to effect in March",
@@ -963,14 +955,6 @@
    "source": "Channel 103",
    "published": "2026-12-15T07:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b1fec6adb31d350469.jpg"
-  },
-  {
-   "title": "DFDS warns of potential Christmas sailing disruption",
-   "summary": "DFDS has warned of potential disruption to its services over the weekend, with adverse weather and sea conditions forecast.",
-   "link": "https://www.channel103.com/news/jersey/dfds-warns-of-potential-christmas-sailing-disruption/",
-   "source": "Channel 103",
-   "published": "2026-12-14T17:37:48+00:00",
-   "image": "https://mmo.aiircdn.com/277/6aa8e35cd07ec097150.jpg"
   }
  ]
 }
