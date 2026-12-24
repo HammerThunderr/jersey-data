@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-23T20:00:19.769654+00:00",
+ "lastUpdated": "2026-12-24T00:28:50.441408+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 68,
+ "totalCount": 66,
  "jobs": [
   {
    "id": "1382241955",
@@ -382,14 +382,6 @@
    "url": "https://careers.gov.je/job/Porter-General-Hospital/1380431455/"
   },
   {
-   "id": "1380426055",
-   "title": "Senior Staff Nurse - Corbiere Ward",
-   "department": "Health and Care Jersey",
-   "area": "Corbiere Ward",
-   "posted": "2026-12-10",
-   "url": "https://careers.gov.je/job/Senior-Staff-Nurse-Corbiere-Ward/1380426055/"
-  },
-  {
    "id": "1380418555",
    "title": "Police Constable - UK Transferees",
    "department": "Justice and Home Affairs",
@@ -412,14 +404,6 @@
    "area": "Le Rocquier School",
    "posted": "2026-12-08",
    "url": "https://careers.gov.je/job/Site-Manager-Le-Rocquier/1380078255/"
-  },
-  {
-   "id": "1379919555",
-   "title": "Physiotherapy Support Worker",
-   "department": "Health and Care Jersey",
-   "area": "Physiotherapy - General Hosp.",
-   "posted": "2026-12-07",
-   "url": "https://careers.gov.je/job/Physiotherapy-Support-Worker/1379919555/"
   },
   {
    "id": "1374164755",
