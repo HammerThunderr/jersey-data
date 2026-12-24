@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T08:49:24.634861+00:00",
+ "lastUpdated": "2026-12-24T17:15:41.690850+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 66
+   "count": 64
   },
   {
    "source": "Government of Jersey",
@@ -60,7 +60,7 @@
   },
   {
    "source": "St Ouen",
-   "count": 10
+   "count": 9
   },
   {
    "source": "St Peter",
@@ -72,6 +72,96 @@
   }
  ],
  "items": [
+  {
+   "title": "Tribe doubtful for Test after missing training",
+   "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T13:26:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg"
+  },
+  {
+   "title": "Best-dressed shop windows chosen",
+   "summary": "FESTIVE shop fronts across town have been competing for the “best dressed” crown – and now the St Helier 2026 Christmas Windows Competition winners have been chosen. More than 30 businesses and organisations took part, with more than 1,600 votes cast in the People’s Choice catego",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/best-dressed-shop-windows-chosen/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T13:01:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Christmas-Windows-Competition-Awards-20265-Group-Photo.png?fit=1024%2C744&ssl=1"
+  },
+  {
+   "title": "A Christmas message from the Connétable of St Helier – Watch",
+   "summary": "The festive season is a time for hope, kindness and togetherness. This is my first…",
+   "link": "https://sthelier.je/a-christmas-message-from-the-connetable-of-st-helier-watch/",
+   "source": "Parishes",
+   "published": "2026-12-24T12:52:18+00:00",
+   "image": "",
+   "parish": "St Helier",
+   "local": true
+  },
+  {
+   "title": "St Helier’s twinning committee opens its doors with a French treat",
+   "summary": "St Helier residents are being invited to enjoy a slice of French tradition and discover…",
+   "link": "https://sthelier.je/st-heliers-twinning-committee-opens-its-doors-with-a-french-treat/",
+   "source": "Parishes",
+   "published": "2026-12-24T11:53:41+00:00",
+   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Galette-des-Rois-Web-1024x663.jpg",
+   "parish": "St Helier",
+   "local": true
+  },
+  {
+   "title": "Biggest supermoon of 2026 lights up sky",
+   "summary": "People photographed the December full Moon across the South West and Channel Islands.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5570gdr9ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T11:36:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f96/live/a72d7990-ff83-11f1-9fa0-6d7365de9e4a.jpg"
+  },
+  {
+   "title": "Charity announces death of its founder",
+   "summary": "AN Islander who was made an MBE for her tireless support for victims of domestic abuse has died. Rozelle Sutherland, who founded the Jersey Women’s Refuge, which later became Freeda, helped transform support for women and children experiencing domestic abuse in Jersey. The charit",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/freeda-announces-the-passing-of-its-founder/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T11:15:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/image-c5ff305c.png?fit=612%2C633&ssl=1"
+  },
+  {
+   "title": "CHRISTMAS AND NEW YEAR",
+   "summary": "During the closure of the Parish Hall between Christmas and New Year, for any Honorary…",
+   "link": "https://grouville.je/christmas-and-new-year/",
+   "source": "Parishes",
+   "published": "2026-12-24T10:35:28+00:00",
+   "image": "",
+   "parish": "Grouville",
+   "local": true
+  },
+  {
+   "title": "Police seek occupants of five cars after man found seriously injured",
+   "summary": "POLICE investigating how a man sustained serious injuries on St Saviour’s Hill are appealing to the occupants of five cars seen travelling in the area in the early hours of Tuesday to come forward. The 41-year-old was found in the road at around 3am on 22 December after emergency",
+   "link": "https://jerseyeveningpost.com/news/2026/12/24/police-seek-occupants-of-four-cars-after-man-found-seriously-injured/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-24T10:05:03+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/police-picture.jpg?fit=1024%2C716&ssl=1"
+  },
+  {
+   "title": "Premier Waste Christmas Collections",
+   "summary": "",
+   "link": "https://stbrelade.je/premier-waste-christmas-collections/",
+   "source": "Parishes",
+   "published": "2026-12-24T09:39:29+00:00",
+   "image": "https://stbrelade.je/wp-content/uploads/sites/3/2026/12/image.png",
+   "parish": "St Brelade",
+   "local": true
+  },
+  {
+   "title": "A Christmas message from the Connétable of St Saviour",
+   "summary": "As Christmas approaches, I would like to send my warmest wishes to everyone in St…",
+   "link": "https://stsaviour.je/a-christmas-message-from-the-connetable-of-st-saviour/",
+   "source": "Parishes",
+   "published": "2026-12-24T09:27:42+00:00",
+   "image": "",
+   "parish": "St Saviour",
+   "local": true
+  },
   {
    "title": "Christmas miracle as seven of the world’s rarest ducklings hatched",
    "summary": "THE Durrell team in Madagascar are celebrating this Christmas after seven of the world’s rarest ducklings were successfully hatched. The arrival of the Madagascar pochards – a species once thought extinct – comes as Durrell marks 40 years of conservation work in Madagascar. Membe",
@@ -105,8 +195,8 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/weather-standalone-scaled.jpg?fit=1024%2C682&ssl=1"
   },
   {
-   "title": "Police appeal for four drivers who passed scene where man was seriously injured",
-   "summary": "Jersey Police are looking for the drivers of four cars as part of their investigation of a man found in the road on St Saviour's Hill.",
+   "title": "Police appeal for five drivers who passed scene where man was seriously injured",
+   "summary": "Jersey Police are looking for the drivers of five cars as part of their investigation of a man found in the road on St Saviour's Hill.",
    "link": "https://www.channel103.com/news/jersey/police-appeal-for-four-drivers-who-passed-scene-where-man-was-seriously-injured/",
    "source": "Channel 103",
    "published": "2026-12-24T08:09:13+00:00",
@@ -135,14 +225,6 @@
    "source": "BBC News",
    "published": "2026-12-24T06:10:39+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ece5/live/51b4a870-ff1b-11f1-abfc-1be80c242d8d.png"
-  },
-  {
-   "title": "IN NUMBERS: Autumn 2026 was milder, wetter and sunnier than average",
-   "summary": "Jersey Met has released a range of figures outlining the autumn weather experienced this year – which was wetter, sunnier and milder than average. The period followed Jersey’s warmest summer on record, with the average temperature across June, July and August marked at 20.5°C. Th",
-   "link": "https://www.bailiwickexpress.com/news/in-numbers-autumn-2026-was-milder-wetter-and-sunnier-than-average/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-23T16:45:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/weather-pic-scaled.jpg"
   },
   {
    "title": "One-day essential roadworks planned for Commercial Street",
@@ -191,28 +273,12 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38259671-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Jersey applications open for Franco-British Young Leaders scheme",
-   "summary": "Young professionals with connections to Jersey are being invited to apply for the opportunity to join a network of emerging leaders from across the UK and France. The Government of Jersey is seeking candidates aged under 40 to represent the Island as part of the 2027 Franco-Briti",
-   "link": "https://www.bailiwickexpress.com/news/jersey-applications-open-for-franco-british-young-leaders-scheme/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-23T14:35:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Image-11.jpeg"
-  },
-  {
    "title": "Call to restore full Social Security Fund payments a year earlier than planned",
    "summary": "MINISTERS have been urged to take “bold action” to restore full government contributions to the Social Security Fund after almost half a billion pounds was withheld over a period of seven years. Deputy Max Andrews lodged a proposition calling for the annual States grant to the fu",
    "link": "https://jerseyeveningpost.com/news/2026/12/23/call-to-restore-full-social-security-fund-payments-a-year-earlier-than-planned/",
    "source": "Jersey Evening Post",
    "published": "2026-12-23T14:32:00+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/08/Max-Andrews-lanscape-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Jersey’s Santa Tracker",
-   "summary": "If you want to see the route Father Christmas has been given clearance for when he enters Jersey airspace, and to see which parishes will be visited first, follow our Santa Tracker below. JEP Santa tracker Preview Santa is getting ready at the North Pole 🎅 23:00Santa arrives in S",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/jerseys-santa-tracker/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T13:22:57+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/silhouette-santa-claus-s-sleigh-pulled-three-reindeer-crossing-front-full-moon-moon-s-surface-displays-its-400155902.webp?fit=800%2C800&ssl=1"
   },
   {
    "title": "Dozen holiday cottages planned for Milano Bars site",
@@ -247,14 +313,6 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/airport-suprises-scaled.jpg"
   },
   {
-   "title": "Police appeal after man found injured in middle of road on St Saviour’s Hill",
-   "summary": "POLICE are appealing for information after a man was found injured in the middle of the road in the early hours of Tuesday morning. Emergency services were called to St Saviour’s Hill at approximately 3am on 22 December, following reports of a 41-year-old man in the road with “se",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/police-appeal-after-man-found-injured-in-middle-of-road-on-st-saviours-hill/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T09:25:32+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/09/RTC.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Work begins on new Dewberry House",
    "summary": "Work has started this week on Jersey's new Dewberry House.",
    "link": "https://www.channel103.com/news/jersey/work-begins-on-new-dewberry-house/",
@@ -269,14 +327,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-23T08:55:21+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/11/police-pic.jpg"
-  },
-  {
-   "title": "Plans submitted to build holiday lets, toilets and food kiosk at former bar",
-   "summary": "PLANS have been submitted to build holiday cottages, public toilets and a food kiosk at the site of a once-popular night-time venue. Milano Holdings Ltd is seeking approval to turn the former site of Milano Bars – which was a major part of the Island’s nightlife in the 1970s and ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/plans-submitted-to-build-holiday-lets-toilets-and-food-kiosk-at-former-bar/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T08:14:58+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/milano-bars-1.jpg?fit=1024%2C767&ssl=1"
   },
   {
    "title": "'Exceptionally mild' Channel Islands Christmas",
@@ -386,7 +436,7 @@
   },
   {
    "title": "Parish Office Christmas and New Year Opening Hours",
-   "summary": "",
+   "summary": "For any Honorary Police emergencies please contact the Duty Centenier on 01534 680570",
    "link": "https://grouville.je/parish-office-christmas-and-new-year-opening-hours-2/",
    "source": "Parishes",
    "published": "2026-12-22T09:24:34+00:00",
@@ -455,14 +505,6 @@
    "local": true
   },
   {
-   "title": "'More flexible approach' to pub opening hours",
-   "summary": "The Council of Ministers publishes its new Alcohol Policy Framework.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7885y65vpyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-21T16:45:09+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77d3/live/39cefef0-fd3f-11f1-ad09-436e17b59a2d.jpg"
-  },
-  {
    "title": "St Lawrence water mains upgrade: Works update",
    "summary": "Our work to upgrade the water mains network on La Grande Route de St Laurent, near Clos des Ormes, has paused for the Christmas period. The temporary traffic lights have been removed, and traffic can now flow as normal. Preparatory work will continue on La Verte Rue until Wednesd",
    "link": "https://www.jerseywater.je/st-lawrence-water-mains-upgrade-works-update/",
@@ -516,14 +558,6 @@
    "local": true
   },
   {
-   "title": "Jersey get ODI status & move closer to World Cup",
-   "summary": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-21T10:37:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c9d/live/d7a62310-fd26-11f1-adc9-23e6e114da34.jpg"
-  },
-  {
    "title": "Jersey Cricket secure World Cup qualifier and ODI status",
    "summary": "Jersey Cricket have made history, progressing to the final stage of World Cup qualification and securing one-day international status for the first time.",
    "link": "https://www.channel103.com/news/jersey/wait-for-confirmation-jersey-cricket-secure-odi-status/",
@@ -562,6 +596,14 @@
    "source": "Channel 103",
    "published": "2026-12-21T07:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
+  },
+  {
+   "title": "Jersey applications open for Franco-British Young Leaders scheme",
+   "summary": "The Government of Jersey is seeking outstanding candidates aged under 40 to represent the Island in the Franco-British Council Young Leaders Programme",
+   "link": "https://www.gov.je/News/2026/Pages/FrancoBritishCouncilYoungLeaders2027applications.aspx",
+   "source": "Government of Jersey",
+   "published": "2026-12-21T00:00:00+00:00",
+   "image": ""
   },
   {
    "title": "Government officials warned against ‘tick-box’ consultations",
@@ -620,6 +662,22 @@
    "source": "Channel 103",
    "published": "2026-12-18T15:20:47+00:00",
    "image": "https://mmo.aiircdn.com/277/6b253ebca838c377090.jpg"
+  },
+  {
+   "title": "Sarah Groves murder trial finally resumes after five year stalemate",
+   "summary": "The trial of the man accused of murdering Sarah Groves has resumed – more than five years after the last scheduled hearing took place in Kashmir. The Judge now overseeing the trial has determined that Richard de Wit – who denies murder – is fit to stand trial. This decision meant",
+   "link": "https://www.bailiwickexpress.com/news/sarah-groves-murder-trial-finally-resumes-after-five-year-stalemate/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T11:47:56+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sarah-Groves.jpg"
+  },
+  {
+   "title": "Coop apologises after family discovered mother’s ashes had never been scattered",
+   "summary": "The Coop has apologised after a family discovered their mother’s ashes were never scattered, five years after believing they had laid their parents to rest together. Bob and Mary Welsh were contacted by Coop Funeral Care by Argent earlier this year and told they still had Bob’s m",
+   "link": "https://www.bailiwickexpress.com/news/coop-apologises-after-family-discovered-mothers-ashes-had-never-been-scattered/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-18T11:41:43+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2504910605-scaled.jpg"
   },
   {
    "title": "Jersey's food-allergy laws to come in to effect in March",
@@ -913,74 +971,6 @@
    "source": "Channel 103",
    "published": "2026-12-14T17:37:48+00:00",
    "image": "https://mmo.aiircdn.com/277/6aa8e35cd07ec097150.jpg"
-  },
-  {
-   "title": "Jersey's new Fisheries Protection vessel 'Gardienne' commissioned",
-   "summary": "Gardienne will support fisheries protection, compliance, environmental monitoring and the sustainable management of Jersey's marine resources.",
-   "link": "https://www.channel103.com/news/jersey/jerseys-new-fisheries-protection-vessel-gardienne-commissioned/",
-   "source": "Channel 103",
-   "published": "2026-12-14T12:42:24+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1fe3ceea11f09c628.jpeg"
-  },
-  {
-   "title": "Fireworks Notice for Rozel on 18th December @ 7pm",
-   "summary": "",
-   "link": "https://stmartin.je/fireworks-notice-for-rozel-on-18th-december-7pm/",
-   "source": "Parishes",
-   "published": "2026-12-14T11:41:00+00:00",
-   "image": "https://stmartin.je/wp-content/uploads/sites/8/2026/12/Rozel-Fireworks-1-789x1024.jpg",
-   "parish": "St Martin",
-   "local": true
-  },
-  {
-   "title": "Public Hall – Christmas & New Year Opening Times",
-   "summary": "Please note the following operating hours for the Public Hall over the Christmas period as…",
-   "link": "https://stmartin.je/public-hall-christmas-new-year-opening-times/",
-   "source": "Parishes",
-   "published": "2026-12-14T11:35:03+00:00",
-   "image": "",
-   "parish": "St Martin",
-   "local": true
-  },
-  {
-   "title": "Battle of Flowers launches festive Battle Star Trail and Winter Parade celebrations",
-   "summary": "Christmas in St Helier is set to receive an extra festive flourish this December as…",
-   "link": "https://sthelier.je/battle-of-flowers-launches-festive-battle-star-trail-and-winter-parade-celebrations/",
-   "source": "Parishes",
-   "published": "2026-12-14T10:09:51+00:00",
-   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Battle-Star-Town-Trail-Cover-1024x663.png",
-   "parish": "St Helier",
-   "local": true
-  },
-  {
-   "title": "A Polite Reminder – Parish Rates",
-   "summary": "Please note that the deadline for payment is today Monday 14th December 2026. Any part…",
-   "link": "https://grouville.je/a-polite-reminder-parish-rates/",
-   "source": "Parishes",
-   "published": "2026-12-14T10:04:40+00:00",
-   "image": "",
-   "parish": "Grouville",
-   "local": true
-  },
-  {
-   "title": "Enter the Battle Star Town Trail competition",
-   "summary": "Spotted any Battle Stars in St Helier this Christmas? Tell us where you’ve found as…",
-   "link": "https://sthelier.je/battle-star-town-trail/",
-   "source": "Parishes",
-   "published": "2026-12-14T10:02:39+00:00",
-   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Town-Takeover-Map-724x1024.jpg",
-   "parish": "St Helier",
-   "local": true
-  },
-  {
-   "title": "🎄 CHRISTMAS & NEW YEAR BIN COLLECTIONS 🎅",
-   "summary": "A little festive reminder for all householders! With Christmas and New Year just around the…",
-   "link": "https://stouen.je/%f0%9f%8e%84-christmas-new-year-bin-collections-%f0%9f%8e%85/",
-   "source": "Parishes",
-   "published": "2026-12-14T09:42:30+00:00",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f381.png",
-   "parish": "St Ouen",
-   "local": true
   }
  ]
 }
