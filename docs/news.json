@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T22:50:55.104580+00:00",
+ "lastUpdated": "2026-12-25T05:57:00.582281+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,7 +12,7 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 19
+   "count": 20
   },
   {
    "source": "Channel 103",
@@ -135,12 +135,28 @@
    "local": true
   },
   {
+   "title": "GUIDE: Dashing through the… sea? Jersey’s Christmas swims and runs",
+   "summary": "From Christmas morning sea swims to festive fancy-dress runs, there are plenty of ways to get moving and make the most of the outdoors over the holiday period. Whether you’re hoping to start the day with a chilly dip, keep up your running routine or simply soak up the atmosphere ",
+   "link": "https://www.bailiwickexpress.com/news/guide-dashing-through-the-sea-jerseys-christmas-swims-and-runs/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T10:09:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/12/Christmas-Day-Swim-2025-1.jpg"
+  },
+  {
    "title": "Police seek occupants of five cars after man found seriously injured",
    "summary": "POLICE investigating how a man sustained serious injuries on St Saviour’s Hill are appealing to the occupants of five cars seen travelling in the area in the early hours of Tuesday to come forward. The 41-year-old was found in the road at around 3am on 22 December after emergency",
    "link": "https://jerseyeveningpost.com/news/2026/12/24/police-seek-occupants-of-four-cars-after-man-found-seriously-injured/",
    "source": "Jersey Evening Post",
    "published": "2026-12-24T10:05:03+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/police-picture.jpg?fit=1024%2C716&ssl=1"
+  },
+  {
+   "title": "WATCH: Police seek occupants of five cars after man found seriously injured in road",
+   "summary": "Police investigating how a man sustained serious injuries on St Saviour’s Hill are appealing to the occupants of five cars seen travelling in the area on Tuesday morning to come forward. The 41-year-old was found in the road at around 3am on 22 December after emergency services w",
+   "link": "https://www.bailiwickexpress.com/news/police-seek-occupants-of-four-cars-after-man-found-seriously-injured-in-road/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T10:03:43+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/05/police-generic-scaled.jpg"
   },
   {
    "title": "Premier Waste Christmas Collections",
@@ -161,6 +177,38 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
+  },
+  {
+   "title": "Santa given official clearance to land in Jersey",
+   "summary": "Children across Jersey can rest assured that Father Christmas is on his way tonight after the government officially granted him and his nine reindeer permission to land in the island. But even Santa isn’t exempt from Jersey’s animal importation rules – and his flying companions w",
+   "link": "https://www.bailiwickexpress.com/news/santa-given-official-clearance-to-land-in-jersey/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T09:15:17+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Santas-Moonlit-Castle-Flight.png"
+  },
+  {
+   "title": "Tributes paid to woman who transformed domestic abuse support in Jersey",
+   "summary": "Tributes have been paid to the woman who helped establish Jersey’s first refuge for women and children escaping domestic abuse. Rozelle Sutherland MBE, founder of the Jersey Women’s Refuge, died peacefully in Jersey on Monday 21 December, surrounded by her family. The charity, no",
+   "link": "https://www.bailiwickexpress.com/news/tributes-paid-to-woman-who-transformed-domestic-abuse-support-in-jersey/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T08:58:47+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/image-910cb489.png"
+  },
+  {
+   "title": "Almost 90 languages recorded among pupils in Jersey’s schools",
+   "summary": "More than a quarter of pupils in Jersey’s government schools have a home language other than English, with almost 90 different languages recorded across the Island’s classrooms. Figures released in response to a freedom-of-information request have revealed the extent of linguisti",
+   "link": "https://www.bailiwickexpress.com/news/almost-90-languages-recorded-among-pupils-in-jerseys-schools/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T08:39:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2753936747-scaled.jpg"
+  },
+  {
+   "title": "More than 200 Christmas dinners served in an hour as charity faces unprecedented demand",
+   "summary": "More than 200 Christmas dinners were served in an hour by Caring Cooks this week – with the charity’s chief executive warning that she has never seen such demand for support. Families tucked into a traditional Christmas roast with all the trimmings at Haute Vallée School on Monda",
+   "link": "https://www.bailiwickexpress.com/news/more-than-200-christmas-dinners-served-in-an-hour-as-charity-faces-unprecedented-demand/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-24T08:36:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/caring-cooks-dinner-scaled.jpg"
   },
   {
    "title": "Christmas miracle as seven of the world’s rarest ducklings hatched",
@@ -614,38 +662,6 @@
    "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
   },
   {
-   "title": "Government officials warned against ‘tick-box’ consultations",
-   "summary": "Civil servants have been warned against carrying out “tick-box” consultations and told that Islanders should only be asked for their views on government proposals where there is a genuine opportunity to influence the outcome. Updated government guidance also advises officials aga",
-   "link": "https://www.bailiwickexpress.com/news/government-officials-warned-against-tick-box-consultations/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-20T10:16:45+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2418336393-scaled.jpg"
-  },
-  {
-   "title": "New guided coastal walks allow Islanders to explore history of Jersey’s coastline",
-   "summary": "Islanders are invited to explore more than 600 million years of Jersey’s history during three new guided walks launching next year. The walks – launched by Jersey Island Geopark and run in association with the Jersey National Park – will see trained guides take participants to th",
-   "link": "https://www.bailiwickexpress.com/news/new-guided-coastal-walks-allow-islanders-to-explore-history-of-jerseys-coastline/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-20T08:41:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/DJI_20250930154401_0194_D-HDR-scaled.jpg"
-  },
-  {
-   "title": "American Bittern makes historic first appearance in Jersey after crossing Atlantic",
-   "summary": "A rare American Bittern has made history after being spotted in Jersey for the first time, attracting birdwatchers hoping to catch a glimpse of the unusual visitor. The sighting at Le Bouillon Farm is only the second recorded in the Channel Islands, following one which was shot i",
-   "link": "https://www.bailiwickexpress.com/news/american-bittern-makes-historic-first-appearance-in-jersey-after-crossing-atlantic/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-19T11:33:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-69.jpg"
-  },
-  {
-   "title": "Portraits of world-renowned artists to feature in major new Jersey exhibition",
-   "summary": "Portraits of David Hockney and Sir Frank Bowling, works previously displayed at London’s National Portrait Gallery and sculptures by a former Spitting Image artist are among the pieces set to go on display in Jersey next month. ArtHouse Jersey’s first exhibition of 2027, Facing N",
-   "link": "https://www.bailiwickexpress.com/news/portraits-of-world-renowned-artists-to-feature-in-major-new-jersey-exhibition/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-19T10:16:21+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sir-Frank-Bowling-in-Rachels-Chair-by-Brenda-Zlamany.jpeg"
-  },
-  {
    "title": "St Helier’s 2026 Christmas windows competition winners revealed",
    "summary": "From a giant prawn dressed as Father Christmas to a magical gingerbread house, St Helier’s…",
    "link": "https://sthelier.je/st-heliers-2026-christmas-windows-competition-winners-revealed/",
@@ -654,14 +670,6 @@
    "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Christmas-Windows-Competition-Awards-20263.png",
    "parish": "St Helier",
    "local": true
-  },
-  {
-   "title": "Jersey couple launch free website to bring Island’s music scene together",
-   "summary": "A free online platform has been launched to bring the Island’s music scene together and make it easier for Islanders to discover local bands, musicians and live performances. Brett and Gemma Muldoon created gigzhub.je after noticing how difficult it could be for people to find ou",
-   "link": "https://www.bailiwickexpress.com/news/jersey-couple-launch-free-website-to-bring-islands-music-scene-together/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-18T15:29:49+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-70.jpg"
   },
   {
    "title": "GALLERY: 72 live firearms surrendered in dangerous weapons amnesty",
