@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T19:52:28.211071+00:00",
+ "lastUpdated": "2026-12-25T00:00:02.482964+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
   "temp": "12°C",
-  "issued": "17:30",
+  "issued": "21:00",
   "date": "24 December 2026"
  },
  "days": [
@@ -35,8 +35,8 @@
    "visibility": ""
   },
   {
-   "summary": "Cloudy with the chance of some patchy light drizzle.",
-   "morningDescripiton": "Cloudy with the chance of some patchy light drizzle.",
+   "summary": "Cloudy, with a chance of a little mist and some patchy light drizzle.",
+   "morningDescripiton": "Cloudy, with a chance of a little mist and some patchy light drizzle.",
    "afternoonDescripiton": "Mainly cloudy, perhaps a little brighter later.",
    "nightDescripiton": "Mainly cloudy but with some clear spells likely, mainly later.",
    "rainProbMorning": "25",
