@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T13:27:41.541253+00:00",
+ "lastUpdated": "2026-12-25T19:40:35.296126+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "12.1°C",
-  "issued": "13:45",
+  "temp": "12°C",
+  "issued": "17:30",
   "date": "25 December 2026"
  },
  "days": [
@@ -13,19 +13,19 @@
    "summary": "Cloudy with a small chance of patchy light drizzle.",
    "morningDescripiton": "Cloudy with a small chance of patchy light drizzle.",
    "afternoonDescripiton": "Mainly cloudy with the chance of little patchy drizzle.",
-   "nightDescripiton": "Rather cloudy but with some clear spells likely after midnight.",
+   "nightDescripiton": "Cloudy, perhaps with a little drizzle at first. Clear spells developing after midnight.",
    "rainProbMorning": "30",
    "rainProbAfternoon": "30",
-   "rainProbEvening": "5",
+   "rainProbEvening": "20",
    "windDescription": "Southwest light F3 to moderate F4.",
    "windDirection": "SSW",
-   "windSpeedMPH": "10",
-   "windSpeed": "F3",
-   "dayToolTip": "Cloudy",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
+   "dayToolTip": "Becoming fine",
    "iconMorningToolTip": "Cloudy",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Fair",
-   "dayName": "Today",
+   "dayName": "Tonight",
    "maxTemp": "12°C",
    "minTemp": "10°C",
    "uvIndex": "1",
@@ -37,11 +37,11 @@
   {
    "summary": "Sunny periods.",
    "morningDescripiton": "Sunny periods.",
-   "afternoonDescripiton": "Bright at first, becoming cloudy with rain likely towards dusk, perhaps heavy.",
-   "nightDescripiton": "Cloudy with rain, perhaps heavy at first, soon clearing to occasional showers, possibly heavy with hail.",
+   "afternoonDescripiton": "Bright at first, becoming cloudy with rain by late afternoon, likely heavy for a time.",
+   "nightDescripiton": "Cloudy with rain, perhaps briefly heavy, soon clearing to occasional showers, possibly heavy with hail.",
    "rainProbMorning": "5",
-   "rainProbAfternoon": "60",
-   "rainProbEvening": "80",
+   "rainProbAfternoon": "95",
+   "rainProbEvening": "95",
    "windDescription": "South to southwest moderate F4 to fresh F5, perhaps strong F6 later.",
    "windDirection": "SSW",
    "windSpeedMPH": "22",
@@ -51,8 +51,8 @@
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Fair periods and showers",
    "dayName": "Sat 26 Dec",
-   "maxTemp": "13°C",
-   "minTemp": "7°C",
+   "maxTemp": "12°C",
+   "minTemp": "8°C",
    "uvIndex": "1",
    "sunRise": "08:03",
    "sunSet": "16:15",
@@ -301,6 +301,17 @@
    "impacts": [
     "Coastal routes, promenades and cycle paths likely to be affected by spray and waves spilling over sea walls, with debris possible at times.",
     "Note: Impacts most likely to be 1-2 hours either side of high tide."
+   ]
+  },
+  {
+   "type": "Channel Islands Shipping Area Wind",
+   "colour": "Yellow",
+   "issued": "Issued at 14:46 UTC Friday 25 December 2026",
+   "message": "S to SW wind F7 especially in the north of the area expected later.",
+   "impacts": [
+    "Disruption to sea travel is possible.",
+    "Damage to moored boats is possible in exposed locations.",
+    "Check the latest weather forecast."
    ]
   }
  ]
