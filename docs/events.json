@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T12:26:12.657203+00:00",
+ "lastUpdated": "2026-12-25T19:23:14.625320+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 104,
+ "totalCount": 102,
  "events": [
   {
    "id": "76390",
@@ -12260,95 +12260,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796123616/Listings/149827_149828.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-dip/"
-  },
-  {
-   "id": "80468",
-   "slug": "christmas-day-at-salt",
-   "title": "Christmas Day at SALT",
-   "summary": "Leave the cooking to us this Christmas. Champagne and canapés on arrival, then a festive lunch overlooking St Brelade's Bay, with Jersey scallops, roast turkey or halibut, and Christmas pudding to finish. Friday 25 December, served from 12pm. £110 per person. Places are limited, so call 01534 746333 to book.",
-   "categories": [
-    "Food & drink",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": "12:00",
-     "end": "15:00"
-    }
-   ],
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "SALT",
-   "address": "La Route de la Baie, JE3 8EF",
-   "parish": "St Brelade",
-   "lat": 49.1851499,
-   "lng": -2.2015462,
-   "priceFrom": 110.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://saltjersey.je/christmas-at-salt/",
-   "organiser": "",
-   "phone": "+44 (0) 1534 746333",
-   "bus": [
-    "14"
-   ],
-   "facilities": [
-    "Indoor",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1797417723/Listings/Salt%20Jersey/151275151263_christmas-tree-in-salts-restaurant.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-at-salt/"
-  },
-  {
-   "id": "78631",
-   "slug": "christmas-day-lunch",
-   "title": "Christmas Day Lunch",
-   "summary": "Celebrate Christmas Day in exceptional style at Michelin starred Bohemia with our Signature Festive Lunch Experience. Indulge in Tom Earnshaw’s unforgettable Christmas Day Lunch Menu, showcasing the very best of seasonal ingredients with Bohemia’s renowned creativity, elegance and attention to detail.",
-   "categories": [
-    "Food & drink"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": "12:30",
-     "end": "15:00"
-    }
-   ],
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "Bohemia Restaurant | The Club Hotel & Spa",
-   "address": "Green Street, JE2 4UH",
-   "parish": "St Helier",
-   "lat": 49.1815203,
-   "lng": -2.1023979,
-   "priceFrom": 145.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.bohemiajersey.com/",
-   "organiser": "Bohemia Bar & Restaurant",
-   "phone": "+44 (0) 1534 876500",
-   "bus": [
-    "1",
-    "1A",
-    "2",
-    "2A",
-    "3",
-    "13",
-    "19",
-    "23",
-    "23A",
-    "33"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Catering",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788951283/Listings/The%20Club%20Hotel%20Spa/142950142941_christmas-day-lunch.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-lunch/"
   },
   {
    "id": "79838",
