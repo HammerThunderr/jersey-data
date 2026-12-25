@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T00:20:38.581094+00:00",
+ "lastUpdated": "2026-12-25T12:20:51.932765+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
  "totalCount": 65,
  "jobs": [
+  {
+   "id": "1362112955",
+   "title": "Education Supply Teacher",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Education",
+   "posted": "2026-12-25",
+   "url": "https://careers.gov.je/job/Education-Supply-Teacher/1362112955/"
+  },
+  {
+   "id": "1360477855",
+   "title": "Senior Healthcare Assistant Learning Disability Service",
+   "department": "Health and Care Jersey",
+   "area": "LDS Staffing - Ass'mnt & Care",
+   "posted": "2026-12-25",
+   "url": "https://careers.gov.je/job/Senior-Healthcare-Assistant-Learning-Disability-Service/1360477855/"
+  },
   {
    "id": "1382241955",
    "title": "Administrative Assistant",
@@ -508,22 +524,6 @@
    "area": "CCA - Prison Prisoner Activity",
    "posted": "2026-11-27",
    "url": "https://careers.gov.je/job/Prison-Vocational-Trainer-Horticulture/1364496055/"
-  },
-  {
-   "id": "1362112955",
-   "title": "Education Supply Teacher",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Education",
-   "posted": "2026-11-26",
-   "url": "https://careers.gov.je/job/Education-Supply-Teacher/1362112955/"
-  },
-  {
-   "id": "1360477855",
-   "title": "Senior Healthcare Assistant Learning Disability Service",
-   "department": "Health and Care Jersey",
-   "area": "LDS Staffing - Ass'mnt & Care",
-   "posted": "2026-11-26",
-   "url": "https://careers.gov.je/job/Senior-Healthcare-Assistant-Learning-Disability-Service/1360477855/"
   }
  ]
 }
