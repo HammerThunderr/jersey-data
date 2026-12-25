@@ -1,23 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T19:38:45.574831+00:00",
+ "lastUpdated": "2026-12-25T01:41:05.397461+00:00",
  "source": "Government of Jersey roadworks list",
  "sourceUrl": "https://m.gov.je/roadworks/",
  "items": [
-  {
-   "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
-   "parish": "Trinity",
-   "road": "La Grande Route de St Jean",
-   "where": "between La Rue du Becquet Vincent and La Rue des Houguettes",
-   "type": "Road closures",
-   "when": "current",
-   "start": "2026-01-24",
-   "end": "2027-03-31",
-   "traffic": "Road Closure All Day",
-   "promoter": "GoJ Drainage Capital Works",
-   "contractor": "Techno Groundworks",
-   "description": "Northern Sewer Network Upgrades project - Works area 8"
-  },
   {
    "title": "St. Helier - La Grande Route de St Jean - Between Le Vert Chemin and La Fredee Lane",
    "parish": "St Helier",
@@ -31,6 +17,20 @@
    "promoter": "GoJ Drainage Capital Works",
    "contractor": "Geomarine",
    "description": "Northern Sewer Network Upgrades project - Works Area 4 and 5A"
+  },
+  {
+   "title": "Trinity - La Grande Route de St Jean - between La Rue du Becquet Vincent and La Rue des Houguettes",
+   "parish": "Trinity",
+   "road": "La Grande Route de St Jean",
+   "where": "between La Rue du Becquet Vincent and La Rue des Houguettes",
+   "type": "Road closures",
+   "when": "current",
+   "start": "2026-01-24",
+   "end": "2027-03-31",
+   "traffic": "Road Closure All Day",
+   "promoter": "GoJ Drainage Capital Works",
+   "contractor": "Techno Groundworks",
+   "description": "Northern Sewer Network Upgrades project - Works area 8"
   },
   {
    "title": "St.Brelade - La Route de la Pulente - Between Le Mont de la Pulente and Le Chemin des Basses Mielles",
