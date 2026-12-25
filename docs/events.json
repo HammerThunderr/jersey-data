@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-24T19:36:02.217596+00:00",
+ "lastUpdated": "2026-12-25T12:26:12.657203+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 106,
+ "totalCount": 104,
  "events": [
   {
    "id": "76390",
@@ -2121,68 +2121,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794307982/Listings/The%20Sundown/122677148604_the-sundown.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/live-music-at-the-sundown/"
-  },
-  {
-   "id": "79681",
-   "slug": "the-north-pole-express-christmas-bus",
-   "title": "The North Pole Express: Jersey's Christmas Bus",
-   "summary": "A 45-minute Christmas ride on our vintage open-top bus with Santa at the wheel, elves on board and a gift for every child. 52 rides from Saturday 5th December 2026 to Christmas Eve.",
-   "categories": [
-    "Family friendly",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-19",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-20",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-21",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-22",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-23",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-24",
-     "start": "",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-19",
-   "end": "2026-12-24",
-   "venue": "Meet: Liberation Station (O)",
-   "address": "Esplanade",
-   "parish": "St Helier",
-   "lat": 49.1840345653,
-   "lng": -2.11055961957,
-   "priceFrom": 12.0,
-   "priceTo": 14.0,
-   "booking": true,
-   "website": "https://www.jerseybustours.com/xmasbus2026",
-   "organiser": "Jersey Bus Tours",
-   "phone": "+44 (0) 1534 863624",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Family friendly"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1795441666/Listings/Jersey%20Bus%20Tours/149396149397_north-pole-express.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/the-north-pole-express-christmas-bus/"
   },
   {
    "id": "66393",
@@ -12235,46 +12173,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1777373042/Listings/Jersey%20Opera%20House%20Limited/136789136786_jack-and-the-beanstalk.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/jack-and-the-beanstalk-2/"
-  },
-  {
-   "id": "74853",
-   "slug": "songwriters-society-sundown-sessions",
-   "title": "Songwriters Society: Sundown Sessions",
-   "summary": "Experience an intimate evening of live, original music at The Sundown, where Jersey’s songwriting talent takes centre stage. Curated by the Songwriters Society, this relaxed session brings together a mix of emerging and established local artists, each performing their own material in a stripped-back, atmospheric setting.",
-   "categories": [
-    "Arts & cultural",
-    "Music",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-24",
-     "start": "19:30",
-     "end": "22:30"
-    }
-   ],
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "venue": "The Sundown",
-   "address": "Wharf Street, JE2",
-   "parish": "St Helier",
-   "lat": 49.1832156,
-   "lng": -2.1080921,
-   "priceFrom": 2.0,
-   "priceTo": 4.0,
-   "booking": true,
-   "website": "https://www.eventbrite.co.uk/e/sws-sundown-sessions-tickets-1985637491188?aff=ebdssbdestsearch",
-   "organiser": "Live at The Sundown",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Couples",
-    "Catering",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1784207429/Listings/The%20Sundown/135746135754_sundown.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/songwriters-society-sundown-sessions/"
   },
   {
    "id": "53788",
