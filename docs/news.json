@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T05:57:00.582281+00:00",
+ "lastUpdated": "2026-12-25T13:42:19.918392+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,11 +12,11 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 20
+   "count": 19
   },
   {
    "source": "Channel 103",
-   "count": 63
+   "count": 61
   },
   {
    "source": "Government of Jersey",
@@ -73,12 +73,44 @@
  ],
  "items": [
   {
-   "title": "Tribe doubtful for Test after missing training",
-   "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+   "title": "Chief Minister celebrates kindness and community spirit in Christmas message",
+   "summary": "MORE than a third of Islanders have given up their time to help others over the past year, new figures have revealed, as the Chief Minister used his Christmas message to celebrate the kindness and community spirit that make Jersey special. From those coaching youngsters at sports",
+   "link": "https://jerseyeveningpost.com/news/2026/12/25/chief-minister-celebrates-kindness-and-community-spirit-in-christmas-message/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-25T11:18:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5874073-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Tribe out of tour after Christmas Eve eye surgery",
+   "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-24T13:26:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg"
+   "published": "2026-12-25T09:43:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg"
+  },
+  {
+   "title": "Jersey Old Motor Club cavalcade to tour parish churches for its 57th year",
+   "summary": "SOME of Jersey’s oldest cars will take to the roads again this Boxing Day for the 57th annual Christmas Churches Cavalcade. Organised by the Jersey Old Motor Club, the run was first held in 1968 and has taken place annually since then – only missing 2020 due to the pandemic. The ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/25/jersey-old-motor-club-cavalcade-to-tour-parish-churches-for-its-57th-year/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-25T09:06:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/cavalcade.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Bailiff offers 'happy Christmas' wishes in message",
+   "summary": "Bailiff of Jersey Robert Macrea says Christmas is a time of light for people to \"rejoice\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck055gr8epj9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T07:23:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5401/live/0581f2c0-fec9-11f1-9636-1b6afc693e7b.jpg"
+  },
+  {
+   "title": "Quiz your knowledge of 2026 in the Channel Islands",
+   "summary": "How good is your memory when it comes to ferocious storms, royal visits and a partial eclipse.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj008grp0nlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T07:18:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2f/live/e9d053e0-fd3e-11f1-b462-6bbda1ac84cb.png"
   },
   {
    "title": "Best-dressed shop windows chosen",
@@ -135,28 +167,12 @@
    "local": true
   },
   {
-   "title": "GUIDE: Dashing through the… sea? Jersey’s Christmas swims and runs",
-   "summary": "From Christmas morning sea swims to festive fancy-dress runs, there are plenty of ways to get moving and make the most of the outdoors over the holiday period. Whether you’re hoping to start the day with a chilly dip, keep up your running routine or simply soak up the atmosphere ",
-   "link": "https://www.bailiwickexpress.com/news/guide-dashing-through-the-sea-jerseys-christmas-swims-and-runs/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-24T10:09:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/12/Christmas-Day-Swim-2025-1.jpg"
-  },
-  {
    "title": "Police seek occupants of five cars after man found seriously injured",
    "summary": "POLICE investigating how a man sustained serious injuries on St Saviour’s Hill are appealing to the occupants of five cars seen travelling in the area in the early hours of Tuesday to come forward. The 41-year-old was found in the road at around 3am on 22 December after emergency",
    "link": "https://jerseyeveningpost.com/news/2026/12/24/police-seek-occupants-of-four-cars-after-man-found-seriously-injured/",
    "source": "Jersey Evening Post",
    "published": "2026-12-24T10:05:03+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/11/police-picture.jpg?fit=1024%2C716&ssl=1"
-  },
-  {
-   "title": "WATCH: Police seek occupants of five cars after man found seriously injured in road",
-   "summary": "Police investigating how a man sustained serious injuries on St Saviour’s Hill are appealing to the occupants of five cars seen travelling in the area on Tuesday morning to come forward. The 41-year-old was found in the road at around 3am on 22 December after emergency services w",
-   "link": "https://www.bailiwickexpress.com/news/police-seek-occupants-of-four-cars-after-man-found-seriously-injured-in-road/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-24T10:03:43+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/05/police-generic-scaled.jpg"
   },
   {
    "title": "Premier Waste Christmas Collections",
@@ -177,22 +193,6 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
-  },
-  {
-   "title": "Santa given official clearance to land in Jersey",
-   "summary": "Children across Jersey can rest assured that Father Christmas is on his way tonight after the government officially granted him and his nine reindeer permission to land in the island. But even Santa isn’t exempt from Jersey’s animal importation rules – and his flying companions w",
-   "link": "https://www.bailiwickexpress.com/news/santa-given-official-clearance-to-land-in-jersey/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-24T09:15:17+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Santas-Moonlit-Castle-Flight.png"
-  },
-  {
-   "title": "Tributes paid to woman who transformed domestic abuse support in Jersey",
-   "summary": "Tributes have been paid to the woman who helped establish Jersey’s first refuge for women and children escaping domestic abuse. Rozelle Sutherland MBE, founder of the Jersey Women’s Refuge, died peacefully in Jersey on Monday 21 December, surrounded by her family. The charity, no",
-   "link": "https://www.bailiwickexpress.com/news/tributes-paid-to-woman-who-transformed-domestic-abuse-support-in-jersey/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-24T08:58:47+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/image-910cb489.png"
   },
   {
    "title": "Almost 90 languages recorded among pupils in Jersey’s schools",
@@ -321,28 +321,12 @@
    "local": true
   },
   {
-   "title": "Nightclubs could open until 3am or later in shake-up of Jersey nightlife",
-   "summary": "RADICAL changes to boost the Island’s beleaguered hospitality industry – including allowing nightclubs to open until 3am or later, further relaxing restrictions on drinks promotions and making it easier for venues to host live music – could be introduced next year. Ministers have",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/nightclubs-could-open-until-3am-or-later-in-shake-up-of-jersey-nightlife/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T14:38:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38259671-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Jersey applications open for Franco-British Young Leaders scheme",
    "summary": "Young professionals with connections to Jersey are being invited to apply for the opportunity to join a network of emerging leaders from across the UK and France. The Government of Jersey is seeking candidates aged under 40 to represent the Island as part of the 2027 Franco-Briti",
    "link": "https://www.bailiwickexpress.com/news/jersey-applications-open-for-franco-british-young-leaders-scheme/",
    "source": "Bailiwick Express",
    "published": "2026-12-23T14:35:00+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Image-11.jpeg"
-  },
-  {
-   "title": "Call to restore full Social Security Fund payments a year earlier than planned",
-   "summary": "MINISTERS have been urged to take “bold action” to restore full government contributions to the Social Security Fund after almost half a billion pounds was withheld over a period of seven years. Deputy Max Andrews lodged a proposition calling for the annual States grant to the fu",
-   "link": "https://jerseyeveningpost.com/news/2026/12/23/call-to-restore-full-social-security-fund-payments-a-year-earlier-than-planned/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-23T14:32:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2025/08/Max-Andrews-lanscape-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Dozen holiday cottages planned for Milano Bars site",
@@ -527,14 +511,6 @@
    "local": true
   },
   {
-   "title": "Young leaders sought for UK-France scheme",
-   "summary": "Jersey professionals under 40 can apply for a leadership programme linking the UK and France.",
-   "link": "https://www.bbc.co.uk/news/articles/c9p881g1n1z2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-22T06:57:19+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd44/live/ac4c4260-5e32-11f0-82bc-dd28581cdb62.jpg"
-  },
-  {
    "title": "Value Jersey urged to declare full election spend",
    "summary": "Value Jersey said it wanted to focus on the work that \"mattered to islanders\".",
    "link": "https://www.bbc.co.uk/news/articles/crz9dd1x2l77o?at_medium=RSS&at_campaign=rss",
@@ -586,14 +562,6 @@
    "image": "",
    "parish": "St Clement",
    "local": true
-  },
-  {
-   "title": "More than 70 weapons handed in during amnesty",
-   "summary": "Organisers say they collected far more weapons than originally anticipated.",
-   "link": "https://www.bbc.co.uk/news/articles/cj200ryn4zpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-21T14:53:37+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/498f/live/fd85f5c0-fd4d-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "New Alcohol Policy Framework proposes more flexible opening hours",
@@ -660,6 +628,30 @@
    "source": "Channel 103",
    "published": "2026-12-21T07:30:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b2526d36a2332cdaf6.jpg"
+  },
+  {
+   "title": "Government officials warned against ‘tick-box’ consultations",
+   "summary": "Civil servants have been warned against carrying out “tick-box” consultations and told that Islanders should only be asked for their views on government proposals where there is a genuine opportunity to influence the outcome. Updated government guidance also advises officials aga",
+   "link": "https://www.bailiwickexpress.com/news/government-officials-warned-against-tick-box-consultations/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-20T10:16:45+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2418336393-scaled.jpg"
+  },
+  {
+   "title": "New guided coastal walks allow Islanders to explore history of Jersey’s coastline",
+   "summary": "Islanders are invited to explore more than 600 million years of Jersey’s history during three new guided walks launching next year. The walks – launched by Jersey Island Geopark and run in association with the Jersey National Park – will see trained guides take participants to th",
+   "link": "https://www.bailiwickexpress.com/news/new-guided-coastal-walks-allow-islanders-to-explore-history-of-jerseys-coastline/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-20T08:41:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/DJI_20250930154401_0194_D-HDR-scaled.jpg"
+  },
+  {
+   "title": "American Bittern makes historic first appearance in Jersey after crossing Atlantic",
+   "summary": "A rare American Bittern has made history after being spotted in Jersey for the first time, attracting birdwatchers hoping to catch a glimpse of the unusual visitor. The sighting at Le Bouillon Farm is only the second recorded in the Channel Islands, following one which was shot i",
+   "link": "https://www.bailiwickexpress.com/news/american-bittern-makes-historic-first-appearance-in-jersey-after-crossing-atlantic/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-19T11:33:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-69.jpg"
   },
   {
    "title": "St Helier’s 2026 Christmas windows competition winners revealed",
@@ -945,24 +937,6 @@
    "source": "Channel 103",
    "published": "2026-12-15T14:27:14+00:00",
    "image": "https://mmo.aiircdn.com/277/6b214e3269102beec34.png"
-  },
-  {
-   "title": "Christmas Cake Raffle",
-   "summary": "",
-   "link": "https://stclement.je/christmas-cake-raffle/",
-   "source": "Parishes",
-   "published": "2026-12-15T12:39:14+00:00",
-   "image": "",
-   "parish": "St Clement",
-   "local": true
-  },
-  {
-   "title": "Jersey students launch skate magazine",
-   "summary": "A group of Jersey students and skaters have gained sponsorship and published the first issue of 'Censored', a skate magazine for the island.",
-   "link": "https://www.channel103.com/news/jersey/jersey-students-launch-skate-magazine/",
-   "source": "Channel 103",
-   "published": "2026-12-15T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b1fec6adb31d350469.jpg"
   }
  ]
 }
