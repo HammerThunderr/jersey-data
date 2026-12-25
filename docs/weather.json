@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T05:29:58.308782+00:00",
+ "lastUpdated": "2026-12-25T13:27:41.541253+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "12.2°C",
-  "issued": "05:25",
+  "temp": "12.1°C",
+  "issued": "13:45",
   "date": "25 December 2026"
  },
  "days": [
   {
-   "summary": "Cloudy, with a chance of a little mist and some patchy light drizzle.",
-   "morningDescripiton": "Cloudy, with a chance of a little mist and some patchy light drizzle.",
-   "afternoonDescripiton": "Mainly cloudy, perhaps a little brightness late in the day.",
-   "nightDescripiton": "Rather cloudy but with some clear spells likely, mainly later.",
+   "summary": "Cloudy with a small chance of patchy light drizzle.",
+   "morningDescripiton": "Cloudy with a small chance of patchy light drizzle.",
+   "afternoonDescripiton": "Mainly cloudy with the chance of little patchy drizzle.",
+   "nightDescripiton": "Rather cloudy but with some clear spells likely after midnight.",
    "rainProbMorning": "30",
-   "rainProbAfternoon": "15",
-   "rainProbEvening": "10",
+   "rainProbAfternoon": "30",
+   "rainProbEvening": "5",
    "windDescription": "Southwest light F3 to moderate F4.",
-   "windDirection": "SW",
+   "windDirection": "SSW",
    "windSpeedMPH": "10",
    "windSpeed": "F3",
    "dayToolTip": "Cloudy",
@@ -26,7 +26,7 @@
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Fair",
    "dayName": "Today",
-   "maxTemp": "13°C",
+   "maxTemp": "12°C",
    "minTemp": "10°C",
    "uvIndex": "1",
    "sunRise": "08:02",
@@ -35,8 +35,8 @@
    "visibility": ""
   },
   {
-   "summary": "Rather cloudy at first, sunny spells developing.",
-   "morningDescripiton": "Rather cloudy at first, sunny spells developing.",
+   "summary": "Sunny periods.",
+   "morningDescripiton": "Sunny periods.",
    "afternoonDescripiton": "Bright at first, becoming cloudy with rain likely towards dusk, perhaps heavy.",
    "nightDescripiton": "Cloudy with rain, perhaps heavy at first, soon clearing to occasional showers, possibly heavy with hail.",
    "rainProbMorning": "5",
@@ -68,7 +68,7 @@
    "rainProbAfternoon": "15",
    "rainProbEvening": "30",
    "windDescription": "",
-   "windDirection": "NW",
+   "windDirection": "WNW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Sunny periods",
@@ -94,8 +94,8 @@
    "rainProbEvening": "55",
    "windDescription": "",
    "windDirection": "WNW",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
    "dayToolTip": "Cloudy, a few brighter spells",
    "iconMorningToolTip": "Cloudy",
    "iconAfternoonToolTip": "Cloudy",
@@ -143,7 +143,7 @@
    "rainProbAfternoon": "65",
    "rainProbEvening": "70",
    "windDescription": "",
-   "windDirection": "W",
+   "windDirection": "WNW",
    "windSpeedMPH": "22",
    "windSpeed": "F5",
    "dayToolTip": "Sunny a.m. Rain p.m.",
@@ -292,5 +292,16 @@
    ]
   }
  ],
- "warnings": []
+ "warnings": [
+  {
+   "type": "TideWarning",
+   "colour": "Yellow",
+   "issued": "Issued at 10:28 a.m. Friday 25 December 2026.",
+   "message": "",
+   "impacts": [
+    "Coastal routes, promenades and cycle paths likely to be affected by spray and waves spilling over sea walls, with debris possible at times.",
+    "Note: Impacts most likely to be 1-2 hours either side of high tide."
+   ]
+  }
+ ]
 }
