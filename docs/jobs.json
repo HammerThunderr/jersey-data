@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T12:20:44.682313+00:00",
+ "lastUpdated": "2026-12-25T19:56:21.543212+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 218,
+ "totalCount": 206,
  "categories": {
-  "Agriculture & Fisheries": 7,
-  "Apprentices & Trainees": 5,
+  "Agriculture & Fisheries": 6,
+  "Apprentices & Trainees": 4,
   "Architecture & Design": 2,
-  "Banking, Finance Legal & Insurance": 41,
+  "Banking, Finance Legal & Insurance": 39,
   "Building & Construction": 23,
-  "Domestic & Security": 10,
+  "Domestic & Security": 8,
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 5,
-  "Health & Social Care": 40,
-  "Hospitality & Catering": 33,
-  "IT & Communication": 12,
+  "Health & Social Care": 38,
+  "Hospitality & Catering": 31,
+  "IT & Communication": 11,
   "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 19,
+  "Retail, Sales, Warehouse & Fulfilment": 18,
   "Secretarial & Administrative": 3,
   "Transport, Driving & Deliveries": 1
  },
@@ -1272,18 +1272,6 @@
    "description": "We are looking for a reliable, hardworking and\ndetail-oriented Full-Time Room Attendant to join our housekeeping team. Duties include cleaning\nand preparing guest rooms, making beds, changing linens, dusting, vacuuming, cleaning\nbathrooms, replenishing guest amenities and maintaining high standards of cleanliness. The role\nalso involves assisting with laundry duties, including washing, drying, ironing, folding and\norganising bed linen, towels and other items. The successful candidate should have good attention\nto detail, time management skills and a positive attitude. Previous housekeeping or laundry\nexperience is preferred but not essential. Full-time position with accommodation and meals\nprovided."
   },
   {
-   "jobId": "150714",
-   "title": "Patient Access Supervisor",
-   "employer": "Indigo Medical Practice",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150714",
-   "description": ""
-  },
-  {
    "jobId": "150713",
    "title": "Teacher of Science (Fixed Term)",
    "employer": "Beaulieu Convent School",
@@ -1488,42 +1476,6 @@
    "description": "Working within appropriate legislation, procedures and guidelines you will work closely with the Head of Facilities and Security, to provide an excellent cleaning service across Jersey Heritage and support other facilities related tasks which may include logistics and deliveries, rubbish disposal, recycling, and basic grounds work at Jersey Museum."
   },
   {
-   "jobId": "150696",
-   "title": "IT Administrator",
-   "employer": "Skipton International",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150696",
-   "description": ""
-  },
-  {
-   "jobId": "150695",
-   "title": "Laundry Assistant",
-   "employer": "Town Mills Launderette",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£14.50 p/h",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150695",
-   "description": ""
-  },
-  {
-   "jobId": "150694",
-   "title": "Experienced Alarms Engineer",
-   "employer": "G4S Secure Solutions Jersey Ltd",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150694",
-   "description": ""
-  },
-  {
    "jobId": "150693",
    "title": "Concession Manager - Charles Clinkard",
    "employer": "A. De Gruchy & Co. Ltd.",
@@ -1546,18 +1498,6 @@
    "posted": "2026-12-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150692",
    "description": "The primary role of the Active Community Coach is to establish and maintain a consistent and impactful presence for Jersey Sport within the local community by supporting the delivery of various inclusive, engaging and impactful programmes that improve the overall wellbeing of under-represented or inactive islanders. The initiatives delivered may also support addressing societal issues such as increasing physical activity rates and reducing instances of anti-social behaviour."
-  },
-  {
-   "jobId": "150690",
-   "title": "Maintenance and building operative",
-   "employer": "Hightech Property Services",
-   "category": "Apprentices & Trainees",
-   "contract": "Temporary, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150690",
-   "description": ""
   },
   {
    "jobId": "150689",
@@ -1642,18 +1582,6 @@
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150679",
    "description": "We are Jersey's oldest pharmacy. We are looking for a pharmacy assistant or a dispenser. The role will depend on whether you have any experience; no experience is necessary, any necessary training will be provided. The role will include serving customers, assisting with their enquiries, dispensing prescriptions, stacking shelves, checking prices, date checking, cleaning, and stock rotation."
-  },
-  {
-   "jobId": "150678",
-   "title": "Bar & Catering Manager",
-   "employer": "Jersey Opera House",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£40,000 p/a",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150678",
-   "description": ""
   },
   {
    "jobId": "150677",
@@ -2148,18 +2076,6 @@
    "description": "Role Summary\nAs a Manager within the Real Assets Team in Jersey, you will report to a Director and take responsibility for the administration and relationship management of a portfolio of real asset structures, ensuring a consistently high standard of client service.\nYou will lead and develop a team, oversee complex transactions and manage the operational and financial performance of your portfolio. Working closely with Directors, clients and professional advisers, you will ensure that services are delivered efficiently and in accordance with contractual, regulatory and statutory requirements.\nThe Role and Key Responsibilities\nTake ownership of a portfolio of real asset structures, acting as a senior point of contact for clients and managing key relationships;\nLead, supervise and develop the administration team, setting clear expectations, allocating"
   },
   {
-   "jobId": "150592",
-   "title": "Group Accounts Payable Manager",
-   "employer": "LC Interactive",
-   "category": "IT & Communication",
-   "contract": ", Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150592",
-   "description": ""
-  },
-  {
    "jobId": "150591",
    "title": "Experienced Maintenance Gardener",
    "employer": "Contract Garden Services Ltd",
@@ -2362,66 +2278,6 @@
    "posted": "2026-11-29",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150541",
    "description": "The Lead Infrastructure Engineer is the senior hands-on engineer in JTC's infrastructure team. You will design the solution and then build it yourself. Around half of your week is spent at the keyboard. That means building servers and Azure services, writing Terraform, changing firewalls and VPNs, migrating systems and resolving the problems that have beaten everyone else. The other half is planning and design. You will work out how an acquired business, a legacy application or a new AI workload should land on our platform, and what it will take to get it there.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3097?c=jtcgroup"
-  },
-  {
-   "jobId": "150517",
-   "title": "Assistant Administrator - BD & Marketing",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-28",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150517",
-   "description": ""
-  },
-  {
-   "jobId": "150514",
-   "title": "Head Chef",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150514",
-   "description": ""
-  },
-  {
-   "jobId": "150513",
-   "title": "Chef",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150513",
-   "description": ""
-  },
-  {
-   "jobId": "150510",
-   "title": "Healthcare Assistant",
-   "employer": "Tesh Healthcare Jersey Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150510",
-   "description": ""
-  },
-  {
-   "jobId": "150508",
-   "title": "Laundry Operative",
-   "employer": "The Club Hotel and Spa",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£13.97 p/h",
-   "posted": "2026-11-27",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150508",
-   "description": ""
   },
   {
    "jobId": "150484",
