@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T19:40:35.296126+00:00",
+ "lastUpdated": "2026-12-25T23:49:09.013739+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "12°C",
-  "issued": "17:30",
+  "temp": "11.6°C",
+  "issued": "23:25",
   "date": "25 December 2026"
  },
  "days": [
@@ -13,7 +13,7 @@
    "summary": "Cloudy with a small chance of patchy light drizzle.",
    "morningDescripiton": "Cloudy with a small chance of patchy light drizzle.",
    "afternoonDescripiton": "Mainly cloudy with the chance of little patchy drizzle.",
-   "nightDescripiton": "Cloudy, perhaps with a little drizzle at first. Clear spells developing after midnight.",
+   "nightDescripiton": "Cloudy with a chance of patchy drizzle or rain.",
    "rainProbMorning": "30",
    "rainProbAfternoon": "30",
    "rainProbEvening": "20",
@@ -21,10 +21,10 @@
    "windDirection": "SSW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Becoming fine",
+   "dayToolTip": "Cloudy",
    "iconMorningToolTip": "Cloudy",
    "iconAfternoonToolTip": "Cloudy",
-   "iconEveningToolTip": "Fair",
+   "iconEveningToolTip": "Cloudy",
    "dayName": "Tonight",
    "maxTemp": "12°C",
    "minTemp": "10°C",
