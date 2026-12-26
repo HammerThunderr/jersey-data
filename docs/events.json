@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-26T11:48:28.232092+00:00",
+ "lastUpdated": "2026-12-26T18:14:13.871460+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 100,
+ "totalCount": 99,
  "events": [
   {
    "id": "76390",
@@ -12250,57 +12250,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788430906/Listings/The%20Royal%20Yacht%20Hotel%20Spa/144492144493_12351248_0155_royal-yacht-hotel_may21_0760-web.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/boxing-day-afternoon-tea/"
-  },
-  {
-   "id": "78633",
-   "slug": "boxing-day-lunch",
-   "title": "Boxing Day Lunch",
-   "summary": "Keep the festive celebrations going with a Michelin Starred Boxing Day Lunch at Bohemia. Join us for Tom Earnshaw’s Signature Boxing Day Menu, where exceptional seasonal produce meets refined culinary creativity.",
-   "categories": [
-    "Family friendly",
-    "Food & drink",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "start": "12:30",
-     "end": "15:00"
-    }
-   ],
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "venue": "Bohemia Restaurant | The Club Hotel & Spa",
-   "address": "Green Street, JE2 4UH",
-   "parish": "St Helier",
-   "lat": 49.1814416,
-   "lng": -2.1025986,
-   "priceFrom": 95.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.bohemiajersey.com/",
-   "organiser": "Bohemia Restaurant | The Club Hotel & Spa",
-   "phone": "+44 (0) 1534 876500",
-   "bus": [
-    "1",
-    "1A",
-    "2",
-    "2A",
-    "3",
-    "13",
-    "23",
-    "23A",
-    "28",
-    "33"
-   ],
-   "facilities": [
-    "Indoor",
-    "Couples",
-    "Catering",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788951366/Listings/The%20Club%20Hotel%20Spa/142954142969_festive-lunch-1.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/boxing-day-lunch/"
   },
   {
    "id": "25001",
