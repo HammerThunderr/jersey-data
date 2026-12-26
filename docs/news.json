@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-26T12:58:14.757459+00:00",
+ "lastUpdated": "2026-12-26T18:51:15.384556+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -824,72 +824,6 @@
    "source": "Jersey Water",
    "published": "2026-12-17T01:01:00+00:00",
    "image": "",
-   "local": true
-  },
-  {
-   "title": "Notice of Road Closure – Maison St Louis",
-   "summary": "Upcoming JEC Network replacement work Start Date: Monday 18 January 2027End Date: Friday 9 April…",
-   "link": "https://stsaviour.je/notice-of-road-closure-maison-st-louis/",
-   "source": "Parishes",
-   "published": "2026-12-16T15:04:27+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "Christmas spruce-up planned for Town Hall Family Room",
-   "summary": "A quiet little haven for families in the heart of St Helier is getting a…",
-   "link": "https://sthelier.je/christmas-spruce-up-planned-for-town-hall-family-room/",
-   "source": "Parishes",
-   "published": "2026-12-16T14:30:28+00:00",
-   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Family-Room-Refresh-1024x663.jpg",
-   "parish": "St Helier",
-   "local": true
-  },
-  {
-   "title": "CHRISTMAS & NEW YEAR REFUSE COLLECTIONS",
-   "summary": "Refuse collections that are due on MONDAY 28TH DECEMBER 2026 will be collected on TUESDAY…",
-   "link": "https://grouville.je/christmas-new-year-refuse-collections/",
-   "source": "Parishes",
-   "published": "2026-12-16T14:23:26+00:00",
-   "image": "",
-   "parish": "Grouville",
-   "local": true
-  },
-  {
-   "title": "CI Co-op admits funeral service failed family over mother's ashes",
-   "summary": "The Channel Islands Co-Op is publicly acknowledging the distress its caused after its funeral business in Guernsey mistakenly kept a woman's ashes for several years.",
-   "link": "https://www.channel103.com/news/guernsey/ci-co-op-admits-funeral-service-failed-family-over-mothers-ashes/",
-   "source": "Channel 103",
-   "published": "2026-12-16T13:50:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b228641551566050e0.png"
-  },
-  {
-   "title": "Uncertainty on how BBC licence fee change will impact Channel Islands",
-   "summary": "It's unclear how a £150 charge for every household to watch the BBC - even if they don't - will be implemented in the Crown Dependencies.",
-   "link": "https://www.channel103.com/news/jersey/uncertainty-on-how-bbc-licence-fee-change-will-impact-channel-islands/",
-   "source": "Channel 103",
-   "published": "2026-12-16T13:49:45+00:00",
-   "image": "https://mmo.aiircdn.com/277/6aec7590e70977bf10c.jpg"
-  },
-  {
-   "title": "Christmas & New Year Refuse Collection Changes",
-   "summary": "Please be aware that your refuse collection days may change over the Christmas and New…",
-   "link": "https://stsaviour.je/%f0%9f%8e%84christmas-new-year-refuse-collection-changes-%f0%9f%8e%84/",
-   "source": "Parishes",
-   "published": "2026-12-16T13:49:00+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "Christmas & New Year Opening Hours 2026",
-   "summary": "Please see our revised opening hours over the Christmas and New Year period outlined below.…",
-   "link": "https://stsaviour.je/%f0%9f%8e%84christmas-new-year-opening-hours-2026%f0%9f%8e%84/",
-   "source": "Parishes",
-   "published": "2026-12-16T13:48:50+00:00",
-   "image": "",
-   "parish": "St Saviour",
    "local": true
   }
  ]
