@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-26T17:58:20.927741+00:00",
+ "lastUpdated": "2026-12-26T21:37:00.738811+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10°C",
-  "issued": "17:30",
+  "temp": "10.6°C",
+  "issued": "21:00",
   "date": "26 December 2026"
  },
  "days": [
@@ -25,8 +25,8 @@
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Rain",
    "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Today",
-   "maxTemp": "10°C",
+   "dayName": "Tonight",
+   "maxTemp": "11°C",
    "minTemp": "8°C",
    "uvIndex": "1",
    "sunRise": "08:03",
@@ -295,13 +295,13 @@
  "warnings": [
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Orange",
-   "issued": "Issued at 14:45 UTC Saturday 26 December 2026",
-   "message": "SW wind F7 with gusts to 45kt veering W to NW imminent.",
+   "colour": "Yellow",
+   "issued": "Issued at 20:53 UTC Saturday 26 December 2026",
+   "message": "W wind F7 continuing.",
    "impacts": [
-    "Disruption to travel is likely.",
+    "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast and advice from authorities."
+    "Check the latest weather forecast."
    ]
   }
  ]
