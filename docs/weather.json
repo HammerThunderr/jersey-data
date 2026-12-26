@@ -1,29 +1,29 @@
 {
  "success": true,
- "lastUpdated": "2026-12-26T05:26:58.743289+00:00",
+ "lastUpdated": "2026-12-26T12:45:05.047688+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "11.6°C",
-  "issued": "05:25",
+  "temp": "12°C",
+  "issued": "11:30",
   "date": "26 December 2026"
  },
  "days": [
   {
-   "summary": "Rather cloudy at first, sunny periods developing by mid-morning.",
-   "morningDescripiton": "Rather cloudy at first, sunny periods developing by mid-morning.",
-   "afternoonDescripiton": "Bright at first, becoming cloudy with rain by late afternoon, likely heavy for a time.",
-   "nightDescripiton": "Cloudy with rain, perhaps briefly heavy, soon clearing to occasional showers, possibly heavy with hail.",
+   "summary": "Sunny periods.",
+   "morningDescripiton": "Sunny periods.",
+   "afternoonDescripiton": "Bright at first, becoming cloudy with rain, likely heavy for a time.",
+   "nightDescripiton": "Cloudy with rain, briefly heavy, soon clearing to occasional showers.",
    "rainProbMorning": "5",
-   "rainProbAfternoon": "95",
+   "rainProbAfternoon": "100",
    "rainProbEvening": "100",
-   "windDescription": "South to southwest moderate F4 to fresh F5, perhaps strong F6 later.",
+   "windDescription": "South to southwest moderate F4 increasing fresh F5, perhaps strong F6 later.",
    "windDirection": "SSW",
    "windSpeedMPH": "22",
    "windSpeed": "F5",
    "dayToolTip": "Sunny a.m. Rain p.m.",
    "iconMorningToolTip": "Sunny periods",
-   "iconAfternoonToolTip": "Cloudy with showers",
+   "iconAfternoonToolTip": "Rain",
    "iconEveningToolTip": "Fair periods and showers",
    "dayName": "Today",
    "maxTemp": "13°C",
@@ -131,7 +131,7 @@
    "uvIndex": "1",
    "sunRise": "08:03",
    "sunSet": "16:19",
-   "frost": "Risk of a ground frost.",
+   "frost": "",
    "visibility": ""
   },
   {
@@ -294,20 +294,10 @@
  ],
  "warnings": [
   {
-   "type": "TideWarning",
-   "colour": "Yellow",
-   "issued": "Issued at 10:28 a.m. Friday 25 December 2026.",
-   "message": "",
-   "impacts": [
-    "Coastal routes, promenades and cycle paths likely to be affected by spray and waves spilling over sea walls, with debris possible at times.",
-    "Note: Impacts most likely to be 1-2 hours either side of high tide."
-   ]
-  },
-  {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
-   "issued": "Issued at 02:30 UTC Saturday 26 December 2026",
-   "message": "SW wind F7 with gust to 45kt expected soon.",
+   "issued": "Issued at 08:47 UTC Saturday 26 December 2026",
+   "message": "SW wind F6 continuing, increasing F7 with gusts 45 kts then veering W to NW imminent.",
    "impacts": [
     "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
