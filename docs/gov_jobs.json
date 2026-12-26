@@ -1,10 +1,34 @@
 {
  "success": true,
- "lastUpdated": "2026-12-26T00:10:51.533953+00:00",
+ "lastUpdated": "2026-12-26T11:45:53.524680+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 64,
+ "totalCount": 65,
  "jobs": [
+  {
+   "id": "1378846755",
+   "title": "Registered Nurse Learning Disability",
+   "department": "Health and Care Jersey",
+   "area": "LDS Staffing - Ass'mnt & Care",
+   "posted": "2026-12-26",
+   "url": "https://careers.gov.je/job/Registered-Nurse-Learning-Disability/1378846755/"
+  },
+  {
+   "id": "1369793955",
+   "title": "Clinical Costing Manager",
+   "department": "Health and Care Jersey",
+   "area": "Finance & Commercial",
+   "posted": "2026-12-26",
+   "url": "https://careers.gov.je/job/Clinical-Costing-Manager/1369793955/"
+  },
+  {
+   "id": "1364496055",
+   "title": "Prison Vocational Trainer - Horticulture",
+   "department": "Justice and Home Affairs",
+   "area": "CCA - Prison Prisoner Activity",
+   "posted": "2026-12-26",
+   "url": "https://careers.gov.je/job/Prison-Vocational-Trainer-Horticulture/1364496055/"
+  },
   {
    "id": "1362112955",
    "title": "Education Supply Teacher",
@@ -244,6 +268,14 @@
    "area": "Head of Surgical Services",
    "posted": "2026-12-15",
    "url": "https://careers.gov.je/job/General-Manager/1381094255/"
+  },
+  {
+   "id": "1381076455",
+   "title": "Authorised Officer - CAT",
+   "department": "Health and Care Jersey",
+   "area": "Crisis & Assessment",
+   "posted": "2026-12-15",
+   "url": "https://careers.gov.je/job/Authorised-Officer-CAT/1381076455/"
   },
   {
    "id": "1381069155",
@@ -492,30 +524,6 @@
    "area": "Resourcing & Talent Mgmt.",
    "posted": "2026-11-30",
    "url": "https://careers.gov.je/job/Internship-2027/1379061255/"
-  },
-  {
-   "id": "1378846755",
-   "title": "Registered Nurse Learning Disability",
-   "department": "Health and Care Jersey",
-   "area": "LDS Staffing - Ass'mnt & Care",
-   "posted": "2026-11-27",
-   "url": "https://careers.gov.je/job/Registered-Nurse-Learning-Disability/1378846755/"
-  },
-  {
-   "id": "1369793955",
-   "title": "Clinical Costing Manager",
-   "department": "Health and Care Jersey",
-   "area": "Finance & Commercial",
-   "posted": "2026-11-27",
-   "url": "https://careers.gov.je/job/Clinical-Costing-Manager/1369793955/"
-  },
-  {
-   "id": "1364496055",
-   "title": "Prison Vocational Trainer - Horticulture",
-   "department": "Justice and Home Affairs",
-   "area": "CCA - Prison Prisoner Activity",
-   "posted": "2026-11-27",
-   "url": "https://careers.gov.je/job/Prison-Vocational-Trainer-Horticulture/1364496055/"
   }
  ]
 }
