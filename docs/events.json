@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-25T19:23:14.625320+00:00",
+ "lastUpdated": "2026-12-26T11:48:28.232092+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 102,
+ "totalCount": 100,
  "events": [
   {
    "id": "76390",
@@ -12173,93 +12173,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1777373042/Listings/Jersey%20Opera%20House%20Limited/136789136786_jack-and-the-beanstalk.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/jack-and-the-beanstalk-2/"
-  },
-  {
-   "id": "53788",
-   "slug": "jingle-all-the-waves",
-   "title": "Jingle All The Waves - Christmas Day Swim",
-   "summary": "Make a splash this Christmas Day at St. Brelade's Bay with Healing Waves! Whether you're a keen surfer or simply fancy a refreshing festive dip, join us for a special Christmas Day gathering and enjoy a wave or three in the spirit of the season.",
-   "categories": [
-    "Family friendly",
-    "Seasonal",
-    "Sports",
-    "Outdoor",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": "09:15",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "St. Brelade's Bay",
-   "address": "La Route de la Baie",
-   "parish": "St Brelade",
-   "lat": 49.1843475,
-   "lng": -2.1948372,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.facebook.com/events/605806901792306",
-   "organiser": "Healing Waves",
-   "phone": "+44 (0) 1534 869769",
-   "bus": [
-    "12A"
-   ],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Couples",
-    "Wheelchair access",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1798020571/Listings/Healing%20Waves/100723151783_jingle-2026.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/jingle-all-the-waves/"
-  },
-  {
-   "id": "79753",
-   "slug": "christmas-day-dip",
-   "title": "Christmas Day Dip",
-   "summary": "Fancy a different kind of Christmas morning? Swap the cosy slippers for your swimming gear and join us for the annual Christmas Day Dip at St Brelade's Bay! Whether you're brave enough to take the plunge or prefer to wrap up warm and cheer everyone on from the beach, it's a fantastic way to kick off Christmas Day with a splash! 🎅🌊",
-   "categories": [
-    "Health & wellbeing",
-    "Seasonal",
-    "Outdoor",
-    "Participant"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": "09:45",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "St. Brelade's Bay",
-   "address": "La Route de la Baie, JE2",
-   "parish": "St Brelade",
-   "lat": 49.1843475,
-   "lng": -2.1948372,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.jersey.com/holidays/winter/christmas-in-jersey/",
-   "organiser": "",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Couples",
-    "Pet friendly",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796123616/Listings/149827_149828.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/christmas-day-dip/"
   },
   {
    "id": "79838",
