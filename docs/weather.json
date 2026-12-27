@@ -1,21 +1,21 @@
 {
  "success": true,
- "lastUpdated": "2026-12-27T01:18:51.422817+00:00",
+ "lastUpdated": "2026-12-27T08:32:47.438224+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "11.2°C",
-  "issued": "00:05",
+  "temp": "10.9°C",
+  "issued": "07:00",
   "date": "27 December 2026"
  },
  "days": [
   {
-   "summary": "Mainly cloudy, with the odd shower likely. Some sunny intervals possible later.",
-   "morningDescripiton": "Mainly cloudy, with the odd shower likely. Some sunny intervals possible later.",
-   "afternoonDescripiton": "Sunny spells and only the small chance of a shower at first.",
+   "summary": "Mainly cloudy, with showers, perhaps heavy. Some sunny intervals possible later.",
+   "morningDescripiton": "Mainly cloudy, with showers, perhaps heavy. Some sunny intervals possible later.",
+   "afternoonDescripiton": "Sunny periods and only the chance of a shower at first.",
    "nightDescripiton": "Mainly cloudy, with patchy light rain possible at times.",
-   "rainProbMorning": "60",
-   "rainProbAfternoon": "30",
+   "rainProbMorning": "85",
+   "rainProbAfternoon": "20",
    "rainProbEvening": "40",
    "windDescription": "West to northwest moderate F4, occasionally light F3 in places.",
    "windDirection": "WNW",
@@ -86,7 +86,7 @@
   },
   {
    "summary": "Sunshine and showers",
-   "morningDescripiton": "Mainly cloudy, with the rain or showers likely, possible heavy at first. Some sunny intervals possible later.",
+   "morningDescripiton": "Mainly cloudy, with rain or showers likely, possibly heavy at first. Some sunny intervals possible later.",
    "afternoonDescripiton": "Sunny spells and occasional showers, perhaps heavy with hail.",
    "nightDescripiton": "Clear spells and showers, heavy with hail at times.",
    "rainProbMorning": "65",
@@ -291,8 +291,8 @@
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Yellow",
-   "issued": "Issued at 20:53 UTC Saturday 26 December 2026",
-   "message": "W wind F7 continuing.",
+   "issued": "Issued at 02:32 UTC Sunday 27 December 2026",
+   "message": "W to NW wind F6 continuing.",
    "impacts": [
     "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
