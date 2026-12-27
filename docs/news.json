@@ -1,10 +1,10 @@
 {
  "success": true,
- "lastUpdated": "2026-12-27T05:40:55.622860+00:00",
+ "lastUpdated": "2026-12-27T13:11:34.931431+00:00",
  "sources": [
   {
    "source": "BBC News",
-   "count": 12
+   "count": 14
   },
   {
    "source": "Jersey Evening Post",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 55
+   "count": 54
   },
   {
    "source": "Government of Jersey",
@@ -72,6 +72,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Minister refuses to commit cash to fix marine lake",
+   "summary": "Victoria Marine Lake was closed in 2023, but a petition calling for repairs has gained momentum.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mmzp2mwngo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T12:28:12+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a07/live/5a44def0-7709-11f1-8511-4184dbb07950.jpg"
+  },
+  {
+   "title": "Car-financing complaints to be processed “through to resolution” in 2027",
+   "summary": "DOZENS of car-financing complaints brought forward by Islanders are due to be processed “through to resolution” by the Channel Islands Financial Ombudsman in the new year. The update from CIFO chief executive Douglas Melville comes around seven months since his office sought to p",
+   "link": "https://jerseyeveningpost.com/news/2026/12/27/car-financing-complaints-to-be-processed-through-to-resolution-in-2027/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-27T10:46:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Melville-pic-scaled-e1798044279280.jpg?fit=1024%2C648&ssl=1"
+  },
+  {
+   "title": "Jersey firefighters prepare for ‘Fire and Ice’ winter mountain challenge",
+   "summary": "A TEAM of ten Jersey firefighters will take on one of North Africa’s toughest winter mountaineering challenges in February to raise funds and awareness for two charities close to the emergency services community. The team will attempt to summit Mount Toubkal, which stands at 4,16",
+   "link": "https://jerseyeveningpost.com/news/2026/12/27/jersey-firefighters-prepare-for-fire-and-ice-winter-mountain-challenge/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-27T10:23:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/PHOTO-2026-11-09-07-14-17.jpg?fit=1024%2C538&ssl=1"
+  },
+  {
+   "title": "Registrations open for Christmas tree collection",
+   "summary": "AN annual Christmas trees collection scheme is returning next month. Sponsored by Rathbones, the Jersey Hospice Care scheme has been running since 2005 and has grown into a successful fundraiser for the charity, as well as providing a convenient recycling service for households a",
+   "link": "https://jerseyeveningpost.com/news/2026/12/27/jersey-hospice-christmas-tree-collection-and-recycling/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-27T08:22:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Christmas-Tree-Hospice-Collection-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "More people driving to work in 2026, survey says",
+   "summary": "The latest Jersey Opinions and Lifestyle Survey was published by Statistics Jersey.",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggp4e395no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T07:27:58+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3376/live/2c5e25c0-6fb4-11f1-81a2-4b25b1a24ae5.jpg"
+  },
   {
    "title": "Festive Parkrun events attract hundreds",
    "summary": "Islanders are being encouraged to join Parkrun to help achieve their fitness goals in 2027.",
@@ -313,30 +353,6 @@
    "source": "Jersey Evening Post",
    "published": "2026-12-24T08:19:32+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Pochard-Egg-Press-Release-Credit-Durrell-Wildlife-Trust-6-scaled.jpg?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "Fancy a festive dip or run? Here’s what’s happening across Jersey this festive period",
-   "summary": "FROM bracing Christmas Day sea swims to fancy-dress running events, there are plenty of ways for Islanders to get outdoors and embrace the festive spirit over the Christmas period. Whether you’re keen to take the plunge, enjoy a morning run or simply cheer on those taking part, h",
-   "link": "https://jerseyeveningpost.com/news/2026/12/24/fancy-a-festive-dip-or-run-heres-whats-happening-across-jersey-this-festive-period/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-24T08:19:22+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Havre-Des-Pas-Swim-Christmas-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Spreading festive joy as Islanders return home for Christmas",
-   "summary": "THERE were smiling faces and plenty of hugs as Islanders returning home for Christmas were greeted with flowers, chocolates and welcome home signs. Families and friends waiting at the Airport were given the chance to surprise their loved ones as part of a festive initiative organ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/24/love-actually-festive-surprises-for-islanders-returning-home-for-christmas/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-24T08:18:21+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/airport-suprises-scaled-1.jpg?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "Dreaming of a mild Christmas",
-   "summary": "ISLANDERS hoping for a white Christmas this year are likely to be disappointed – with Jersey Met instead anticipating a mild and cloudy day tomorrow. Senior meteorologist Robert Plummer also said it would be “a bit breezy”. Southwesterly winds of Force 4 to Force 5 and a maximum ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/24/dreaming-of-a-mild-christmas/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-24T08:10:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/weather-standalone-scaled.jpg?fit=1024%2C682&ssl=1"
   },
   {
    "title": "Police appeal for five drivers who passed scene where man was seriously injured",
@@ -774,48 +790,6 @@
    "image": "",
    "parish": "St Brelade",
    "local": true
-  },
-  {
-   "title": "New stats give snapshot of Jersey's changing and ageing workforce",
-   "summary": "The latest employment report reveals who was filling jobs in Jersey last year.",
-   "link": "https://www.channel103.com/news/jersey/new-stats-give-snapshot-of-jerseys-changing-and-ageing-workforce/",
-   "source": "Channel 103",
-   "published": "2026-12-17T12:18:57+00:00",
-   "image": "https://mmo.aiircdn.com/277/61ee6eefe3387.jpeg"
-  },
-  {
-   "title": "The Puffins are back... with a festive twist!",
-   "summary": "After three years of braving the elements on the Plémont headland, the iconic Willow Puffins have had a much-needed makeover.",
-   "link": "https://www.channel103.com/news/jersey/the-puffins-are-back-with-a-festive-twist/",
-   "source": "Channel 103",
-   "published": "2026-12-17T10:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b226ee70365bcbc86a.jpg"
-  },
-  {
-   "title": "CHRISTMAS CONNÉTABLE’S DRINKS",
-   "summary": "Friday 18th December 2026 4pm to 7pm",
-   "link": "https://grouville.je/christmas-connetables-drinks/",
-   "source": "Parishes",
-   "published": "2026-12-17T09:10:15+00:00",
-   "image": "",
-   "parish": "Grouville",
-   "local": true
-  },
-  {
-   "title": "Pedestrian hit by car on Mont Felard",
-   "summary": "A man was left lying injured in the road after being hit from behind by a car on Mont Felard.",
-   "link": "https://www.channel103.com/news/jersey/pedestrian-hit-by-car-on-mont-felard/",
-   "source": "Channel 103",
-   "published": "2026-12-17T08:54:14+00:00",
-   "image": "https://mm.aiircdn.com/621/5ddfe0d38b090.jpg"
-  },
-  {
-   "title": "Jersey Water posts £4.86M pre-tax profit",
-   "summary": "Jersey Water's posted a pre-tax profit this year of £4.86million, an increase of £2.15million on 2025.",
-   "link": "https://www.channel103.com/news/jersey/jersey-water-posts-4-86m-pre-tax-profit/",
-   "source": "Channel 103",
-   "published": "2026-12-17T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b22d063105d649e3dd.png"
   }
  ]
 }
