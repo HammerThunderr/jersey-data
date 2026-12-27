@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-27T13:11:34.931431+00:00",
+ "lastUpdated": "2026-12-27T18:54:19.006897+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -738,58 +738,6 @@
    "source": "Government of Jersey",
    "published": "2026-12-18T00:00:00+00:00",
    "image": ""
-  },
-  {
-   "title": "Guernsey gets top two Channel Islands Lottery prizes",
-   "summary": "The winning numbers are in… and the top two winning tickets were bought in Guernsey.",
-   "link": "https://www.channel103.com/news/guernsey/guernsey-gets-top-two-channel-islands-lottery-prizes/",
-   "source": "Channel 103",
-   "published": "2026-12-17T18:20:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b2418d60744b182f1e.png"
-  },
-  {
-   "title": "Tribe scores half-century on England test debut",
-   "summary": "Jersey cricketer Asa Tribe has scored a half-century on his England test debut.",
-   "link": "https://www.channel103.com/news/jersey/tribe-scores-half-century-on-england-test-debut/",
-   "source": "Channel 103",
-   "published": "2026-12-17T15:45:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b23c3cd03d379a4def.jpg"
-  },
-  {
-   "title": "Police release CCTV after theft of Wetlands Centre collection-box",
-   "summary": "Police are appealing for information following theft and damage to a charity collection box at the National Trust for Jersey's Wetlands Centre in the autumn.",
-   "link": "https://www.channel103.com/news/jersey/police-release-cctv-after-theft-of-wetlands-centre-collection-box/",
-   "source": "Channel 103",
-   "published": "2026-12-17T15:12:21+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b240249b6e23681bca.png"
-  },
-  {
-   "title": "Tens of thousands to travel through Jersey airport this weekend",
-   "summary": "Jersey Airport is expecting an even busier Christmas weekend than last year, with tens of thousands of people expected to travel.",
-   "link": "https://www.channel103.com/news/jersey/tens-of-thousands-to-travel-through-jersey-airport-this-weekend/",
-   "source": "Channel 103",
-   "published": "2026-12-17T14:53:30+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b23f758838ba73a0cc.png"
-  },
-  {
-   "title": "REMINDER of Changes to your 2027 Refuse and Recycling Services",
-   "summary": "From 1 January 2027, the regular collection day for the following roads will change from…",
-   "link": "https://stsaviour.je/reminder-of-changes-to-your-2027-refuse-and-recycling-services-2/",
-   "source": "Parishes",
-   "published": "2026-12-17T13:42:56+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "New Fees for Firearm Applications",
-   "summary": "The new fees for firearm applications received from 1 January 2027 will be as follows:…",
-   "link": "https://stbrelade.je/new-fees-for-firearm-applications/",
-   "source": "Parishes",
-   "published": "2026-12-17T13:36:05+00:00",
-   "image": "",
-   "parish": "St Brelade",
-   "local": true
   }
  ]
 }
