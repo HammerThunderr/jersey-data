@@ -1,31 +1,31 @@
 {
  "success": true,
- "lastUpdated": "2026-12-28T07:54:38.607402+00:00",
+ "lastUpdated": "2026-12-28T18:50:30.336140+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "10.8°C",
-  "issued": "07:00",
+  "temp": "9.7°C",
+  "issued": "17:30",
   "date": "28 December 2026"
  },
  "days": [
   {
-   "summary": "Mainly cloudy with light showers likely until mid-morning. Some brighter spells developing later.",
-   "morningDescripiton": "Mainly cloudy with light showers likely until mid-morning. Some brighter spells developing later.",
-   "afternoonDescripiton": "Bright or sunny spells and the chance of a shower.",
+   "summary": "Bright or sunny spells and the odd shower likely until late morning.",
+   "morningDescripiton": "Bright or sunny spells and the odd shower likely until late morning.",
+   "afternoonDescripiton": "Sunny spells and the chance of a shower.",
    "nightDescripiton": "Clear spells and the chance of a shower.",
-   "rainProbMorning": "60",
-   "rainProbAfternoon": "30",
-   "rainProbEvening": "30",
+   "rainProbMorning": "35",
+   "rainProbAfternoon": "35",
+   "rainProbEvening": "35",
    "windDescription": "West to northwest moderate F4, occasionally fresh F5.",
    "windDirection": "WNW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Rain a.m. Sunny p.m.",
-   "iconMorningToolTip": "Cloudy with showers",
+   "dayToolTip": "Fair",
+   "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Sunny periods",
    "iconEveningToolTip": "Fair",
-   "dayName": "Today",
+   "dayName": "Tonight",
    "maxTemp": "12°C",
    "minTemp": "9°C",
    "uvIndex": "1",
@@ -52,7 +52,7 @@
    "iconEveningToolTip": "Cloudy with showers",
    "dayName": "Tue 29 Dec",
    "maxTemp": "12°C",
-   "minTemp": "7°C",
+   "minTemp": "10°C",
    "uvIndex": "1",
    "sunRise": "08:03",
    "sunSet": "16:18",
@@ -115,7 +115,7 @@
    "afternoonDescripiton": "Sunny periods with blustery showers, mainly at first.",
    "nightDescripiton": "Clear spells and the chance of showers, especially at first.",
    "rainProbMorning": "60",
-   "rainProbAfternoon": "55",
+   "rainProbAfternoon": "65",
    "rainProbEvening": "30",
    "windDescription": "",
    "windDirection": "WSW",
@@ -287,17 +287,5 @@
    ]
   }
  ],
- "warnings": [
-  {
-   "type": "Channel Islands Shipping Area Wind",
-   "colour": "Yellow",
-   "issued": "Issued at 02:07 UTC Monday 28 December 2026",
-   "message": "W to NW wind F6 continuing.",
-   "impacts": [
-    "Disruption to sea travel is possible.",
-    "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast."
-   ]
-  }
- ]
+ "warnings": []
 }
