@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-29T13:39:29.164334+00:00",
+ "lastUpdated": "2026-12-29T21:16:41.652060+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
  "totalCount": 59,
  "jobs": [
+  {
+   "id": "1382617655",
+   "title": "Healthcare Assistant - Bartlett Ward",
+   "department": "Health and Care Jersey",
+   "area": "Bartlett Ward",
+   "posted": "2026-12-29",
+   "url": "https://careers.gov.je/job/Healthcare-Assistant-Bartlett-Ward/1382617655/"
+  },
   {
    "id": "1379061255",
    "title": "Internship 2027",
@@ -76,14 +84,6 @@
    "area": "Aubin Ward",
    "posted": "2026-12-23",
    "url": "https://careers.gov.je/job/Senior-Staff-Nurse-Aubin-Ward/1382193455/"
-  },
-  {
-   "id": "1382185755",
-   "title": "Teacher of Inclusion",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Les Quennevais School",
-   "posted": "2026-12-23",
-   "url": "https://careers.gov.je/job/Teacher-of-Inclusion/1382185755/"
   },
   {
    "id": "1382177055",

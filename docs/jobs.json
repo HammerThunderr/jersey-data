@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-29T13:39:23.777344+00:00",
+ "lastUpdated": "2026-12-29T21:16:37.074305+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 184,
+ "totalCount": 180,
  "categories": {
   "Agriculture & Fisheries": 6,
   "Apprentices & Trainees": 4,
   "Architecture & Design": 1,
   "Banking, Finance Legal & Insurance": 33,
   "Building & Construction": 19,
-  "Domestic & Security": 7,
+  "Domestic & Security": 6,
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 6,
   "Hair, Beauty & Fitness": 5,
   "Health & Social Care": 37,
-  "Hospitality & Catering": 28,
+  "Hospitality & Catering": 26,
   "IT & Communication": 10,
   "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 15,
+  "Retail, Sales, Warehouse & Fulfilment": 14,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -1320,18 +1320,6 @@
    "description": "• Own and lead a portfolio of high-profile and complex clients, ensuring consistently exceptional service delivery.\n• Act as the senior technical authority, resolving complex accounting, regulatory, and operational issues.\n• Provide leadership, mentoring, and performance management for Managers, Assistant Managers, and broader teams.\n• Perform final-level review and sign-off of financial statements, reports, and deliverables across multiple engagements.\n• Lead and influence client strategy, including onboarding, service expansion, and long-term relationship development.\n• Represent the firm at senior client meetings, audits, board/investor discussions, and regulatory interactions.\n• Drive and participate in business development initiatives, including proposals, pitching, and identifying growth opportunities."
   },
   {
-   "jobId": "150697",
-   "title": "Site Support Officer",
-   "employer": "Jersey Heritage",
-   "category": "Domestic & Security",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£29,177 p/a",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150697",
-   "description": ""
-  },
-  {
    "jobId": "150693",
    "title": "Concession Manager - Charles Clinkard",
    "employer": "A. De Gruchy & Co. Ltd.",
@@ -1932,18 +1920,6 @@
    "description": "Experienced Maintenance gardeners Required to join a busy team.\nApplicants should have a general knowledge of gardening, must be physically fit, hold a Full Driving Licence, and be able to speak and understand English.\n20 Days Holiday Per Annum - Pro Rata and Paid Public Bank Holidays\nOvertime will be required with prior notice given\nEntitled and Registered Positions available"
   },
   {
-   "jobId": "150580",
-   "title": "Head Chef",
-   "employer": "Pomme D'Or Hotel",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150580",
-   "description": ""
-  },
-  {
    "jobId": "150577",
    "title": "Laboratory Technician – Pathway to Biomedical Sci",
    "employer": "Medilab Ltd",
@@ -2016,18 +1992,6 @@
    "description": "At Jo Malone London, bringing the brand’s generosity to life within our boutiques is paramount. You will be accountable for the smooth running of the store, and ensuring all your team are aligned in the Boutique and Brand vision. You will coach and inspire your team, ensuring development and allowing them to exceed their KPIs, as well as your own.\nResponsibilities:\n• Deliver exceptional customer service\n• Maximise sales performance and productivity\n• Team management\n• Communicate effectively\n• Build collaborative relationships\n• Create, organise and execute in store events\n• Effectively manage stock and inventory\n• Maintain high VM standards and work environment\n• Complete any administrative tasks to a high standard and in a timely manner\nanner\n• Confident to use all online learning tools and reporting systems\nYou will have a proven track record of leading a team to achieve sales."
   },
   {
-   "jobId": "150566",
-   "title": "Part-time Waiter/Waitress",
-   "employer": "Mira Restaurant Limited",
-   "category": "Hospitality & Catering",
-   "contract": ",",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150566",
-   "description": ""
-  },
-  {
    "jobId": "150484",
    "title": "Ayurvedic Therapist",
    "employer": "Hotel de France",
@@ -2098,18 +2062,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150388",
    "description": "As the Senior Infrastructure and Cyber Analyst, you will play a critical role in maintaining and evolving Jersey Post's technology infrastructure and cyber security capabilities. Acting as the technical lead for our hybrid environment across Azure, AWS and on-premise platforms, you will be responsible for ensuring our infrastructure is secure, resilient, high-performing and fit for the future.\nYou'll provide expertise across identity management, server and virtualisation platforms, storage solutions and cloud technologies, while driving improvements in automation, monitoring, disaster recovery and cyber security. Working closely with colleagues across the business, you'll help strengthen our security posture, support our journey towards ISO 27001 certification, and deliver infrastructure services that enable Jersey Post to operate effectively and securely."
-  },
-  {
-   "jobId": "150357",
-   "title": "Supervisor - M&S St Brelade",
-   "employer": "SandpiperCI Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-11-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150357",
-   "description": "**Please ensure that you have the correct right to work documents**\n** Candidates must be fully flexible with hours**\n**Candidates must be over 18 as this is a supervisory role**\nWe are seeking a reliable and motivated Food Store Supervisor to support the day-to-day running of our St Brelade store. The successful candidate will lead by example, supervise staff on shift, ensure excellent customer service, and maintain high standards of food safety, cleanliness, and stock control. This role involves opening and closing the store, handling customer queries, supporting team performance, and ensuring all procedures are followed efficiently in a fast-paced retail food environment."
   },
   {
    "jobId": "150304",
