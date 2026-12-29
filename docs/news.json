@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-29T12:29:19.229930+00:00",
+ "lastUpdated": "2026-12-29T21:12:00.432109+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -16,7 +16,7 @@
   },
   {
    "source": "Channel 103",
-   "count": 50
+   "count": 45
   },
   {
    "source": "Government of Jersey",
@@ -72,6 +72,46 @@
   }
  ],
  "items": [
+  {
+   "title": "AI warning as Royal Court ‘flooded’ with thousands of pages of documents",
+   "summary": "A SENIOR member of Jersey’s judiciary has issued a fresh warning over the misuse of artificial intelligence in legal proceedings after the Royal Court was “flooded” with material which hindered its ability to reach a decision. Master of the Royal Court Advocate David Cadin had to",
+   "link": "https://jerseyeveningpost.com/news/2026/12/29/ai-warning-as-royal-court-flooded-with-thousands-of-pages-of-documents/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-29T15:31:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/03/5648042-1-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Police continue to investigate how man sustained ‘serious injuries’ on St Saviour’s Hill",
+   "summary": "POLICE are continuing to investigate how a man sustained serious injuries on St Saviour’s Hill in the early hours of Tuesday 22 December. Officers are keen to speak to the occupants of four vehicles captured on CCTV travelling down St Saviour’s Hill just before 3am, when the 41-y",
+   "link": "https://jerseyeveningpost.com/news/2026/12/29/police-continue-to-investigate-how-man-sustained-serious-injuries-on-st-saviours-hill/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-29T15:11:35+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-15.02.32.png?fit=1024%2C490&ssl=1"
+  },
+  {
+   "title": "Weekend event to celebrate and connect Jersey’s gaming communities",
+   "summary": "POKÉMON, Dungeons & Dragons and Warhammer are just some of the games being celebrated at a weekend showcase next month designed to introduce new audiences to the creativity, challenge, and social benefits of gaming culture. The Glory of Gaming: Table Top Worlds will be hosted at ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/29/weekend-event-to-celebrate-and-connect-jerseys-gaming-communities/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-29T14:59:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-13.55.15.png?fit=1024%2C577&ssl=1"
+  },
+  {
+   "title": "“Charity hub” plans move closer to fruition",
+   "summary": "PROGRESS is being made towards the creation of a dedicated “charity hub” to be utilised by the Association of Jersey Charities and its members, with the organisation “in final negotiations on a shared space in St Helier”. AJC chief executive Marcus Liddiard’s comments follow a pr",
+   "link": "https://jerseyeveningpost.com/news/2026/12/29/charity-hub-plans-move-closer-to-fruition/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-29T12:45:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/08/ROBBIEDARKPHOTO-4303-2-scaled.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Disabled Islanders still face barriers to exercising democratic rights, report finds",
+   "summary": "BLIND Islanders have no enforceable right to cast their vote independently and in secret, while accessibility problems were identified at all but one of the Island’s polling stations during this year’s election. The Jersey Electoral Authority has called for a series of changes ah",
+   "link": "https://jerseyeveningpost.com/news/2026/12/29/disabled-islanders-still-face-barriers-to-exercising-democratic-rights-report-finds/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-29T12:33:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5781880-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
   {
    "title": "Active defends decision to close family changing room to fathers",
    "summary": "THE government has defended a decision to block fathers from accessing one of its family changing rooms at a public gym after online criticism of the move. A post on social media this week hit out after a sign was put up outside the family changing room at Les Quennevais Sports C",
@@ -145,38 +185,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg"
   },
   {
-   "title": "POLITICAL CHRISTMAS WISHES: Deputy Samantha Gleave",
-   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
-   "link": "https://www.bailiwickexpress.com/news/political-christmas-wishes-samantha-gleave/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-28T18:44:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/gleave-xmas-wishes.jpg"
-  },
-  {
-   "title": "Police appeal for witnesses to Boxing Day animal welfare incident",
-   "summary": "Police are appealing for witnesses following an animal welfare incident at La Collette Flats on Boxing Day. The States of Jersey Police issued an appeal on social media on Saturday but have not disclosed the exact nature of the incident. The force subsequently disabled comments o",
-   "link": "https://www.bailiwickexpress.com/news/police-appeal-for-witnesses-to-boxing-day-animal-welfare-incident/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-28T18:36:52+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/06/5758254-1.jpg"
-  },
-  {
-   "title": "FOCUS: From Neverland to Bigfoot… A Jersey director with plenty more stories to tell",
-   "summary": "A giant crocodile, extraordinary costumes and a meadow of oversized flowers – for lifelong theatre lover Charlie Flynn, bringing Wendy & Peter Pan to the Jersey Arts Centre stage this Christmas was a chance to let his imagination run wild. Mr Flynn’s journey into theatre began at",
-   "link": "https://www.bailiwickexpress.com/news/focus-from-neverland-to-bigfoot-a-jersey-director-with-plenty-more-stories-to-tell/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-28T18:20:19+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-71.jpg"
-  },
-  {
-   "title": "Not sure what to do with your Christmas tree? Hospice tree-cycle scheme returns",
-   "summary": "More than 2,000 Christmas trees are collected each year as part of Jersey Hospice Care’s annual recycling scheme, which raised more than £45,000 for the charity last year. The collection is returning from 6 to 10 January 2027, with Islanders invited to register their trees in ret",
-   "link": "https://www.bailiwickexpress.com/news/not-sure-what-to-do-with-your-christmas-tree-hospice-tree-cycle-scheme-returns/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-28T18:10:50+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2020/01/Christmas_Tree_Collection_1.jpg"
-  },
-  {
    "title": "Over-65s most likely to provide unpaid care",
    "summary": "A quarter of over-65s provide unpaid compared to nearly a fifth of all Jersey adults.",
    "link": "https://www.bbc.co.uk/news/articles/cmp335427p6eo?at_medium=RSS&at_campaign=rss",
@@ -193,14 +201,6 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/puffins-restored-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Disparities in pupil premium funding revealed across language groups",
-   "summary": "PUPILS whose home language is Portuguese or Polish are significantly more likely to receive additional educational funding than their English-speaking peers, new figures have revealed. Data released in response to a freedom-of-information request has highlighted stark disparities",
-   "link": "https://jerseyeveningpost.com/news/2026/12/28/disparities-in-pupil-premium-funding-revealed-across-language-groups/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-28T07:52:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/02/Img37494892.jpg?fit=1024%2C576&ssl=1"
-  },
-  {
    "title": "Calls for more work on long-term island wellbeing",
    "summary": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
    "link": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo?at_medium=RSS&at_campaign=rss",
@@ -209,52 +209,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/38d4c600-fb06-11f1-a65e-c357c97eeb8b.jpg"
   },
   {
-   "title": "Seven of the world’s rarest ducklings have hatched",
-   "summary": "Local conservationists celebrate major breeding success in Madagascar after weeks of round-the-clock care, with the breakthrough offering fresh hope for the critically threatened species. Seven of the world’s rarest ducklings have hatched in Madagascar following weeks of intensiv",
-   "link": "https://www.bailiwickexpress.com/news/seven-of-the-worlds-rarest-ducklings-have-hatched/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-27T18:26:13+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Pochard-Egg-Press-Release-Credit-Durrell-Wildlife-Trust-6-scaled.jpg"
-  },
-  {
-   "title": "Boxing Day call-out for lifeboat crew",
-   "summary": "LIFEBOAT crew members were called out in 52mph winds on Boxing Day after reports that four people may have been cut off by the incoming tide near Green Island. The St Helier all-weather lifeboat was launched in winds gusting at 45 knots to provide backup to the Jersey Fire and Re",
-   "link": "https://jerseyeveningpost.com/news/2026/12/27/nib-boxing-day-call-out-for-lifeboat-crew/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-27T12:38:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/943670135_1669490144665778_899639728845600602_n.jpeg?fit=1024%2C768&ssl=1"
-  },
-  {
    "title": "Minister refuses to commit cash to fix marine lake",
    "summary": "Victoria Marine Lake was closed in 2023, but a petition calling for repairs has gained momentum.",
    "link": "https://www.bbc.co.uk/news/articles/c60mmzp2mwngo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-27T12:28:12+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a07/live/5a44def0-7709-11f1-8511-4184dbb07950.jpg"
-  },
-  {
-   "title": "Car-financing complaints to be processed “through to resolution” in 2027",
-   "summary": "DOZENS of car-financing complaints brought forward by Islanders are due to be processed “through to resolution” by the Channel Islands Financial Ombudsman in the new year. The update from CIFO chief executive Douglas Melville comes around seven months since his office sought to p",
-   "link": "https://jerseyeveningpost.com/news/2026/12/27/car-financing-complaints-to-be-processed-through-to-resolution-in-2027/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-27T10:46:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Melville-pic-scaled-e1798044279280.jpg?fit=1024%2C648&ssl=1"
-  },
-  {
-   "title": "Jersey firefighters prepare for ‘Fire and Ice’ winter mountain challenge",
-   "summary": "A TEAM of ten Jersey firefighters will take on one of North Africa’s toughest winter mountaineering challenges in February to raise funds and awareness for two charities close to the emergency services community. The team will attempt to summit Mount Toubkal, which stands at 4,16",
-   "link": "https://jerseyeveningpost.com/news/2026/12/27/jersey-firefighters-prepare-for-fire-and-ice-winter-mountain-challenge/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-27T10:23:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/PHOTO-2026-11-09-07-14-17.jpg?fit=1024%2C538&ssl=1"
-  },
-  {
-   "title": "Registrations open for Christmas tree collection",
-   "summary": "AN annual Christmas trees collection scheme is returning next month. Sponsored by Rathbones, the Jersey Hospice Care scheme has been running since 2005 and has grown into a successful fundraiser for the charity, as well as providing a convenient recycling service for households a",
-   "link": "https://jerseyeveningpost.com/news/2026/12/27/jersey-hospice-christmas-tree-collection-and-recycling/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-27T08:22:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Christmas-Tree-Hospice-Collection-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Floating car adventure raises more than £20,000 for marine ambulance",
@@ -279,14 +239,6 @@
    "source": "BBC News",
    "published": "2026-12-26T19:07:53+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc6/live/b99e5d20-0158-11f2-bc13-2bdd798e3731.jpg"
-  },
-  {
-   "title": "CHARITY CHRISTMAS WISHES: Shelter Trust",
-   "summary": "From celebrating milestones to overcoming challenges, Jersey’s charities have had another busy year supporting the island community. Each year, Express shines a spotlight on the local charitable sector through our Charity Christmas Wishes series. We asked charities to reflect on ",
-   "link": "https://www.bailiwickexpress.com/news/charity-christmas-wishes-shelter-trust/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-26T18:28:10+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/CHRISTMAS-WISHES-Shelter-Trust.png"
   },
   {
    "title": "Channel Islands wetter than average this autumn",
@@ -529,12 +481,36 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/12/alcohol_pub.webp"
   },
   {
+   "title": "Work begins on £7.3m sexual assault centre",
+   "summary": "Work has begun on a £7.3 million centre in St Saviour that will bring support for survivors of sexual violence and abuse under one roof, reducing the need for them to repeat what happened to different services. Crews are creating an entrance to the site at the junction of Bagatel",
+   "link": "https://www.bailiwickexpress.com/news/work-begins-on-7-3m-sexual-assault-centre/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T10:24:31+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Dewberry-House.jpg"
+  },
+  {
+   "title": "Love Actually? Festive surprises for islanders returning home for Christmas",
+   "summary": "There were scenes reminiscent of Christmas classic Love Actually at Jersey Airport last week as Islanders returning home for the festive season were greeted with roses, chocolates and personalised welcome home signs. Families and friends waiting in the arrivals hall were given th",
+   "link": "https://www.bailiwickexpress.com/news/love-actually-festive-surprises-for-islanders-returning-home-for-christmas/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T09:55:51+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/airport-suprises-scaled.jpg"
+  },
+  {
    "title": "Work begins on new Dewberry House",
    "summary": "Work has started this week on Jersey's new Dewberry House.",
    "link": "https://www.channel103.com/news/jersey/work-begins-on-new-dewberry-house/",
    "source": "Channel 103",
    "published": "2026-12-23T09:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b2ae1973379c9226ed.jpg"
+  },
+  {
+   "title": "Man found in middle of road with “serious injuries” flown to Southampton Hospital",
+   "summary": "A man found in the middle of the road in the early hours of Tuesday morning has been flown to Southampton Hospital for treatment. Police are appealing for witnesses after emergency services were called to St Saviour’s Hill at approximately 3am on Tuesday 22 December, following re",
+   "link": "https://www.bailiwickexpress.com/news/man-found-in-middle-of-road-with-serious-injuries-flown-to-southampton-hospital/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-23T08:55:21+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/11/police-pic.jpg"
   },
   {
    "title": "'Exceptionally mild' Channel Islands Christmas",
@@ -561,6 +537,22 @@
    "image": "https://mm.aiircdn.com/508/5beaf15c0b2d1.jpg"
   },
   {
+   "title": "Plans for temporary catering unit to help Tuk Tuk Thai return to Gorey Pier",
+   "summary": "Tuk Tuk Thai could return to Gorey Pier with a temporary catering unit, Ports of Jersey has announced – after working closely with the business’s owner on a proposal to bring it back to its harbourside home. In a statement revealing that “islanders and visitors could soon be enjo",
+   "link": "https://www.bailiwickexpress.com/news/plans-for-temporary-catering-unit-to-help-tuk-tuk-thai-return-to-gorey-pier/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-22T10:52:16+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/08/Tuk-Tuk-Thai-scaled-e1797936025740.jpg"
+  },
+  {
+   "title": "Randalls adds six extra places to Christmas meal initiative after ‘moving’ public response",
+   "summary": "Eighteen Islanders who might otherwise spend Christmas Day alone will enjoy a festive meal in the company of others thanks to the generosity of pub customers. More than 35 nominations were received for this year’s Randalls Christmas Table initiative, which is being run in partner",
+   "link": "https://www.bailiwickexpress.com/news/randalls-adds-six-extra-places-to-christmas-meal-initiative-after-moving-public-response/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-22T10:26:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2538572031-scaled.jpg"
+  },
+  {
    "title": "Need mental health support over Christmas or New Year?",
    "summary": "If Christmas or New Year feels difficult, support is available in person, by phone and…",
    "link": "https://sthelier.je/need-mental-health-support-over-christmas-or-new-year/",
@@ -569,6 +561,14 @@
    "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Christmas-Mental-Health-Support-1024x663.png",
    "parish": "St Helier",
    "local": true
+  },
+  {
+   "title": "LOOKING BACK: Lift helps to elevate Hospital to “nearing perfection”",
+   "summary": "It’s hard to imagine visiting a hospital today that doesn’t have a lift to transport patients, staff and equipment between floors and the many different departments. But 100 years ago this month, the latest new innovation to be introduced at Jersey’s General Hospital was not a ne",
+   "link": "https://www.bailiwickexpress.com/news/looking-back-lift-helps-to-elevate-hospital-to-nearing-perfection/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-22T10:12:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Sir-William-Vernon-addressing-the-crowd-and-stood-next-to-Sir-Francis-Bingham-at-Havre-des-Pas-in-the-1920s.-Courtesy-of-Societe-Jersiaise-Photo-Archive-SJPA033338.jpg"
   },
   {
    "title": "Parish Office Christmas and New Year Opening Hours",
