@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T00:19:09.798243+00:00",
+ "lastUpdated": "2026-12-30T07:46:32.057095+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "11.2°C",
-  "issued": "00:05",
+  "temp": "10.3°C",
+  "issued": "07:00",
   "date": "30 December 2026"
  },
  "days": [
@@ -14,7 +14,7 @@
    "morningDescripiton": "Rain, perhaps heavy at first, soon clearing to sunny spells, showers developing later.",
    "afternoonDescripiton": "Sunny spells and scattered showers, perhaps with hail.",
    "nightDescripiton": "Clear spells and blustery showers, heavy at times with hail likely and risk of thunder.",
-   "rainProbMorning": "95",
+   "rainProbMorning": "100",
    "rainProbAfternoon": "80",
    "rainProbEvening": "100",
    "windDescription": "West moderate F4 to fresh F5, perhaps occasionally strong F6 later.",
@@ -35,14 +35,14 @@
    "visibility": ""
   },
   {
-   "summary": "Sunshine and heavy shower",
-   "morningDescripiton": "Bright or sunny spells and occasional blustery showers, likely heavy with hail.",
-   "afternoonDescripiton": "Sunny spells and occasional blustery showers, likely heavy with hail.",
+   "summary": "Bright or sunny spells and occasional blustery showers, likely heavy with hail and risk of thunder.",
+   "morningDescripiton": "Bright or sunny spells and occasional blustery showers, likely heavy with hail and risk of thunder.",
+   "afternoonDescripiton": "Sunny spells and occasional blustery showers, likely heavy with hail and risk of thunder.",
    "nightDescripiton": "Rather cloudy with occasional showers, perhaps heavy with hail.",
    "rainProbMorning": "75",
    "rainProbAfternoon": "65",
    "rainProbEvening": "90",
-   "windDescription": "",
+   "windDescription": "West to northwest fresh F5, occasionally strong F6 and gusty.",
    "windDirection": "WNW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
@@ -90,7 +90,7 @@
    "afternoonDescripiton": "Long sunny periods and the slight chance of a shower.",
    "nightDescripiton": "Clear spells.",
    "rainProbMorning": "40",
-   "rainProbAfternoon": "20",
+   "rainProbAfternoon": "30",
    "rainProbEvening": "15",
    "windDescription": "",
    "windDirection": "NW",
@@ -114,8 +114,8 @@
    "morningDescripiton": "Long sunny periods and the slight chance of a shower.",
    "afternoonDescripiton": "Long sunny periods and the slight chance of a shower.",
    "nightDescripiton": "Clear at first, cloudy from around midnight, with rain likely by dawn.",
-   "rainProbMorning": "25",
-   "rainProbAfternoon": "20",
+   "rainProbMorning": "20",
+   "rainProbAfternoon": "15",
    "rainProbEvening": "60",
    "windDescription": "",
    "windDirection": "NW",
@@ -151,7 +151,7 @@
    "iconAfternoonToolTip": "Cloudy with showers",
    "iconEveningToolTip": "Fair periods and showers",
    "dayName": "Mon 4 Jan",
-   "maxTemp": "12°C",
+   "maxTemp": "11°C",
    "minTemp": "8°C",
    "uvIndex": "1",
    "sunRise": "08:03",
@@ -290,13 +290,13 @@
  "warnings": [
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Yellow",
-   "issued": "Issued at 20:42 UTC Tuesday 29 December 2026",
-   "message": "W to SW wind F6 with gusts to 35kt imminent.",
+   "colour": "Orange",
+   "issued": "Issued at 02:42 UTC Wednesday 30 December 2026",
+   "message": "SW wind F6 with gusts 35kt continuing veering W to NW F7 with gusts to 45kt later.",
    "impacts": [
-    "Disruption to sea travel is possible.",
+    "Disruption to travel is likely.",
     "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast."
+    "Check the latest weather forecast and advice from authorities."
    ]
   }
  ]
