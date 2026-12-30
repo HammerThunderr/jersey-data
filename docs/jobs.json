@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T12:55:20.716256+00:00",
+ "lastUpdated": "2026-12-30T20:48:42.133696+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 180,
+ "totalCount": 161,
  "categories": {
   "Agriculture & Fisheries": 6,
-  "Apprentices & Trainees": 4,
+  "Apprentices & Trainees": 3,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 33,
-  "Building & Construction": 19,
+  "Banking, Finance Legal & Insurance": 32,
+  "Building & Construction": 17,
   "Domestic & Security": 6,
   "Education & Childcare": 4,
-  "Engineering, Manufacturing & Motor Trades": 6,
-  "Hair, Beauty & Fitness": 5,
-  "Health & Social Care": 37,
-  "Hospitality & Catering": 26,
-  "IT & Communication": 10,
+  "Engineering, Manufacturing & Motor Trades": 5,
+  "Hair, Beauty & Fitness": 2,
+  "Health & Social Care": 32,
+  "Hospitality & Catering": 25,
+  "IT & Communication": 9,
   "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 14,
+  "Retail, Sales, Warehouse & Fulfilment": 10,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -744,18 +744,6 @@
    "description": "The role will provide day-to-day administration and coordination support to ourCounselling and Education services, including keeping referrals, appointments and records organised and provide a calm, sensitive point of contact for clients affected by domestic abuse.\nThe role requires sound judgement with clients who may be distressed or at risk. It supports service data,reporting and provides for ensuring office presence when the Manager is absent and/or when sessions require additional presence.\nThe Manager will agree the weekly work pattern and priorities, taking account of counselling schedules and safeguarding cover. Priorities are counselling administration and client contact, data management and reporting, and support for education as required.\nFor full details and how to apply visit https://freeda.pinpointhq.com/"
   },
   {
-   "jobId": "150760",
-   "title": "L1 Service Desk Analyst",
-   "employer": "Carey Olsen",
-   "category": "IT & Communication",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150760",
-   "description": ""
-  },
-  {
    "jobId": "150759",
    "title": "Production Supervisor",
    "employer": "Caprica Cultivation Co Ltd",
@@ -766,18 +754,6 @@
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150759",
    "description": "Responsible for all activities undertaken within the GMP facility in order to produce high quality medicinal cannabis to specification, optimising resources and facilities to meet the batch manufacturing targets."
-  },
-  {
-   "jobId": "150758",
-   "title": "Plumber / Bathroom Fitter",
-   "employer": "DB Malorey Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150758",
-   "description": ""
   },
   {
    "jobId": "150757",
@@ -816,42 +792,6 @@
    "description": "Support the Pharmacist Manager and Pharmacist to ensure that the pharmacy operates according to all appropriate standards and regulations.\nNo two days are ever entirely the same, but your daily duties include:\nTo assist and coordinate daily dispensary operations, in conjunction with the Pharmacist Manager\nEffectively execute excellent customer service\nDispensing of medicines, appliances and other medical devices as per Code of Ethics.\nOrdering pharmaceutical supplies, medical supplies and drugs, maintaining stock and storing in a correct an appropriate manner.\nMaintaining records such as pharmacy files, patient medication records and registries of controlled drugs.\nMeet all legal compliance and maintain due diligence – General Pharmaceutical Council standards and health and safety.\nDemonstrate to The Society Aims and Value and the Management Charter and more..."
   },
   {
-   "jobId": "150754",
-   "title": "Pharmacy Dispenser",
-   "employer": "Channel Island co-op Society",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150754",
-   "description": ""
-  },
-  {
-   "jobId": "150753",
-   "title": "Sales and Duty Manager",
-   "employer": "Fitness First Jersey Ltd.",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150753",
-   "description": ""
-  },
-  {
-   "jobId": "150752",
-   "title": "Personal Trainer & Fitness Experience Team member",
-   "employer": "Fitness First Jersey Ltd.",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150752",
-   "description": ""
-  },
-  {
    "jobId": "150751",
    "title": "Domestic - Le Petit Bosquet",
    "employer": "LV Group",
@@ -862,18 +802,6 @@
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150751",
    "description": "Le Petit Bosquet Nursing and Residential Home is looking for a Domestic to join the team and undertake cleaning duties relating to the provision of high-quality hygiene and cleanliness. The Domestic will undertake routine cleaning duties of the home not limited to vacuuming, mopping, dusting, washing dishes and utensils etc.\nKey Responsibilities include:-\n- Complete routine cleaning tasks in assigned areas\n- Maintain care of residents' personal effects\n- Maintain bedroom and bathroom cleanliness, treating residents with courtesy and respect\n- Sort and wash all household linen and residents' personal clothing in a timely manner\nFor more information about this role, and/or to apply, please follow the link to our Careers page below:-\nhttps://lvcaregroup.pinpointhq.com/en/postings/7ee4e6bb-43d0-4f3e-a125-52f49b3dadbd"
-  },
-  {
-   "jobId": "150750",
-   "title": "Fitness Experience Team Member",
-   "employer": "Fitness First Jersey Ltd.",
-   "category": "Hair, Beauty & Fitness",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150750",
-   "description": ""
   },
   {
    "jobId": "150749",
@@ -1044,18 +972,6 @@
    "description": "The Jersey Orthodontic Centre is looking for a full-time receptionist for the Practice hours, on average 32.5 hours per week. The candidate should possess good communication and personable skills, organised and capable with details for patient management and Team support. Previous experience within a clinical environment is beneficial. This position is shared with a part-time receptionist who works three days a week.\nIf the applicant has a dental nursing background the role shall include part-time responsibilities and the salary will be adjusted accordingly. We are an integrative team and hope the new joiner will find the role as satisfying and rewarding in the delivery of excellent service and a team player."
   },
   {
-   "jobId": "150733",
-   "title": "Cinema Manager",
-   "employer": "Cineworld",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£32,000 p/a",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150733",
-   "description": ""
-  },
-  {
    "jobId": "150731",
    "title": "Support Worker (Weekends only)",
    "employer": "Positive Steps Limited",
@@ -1092,18 +1008,6 @@
    "description": "We are looking for a SW to join our team, helping us deliver high-quality, person-centred care. You will support clients with daily living, personal care, and social activities, while promoting independence, dignity, and wellbeing.\nResponsibilities:\nProviding personal and emotional care\nAssisting with meals, medication, and daily living tasks\nEscorting clients to appointments and social activities\nSupporting hobbies, independence, and community involvement\nPromoting safeguarding, health, safety, and infection control\nKeeping accurate records\nThe applicant:\nCaring, approachable, and trustworthy nature\nGood communication and teamwork skills\nCommitment to equality, diversity, and safeguarding\nApplicants must hold a driving license and have a car for work purposes."
   },
   {
-   "jobId": "150728",
-   "title": "Revenue Controller",
-   "employer": "Carey Olsen",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150728",
-   "description": ""
-  },
-  {
    "jobId": "150727",
    "title": "Customer Service Advisor",
    "employer": "Trust Ford Jersey",
@@ -1126,54 +1030,6 @@
    "posted": "2026-12-16",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150726",
    "description": "For a Technician career that’s future proof DriveForwards\nA lot’s changing for automobile technicians right now. At TrustFord, we’ve got the training to keep you up to date on everything from electric vehicles to state-of-the-art features like voice-recognition controlled playlists. As the largest Ford dealership in Europe, we’ll take good care of you, too. With benefits from 33 days’ holiday to heavily discounted cars, you can Drive Forwards in style as a Technician here.\nAbout You:\nTo deliver high standards of technical advice, service and maintenance to all our TrustFord customers.\nHave a full valid driving licence, an NVQ Level 2 or 3, City and Guilds or equivalent.\nHave previous Automotive Technician experience. Ideally, you'll also have an MOT testing qualification and some main dealership experience."
-  },
-  {
-   "jobId": "150725",
-   "title": "Vehicle Technician/Mechanic",
-   "employer": "Trust Ford Jersey",
-   "category": "Engineering, Manufacturing & Motor Trades",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£17.12 p/h",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150725",
-   "description": ""
-  },
-  {
-   "jobId": "150724",
-   "title": "Electrician and Fire Alarm Engineer",
-   "employer": "SAP Electrical and Property Maintenance Limited",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150724",
-   "description": ""
-  },
-  {
-   "jobId": "150723",
-   "title": "Sales Assistant 30 hours (afternoons) M&S St John",
-   "employer": "SandpiperCI Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150723",
-   "description": ""
-  },
-  {
-   "jobId": "150721",
-   "title": "Care Assistant",
-   "employer": "Highlands Luxury Residential Care",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£17.12 p/h",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150721",
-   "description": ""
   },
   {
    "jobId": "150720",
@@ -1920,78 +1776,6 @@
    "description": "Experienced Maintenance gardeners Required to join a busy team.\nApplicants should have a general knowledge of gardening, must be physically fit, hold a Full Driving Licence, and be able to speak and understand English.\n20 Days Holiday Per Annum - Pro Rata and Paid Public Bank Holidays\nOvertime will be required with prior notice given\nEntitled and Registered Positions available"
   },
   {
-   "jobId": "150577",
-   "title": "Laboratory Technician – Pathway to Biomedical Sci",
-   "employer": "Medilab Ltd",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150577",
-   "description": ""
-  },
-  {
-   "jobId": "150576",
-   "title": "Delivery Driver/Drivers Mate",
-   "employer": "Simmons & Co",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150576",
-   "description": ""
-  },
-  {
-   "jobId": "150571",
-   "title": "Health Care Assistant- Night Duty",
-   "employer": "Lakeside Manor",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150571",
-   "description": ""
-  },
-  {
-   "jobId": "150570",
-   "title": "Buyer - Beauty & Lingerie",
-   "employer": "Voisins Department Store",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150570",
-   "description": ""
-  },
-  {
-   "jobId": "150568",
-   "title": "Health Care Assistant- Days",
-   "employer": "Lakeside Manor",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150568",
-   "description": ""
-  },
-  {
-   "jobId": "150567",
-   "title": "Business Manager, Jo Malone",
-   "employer": "Voisins Department Store",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-02",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150567",
-   "description": ""
-  },
-  {
    "jobId": "150484",
    "title": "Ayurvedic Therapist",
    "employer": "Hotel de France",
@@ -2062,18 +1846,6 @@
    "posted": "2026-11-20",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150388",
    "description": "As the Senior Infrastructure and Cyber Analyst, you will play a critical role in maintaining and evolving Jersey Post's technology infrastructure and cyber security capabilities. Acting as the technical lead for our hybrid environment across Azure, AWS and on-premise platforms, you will be responsible for ensuring our infrastructure is secure, resilient, high-performing and fit for the future.\nYou'll provide expertise across identity management, server and virtualisation platforms, storage solutions and cloud technologies, while driving improvements in automation, monitoring, disaster recovery and cyber security. Working closely with colleagues across the business, you'll help strengthen our security posture, support our journey towards ISO 27001 certification, and deliver infrastructure services that enable Jersey Post to operate effectively and securely."
-  },
-  {
-   "jobId": "150304",
-   "title": "Senior Care Assistant",
-   "employer": "Lakeside Manor",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£18.38 p/h",
-   "posted": "2026-11-15",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150304",
-   "description": ""
   },
   {
    "jobId": "150144",

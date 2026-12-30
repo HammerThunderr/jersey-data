@@ -1,10 +1,18 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T12:55:24.989279+00:00",
+ "lastUpdated": "2026-12-30T20:48:48.758393+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
- "totalCount": 58,
+ "totalCount": 59,
  "jobs": [
+  {
+   "id": "1382696355",
+   "title": "Housekeeping Chargehand",
+   "department": "Health and Care Jersey",
+   "area": "Housekeeping Services",
+   "posted": "2026-12-30",
+   "url": "https://careers.gov.je/job/Housekeeping-Chargehand/1382696355/"
+  },
   {
    "id": "1382617655",
    "title": "Healthcare Assistant - Bartlett Ward",
