@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T02:21:51.025151+00:00",
+ "lastUpdated": "2026-12-31T10:28:20.762784+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "7°C",
-  "issued": "00:05",
+  "temp": "6.6°C",
+  "issued": "09:25",
   "date": "31 December 2026"
  },
  "days": [
@@ -38,21 +38,21 @@
    "summary": "Cloudy with heavy rain, soon clearing to squally showers.",
    "morningDescripiton": "Cloudy with heavy rain, soon clearing to squally showers.",
    "afternoonDescripiton": "Mainly cloudy with squally showers, some bright or sunny spells developing.",
-   "nightDescripiton": "Clear spells and the chance of showers.",
-   "rainProbMorning": "95",
+   "nightDescripiton": "Clear spells and a few showers likely.",
+   "rainProbMorning": "100",
    "rainProbAfternoon": "85",
-   "rainProbEvening": "40",
-   "windDescription": "Southwest strong F7, veering west strong F7 to gale F8 with gusts of 65mph.",
+   "rainProbEvening": "60",
+   "windDescription": "Southwest strong F7 to gale F8, soon veering west gale F8 severe gale F9, perhaps occasionally storm F10 later with gusts to 70mph.",
    "windDirection": "W",
    "windSpeedMPH": "43",
    "windSpeed": "F8",
-   "dayToolTip": "Sunshine and heavy shower",
-   "iconMorningToolTip": "Windy",
+   "dayToolTip": "Very windy",
+   "iconMorningToolTip": "Very windy",
    "iconAfternoonToolTip": "Very windy",
-   "iconEveningToolTip": "Fair",
+   "iconEveningToolTip": "Fair periods and showers",
    "dayName": "Fri 1 Jan",
    "maxTemp": "10°C",
-   "minTemp": "4°C",
+   "minTemp": "5°C",
    "uvIndex": "1",
    "sunRise": "08:03",
    "sunSet": "16:21",
@@ -60,7 +60,7 @@
    "visibility": ""
   },
   {
-   "summary": "Sunny periods",
+   "summary": "Rain a.m. Sunny p.m.",
    "morningDescripiton": "Sunny intervals and showers likely at first.",
    "afternoonDescripiton": "Long sunny periods and chance of showers around dusk.",
    "nightDescripiton": "Clear spells and showers likely.",
@@ -71,7 +71,7 @@
    "windDirection": "NW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Sunny periods",
+   "dayToolTip": "Rain a.m. Sunny p.m.",
    "iconMorningToolTip": "Sunshine and showers",
    "iconAfternoonToolTip": "Sunny periods",
    "iconEveningToolTip": "Fair periods and showers",
@@ -302,12 +302,13 @@
   },
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Orange",
-   "issued": "Issued at 20:40 UTC Wednesday 30 December 2026",
-   "message": "W wind F7 with gusts to 45kt veering NW with gusts to 50kt later.",
+   "colour": "Red",
+   "issued": "Issued at 08:43 UTC Thursday 31 December 2026",
+   "message": "SW severe gale F9 with gust to 65kt expected later.",
    "impacts": [
-    "Disruption to travel is likely.",
-    "Damage to moored boats is possible in exposed locations.",
+    "Disruption is expected. Avoid outside activity.",
+    "Damage to moored boats is likely in exposed locations.",
+    "Damage to infrastructure is possible.",
     "Check the latest weather forecast and advice from authorities."
    ]
   }
