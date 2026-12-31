@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T13:13:26.887787+00:00",
+ "lastUpdated": "2026-12-31T20:57:24.717045+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 169,
+ "totalCount": 147,
  "categories": {
   "Agriculture & Fisheries": 6,
-  "Apprentices & Trainees": 3,
+  "Apprentices & Trainees": 2,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 33,
-  "Building & Construction": 17,
+  "Banking, Finance Legal & Insurance": 25,
+  "Building & Construction": 15,
   "Domestic & Security": 6,
   "Education & Childcare": 4,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
-  "Health & Social Care": 32,
-  "Hospitality & Catering": 27,
+  "Health & Social Care": 25,
+  "Hospitality & Catering": 26,
   "IT & Communication": 9,
-  "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 13,
+  "Marketing, Advertising & Media": 4,
+  "Retail, Sales, Warehouse & Fulfilment": 12,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -852,42 +852,6 @@
    "description": "Responsible for all activities undertaken within the GMP facility in order to produce high quality medicinal cannabis to specification, optimising resources and facilities to meet the batch manufacturing targets."
   },
   {
-   "jobId": "150757",
-   "title": "Pharmacy Supervisor",
-   "employer": "Channel Island co-op Society",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150757",
-   "description": ""
-  },
-  {
-   "jobId": "150756",
-   "title": "Pharmacist",
-   "employer": "Channel Island co-op Society",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150756",
-   "description": ""
-  },
-  {
-   "jobId": "150755",
-   "title": "Pharmacy Technician",
-   "employer": "Channel Island co-op Society",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150755",
-   "description": ""
-  },
-  {
    "jobId": "150751",
    "title": "Domestic - Le Petit Bosquet",
    "employer": "LV Group",
@@ -898,18 +862,6 @@
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150751",
    "description": "Le Petit Bosquet Nursing and Residential Home is looking for a Domestic to join the team and undertake cleaning duties relating to the provision of high-quality hygiene and cleanliness. The Domestic will undertake routine cleaning duties of the home not limited to vacuuming, mopping, dusting, washing dishes and utensils etc.\nKey Responsibilities include:-\n- Complete routine cleaning tasks in assigned areas\n- Maintain care of residents' personal effects\n- Maintain bedroom and bathroom cleanliness, treating residents with courtesy and respect\n- Sort and wash all household linen and residents' personal clothing in a timely manner\nFor more information about this role, and/or to apply, please follow the link to our Careers page below:-\nhttps://lvcaregroup.pinpointhq.com/en/postings/7ee4e6bb-43d0-4f3e-a125-52f49b3dadbd"
-  },
-  {
-   "jobId": "150749",
-   "title": "Cleaning Operatives",
-   "employer": "Complete Facilities Limited",
-   "category": "Building & Construction",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "£15.10 p/h",
-   "posted": "2026-12-18",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150749",
-   "description": ""
   },
   {
    "jobId": "150748",
@@ -960,18 +912,6 @@
    "description": "Our kitchen is looking for an ambitious and enthusiastic individual to become a part of our kitchen team.\nDuties will include developing, implementing, and delivering recipes. Daily preparation of food and ensuring the kitchen is kept hygienically clean.\nOur Chef de Partie will have a passion for preparing and cooking great quality food, have a good working knowledge of the principles of HAACP and be able to maintain an excellent standard of food preparation. You will possess excellent time and people management skills, have the ability to supervise and train others. Be able to work under pressure, be highly motivated, adaptable, flexible and ready to learn.\nExperience: A minimum of 2 yrs within a similar size operation.\nWork Permit / visa applicants will not be considered for permanent positions.\nThis would be to start at the beginning of February 2027."
   },
   {
-   "jobId": "150744",
-   "title": "Experienced Multiskilled Operatives",
-   "employer": "Construction 4 Less",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-17",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150744",
-   "description": ""
-  },
-  {
    "jobId": "150743",
    "title": "20 Hour Supervisor",
    "employer": "Peacocks",
@@ -996,18 +936,6 @@
    "description": "We share an ambition to be recognised as the benchmark in all of our operations.\nAt TrustFord we keep on growing. From selling electric vehicles in ever greater numbers, to providing more mobile servicing and growing our commercial and fleet vehicles, we’re offering and delivering more choice to our customers every day. Becoming a more diverse and inclusive business will also be vital to our success, but what won’t change is the buzz we get from working in a fast-paced environment that’s 100% customer-focused."
   },
   {
-   "jobId": "150740",
-   "title": "Occupational Health Nurse Adviser",
-   "employer": "WorkHealth(Channel Islands) Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-17",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150740",
-   "description": ""
-  },
-  {
    "jobId": "150739",
    "title": "Senior Accounts Officer - Finance",
    "employer": "JTC",
@@ -1018,18 +946,6 @@
    "posted": "2026-12-17",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150739",
    "description": "To assist the Associate Director/Manager and team with operational tasks. This is an excellent position for an individual which wants to take the next step in their development and has worked within an internal finance role previously and has had experience working with accounting packages and excel, delivering a high-quality output.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3089?c=jtcgroup"
-  },
-  {
-   "jobId": "150738",
-   "title": "Support Worker",
-   "employer": "Tranquil Home Care Ltd",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-17",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150738",
-   "description": ""
   },
   {
    "jobId": "150737",
@@ -1248,18 +1164,6 @@
    "description": "** Please make sure you have the correct Right to Work Permissions **\n** This role is 5 days of out 7, working mainly 5.30am - 1.30pm **\nYou already know MandS for amazing food and uncompromising quality, but we need to keep on surprising our customers with all the ways we can support them in store – could this be you?\nYou’ll have a positive attitude, always working towards making welcome recommendations and improving sales.\nThere are lots of ways you can discover your potential at MandS. You just must put your all into every moment, for every customer."
   },
   {
-   "jobId": "150700",
-   "title": "Fundraising and Philanthropy Lead",
-   "employer": "JSPCA",
-   "category": "Marketing, Advertising & Media",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-12",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150700",
-   "description": ""
-  },
-  {
    "jobId": "150698",
    "title": "Manager/Senior Manager Accounting",
    "employer": "Avega Jersey Services Limited",
@@ -1270,18 +1174,6 @@
    "posted": "2026-12-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150698",
    "description": "• Own and lead a portfolio of high-profile and complex clients, ensuring consistently exceptional service delivery.\n• Act as the senior technical authority, resolving complex accounting, regulatory, and operational issues.\n• Provide leadership, mentoring, and performance management for Managers, Assistant Managers, and broader teams.\n• Perform final-level review and sign-off of financial statements, reports, and deliverables across multiple engagements.\n• Lead and influence client strategy, including onboarding, service expansion, and long-term relationship development.\n• Represent the firm at senior client meetings, audits, board/investor discussions, and regulatory interactions.\n• Drive and participate in business development initiatives, including proposals, pitching, and identifying growth opportunities."
-  },
-  {
-   "jobId": "150693",
-   "title": "Concession Manager - Charles Clinkard",
-   "employer": "A. De Gruchy & Co. Ltd.",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£32,500 p/a",
-   "posted": "2026-12-11",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150693",
-   "description": ""
   },
   {
    "jobId": "150692",
@@ -1354,18 +1246,6 @@
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150684",
    "description": "As a Manager in the Management Consulting team, you will play a key role in delivering strategic, transformation, and advisory services to our clients. This is a management role requiring a combination of broad consulting expertise and knowledge.\nThis role offers opportunities for career growth, with relevant training and exposure to diverse industries which includes, financial services, public sector, private client and not for profit organisations. International work could include working with colleagues from other BDO Member Firms.\nWe are accepting applications from Managers and experienced Assistant Managers."
-  },
-  {
-   "jobId": "150681",
-   "title": "Delivery Driver",
-   "employer": "Domino's",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Part time",
-   "hours": "Part time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150681",
-   "description": ""
   },
   {
    "jobId": "150679",
@@ -1476,18 +1356,6 @@
    "description": "The role of the Senior Customer Services Advisor will be dealing with a wide range of contacts and tasks, working within digital, social, web, email and phone channels. Direct engagement with customers and property agents, landlords, trade, charities, and the public that visit our amenities."
   },
   {
-   "jobId": "150664",
-   "title": "Care Home Administrator",
-   "employer": "Lakeside Care Home (Barchester)",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£34,976 p/a",
-   "posted": "2026-12-09",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150664",
-   "description": ""
-  },
-  {
    "jobId": "150663",
    "title": "Care Coordinator",
    "employer": "LV Group",
@@ -1560,54 +1428,6 @@
    "description": "Manager\nDepartment: Global Capital Markets | Location: Jersey\nType: Permanent, Hybrid | Hours: 35 per week\nJob Summary\nLead a collaborative, high-performing team supporting the administration of Jersey companies and SPVs across financing and investment transactions.\nKey Responsibilities\n• Lead, coach and develop team members, supporting career progression and succession planning\n• Oversee structured finance, securitisation, debt issuance and other SPV structures\n• Act as a senior escalation point for colleagues and clients\n• Ensure governance, statutory, service and KPI requirements are met\n• Build strong client relationships and support business growth\nYour Profile\n• Proven financial services administration experience\n• Strong people leadership and coaching skills\n• Excellent communication and stakeholder management"
   },
   {
-   "jobId": "150650",
-   "title": "Senior Fund Administrator",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150650",
-   "description": ""
-  },
-  {
-   "jobId": "150649",
-   "title": "Manager Fund Accountant - Jersey",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150649",
-   "description": ""
-  },
-  {
-   "jobId": "150648",
-   "title": "Assistant Manager Compliance Jersey",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150648",
-   "description": ""
-  },
-  {
-   "jobId": "150647",
-   "title": "Head of Development & Fundraising",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Marketing, Advertising & Media",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150647",
-   "description": ""
-  },
-  {
    "jobId": "150646",
    "title": "Part Time Bar Staff",
    "employer": "Saint Lawrence Pub",
@@ -1620,18 +1440,6 @@
    "description": "Enjoy meeting people and working as part of a team? We’re looking for friendly, reliable people to join us behind the bar at our local Jersey pub. You’ll help make everyone feel welcome, from regulars popping in for a pint to first-time visitors.\nThe role entails\no Welcoming customers, taking orders and serving drinks.\no Handling cash and card payments.\no Opening and closing duties, cleaning, getting the bar ready for service and tidying up at the end of the shift.\no Keeping the bar clean and stocked.\nWe’re looking for someone reliable and approachable who stays calm, professional, and efficient when the bar gets busy. If you’ve worked in a pub, café, or another customer-facing role, we’d love to hear about it—though experience isn’t essential, and full training will be provided."
   },
   {
-   "jobId": "150645",
-   "title": "Senior Manager Jersey",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150645",
-   "description": ""
-  },
-  {
    "jobId": "150644",
    "title": "Community Carer - complex physical care team",
    "employer": "The Care Hub Jersey Ltd",
@@ -1642,18 +1450,6 @@
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150644",
    "description": "Complex Care Support Worker – Complex Physical Care\nLove a challenge and want to make a real difference? Join our Complex Care team supporting young adults with complex physical needs to live their best lives possible.\nThis is a responsible, varied role where you'll carry out delegated nursing tasks (full training given) and spend your days out and about, driving modified vans to activities and appointments.\nYou'll need:\nGood physical fitness\nWillingness to learn new things\nA full driving licence (essential)\nYou'll get:\nGreat pay PLUS a monthly bonus\nRolling rota for an excellent work-life balance\n5 weeks' paid holiday\nPension\nHealthcare cashback scheme\nPaid travel and mileage\nExtensive training\n24-hour nurse support\nLots of wellbeing activities\nFriendly, supportive team\nApply now!"
-  },
-  {
-   "jobId": "150643",
-   "title": "Senior Health Care Assistant",
-   "employer": "Lakeside Manor",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "£18.38 p/h",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150643",
-   "description": ""
   },
   {
    "jobId": "150642",
@@ -1692,30 +1488,6 @@
    "description": "The successful candidate will be responsible for a wide range of plumbing and heating duties, including:\nCarrying out domestic and commercial plumbing installations, maintenance and repairs.\nInstalling, maintaining and repairing hot and cold water systems.\nInstalling and maintaining central heating systems, including radiators, pipework, valves and associated equipment.\nWorking on domestic and commercial heating installations.\nInstalling, servicing and maintaining unvented hot water cylinders.\nInstalling, maintaining and fault-finding on pumps, booster sets and pressurised water systems.\nWorking on oil-fired heating systems, including installation, servicing and maintenance where appropriately qualified.\nDiagnosing plumbing and heating faults and identifying effective solutions."
   },
   {
-   "jobId": "150639",
-   "title": "Associate Jersey",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150639",
-   "description": ""
-  },
-  {
-   "jobId": "150638",
-   "title": "Manager jersey",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150638",
-   "description": ""
-  },
-  {
    "jobId": "150636",
    "title": "Aluminium Window & Door Fabricator – Jersey",
    "employer": "Glass Tec Jersey",
@@ -1750,18 +1522,6 @@
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150634",
    "description": "About the role\nWe are looking for a skilled, reliable Aluminium Window and Door Fitter to join our installation team, working across a diverse range of commercial and high-end residential projects. Fitting premier aluminium systems—including Schüco, Reynaers, and Smart—you will deliver precision installations to the highest standards of craftsmanship and customer care.\nThis role offers more than just a job. Jersey combines excellent earning potential with an enviable island lifestyle, featuring beautiful coastlines, world-class outdoor recreation, a strong sense of community, and the opportunity to be home from work in minutes rather than hours. If you're seeking a fresh challenge in an outstanding location, we'd love to hear from you."
-  },
-  {
-   "jobId": "150632",
-   "title": "Assistant Manager Accounting",
-   "employer": "Project Accountants Ltd",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150632",
-   "description": ""
   },
   {
    "jobId": "150631",
@@ -1800,18 +1560,6 @@
    "description": "Wild and Co. Construction Ltd is seeking an experienced and reliable Carpenter to join our growing team. We undertake a variety of residential and commercial projects, including new builds, extensions, refurbishments and bespoke carpentry and joinery.\nThe successful candidate must be competent in first and second fix carpentry, able to interpret construction drawings and capable of working independently and as part of a team. A high standard of workmanship, attention to detail, good timekeeping and a positive attitude are essential.\nApplicants should have relevant industry experience, a strong understanding of site health and safety and take pride in delivering quality work.\nCompetitive rates of pay based on experience and ability, with opportunities for professional development."
   },
   {
-   "jobId": "150612",
-   "title": "Customer Experience Representative",
-   "employer": "HSBC Bank",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150612",
-   "description": ""
-  },
-  {
    "jobId": "150611",
    "title": "Director - Digital Risk Officer",
    "employer": "JTC",
@@ -1834,18 +1582,6 @@
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150607",
    "description": "Oversee the effective management of a team/division, ensuring a professional and comprehensive administration service is provided to existing and prospective clients and in line with strategic objectives set by the Group Board.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3140?c=jtcgroup"
-  },
-  {
-   "jobId": "150601",
-   "title": "Sous Chef - Full time permanent",
-   "employer": "Dolan Hotels",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150601",
-   "description": ""
   },
   {
    "jobId": "150593",
