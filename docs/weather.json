@@ -1,45 +1,20 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T21:57:11.411690+00:00",
+ "lastUpdated": "2026-12-31T02:21:51.025151+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "7.9°C",
-  "issued": "21:00",
-  "date": "30 December 2026"
+  "temp": "7°C",
+  "issued": "00:05",
+  "date": "31 December 2026"
  },
  "days": [
   {
-   "summary": "Rain, clearing to perhaps bright or sunny periods, showers developing later.",
-   "morningDescripiton": "Rain, clearing to perhaps bright or sunny periods, showers developing later.",
-   "afternoonDescripiton": "Sunny spells and scattered showers, perhaps heavy with hail.",
-   "nightDescripiton": "Clear spells and blustery showers, heavy at times with hail likely and a risk of thunder.",
-   "rainProbMorning": "90",
-   "rainProbAfternoon": "80",
-   "rainProbEvening": "100",
-   "windDescription": "West moderate F4 to fresh F5, perhaps occasionally strong F6 later.",
-   "windDirection": "W",
-   "windSpeedMPH": "28",
-   "windSpeed": "F6",
-   "dayToolTip": "Fair periods and showers",
-   "iconMorningToolTip": "Cloudy with showers",
-   "iconAfternoonToolTip": "Sunshine and showers",
-   "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Tonight",
-   "maxTemp": "9°C",
-   "minTemp": "5°C",
-   "uvIndex": "1",
-   "sunRise": "08:03",
-   "sunSet": "16:19",
-   "frost": "",
-   "visibility": ""
-  },
-  {
-   "summary": "Bright or sunny spells and occasional squally showers, likely heavy with hail and risk of thunder.",
-   "morningDescripiton": "Bright or sunny spells and occasional squally showers, likely heavy with hail and risk of thunder.",
-   "afternoonDescripiton": "Sunny spells and occasional squally showers, likely heavy with hail and risk of thunder.",
-   "nightDescripiton": "Rather cloudy with showers, perhaps heavy with hail. Rain spreading eastwards after midnight, likely heavy by dawn.",
-   "rainProbMorning": "90",
+   "summary": "Bright or sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
+   "morningDescripiton": "Bright or sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
+   "afternoonDescripiton": "Sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
+   "nightDescripiton": "Rather cloudy with showers, perhaps heavy with hail. Rain from midnight, becoming heavy by dawn.",
+   "rainProbMorning": "100",
    "rainProbAfternoon": "90",
    "rainProbEvening": "100",
    "windDescription": "West to northwest fresh F5, occasionally strong F6 with gusts to 45mph.",
@@ -50,7 +25,7 @@
    "iconMorningToolTip": "Sunshine and showers",
    "iconAfternoonToolTip": "Sunshine and showers",
    "iconEveningToolTip": "Cloudy with showers",
-   "dayName": "Thu 31 Dec",
+   "dayName": "Today",
    "maxTemp": "9°C",
    "minTemp": "7°C",
    "uvIndex": "1",
@@ -60,14 +35,14 @@
    "visibility": ""
   },
   {
-   "summary": "Sunshine and heavy shower",
+   "summary": "Cloudy with heavy rain, soon clearing to squally showers.",
    "morningDescripiton": "Cloudy with heavy rain, soon clearing to squally showers.",
    "afternoonDescripiton": "Mainly cloudy with squally showers, some bright or sunny spells developing.",
-   "nightDescripiton": "Clear spells, but the chance of showers.",
+   "nightDescripiton": "Clear spells and the chance of showers.",
    "rainProbMorning": "95",
    "rainProbAfternoon": "85",
-   "rainProbEvening": "45",
-   "windDescription": "",
+   "rainProbEvening": "40",
+   "windDescription": "Southwest strong F7, veering west strong F7 to gale F8 with gusts of 65mph.",
    "windDirection": "W",
    "windSpeedMPH": "43",
    "windSpeed": "F8",
@@ -86,23 +61,23 @@
   },
   {
    "summary": "Sunny periods",
-   "morningDescripiton": "Sunny intervals and the chance of showers.",
-   "afternoonDescripiton": "Long sunny periods and the slight chance of a shower.",
-   "nightDescripiton": "Clear spells.",
-   "rainProbMorning": "40",
-   "rainProbAfternoon": "30",
-   "rainProbEvening": "15",
+   "morningDescripiton": "Sunny intervals and showers likely at first.",
+   "afternoonDescripiton": "Long sunny periods and chance of showers around dusk.",
+   "nightDescripiton": "Clear spells and showers likely.",
+   "rainProbMorning": "60",
+   "rainProbAfternoon": "40",
+   "rainProbEvening": "70",
    "windDescription": "",
    "windDirection": "NW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
    "dayToolTip": "Sunny periods",
-   "iconMorningToolTip": "Sunny periods",
+   "iconMorningToolTip": "Sunshine and showers",
    "iconAfternoonToolTip": "Sunny periods",
-   "iconEveningToolTip": "Fair",
+   "iconEveningToolTip": "Fair periods and showers",
    "dayName": "Sat 2 Jan",
-   "maxTemp": "9°C",
-   "minTemp": "6°C",
+   "maxTemp": "8°C",
+   "minTemp": "4°C",
    "uvIndex": "1",
    "sunRise": "08:03",
    "sunSet": "16:22",
@@ -110,21 +85,21 @@
    "visibility": ""
   },
   {
-   "summary": "Sunny periods",
-   "morningDescripiton": "Long sunny periods and the slight chance of a shower.",
-   "afternoonDescripiton": "Long sunny periods and the slight chance of a shower.",
-   "nightDescripiton": "Clear at first, cloudy from around midnight, with rain likely by dawn.",
-   "rainProbMorning": "20",
+   "summary": "Mainly sunny",
+   "morningDescripiton": "Long sunny periods and the chance of a shower.",
+   "afternoonDescripiton": "Mainly sunny.",
+   "nightDescripiton": "Clear at first, cloudy from around midnight, with rain possible towards dawn.",
+   "rainProbMorning": "25",
    "rainProbAfternoon": "15",
-   "rainProbEvening": "60",
+   "rainProbEvening": "40",
    "windDescription": "",
    "windDirection": "NW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
-   "dayToolTip": "Sunny periods",
+   "dayToolTip": "Mainly sunny",
    "iconMorningToolTip": "Sunny periods",
    "iconAfternoonToolTip": "Sunny periods",
-   "iconEveningToolTip": "Fair periods and showers",
+   "iconEveningToolTip": "Fair",
    "dayName": "Sun 3 Jan",
    "maxTemp": "8°C",
    "minTemp": "4°C",
@@ -135,21 +110,21 @@
    "visibility": ""
   },
   {
-   "summary": "Rain at times",
-   "morningDescripiton": "Cloudy with occasional rain.",
-   "afternoonDescripiton": "Cloudy with occasional rain.",
-   "nightDescripiton": "Some clear intervals, otherwise cloudy with showers becoming more frequent and heavy.",
-   "rainProbMorning": "60",
-   "rainProbAfternoon": "70",
-   "rainProbEvening": "70",
+   "summary": "Cloudy",
+   "morningDescripiton": "Cloudy with the chance of rain at first.",
+   "afternoonDescripiton": "Cloudy.",
+   "nightDescripiton": "Cloudy with rain possible at first.",
+   "rainProbMorning": "25",
+   "rainProbAfternoon": "15",
+   "rainProbEvening": "45",
    "windDescription": "",
    "windDirection": "SSW",
    "windSpeedMPH": "28",
    "windSpeed": "F6",
-   "dayToolTip": "Rain at times",
-   "iconMorningToolTip": "Cloudy with showers",
-   "iconAfternoonToolTip": "Cloudy with showers",
-   "iconEveningToolTip": "Fair periods and showers",
+   "dayToolTip": "Cloudy",
+   "iconMorningToolTip": "Cloudy",
+   "iconAfternoonToolTip": "Cloudy",
+   "iconEveningToolTip": "Cloudy",
    "dayName": "Mon 4 Jan",
    "maxTemp": "11°C",
    "minTemp": "8°C",
@@ -158,35 +133,34 @@
    "sunSet": "16:24",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Sunny periods",
+   "morningDescripiton": "Sunny spells with showers possible.",
+   "afternoonDescripiton": "Sunny spells and a chance of showers.",
+   "nightDescripiton": "Clear spells, becoming cloudy.",
+   "rainProbMorning": "40",
+   "rainProbAfternoon": "20",
+   "rainProbEvening": "15",
+   "windDescription": "",
+   "windDirection": "NW",
+   "windSpeedMPH": "22",
+   "windSpeed": "F5",
+   "dayToolTip": "Sunny periods",
+   "iconMorningToolTip": "Sunny periods",
+   "iconAfternoonToolTip": "Sunny periods",
+   "iconEveningToolTip": "Fair",
+   "dayName": "Tue 5 Jan",
+   "maxTemp": "12°C",
+   "minTemp": "8°C",
+   "uvIndex": "1",
+   "sunRise": "08:03",
+   "sunSet": "16:25",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-30",
-   "label": "Wednesday 30 December",
-   "tides": [
-    {
-     "time": "05:12",
-     "height": 2.6,
-     "type": "LW"
-    },
-    {
-     "time": "10:49",
-     "height": 9.7,
-     "type": "HW"
-    },
-    {
-     "time": "17:41",
-     "height": 2.7,
-     "type": "LW"
-    },
-    {
-     "time": "23:21",
-     "height": 9.1,
-     "type": "HW"
-    }
-   ]
-  },
   {
    "date": "2026-12-31",
    "label": "Thursday 31 December",
@@ -285,9 +259,47 @@
      "type": "LW"
     }
    ]
+  },
+  {
+   "date": "2027-01-04",
+   "label": "Monday 04 January",
+   "tides": [
+    {
+     "time": "03:40",
+     "height": 8.6,
+     "type": "HW"
+    },
+    {
+     "time": "10:17",
+     "height": 3.7,
+     "type": "LW"
+    },
+    {
+     "time": "16:08",
+     "height": 8.5,
+     "type": "HW"
+    },
+    {
+     "time": "22:45",
+     "height": 3.6,
+     "type": "LW"
+    }
+   ]
   }
  ],
  "warnings": [
+  {
+   "type": "ThunderWarning",
+   "colour": "Yellow",
+   "issued": "Issued at 12:22 a.m. Thursday 31 December 2026.",
+   "message": "",
+   "impacts": [
+    "Possible localised flooding of roads and/or property.",
+    "Possible damage to infrastructure from lightning.",
+    "Standing water affecting low-lying land or roads.",
+    "Possible localised damage with any hail."
+   ]
+  },
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Orange",
