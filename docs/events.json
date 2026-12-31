@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T20:19:58.492879+00:00",
+ "lastUpdated": "2026-12-31T13:18:16.073787+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 96,
+ "totalCount": 89,
  "events": [
   {
    "id": "76390",
@@ -11794,47 +11794,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/jersey-bulls-fc-home-games/"
   },
   {
-   "id": "79809",
-   "slug": "festive-family-fun-day",
-   "title": "Festive Family Fun Day",
-   "summary": "Looking for something fun to do with the children over the Christmas holidays? Ocean Culture Life is hosting a Festive Family Fun Day at The Watersplash on Tuesday 30 December, bringing families together for an afternoon of creativity and ocean-inspired activities.",
-   "categories": [
-    "Arts & cultural",
-    "Family friendly",
-    "Outdoor"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-30",
-     "start": "12:30",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "venue": "Watersplash Beach Bar & Diner",
-   "address": "La Grande Route Des Mielles, JE3 7FN",
-   "parish": "St Peter",
-   "lat": 49.2101786,
-   "lng": -2.2241021,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.eventbrite.co.uk/e/festive-family-fun-day-tickets-2005135921518",
-   "organiser": "Ocean Culture Life",
-   "phone": "",
-   "bus": [
-    "22",
-    "X22"
-   ],
-   "facilities": [
-    "Indoor",
-    "Outdoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796809632/Listings/150169150170_ocl.png",
-   "url": "https://www.jersey.com/things-to-do/events/listings/festive-family-fun-day/"
-  },
-  {
    "id": "65854",
    "slug": "live-music-at-the-sundown",
    "title": "Live Music at The Sundown",
@@ -11918,130 +11877,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-at-salt/"
   },
   {
-   "id": "79834",
-   "slug": "new-years-eve-gala-dinner-party",
-   "title": "New Years Eve Gala Dinner Party",
-   "summary": "Welcome the New Year in spectacular style with Dinner and Dancing at the Dockyard Restaurant in Havre Des Pas, hosted by Elvis Tribute Artist.",
-   "categories": [
-    "Food & drink",
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "18:00",
-     "end": "01:00"
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "Dockyard Restaurant",
-   "address": "Marina Metro Hotel, JE2 4UL",
-   "parish": "St Helier",
-   "lat": 49.1766241,
-   "lng": -2.1036289,
-   "priceFrom": 61.0,
-   "priceTo": 110.0,
-   "booking": true,
-   "website": "https://marinametrojersey",
-   "organiser": "Marina Metro Hotel x Dockyard Restaurant",
-   "phone": "+44 (0) 07700720100",
-   "bus": [
-    "1"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796979956/Listings/Marina%20Metro%20Hotel/150272150266_party.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-gala-dinner-party/"
-  },
-  {
-   "id": "79432",
-   "slug": "new-years-eve-gala-dinner-2",
-   "title": "New Year's Eve Gala",
-   "summary": "Ring in 2027 with an unforgettable New Year's Eve celebration at the Savoy Boutique Hotel & Restaurant. Expect an evening of glamour, indulgence and live entertainment, with everything you need to welcome the New Year in style.",
-   "categories": [
-    "Family friendly",
-    "Food & drink",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "19:00",
-     "end": "02:00"
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "The Savoy Jersey",
-   "address": "37 Rouge Bouillon, JE2 3ZA",
-   "parish": "St Helier",
-   "lat": 49.1917249,
-   "lng": -2.1097812,
-   "priceFrom": 125.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.facebook.com/events/1752716776031705",
-   "organiser": "The Savoy Jersey",
-   "phone": "+44 (0) 1534 727521",
-   "bus": [
-    "5",
-    "19"
-   ],
-   "facilities": [
-    "Indoor",
-    "Outdoor",
-    "Family friendly",
-    "Catering",
-    "Wheelchair access",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793883987/Listings/The%20Savoy%20Jersey/148332148336_savoy.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-gala-dinner-2/"
-  },
-  {
-   "id": "79228",
-   "slug": "new-years-eve-gala-dinner",
-   "title": "New Year's Eve Gala Dinner",
-   "summary": "See in the new year Pomme d'Or style with our exclusive New Year’s Eve dinner celebration in our fabulous Golden Apple Suite, featuring a specially-curated menu, live entertainment and DJ. Make sure you dress to impress - this year's theme is Glitz and Glam!",
-   "categories": [
-    "Food & drink",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "19:00",
-     "end": "01:00"
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "Pomme d'Or Hotel",
-   "address": "Liberation Square, JE1 3UF",
-   "parish": "St Helier",
-   "lat": 49.1829189,
-   "lng": -2.1086419,
-   "priceFrom": 128.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.seymourhotels.com/pomme-dor-hotel/events/christmas-new-year/new-years-eve/",
-   "organiser": "",
-   "phone": "+44 (0) 1534751372",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Couples",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1792078693/Listings/Seymour%20Hotels%20Of%20Jersey/147103147109_37703815_pomme-external-dusk-2.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-gala-dinner/"
-  },
-  {
    "id": "78838",
    "slug": "new-years-eve-masquerade-ball",
    "title": "New Year's Eve Masquerade Ball",
@@ -12078,95 +11913,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788437704/Listings/The%20Royal%20Yacht%20Hotel%20Spa/144518144519_the-royal-yacht-featured-listing-page.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-masquerade-ball/"
-  },
-  {
-   "id": "78603",
-   "slug": "new-years-eve-at-bohemia",
-   "title": "New Year's Eve at Bohemia",
-   "summary": "Make your final night of 2026 one to remember at Bohemia. Join us for one unforgettable New Year’s Eve celebration, with three ways to experience the night - from an exceptional Michelin-starred tasting menu to late-night drinks and dancing.",
-   "categories": [
-    "Family friendly",
-    "Food & drink",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "19:00",
-     "end": "02:00"
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "Bohemia Restaurant x The Club Hotel & Spa",
-   "address": "Green Street, JE2 4UH",
-   "parish": "St Helier",
-   "lat": 49.1814416,
-   "lng": -2.1025986,
-   "priceFrom": 39.0,
-   "priceTo": 189.0,
-   "booking": true,
-   "website": "https://www.bohemiajersey.com/",
-   "organiser": "Bohemia Bar & Restaurant",
-   "phone": "+44 (0) 1534 876500",
-   "bus": [
-    "1",
-    "2",
-    "2A",
-    "3",
-    "13",
-    "23",
-    "23A",
-    "33"
-   ],
-   "facilities": [
-    "Indoor",
-    "Family friendly",
-    "Couples",
-    "Catering",
-    "Wheelchair access",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788951249/Listings/The%20Club%20Hotel%20Spa/143004142986_new-years-eve.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-at-bohemia/"
-  },
-  {
-   "id": "79222",
-   "slug": "new-years-eve-at-the-sundown",
-   "title": "New Year's Eve at The Sundown",
-   "summary": "We have an incredible night lined up for New Year's Eve this year. Take This will provide an evening full of entertainment through to 2am!",
-   "categories": [
-    "Food & drink",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "19:00",
-     "end": "02:00"
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "The Sundown",
-   "address": "4 Wharf Street, JE2 3NR",
-   "parish": "St Helier",
-   "lat": 49.1832156,
-   "lng": -2.1080921,
-   "priceFrom": 20.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.islandtickethut.com/event/new-years-eve-at-the-sundown/",
-   "organiser": "",
-   "phone": "+44 (0) 1534 875788",
-   "bus": [],
-   "facilities": [
-    "Indoor"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1792060185/Listings/The%20Sundown/147093147094_115241115279_476673501_122135139146569463_1682249836153688733_n.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-at-the-sundown/"
   },
   {
    "id": "78357",
@@ -14026,51 +13772,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1785415591/Listings/141767142305_story.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/wace-the-norman-conquests/"
-  },
-  {
-   "id": "79794",
-   "slug": "turkey-buster-walk",
-   "title": "Turkey Buster Walk",
-   "summary": "Kick off 2026 with a breath of fresh air! The National Trust for Jersey's annual Turkey Buster Walk is back on New Year’s Day – the perfect way to burn off those festive treats and enjoy Jersey’s stunning coastline.",
-   "categories": [
-    "Family friendly",
-    "Health & wellbeing",
-    "Seasonal",
-    "Outdoor"
-   ],
-   "dates": [
-    {
-     "date": "2027-01-01",
-     "start": "11:00",
-     "end": "13:00"
-    }
-   ],
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "venue": "St John's Parish Hall",
-   "address": "La Rue de la Mare Ballam",
-   "parish": "St John",
-   "lat": 49.2453918,
-   "lng": -2.138542,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.nationaltrust.je",
-   "organiser": "National Trust for Jersey",
-   "phone": "+44 (0) 1534 483193",
-   "bus": [
-    "5",
-    "7"
-   ],
-   "facilities": [
-    "Outdoor",
-    "Family friendly",
-    "Couples",
-    "Pet friendly",
-    "Parking"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796637247/Listings/National%20Trust%20For%20Jersey/148631150031_25-09-07_0042_visit-jersey-trail-run-scott-welsh_xt501766.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/turkey-buster-walk/"
   },
   {
    "id": "79836",
