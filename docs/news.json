@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T09:23:19.746646+00:00",
+ "lastUpdated": "2026-12-31T17:53:15.520041+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -12,15 +12,15 @@
   },
   {
    "source": "Bailiwick Express",
-   "count": 19
+   "count": 20
   },
   {
    "source": "Channel 103",
-   "count": 43
+   "count": 40
   },
   {
    "source": "Government of Jersey",
-   "count": 13
+   "count": 14
   },
   {
    "source": "Jersey Water",
@@ -72,6 +72,139 @@
   }
  ],
  "items": [
+  {
+   "title": "Red wind warning as islands prepare for Storm Eric",
+   "summary": "Winds are forecast to reach storm force 10 on Friday, with islanders urged to be prepared.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0eelxxjr2zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T16:34:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f2/live/02547080-051f-11f2-8926-5b8e201ee494.png"
+  },
+  {
+   "title": "New air ambulance provider set to take over after legal challenge fails",
+   "summary": "A NEW operator looks set to take over Jersey’s air ambulance service in the new year after a legal challenge against the awarding of the Channel Islands contract was dismissed on Christmas Eve. Gama Aviation, which has provided emergency air ambulance services in both Jersey and ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/new-air-ambulance-provider-set-to-take-over-after-legal-challenge-fails/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T16:10:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-10.08.42.png?fit=1024%2C921&ssl=1"
+  },
+  {
+   "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+   "summary": "Jersey Bulls sign veteran striker Brett Pitman on a short-term basis.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T16:07:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5c7/live/725842f0-0531-11f2-99bc-6bc8f8b395ce.jpg"
+  },
+  {
+   "title": "Brett Pitman joins Jersey Bulls",
+   "summary": "Jersey-born striker Brett Pitman has joined Jersey Bulls on a short-term basis.",
+   "link": "https://www.channel103.com/news/jersey/brett-pitman-joins-jersey-bulls/",
+   "source": "Channel 103",
+   "published": "2026-12-31T16:04:07+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b367c52ca897631d39.jpg"
+  },
+  {
+   "title": "Reservoirs to close ahead of Storm Eric",
+   "summary": "With strong winds forecast for tomorrow (New Year’s Day), we will be temporarily closing Queen’s Valley and Val de la Mare Reservoirs from 4pm today (Wednesday 31 December). The safety of our visitors is our priority, and both reservoirs will remain closed while we monitor weathe",
+   "link": "https://www.jerseywater.je/reservoirs-to-close-ahead-of-storm-eric/",
+   "source": "Jersey Water",
+   "published": "2026-12-31T15:26:05+00:00",
+   "image": "",
+   "local": true
+  },
+  {
+   "title": "Man runs half marathon every day in December",
+   "summary": "Brenton Lee - also known as Bomber - has run more than 400 miles for Jersey Heart Support Group.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gg7r1e3xro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T14:59:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ff/live/ce5715a0-0521-11f2-8926-5b8e201ee494.jpg"
+  },
+  {
+   "title": "Storm Eric: Stay at home advice issued",
+   "summary": "Islanders are being strongly advised to stay at home between 9am and 3pm on New Years Day because of Storm Eric.",
+   "link": "https://www.channel103.com/news/jersey/storm-eric-stay-at-home-advice-issued/",
+   "source": "Channel 103",
+   "published": "2026-12-31T14:14:37+00:00",
+   "image": "https://mmo.aiircdn.com/277/5e2aa98a111ab.jpg"
+  },
+  {
+   "title": "Jersey’s medicinal cannabis exports surge by more than 50%",
+   "summary": "MORE than six tonnes of cannabis were exported from Jersey in the first six months of this year – twice the amount shipped overseas during the entirety of 2024 – as the Island’s medicinal cannabis industry continues to expand. Figures released by the Health Department in response",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/jerseys-medicinal-cannabis-exports-surge-by-more-than-50/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T14:04:56+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38406240-scaled.jpg?fit=1024%2C689&ssl=1"
+  },
+  {
+   "title": "St Helier Constable: Victoria Marine Lake ‘deserves a properly considered future’",
+   "summary": "RESTORING the Victoria Marine Lake could provide Islanders with “valuable opportunities for swimming, recreation and wellbeing”, the St Helier Constable has said as ministers decide what to do with the 129-year-old structure. Inna Gardiner also told the JEP that she would continu",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/marine-lake-a-much-loved-facility-says-st-helier-constable/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T12:49:24+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5830173-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Potential severe weather forecast for New Years Day",
+   "summary": "The Government of Jersey is advising Islanders to be prepared for potentially severe weather on…",
+   "link": "https://stpeter.je/potential-severe-weather-forecast-for-new-years-day/",
+   "source": "Parishes",
+   "published": "2026-12-31T12:05:55+00:00",
+   "image": "",
+   "parish": "St Peter",
+   "local": true
+  },
+  {
+   "title": "Storm Eric- Potential severe weather forecast for New Year’s Day",
+   "summary": "The Government of Jersey is advising Islanders to be prepared for potentially severe weather on…",
+   "link": "https://stbrelade.je/storm-eric-potential-severe-weather-forecast-for-new-years-day/",
+   "source": "Parishes",
+   "published": "2026-12-31T11:55:09+00:00",
+   "image": "https://stbrelade.je/wp-content/uploads/sites/3/2026/12/Storm-Eric.png",
+   "parish": "St Brelade",
+   "local": true
+  },
+  {
+   "title": "Fire service issues safety warning ahead of New Year’s Eve celebrations",
+   "summary": "ISLANDERS planning to welcome in the new year with fireworks are being urged to take precautions to ensure their celebrations do not end in injury. Jersey Fire and Rescue has issued safety advice ahead of tonight, reminding Islanders to buy fireworks from reputable sellers and ch",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/fire-service-issues-safety-warning-ahead-of-new-years-eve-celebrations/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T11:49:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/06/2JKWYAKGTFGBHJBI5KT6SP7S5Q-scaled.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+   "title": "Island director to bring Bigfoot to Jersey stage",
+   "summary": "A JERSEY director who credits community theatre with transforming him from a shy teenager into an aspiring theatre-maker is working to launch his own company – and is set to bring a one-man show about Bigfoot to the Island next month. Charlie Flynn, who recently directed Jersey A",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/island-director-to-bring-bigfoot-to-jersey-stage/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T11:25:00+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Sp27-Web-Bluff-Creek.jpg?fit=1024%2C640&ssl=1"
+  },
+  {
+   "title": "60 year old in hospital on Christmas Eve after collision with bike",
+   "summary": "Jersey Police are seeking witnesses to a collision between a pedestrian and a motor or push bike on Christmas Eve.",
+   "link": "https://www.channel103.com/news/jersey/60-year-old-in-hospital-on-christmas-eve-after-collision-with-bike/",
+   "source": "Channel 103",
+   "published": "2026-12-31T09:54:14+00:00",
+   "image": "https://mmo.aiircdn.com/277/6b36262dcd8c3af512d.jpg"
+  },
+  {
+   "title": "Standard care home living costs to rise by more than £1,000 a year",
+   "summary": "THE standard contribution towards living costs for care home residents in Jersey is set to rise by more than £1,000 a year under changes to the Island’s Long-Term Care scheme which come into effect tomorrow. The standard weekly contribution towards board and lodgings will increas",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/standard-care-home-living-costs-to-rise-by-more-than-1000-a-year/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T09:27:54+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/04/Img35624978.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Police appeal for information after man hit by bike or motorbike on Christmas Eve",
+   "summary": "A MAN in his 60s was taken to hospital on Christmas Eve after being hit by a bike or motorbike. States police are appealing for information about the incident, which took place at around 4.35pm on Thursday 24 December at the junction of Windsor Road and Garden Lane in St Helier. ",
+   "link": "https://jerseyeveningpost.com/news/2026/12/31/police-appeal-for-information-after-man-hit-by-bike-or-motorbike-on-christmas-eve/",
+   "source": "Jersey Evening Post",
+   "published": "2026-12-31T09:22:59+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/sojp-2.jpg?fit=1024%2C683&ssl=1"
+  },
   {
    "title": "Islanders recognised in New Year Honours",
    "summary": "A FORMER Chief Minister, a long-serving honorary police officer, a musician and a leading figure in Jersey’s fight against Asian hornets have been recognised in the New Year Honours List. Senator Ian Gorst has been made a CBE for political and public service to Jersey, having spe",
@@ -129,6 +262,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg"
   },
   {
+   "title": "Storm Eric update",
+   "summary": "Islanders are being strongly advised to stay at home unless it is absolutely necessary to go out between 9am and 3pm tomorrow, Friday 1 January, when Storm Eric is expected to bring its strongest winds to Jersey",
+   "link": "https://www.gov.je/News/2026/Pages/UpdateStormEric.aspx",
+   "source": "Government of Jersey",
+   "published": "2026-12-31T00:00:00+00:00",
+   "image": ""
+  },
+  {
    "title": "Four Jersey residents in New Year Honours list",
    "summary": "Islanders have been recognised for their services to politics and music, among other contributions.",
    "link": "https://www.bbc.co.uk/news/articles/cmx22052njjdo?at_medium=RSS&at_campaign=rss",
@@ -137,28 +278,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa04/live/d0a5c5d0-044b-11f2-843a-090f7c71d401.jpg"
   },
   {
-   "title": "Man awarded £21,000 after bosses forced him out over intimate photograph",
-   "summary": "A MAN whose partner shared an intimate photograph of him with colleagues without his consent has been awarded more than £21,000 after his bosses pressured him into resigning – without even telling him what the image was. An employment tribunal heard how a director of the Jersey f",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/man-awarded-21000-after-bosses-forced-him-out-over-intimate-photograph/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T16:56:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2618113187-scaled.jpg?fit=1024%2C576&ssl=1"
-  },
-  {
    "title": "'Severe weather' possible as Storm Eric approaches",
    "summary": "Strong winds could reach up to 80mph, with disruption to travel expected.",
    "link": "https://www.bbc.co.uk/news/articles/cq700z326g21o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-30T15:57:40+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaf8/live/7169c880-0466-11f2-bf77-69cfcc2b6d8b.jpg"
-  },
-  {
-   "title": "St Helier to celebrate French friendship with ‘Galette des Rois’ event",
-   "summary": "ISLANDERS with an interest in French culture, language or simply building friendships across the Channel are invited to enjoy treats and traditions from the continent as part of St Helier’s twinning celebrations. The St Helier Parish Avranches Twinning Committee will be marking t",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/st-helier-to-celebrate-french-friendship-with-galette-des-rois-event/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T15:54:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/2f406c89-82f9-4da5-b08d-4fad5edf78aa.png?fit=1024%2C574&ssl=1"
   },
   {
    "title": "♻️♻️REMINDER OF CHANGES TO YOUR 2027 REFUSE & RECYCLING SERVICES♻️♻️",
@@ -185,46 +310,6 @@
    "source": "BBC News",
    "published": "2026-12-30T15:18:40+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2655/live/8dada0f0-045e-11f2-b858-7d969661e661.jpg"
-  },
-  {
-   "title": "Channel Islands faith radio show to continue after public support",
-   "summary": "A DEDICATED Channel Islands faith show has been saved from being axed as part of widespread BBC cuts. BBC Jersey have confirmed that it will continue broadcasting its Time for Faith show on Sunday mornings following backlash at plans to replace it with a mainland broadcast as a p",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/channel-islands-faith-radio-show-to-continue-after-public-support/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T14:59:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/doj-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Collection drive for Christmas chocolate tubs",
-   "summary": "A SOCIAL enterprise is calling for Islanders to support their Plastic Recycling Shop by donating empty and clean Christmas chocolate tubs following this year’s festive period. With Islanders likely having indulged in festive treats – whether that be Quality Streets or Celebration",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/collection-drive-for-christmas-chocolate-tubs/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T14:29:18+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/IMG_8988-2-scaled.jpg?fit=1024%2C576&ssl=1"
-  },
-  {
-   "title": "Deadline looms for 2027 dog licence applications",
-   "summary": "DOG owners in Jersey have been reminded that they must obtain a 2027 licence for their pet by the end of January. The Island’s Dogs Law, which dates from 1961, requires that all dogs must be licensed by the parish in which they reside. The only exemptions are for for puppies aged",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/deadline-looms-for-2027-dog-licence-applications/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T12:42:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5258104.jpg?fit=1024%2C436&ssl=1"
-  },
-  {
-   "title": "Anniversary prompts ‘final appeal’ for information about unsolved murder",
-   "summary": "EXACTLY 60 years after a brutal murder that remains unsolved to this day, a “final appeal” has been issued to Islanders who may still have crucial information. Tuula Höök, a 20-year-old Finnish woman who spent two spells working in Jersey in the mid-1960s, was killed on the eveni",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/anniversary-prompts-final-appeal-for-information-about-unsolved-murder/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T11:30:08+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Beach-Road-reconstruction-7.30-7.40pm-2.png?fit=1024%2C761&ssl=1"
-  },
-  {
-   "title": "Vandalism leaves St Helier mobility buggy service out of action",
-   "summary": "ISLANDERS with limited mobility may face restrictions and delays navigating St Helier, after alleged vandalism of a free accessibility service. The Town Buggy is a free service operated by Jersey Community Transport to help people with mobility challenges commute around central t",
-   "link": "https://jerseyeveningpost.com/news/2026/12/30/vandalism-leaves-st-helier-mobility-buggy-service-out-of-action/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-30T11:14:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/f7a5ecf8-304c-4596-9062-84b4c0f77cea.jpeg?fit=1024%2C682&ssl=1"
   },
   {
    "title": "Channel Islands prepare for stormy start to 2027",
@@ -259,30 +344,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3367/live/bdcc5ac0-039a-11f2-961e-b970dd85c568.jpg"
   },
   {
-   "title": "Jersey Bulls miss chance to go top after home loss",
-   "summary": "Jersey Bulls miss the chance to go back to the top of Isthmian League South Central as they lose 2-1 at home to Cobham.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg3gd23r1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T21:31:35+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cab/live/f551c5f0-03ce-11f2-9789-d34d7df2383c.jpg"
-  },
-  {
-   "title": "CHARITY CHRISTMAS WISHES: The Royal British Legion Jersey",
-   "summary": "From celebrating milestones to overcoming challenges, Jersey’s charities have had another busy year supporting the island community. Each year, Express shines a spotlight on the local charitable sector through our Charity Christmas Wishes series. We asked charities to reflect on ",
-   "link": "https://www.bailiwickexpress.com/news/charity-christmas-wishes-the-royal-british-legion-jersey/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T15:16:46+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/charity-christmas-wishes-1700-x-1000-px-1.png"
-  },
-  {
-   "title": "Police renew appeal to occupants of four cars after man found on St Saviour’s Hill",
-   "summary": "Police investigating how a man sustained serious injuries on St Saviour’s Hill a week ago have released further details of four cars whose occupants are being sought as key witnesses. The 41-year-old was found in the road at around 3am on 22 December after emergency services were",
-   "link": "https://www.bailiwickexpress.com/news/police-renew-appeal-to-occupants-of-four-cars-after-man-found-on-st-saviours-hill/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T14:51:23+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-14.50.18.png"
-  },
-  {
    "title": "Changing room arrangements to be reviewed next year after backlash",
    "summary": "Changing room arrangements at Les Quennevais Sports Centre are to be reviewed in the new year following a backlash over the decision to restrict access to one of its facilities to women and children. The government has defended the move, insisting that alternative private changin",
    "link": "https://www.bailiwickexpress.com/news/changing-room-arrangements-to-be-reviewed-next-year-after-backlash/",
@@ -297,14 +358,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-29T11:55:10+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/f7a5ecf8-304c-4596-9062-84b4c0f77cea.jpeg"
-  },
-  {
-   "title": "Panto is vital to opera house's future, says chief",
-   "summary": "The venue's chief executive says such stage shows are vital to the theatre's long-term survival.",
-   "link": "https://www.bbc.co.uk/news/articles/c8zxx7wv7p9do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T11:46:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/191c/live/1f7296e0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "title": "Community group appeals for help to repair vandalised mobility buggy",
@@ -369,14 +422,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-29T06:48:00+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2022/11/Fireworks_Lib_Day_2021.jpg"
-  },
-  {
-   "title": "Cost of living increases debt concerns",
-   "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T06:28:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg"
   },
   {
    "title": "Lifeboat crew called out in 45-knot winds on Boxing Day",
@@ -449,6 +494,30 @@
    "source": "Bailiwick Express",
    "published": "2026-12-26T18:28:10+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/CHRISTMAS-WISHES-Shelter-Trust.png"
+  },
+  {
+   "title": "Jersey firefighters to tackle freezing 4,167m mountain climb for charity",
+   "summary": "Ten members of Jersey’s Fire and Rescue Service are preparing to take on a gruelling winter mountain challenge in Morocco, hoping to raise thousands for two charities close to the Island’s emergency services community. The team will attempt to climb Mount Toubkal, the highest mou",
+   "link": "https://www.bailiwickexpress.com/news/jersey-firefighters-to-tackle-freezing-4167m-mountain-climb-for-charity/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-25T11:47:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/PHOTO-2026-11-09-07-14-17.jpg"
+  },
+  {
+   "title": "ADVICE: “You do not have to cope alone”: Mental health support available over Christmas",
+   "summary": "Islanders struggling with loneliness, stress or their mental health over the festive period are being reminded that support is available – even on Christmas Day. The government has confirmed that its adult mental health crisis team will continue to operate around the clock throug",
+   "link": "https://www.bailiwickexpress.com/news/advice-you-do-not-have-to-cope-alone-mental-health-support-available-over-christmas/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-25T10:39:14+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/shutterstock_2225792409-scaled.jpg"
+  },
+  {
+   "title": "GALLERY: Jersey’s very own Secret Santa marks 20 years of Christmas kindness",
+   "summary": "For 20 years, a mystery Jersey businessman has been making Christmas wishes come true for children and young people at Mont à l’Abbé School – without ever revealing his identity. And this year, the anonymous benefactor went one step further by bringing a little piece of Lapland t",
+   "link": "https://www.bailiwickexpress.com/news/gallery-jerseys-very-own-secret-santa-marks-20-years-of-christmas-kindness/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-25T09:30:22+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/DSC_5390-scaled.jpg"
   },
   {
    "title": "A Christmas message from the Connétable of St Helier – Watch",
@@ -647,61 +716,6 @@
    "source": "Government of Jersey",
    "published": "2026-12-22T00:00:00+00:00",
    "image": ""
-  },
-  {
-   "title": "Town Hall opening hours over Christmas and New Year",
-   "summary": "Planning a visit to St Helier Town Hall over the festive period? St Helier Town…",
-   "link": "https://sthelier.je/town-hall-opening-hours-over-christmas-and-new-year/",
-   "source": "Parishes",
-   "published": "2026-12-21T17:07:08+00:00",
-   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Christmas-NY-Opening-Hours-1024x663.png",
-   "parish": "St Helier",
-   "local": true
-  },
-  {
-   "title": "St Lawrence water mains upgrade: Works update",
-   "summary": "Our work to upgrade the water mains network on La Grande Route de St Laurent, near Clos des Ormes, has paused for the Christmas period. The temporary traffic lights have been removed, and traffic can now flow as normal. Preparatory work will continue on La Verte Rue until Wednesd",
-   "link": "https://www.jerseywater.je/st-lawrence-water-mains-upgrade-works-update/",
-   "source": "Jersey Water",
-   "published": "2026-12-21T15:47:27+00:00",
-   "image": "",
-   "local": true
-  },
-  {
-   "title": "Christmas Cake Raffle Result",
-   "summary": "",
-   "link": "https://stclement.je/christmas-cake-raffle-result/",
-   "source": "Parishes",
-   "published": "2026-12-21T15:07:21+00:00",
-   "image": "",
-   "parish": "St Clement",
-   "local": true
-  },
-  {
-   "title": "New Alcohol Policy Framework proposes more flexible opening hours",
-   "summary": "Pubs, bars, and nightclubs in Jersey are set to be able to apply to extend or vary their opening hours.",
-   "link": "https://www.channel103.com/news/jersey/new-alcohol-policy-framework-proposes-more-flexible-opening-hours/",
-   "source": "Channel 103",
-   "published": "2026-12-21T14:43:43+00:00",
-   "image": "https://mmo.aiircdn.com/277/610d53d201bae.jpg"
-  },
-  {
-   "title": "Community choir thanks",
-   "summary": "St Mary’s Community Choir would like to thank all who contributed to the collection for…",
-   "link": "https://stmary.je/community-choir-thanks/",
-   "source": "Parishes",
-   "published": "2026-12-21T11:31:58+00:00",
-   "image": "",
-   "parish": "St Mary",
-   "local": true
-  },
-  {
-   "title": "Jersey Cricket secure World Cup qualifier and ODI status",
-   "summary": "Jersey Cricket have made history, progressing to the final stage of World Cup qualification and securing one-day international status for the first time.",
-   "link": "https://www.channel103.com/news/jersey/wait-for-confirmation-jersey-cricket-secure-odi-status/",
-   "source": "Channel 103",
-   "published": "2026-12-21T10:33:25+00:00",
-   "image": "https://mmo.aiircdn.com/277/6aab8e3de349a22b312.jpg"
   }
  ]
 }
