@@ -1,28 +1,124 @@
 {
  "success": true,
- "lastUpdated": "2026-12-30T20:48:42.133696+00:00",
+ "lastUpdated": "2026-12-31T13:13:26.887787+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 161,
+ "totalCount": 169,
  "categories": {
   "Agriculture & Fisheries": 6,
   "Apprentices & Trainees": 3,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 32,
+  "Banking, Finance Legal & Insurance": 33,
   "Building & Construction": 17,
   "Domestic & Security": 6,
   "Education & Childcare": 4,
-  "Engineering, Manufacturing & Motor Trades": 5,
+  "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
   "Health & Social Care": 32,
-  "Hospitality & Catering": 25,
+  "Hospitality & Catering": 27,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 6,
-  "Retail, Sales, Warehouse & Fulfilment": 10,
+  "Retail, Sales, Warehouse & Fulfilment": 13,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150835",
+   "title": "Bike Mechanic (Part-time)",
+   "employer": "Lakeys Bikes Limited",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": ",",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150835",
+   "description": "Lakeys Bike Hire is looking for a part-time bike mechanic to support our workshop team in St Helier.\nThe role includes:\n- Servicing and repairing bikes, including e-bikes\n- Checking and preparing hire bikes for customers\n- Building bikes and helping with fleet maintenance\n- Picking up and dropping off bikes\nThis is a zero-hours contract. Hours and days are negotiable, and pay is negotiable depending on experience. A driving licence would be useful for pick-ups and drop-offs.\nPlease email your CV to hello@lakeys.co.uk if you're interested."
+  },
+  {
+   "jobId": "150834",
+   "title": "Bike Mechanic (Full-time)",
+   "employer": "Lakeys Bikes Limited",
+   "category": "Engineering, Manufacturing & Motor Trades",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150834",
+   "description": "Lakeys Bike Hire is looking for a full-time bike mechanic to join our team in St Helier. You'll look after our workshop and keep our hire fleet in great condition for our customers.\nThe role includes:\n- Servicing and repairing bikes, including e-bikes\n- Maintaining our hire fleet and checking and preparing bikes for customers\n- Picking up and dropping off bikes\n- Helping to keep the workshop organised, including workflow and stock.\nThis is a permanent position of 37.5 hours a week, and we'll agree the working days and hours with you.\nPay is negotiable depending on experience. A driving licence would be useful for pick-ups and drop-offs.\nPlease email your CV to hello@lakeys.co.uk if you're interested."
+  },
+  {
+   "jobId": "150826",
+   "title": "Chef de Partie",
+   "employer": "Quaystreet Restaurants Limited",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150826",
+   "description": "Join a passionate, fast-paced kitchen team with Quaystreet Restaurants Ltd, a leading hospitality group in Jersey. We are looking for a skilled and enthusiastic Chef de Partie who takes real pride in every plate they put out.\nKey Roles and Responsibilities:\nRun and manage your designated section efficiently during preparation and busy service periods.\nPrepare, cook, and present dishes accurately, consistently, and on time in line with kitchen recipes and specs.\nMonitor ingredient quality, stock levels, and proper FIFO (First In, First Out) rotation on your section to minimise waste.\nMaintain a spotless, organised workstation at all times, strictly following food safety, allergen, and HACCP procedures.\nTeamwork: Communicate clearly with the Head Chef, Sous Chef and the rest of FOH and BOH staff.\nWe offer a competitive pay, share of tips, and meals on shift."
+  },
+  {
+   "jobId": "150825",
+   "title": "Sous Chef",
+   "employer": "Quaystreet Restaurants Limited",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150825",
+   "description": "Are you a driven, hands-on Sous Chef ready to take the next step in your culinary career? We are looking for an ambitious Sous Chef to help lead the kitchen in one of our venues.\nThis is a chance to work with high-quality local produce, develop your leadership skills, and build a long-term career within a supportive, professional group that values work-life balance, consistency, and culinary creativity.\nKey Roles and Responsibilities:\nDeputise for the Head Chef, running smooth, high-standard services.\nOversee food preparation, cooking, and plating to ensure every dish meets our exact presentation and flavour specifications\nChampion high standards of kitchen hygiene, allergen management and HACCP.\nWe offer a competitive salary, tips, and staff meals on duty.\nPlease send your CV and a brief introduction to mohamed.farouk@quaystreet.je"
+  },
+  {
+   "jobId": "150824",
+   "title": "Sales Consultant, Kurt Geiger (25 hrs per week)",
+   "employer": "Voisins Department Store",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150824",
+   "description": "You will provide outstanding customer service in a fast-paced retail environment supporting customers by offering guidance, product knowledge and recommendations to help them make informed purchasing decisions. You will also help ensure the department is well presented, fully stocked and operating efficiently.\nDo you have?\n- Excellent communication and interpersonal skills\n- Strong customer service focus\n- Ability to work in a busy, fast-paced environment\n- Basic IT skills and confidence using till systems\n- A positive, reliable, and flexible approach to work\n- Good attention to detail.\nAre you?\n- Friendly, approachable and enthusiastic\n- Passionate about helping customers\n- Confident in learning new products\n- Able to multitask and prioritise effectively\n- A team player with a proactive attitude\n- Professional, dependable, and trustworthy."
+  },
+  {
+   "jobId": "150823",
+   "title": "Graphic Designer & Marketing Officer",
+   "employer": "Roberts Garages Ltd",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150823",
+   "description": "Are you creative, passionate about design and ready to bring fresh ideas to life?\nRoberts Group is looking for a talented, enthusiastic and organised Graphic Designer and Marketing Officer to join our team in Jersey. Both full-time and part-time applications will be considered.\nYou'll create engaging digital and print materials, manage social media content, support marketing campaigns, update websites and produce photography and video content across our retail stores, forecourts, Auto Centres and wider Group businesses.\nWe're looking for someone with:\n• Strong graphic design skills and Adobe Creative Cloud experience.\n• Social media and digital marketing knowledge.\n• Excellent organisational and communication skills.\n• Creativity, initiative and the ability to meet deadlines.\n• A full, valid driving licence.\nReady to get creative with us? Apply today!"
+  },
+  {
+   "jobId": "150822",
+   "title": "Site Supervisor",
+   "employer": "Roberts Garages Ltd",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150822",
+   "description": "We are currently recruiting for a Site Supervisor to join our team Roberts Garages West Forecourt!\nAs our site supervisor you will be responsible:\n- To provide prompt, courteous and efficient customer service\n- Deputise for the Site Manager or the Assistant Manager in their absence\n- To handle cash, cheques, credit cards and credit transactions accurately and responsibly\n- Carry out ad-hoc tasks at the request of the Site Manager\n- Continuously work with the Assistant Manager or Site Manager to determine products and services to be sold, ensuring adequate\n-Manage and constantly seek to increase the performance of the forecourt, ensuring a high level of service to customers at all times\n- levels of stock are maintained\nBenefits for joining us:\nCompetitive Pay\nHealth Cash Plan\nStaff Discount\nLife Insurance\nFuel Discount\nIn-store training and development"
+  },
+  {
+   "jobId": "150821",
+   "title": "Student Support Administrator",
+   "employer": "Institute of Law",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Part time",
+   "hours": "Part time",
+   "salary": "Negotiable",
+   "posted": "2026-12-31",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150821",
+   "description": "The Institute of Law is seeking an enthusiastic and customer service orientated Student Support Administrator to help facilitate the smooth running of its courses. The Institute is Jersey’s Law School offering undergraduate and professional programmes as well as CPD training to the island.\nThis is a part-time post focused mainly during afternoons/early evenings with a potential for flexibility about working patterns throughout the year. You will support students from first contact through to graduation and you will therefore need great customer service skills. You will be organised, adept at using Microsoft products and be comfortable taking the initiative to solve problems.\nPlease contact the Dean via martin.jones@iol.ac.je for a job description and more details. Application is via CV and covering letter by midnight on 10th January 2027."
+  },
   {
    "jobId": "150820",
    "title": "Group CFO",
@@ -765,7 +861,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150757",
-   "description": "Provide proactive frontline customer service in the retail area of the pharmacy\nRespond to queries and offer advice relating to the supply/availability and sale of over the counter medicines of a routine pharmaceutical and/or health nature and knowing when to refer a customer to the responsible Pharmacist.\nApply basic knowledge relevant to their role, with an awareness and understanding of a broad range of relevant work procedures and practices. Ensuring all duties to be carried out in accordance with the business' standard operating procedures.\nMaintaining up to date knowledge of medicines and minor ailments by reading product information and training resources.\nAssist with sale of over the counter medicines, handling cash/cards and account payments in an appropriate manner whilst also operating the till and cashing up each day.\nPlus other duties as needed.."
+   "description": ""
   },
   {
    "jobId": "150756",
@@ -777,7 +873,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150756",
-   "description": "We're looking for an enthusiastic Pharmacist to join our warm and friendly team in Jersey. We have a genuine, patient orientated approach to our care and we pride ourselves on striving for excellence in all that we do for our patients and community.\nDispensing of medicines, appliances and medical devices as per Code of Ethics.\nIn addition to dispensing drugs, treatments and providing advice, you need to ensure treatments are compatible, liaise with doctors and supervise pharmacy assistants and dispensers, as well as numerous other ad hoc tasks.\nProviding information and advice regarding drug interactions, side effects, dosage and proper medication storage.\nProviding specialised services to help patients manage conditions.\nAdvising patients and selling appropriate OTC medicines.\nAdvising and counselling in treatment of minor ailments\nOther duties as required..."
+   "description": ""
   },
   {
    "jobId": "150755",
@@ -789,7 +885,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150755",
-   "description": "Support the Pharmacist Manager and Pharmacist to ensure that the pharmacy operates according to all appropriate standards and regulations.\nNo two days are ever entirely the same, but your daily duties include:\nTo assist and coordinate daily dispensary operations, in conjunction with the Pharmacist Manager\nEffectively execute excellent customer service\nDispensing of medicines, appliances and other medical devices as per Code of Ethics.\nOrdering pharmaceutical supplies, medical supplies and drugs, maintaining stock and storing in a correct an appropriate manner.\nMaintaining records such as pharmacy files, patient medication records and registries of controlled drugs.\nMeet all legal compliance and maintain due diligence – General Pharmaceutical Council standards and health and safety.\nDemonstrate to The Society Aims and Value and the Management Charter and more..."
+   "description": ""
   },
   {
    "jobId": "150751",
@@ -813,7 +909,7 @@
    "salary": "£15.10 p/h",
    "posted": "2026-12-18",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150749",
-   "description": "Cleaning Operatives required for local Health Centre. Monday to Friday 6.00pm to 8.30pm"
+   "description": ""
   },
   {
    "jobId": "150748",
@@ -873,7 +969,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-17",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150744",
-   "description": "Experienced Multi skilled operative required to start in January 2027\nFineLine Construction is expanding, we are looking for experienced multiskilled operatives to join our growing team.\nMust have:\n- General knowledge and experience within the construction industry\n- Minimum of 5 years jersey residency\n- Must have own Transport\n- Must have own tools\n- Must be reliable, hardworking and able to within a team\nWhat we offer:\n- Great rates of pay\n- Paid annual holidays\n- Paid Public holidays\n- Company Uniform\n- Annual performance-based bonuses\n- Overtime opportunities\nTo apply please call Ross Belchamber on 07797 756666 or email rb@finelineconstruction.je"
+   "description": ""
   },
   {
    "jobId": "150743",
@@ -909,7 +1005,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-17",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150740",
-   "description": "Opportunity to deliver high-quality occupational health support to organisations and employees across the Channel Islands.\nThe role:\n• management referrals and complex case management;\n• health surveillance programmes;\n• safety-critical medicals and fitness-for-work assessments;\n• pre-employment and employment health checks;\n• workplace health promotion and wellbeing initiatives;\n• clear, practical advice to employers and employees;\n• have previous occupational health experience across our core services;\n• have sound clinical judgement; and\n• have strong report-writing.\nNurse applicants must hold current registration with the Nursing and Midwifery Council. Registration on Part 3 of the NMC Register as a Specialist Community Public Health Nurse in Occupational Health, or an appropriate postgraduate specialist qualification in occupational health, is"
+   "description": ""
   },
   {
    "jobId": "150739",
@@ -933,7 +1029,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-17",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150738",
-   "description": "An enthusiastic and dedicated support worker is required to join our team\nRole involves working in the community supporting individuals to pursue their interests enabling them to live fulfilling and meaningful lives\nA genuine desire to help other is essential\n25 hours per week\nUse of company cars\nFor an informal chat about the role please give us a call."
+   "description": ""
   },
   {
    "jobId": "150737",
@@ -1161,7 +1257,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-12",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150700",
-   "description": "The Fundraising and Philanthropy Lead is an important role helping to secure sustainable income to support the charity's work and long-term ambitions. The role will be responsible for developing positive relationships with existing and prospective donors, trusts and foundations, and corporate partners.\nWorking closely with the CEO and leadership team, the postholder will contribute to the development and implementation of the JSPCA fundraising strategy, identify new income opportunities, prepare compelling funding applications and ensure that supporters receive excellent stewardship and recognition. This is a practical, hands-on role requiring someone who can combine relationship development, income generation, excellent written communication and effective organisation."
+   "description": ""
   },
   {
    "jobId": "150698",
@@ -1185,7 +1281,7 @@
    "salary": "£32,500 p/a",
    "posted": "2026-12-11",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150693",
-   "description": "We have an exciting opportunity for a Concession Manager in our Charles Clinkard Department.\nWe want to hear from you if you have the abilities:\nTo lead, inspire and motivate the sales team in order to deliver outstanding customer service and maximize selling opportunities enabling the department to achieve and exceed sales targets.\nTo maximise sales and profit through the efficient and effective management of the Branch. Ensuring that the Branch is managed and maintained to a high standard in all areas. Take full responsibility for all areas of security within the Branch, ensuring that stock take results do not exceed the company percentage\nFull Details in the Job Description.\nManagement experience is essentials for this role.\nOnly applicants selected for interview will be contacted.\nTo Apply, please send your CV to Nathan.Chapman@ulsterstores.com"
+   "description": ""
   },
   {
    "jobId": "150692",
@@ -1269,7 +1365,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150681",
-   "description": "Delivery Drivers Wanted!\nJoin our Domino’s teams in St Helier and St Brelade. Full time and part time positions available.\nEnjoy working in a fast paced team, delivering great customer service and making sure our customers receive their pizzas hot, fresh and on time. Full training is provided.\nWe offer:\nUp to £15.50 per hour\nAn additional £1.25 per delivery\n50% staff discount, even when you’re not working\nFree pizza while on shift\nHoliday pay\nUniform provided\nRequirements:\nYou must have access to your own car, a valid driving licence and appropriate insurance. Company motorbikes are also available for delivery use if you hold the appropriate motorcycle licence.\nTo apply: Visit your nearest Domino’s in St Helier or St Brelade and ask for an application form, or email S28994@dominos.co.uk.\nCome and join the team!"
+   "description": ""
   },
   {
    "jobId": "150679",
@@ -1389,7 +1485,7 @@
    "salary": "£34,976 p/a",
    "posted": "2026-12-09",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150664",
-   "description": "Barchester Healthcare are looking for an experienced and dedicated Administrator to join our team and play a pivotal role within the home’s management team. Providing the General Manager with the support needed to ensure the efficient running of a high quality home, this varied position encompasses managing Customer Experience elements alongside, HR, Recruitment, Payroll, Finance and the supervision of junior members of the administration team.\nYou’ll need to be a self-sufficient and professional individual who is enthusiastic and promotes a positive image when communicating with others and talking about the home, creating a positive impression. Along with strong IT skills and excellent organisation, our Administrators will need to be comfortable in giving others direction."
+   "description": ""
   },
   {
    "jobId": "150663",
@@ -1473,7 +1569,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150650",
-   "description": "• Progressing towards or holding ICSA (or equivalent) qualification\n• Minimum of three years’ relevant experience\n• Strong communication skills, with the ability to provide clear direction on delivery and delegate effectively\n• Collaborative working style, building strong partnerships to achieve shared objectives\n• Proactive, responsive, and able to take initiative\n• Strong analytical skills, with the ability to assess complex information and resolve issues effectively\n• Sound judgement and confident decision-making skills."
+   "description": ""
   },
   {
    "jobId": "150649",
@@ -1485,7 +1581,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150649",
-   "description": "Bachelor’s degree in accounting, Finance, Economics or Business Administration.\nMinimum of 8+ years’ experience within fund accounting or fund administration in a financial services environment, including at least 2 years in a supervisory or managerial capacity.\nProven experience of end-to-end fund accounting processes, including preparation and review of NAVs, financial statements and investor reporting.\nStrong working knowledge of relevant accounting standards, including IFRS and/or UK GAAP, and an understanding of regulatory and compliance requirements applicable to investment funds.\nHands-on experience with fund accounting platforms and financial reporting systems.\nStrong client-facing and stakeholder management skills, with the ability to communicate clearly and professionally at all levels.\nExcellent organizational and time-management skills"
+   "description": ""
   },
   {
    "jobId": "150648",
@@ -1497,7 +1593,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150648",
-   "description": "Education: Bachelor’s or Master’s degree in Law, Business Administration, Finance, or a related field.\nExperience: 5+ years of experience in compliance, risk management, or legal fields, with at least 2 years in a managerial or leadership role.\nExperience in compliance roles within financial services, auditing, or consulting firms.\nSkills:\nStrong understanding of regulatory compliance requirements (local and international) and risk management processes.\nFamiliarity with industry regulations and laws (e.g., AML, KYC, GDPR, etc.).\nExcellent communication and interpersonal skills to liaise with stakeholders and report to senior management.\nStrong analytical skills, attention to detail, and the ability to identify and mitigate risks.\nAbility to create and implement policies, procedures, and training programs effectively.\nExperience with compliance management software"
+   "description": ""
   },
   {
    "jobId": "150647",
@@ -1509,7 +1605,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150647",
-   "description": "The Head of Development and Fundraising is a senior leadership position responsible for the strategic development, operational delivery and financial performance of Corporate Partnerships, Membership and Individual Giving, Legacies and Fundraising Events.\nReporting to the Director of Fundraising and Communications, the postholder will deliver ambitious income plans, diversify funding, develop high-value relationships and lead a multi-disciplinary team with a culture of collaboration, innovation and accountability.\nPlease see the full description and apply via our website: https://api.occupop.com/job/application/head-of-development-fundraising-ce070"
+   "description": ""
   },
   {
    "jobId": "150646",
@@ -1533,7 +1629,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150645",
-   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n+9?years of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+   "description": ""
   },
   {
    "jobId": "150644",
@@ -1557,7 +1653,7 @@
    "salary": "£18.38 p/h",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150643",
-   "description": "As a Senior Carer you will provide high quality, safe, appropriate care to residents. You will promote Barchester’s ‘Whole Home Approach’ to care delivery within our Care and Life Enrichment framework. In addition, you will focus on delivering good and outstanding care to residents and contributing to continuous improvement of services."
+   "description": ""
   },
   {
    "jobId": "150642",
@@ -1605,7 +1701,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150639",
-   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n5-7 year of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.?\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+   "description": ""
   },
   {
    "jobId": "150638",
@@ -1617,7 +1713,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150638",
-   "description": "Fully qualified accountant and member of a recognized professional body (e.g. ICAEW, ACCA, ICAS or?equivalent).?\n5-7?years of experience in accounting or finance roles.?Strong technical accounting knowledge, with hands-on experience applying IFRS and/or UK GAAP.?\nProven experience reviewing financial statements and managing end-to-end financial reporting engagements.?\nExperience working with financial services clients, including exposure to funds or investment-related structures.?\nAdvanced proficiency in Microsoft Excel, with strong analytical and financial modelling capabilities.?\nExcellent written and verbal communication skills, with the ability to present complex financial information clearly to clients and stakeholders.?\nDemonstrated ability to lead teams, manage competing priorities, and deliver high-quality work in a deadline-driven environment"
+   "description": ""
   },
   {
    "jobId": "150636",
@@ -1665,7 +1761,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150632",
-   "description": "• 3-5 years of experience in accounting or finance roles, with a focus on general accounting, financial reporting, and tax compliance.\n• Experience supporting month-end and period-end close processes, including the preparation of recurring management accounts.\n• Experience of working in the offshore financial services sector as a preference.\n• Prior experience in a professional service, audit, or accounting advisory environment.\n• Bachelor’s or Master’s degree in Accounting, Finance, or a related field.\n• Qualified/Pursing accountant and member of a recognised professional accounting body (e.g. ACCA, CA or ICAEW).\n• Strong technical accounting experience, with demonstrable expertise in IFRS and UK GAAP.\n• Proven experience within the financial services sector.\n• Proficiency in Microsoft Excel and strong working knowledge of Microsoft Office365"
+   "description": ""
   },
   {
    "jobId": "150631",
@@ -1713,7 +1809,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150612",
-   "description": "If you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\nWe are looking for people who are passionate about delivering an outstanding customer experience to join our branches in the role of Customer Experience Representative. If you are ambitious with a helpful personality, we want to hear from you!\nRole Purpose\nWorking as a Customer Experience Representative you will be the first point of contact for our customers, delivering a personalised and friendly service. Primary responsibility is to service customers with a variety of needs, this can range from educating customers to use our digital platforms."
+   "description": ""
   },
   {
    "jobId": "150611",
@@ -1749,7 +1845,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150601",
-   "description": "The Golden Sands Hotel is looking for a very experienced Sous Chef for their busy La Brise Restaurant. Must have a minimum of 2 years experience in a quality establishment. The right candidate must be passionate, motivated and talented and able to support the Head Chef in the day-to-day running of our kitchen. The successful candidate will help lead and inspire the kitchen team, maintain consistently high standards of food quality and presentation, and ensure the smooth and efficient operation of the kitchen. This is a permanent all year round position. Live in accommodation is available. All applications must be made through www.dolanhotels.com/careers."
+   "description": ""
   },
   {
    "jobId": "150593",
