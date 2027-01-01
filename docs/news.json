@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T16:40:18.177054+00:00",
+ "lastUpdated": "2027-01-01T23:34:39.541094+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -20,7 +20,7 @@
   },
   {
    "source": "Government of Jersey",
-   "count": 13
+   "count": 14
   },
   {
    "source": "Jersey Water",
@@ -73,12 +73,21 @@
  ],
  "items": [
   {
-   "title": "New warnings after Storm Eric brings strong wind",
+   "title": "Reservoirs to remain closed this weekend following Storm Eric",
+   "summary": "Queen’s Valley and Val de la Mare reservoir sites will remain closed over the weekend following Storm Eric. The decision has been taken for public and employee safety, with our essential operational teams focussed on ensuring our water supply operations continue to run smoothly. ",
+   "link": "https://www.jerseywater.je/reservoirs-to-remain-closed-this-weekend-following-storm-eric/",
+   "source": "Jersey Water",
+   "published": "2027-01-01T20:41:23+00:00",
+   "image": "",
+   "local": true
+  },
+  {
+   "title": "New warnings after Storm Eric brings strong winds",
    "summary": "A yellow warning for ice is issued for parts of Devon and Cornwall.",
    "link": "https://www.bbc.co.uk/news/articles/c9gkkg2pjm3zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2027-01-01T16:38:13+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b49/live/79b977e0-05ee-11f2-a858-81abf425c28e.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f96f/live/dcd29ba0-0610-11f2-9442-7bcd45367936.jpg"
   },
   {
    "title": "Jersey-themed online trivia game ‘Jerillion’ launched, inspired by global hit Krillion",
@@ -87,6 +96,22 @@
    "source": "Jersey Evening Post",
    "published": "2027-01-01T12:48:48+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-09.35.43-scaled.png?fit=1024%2C406&ssl=1"
+  },
+  {
+   "title": "Jersey’s blind dog community to gather for second social stroll",
+   "summary": "Owners of blind and partially sighted dogs are being invited to get together this weekend for a walk with their four-legged friends. Following the success of Jersey’s first unofficial blind dog walk, a second gathering will take place at Jardin d’Olivet on Sunday 3 January, start",
+   "link": "https://www.bailiwickexpress.com/news/jerseys-blind-dog-community-to-gather-for-second-social-stroll/",
+   "source": "Bailiwick Express",
+   "published": "2027-01-01T12:35:14+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/01/shutterstock_1795754392-scaled.jpg"
+  },
+  {
+   "title": "Jersey-themed version of Krillion trivia game launched by local teenager",
+   "summary": "An 18-year-old has put a Jersey twist on a viral online trivia game played by millions of people around the world. Former Victoria College student Rufus Smith has launched ‘Jerillion’ – a local version of the popular daily game Krillion – which challenges Islanders to put their k",
+   "link": "https://www.bailiwickexpress.com/news/jersey-themed-version-of-krillion-trivia-game-launched-by-local-teenager/",
+   "source": "Bailiwick Express",
+   "published": "2027-01-01T09:30:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-15.10.48.png"
   },
   {
    "title": "Volunteers to collect Christmas trees for charity",
@@ -105,6 +130,14 @@
    "image": "",
    "parish": "St Saviour",
    "local": true
+  },
+  {
+   "title": "Storm Eric update: Red wind warning downgraded to orange",
+   "summary": "Jersey Met downgraded the red wind warning to orange at 3pm today as Storm Eric moves away from the Island",
+   "link": "https://www.gov.je/News/2027/Pages/StzormEricUpdate.aspx",
+   "source": "Government of Jersey",
+   "published": "2027-01-01T00:00:00+00:00",
+   "image": ""
   },
   {
    "title": "New air ambulance provider set to take over after legal challenge fails",
@@ -506,22 +539,6 @@
    "image": "https://mm.aiircdn.com/508/5d8caf84e3821.jpg"
   },
   {
-   "title": "POLITICAL CHRISTMAS WISHES: Deputy Victoria Li",
-   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
-   "link": "https://www.bailiwickexpress.com/news/political-christmas-wishes-deputy-victoria-li/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T09:30:51+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/li-xmas-wishes.jpg"
-  },
-  {
-   "title": "No funding pledge for Victoria Marine Lake despite 1,000-strong petition",
-   "summary": "The Infrastructure Minister has refused to commit funding to restore Victoria Marine Lake – despite more than 1,000 Islanders backing calls for the historic bathing pool to be repaired. Deputy Jonathan Renouf said that any decision on the future of the 128-year-old pool would hav",
-   "link": "https://www.bailiwickexpress.com/news/no-funding-pledge-for-victoria-marine-lake-despite-1000-strong-petition/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T07:31:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/08/Victoria-Marine-Lake-scaled.jpg"
-  },
-  {
    "title": "A Christmas message from the Connétable of St Helier – Watch",
    "summary": "The festive season is a time for hope, kindness and togetherness. This is my first…",
    "link": "https://sthelier.je/a-christmas-message-from-the-connetable-of-st-helier-watch/",
@@ -648,14 +665,6 @@
    "source": "Government of Jersey",
    "published": "2026-12-23T00:00:00+00:00",
    "image": ""
-  },
-  {
-   "title": "Man found in road with serious injuries",
-   "summary": "A 41-year-old man has been flown to Southampton for treatment after being found in the road on St Saviour's Hill with serious injuries.",
-   "link": "https://www.channel103.com/news/jersey/man-found-in-road-with-serious-injuries/",
-   "source": "Channel 103",
-   "published": "2026-12-22T17:20:20+00:00",
-   "image": "https://mm.aiircdn.com/508/5beaf15c0b2d1.jpg"
   }
  ]
 }
