@@ -1,24 +1,24 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T13:45:11.202933+00:00",
+ "lastUpdated": "2027-01-01T21:22:41.477237+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 167,
+ "totalCount": 160,
  "categories": {
-  "Agriculture & Fisheries": 6,
+  "Agriculture & Fisheries": 5,
   "Apprentices & Trainees": 3,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 31,
-  "Building & Construction": 20,
+  "Banking, Finance Legal & Insurance": 30,
+  "Building & Construction": 19,
   "Domestic & Security": 6,
   "Education & Childcare": 7,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
   "Health & Social Care": 26,
-  "Hospitality & Catering": 29,
+  "Hospitality & Catering": 27,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 4,
-  "Retail, Sales, Warehouse & Fulfilment": 13,
+  "Retail, Sales, Warehouse & Fulfilment": 11,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -1344,18 +1344,6 @@
    "description": "The Atlantic Hotel is looking for an Assistant Sommelier to join our Food and Beverage team. Working alongside our Head Sommelier, you will support the delivery of an exceptional wine experience for our guests, with responsibilities including wine service, food pairings, wine list maintenance, cellar organisation, stock control and assisting with events. We are looking for someone with previous wine experience, a genuine passion for wine and excellent guest service skills. From October to April, the role will also include Chef de Rang duties on some shifts, supporting restaurant service with table service, coffee making, polishing, mise en place and general front and back of house duties. This is a great opportunity to develop your wine knowledge within a luxury hotel environment. Accommodation is not included."
   },
   {
-   "jobId": "150715",
-   "title": "Room Attendant",
-   "employer": "Beachcombers Hotel",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-16",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150715",
-   "description": ""
-  },
-  {
    "jobId": "150713",
    "title": "Teacher of Science (Fixed Term)",
    "employer": "Beaulieu Convent School",
@@ -1390,18 +1378,6 @@
    "posted": "2026-12-13",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150708",
    "description": "As Assistant Laboratory Manager, you will help Jersey Water deliver safe, high-quality drinking water to the Island. Working closely with the Laboratory Manager, you will support the day-to-day running of the laboratory, oversee quality assurance activities, and help lead a team of water quality professionals.\nThis varied role combines technical expertise, leadership, and continuous improvement. You will be involved in water quality sampling and analysis, managing laboratory data and reporting, investigating customer water quality concerns, supporting commercial testing services, and maintaining quality standards and accreditation requirements.\nAs deputy to the Laboratory Manager, you will help develop team members, contribute to process improvements, and play an important role in protecting Jersey’s water supply, while benefiting from ongoing training and care"
-  },
-  {
-   "jobId": "150705",
-   "title": "Sales Assistant M&S St Peter 39 hours mornings",
-   "employer": "SandpiperCI Retail Limited",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-13",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150705",
-   "description": ""
   },
   {
    "jobId": "150698",
@@ -1510,18 +1486,6 @@
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150677",
    "description": "Programme\nOur training programme is underpinned by a development framework that broadens and deepens your knowledge. You'll learn from hands-on coaching and an outstanding variety of work, picking up business, personal and technical skills you can use across the network, and throughout your career.\nWhat you’ll do\nWe are looking for ambitious, creative thinkers, who want to get their career off to a great start, working in an environment that will challenge and reward you as you progress.\nThe Risk and Reg / FinTech team forms the largest and most prominent part of our Advisory business with the broadest range of projects and client diversity across a variety of industry sectors but primarily focused on financial services. You’ll be providing market leading services to an unprecedented range of global clients."
-  },
-  {
-   "jobId": "150674",
-   "title": "Charity Retail Manager",
-   "employer": "Durrell Wildlife Conservation Trust",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-10",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150674",
-   "description": ""
   },
   {
    "jobId": "150672",
@@ -1668,18 +1632,6 @@
    "description": "Manager\nDepartment: Global Capital Markets | Location: Jersey\nType: Permanent, Hybrid | Hours: 35 per week\nJob Summary\nLead a collaborative, high-performing team supporting the administration of Jersey companies and SPVs across financing and investment transactions.\nKey Responsibilities\n• Lead, coach and develop team members, supporting career progression and succession planning\n• Oversee structured finance, securitisation, debt issuance and other SPV structures\n• Act as a senior escalation point for colleagues and clients\n• Ensure governance, statutory, service and KPI requirements are met\n• Build strong client relationships and support business growth\nYour Profile\n• Proven financial services administration experience\n• Strong people leadership and coaching skills\n• Excellent communication and stakeholder management"
   },
   {
-   "jobId": "150646",
-   "title": "Part Time Bar Staff",
-   "employer": "Saint Lawrence Pub",
-   "category": "Hospitality & Catering",
-   "contract": "Negotiable, Negotiable",
-   "hours": "",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150646",
-   "description": ""
-  },
-  {
    "jobId": "150644",
    "title": "Community Carer - complex physical care team",
    "employer": "The Care Hub Jersey Ltd",
@@ -1788,18 +1740,6 @@
    "description": "Hotel de France is seeking a reliable, experienced and hard-working Head Gardener and Groundskeeper.\nThis hands-on role involves the upkeep, development and presentation of our gardens and grounds. Duties include seasonal planting, weeding, pruning, lawn care, hedge cutting, clearing debris and general exterior maintenance. You will be responsible for operating and maintaining gardening machinery and tools, including daily fuel, fluid and safety checks.\nYou must have good knowledge of plants and gardening practices, a good standard of English and strong communication, customer service and time management skills. You must be self-motivated, flexible and able to work independently and as part of a team.\nA minimum of 2 years' experience in a similar role and establishment and a driving licence are required.\nOverseas applicants will not be considered."
   },
   {
-   "jobId": "150619",
-   "title": "Carpenter",
-   "employer": "Wild & Co Construction Ltd",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150619",
-   "description": ""
-  },
-  {
    "jobId": "150611",
    "title": "Director - Digital Risk Officer",
    "employer": "JTC",
@@ -1822,30 +1762,6 @@
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150607",
    "description": "Oversee the effective management of a team/division, ensuring a professional and comprehensive administration service is provided to existing and prospective clients and in line with strategic objectives set by the Group Board.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3140?c=jtcgroup"
-  },
-  {
-   "jobId": "150593",
-   "title": "Manager - Real Assets",
-   "employer": "Apex Group",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150593",
-   "description": ""
-  },
-  {
-   "jobId": "150591",
-   "title": "Experienced Maintenance Gardener",
-   "employer": "Contract Garden Services Ltd",
-   "category": "Agriculture & Fisheries",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-03",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150591",
-   "description": ""
   },
   {
    "jobId": "150484",
