@@ -1,28 +1,268 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T20:57:24.717045+00:00",
+ "lastUpdated": "2027-01-01T13:45:11.202933+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 147,
+ "totalCount": 167,
  "categories": {
   "Agriculture & Fisheries": 6,
-  "Apprentices & Trainees": 2,
+  "Apprentices & Trainees": 3,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 25,
-  "Building & Construction": 15,
+  "Banking, Finance Legal & Insurance": 31,
+  "Building & Construction": 20,
   "Domestic & Security": 6,
-  "Education & Childcare": 4,
+  "Education & Childcare": 7,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
-  "Health & Social Care": 25,
-  "Hospitality & Catering": 26,
+  "Health & Social Care": 26,
+  "Hospitality & Catering": 29,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 4,
-  "Retail, Sales, Warehouse & Fulfilment": 12,
+  "Retail, Sales, Warehouse & Fulfilment": 13,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150848",
+   "title": "High Pressure Jetting & CCTV Drainage Operative",
+   "employer": "Drain IT Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150848",
+   "description": "The ideal candidates will have experience in\ndrain clearance using van mounted jetting units,\ntanker works, pump stations de-scaling and root cutting and CCTV surveys.\nSpecialist training will be provided.\nFull time position\n5 Year residency required.\nOn Call Rota\nApplicants must hold a minimum of a valid medium goods vehicle driving license and would need\nto pass they heavy goods license"
+  },
+  {
+   "jobId": "150847",
+   "title": "Cafe Cook",
+   "employer": "Dos Santos & Zalas, Ltd",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150847",
+   "description": "Experienced Café Cook – Full time/permanent\nWe're looking for an experienced and reliable Cook for our new café, mainly preparing freshly made sandwiches, light breakfasts and lunches.\nRequirements:\n- Minimum 5 years' Jersey residency required\n- Previous café or kitchen experience\n- FSA Food Allergy Training and a current Level 2 Food Hygiene Certificate preferred\n- Ability to work independently\nHours: 35 hours, mornings and lunchtimes\nSalary: Negotiable, depending on experience"
+  },
+  {
+   "jobId": "150846",
+   "title": "Administrator / Senior Administrator – Funds",
+   "employer": "CSC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150846",
+   "description": "Administrator / Senior Administrator – Funds Solutions\nLocation: Jersey | Type: Permanent, hybrid | Hours: Full time, 35 hours per week\nJoin a collaborative Fund Solutions team supporting a portfolio of funds clients with complex structures. Coordinate meetings and prepare board packs; process payments; distribute investor updates and reports; maintain operational records; support new system rollouts, client billing and interim and annual audits. Respond promptly and professionally to client and investor queries, taking on other tasks as needed.\nYou’ll bring: Experience in fund administration and the ability to work independently, take ownership and deliver excellent client service. ICSA (or equivalent), completed or in progress, is preferred. A proactive, forward-thinking approach is essential."
+  },
+  {
+   "jobId": "150845",
+   "title": "Delivery and warehouse assistant",
+   "employer": "Technicare Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150845",
+   "description": "Technicare supply and service a range of equipment to help people keep their independence, such as electric profiling beds, Lift and recline armchairs, patient hoists, bath lifts, shower chairs, wheelchairs. This role involves delivery and collection of sale or hire goods with practical demonstrations to customers, therefore good communication skills in English are required. Warehouse tasks include assisting with checking in goods received, disposal of packaging, cleaning hired equipment, cleaning the warehouse and clean-down areas of the building, checking and re-ordering of stocks of consumable materials for cleaning processes. You will also be required to assist with emergency deliveries late afternoon and evening on a roster basis. A fuller job description is available. Call us for more information. Tel 888975"
+  },
+  {
+   "jobId": "150844",
+   "title": "Residential Property Manager",
+   "employer": "Brunel Management",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150844",
+   "description": "We are looking to recruit a full-time Residential Property Manager to join a small self-motivated team. This is primarily an office-based administrative position.\nThe successful candidate will have: knowledge of basic building practice; an understanding of the obligations of landlords and tenants; strong computer skills; basic knowledge of bookkeeping and banking.\nResponsibilities will include: liaising with tenants; property letting; managing and co-ordinating property maintenance; conducting property inspections; general office duties."
+  },
+  {
+   "jobId": "150843",
+   "title": "Store Manager",
+   "employer": "SandpiperCI Retail Limited",
+   "category": "Retail, Sales, Warehouse & Fulfilment",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150843",
+   "description": "As a Store Manager, you will lead the store to success by boosting sales and motivating your team. Reporting to the Director, you will bring enthusiasm, positivity and joy by inspiring your customers and colleagues and maximising sales. Along with all duties involved in the smooth running of the store you will:\n• Motivate the team to be passionate about the brand and the products;\n• Be knowledgeable and confident about all products;\n• Drive continuous improvement, work with the team to identify opportunities in all aspects of the store operations and drive sales;\n• Merchandise the store to Company guidelines\n• Implementing excellent store Standards\n• Manage the Back of House efficiently and effectively;"
+  },
+  {
+   "jobId": "150842",
+   "title": "Healthcare Support Worker",
+   "employer": "Island Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£22.00 p/h",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150842",
+   "description": "New Year, New Start!\nWe're expanding our teams across our community services in January 2027, with opportunities in elderly care and additional needs.\nLooking for a rewarding care role where you feel valued? Join one of Jersey's leading home care providers, offering what we believe are the best employment terms and conditions in the industry.\nWe offer a variety of working patterns, including live-in care, 12-hour days, waking nights, sleeping nights and 24-hour shifts.\nWhat makes us different?\n• Full 12-hour shifts paid, including travel and breaks\n• Rotas published up to 12 months ahead\n• Every other weekend off on rolling rotas\n• Regular clients and continuity of care\n• Generous fuel allowance\n• Double pay on Bank Holidays\n• 6 weeks' holiday\nIf you have previous care or support work experience, we'd love to hear from you!"
+  },
+  {
+   "jobId": "150841",
+   "title": "Exam Invigilators",
+   "employer": "Beaulieu Convent School",
+   "category": "Education & Childcare",
+   "contract": ",",
+   "hours": "",
+   "salary": "£18.46 p/h",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150841",
+   "description": "Beaulieu Convent School is seeking exam invigilators to support with our public examinations to ensure they are conducted in accordance with awarding body regulations, maintaining the integrity, security, and fairness of the examination process. Examinations take place in either the morning, afternoon or both.\nFor further information about this role, please contact hr@bcs.je."
+  },
+  {
+   "jobId": "150840",
+   "title": "JCG Plus Manager",
+   "employer": "JCG Foundation",
+   "category": "Education & Childcare",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150840",
+   "description": "Jersey College Foundation is looking for a JCG Plus Manager to lead our after-school programme (15:30–19:00) for students aged 11–14. You will deliver creative co-curricular activities, manage the team, parent relationships, and act as Designated Safeguarding Lead. You will bring strong leadership, organisation and entrepreneurial flair. Desirable qualifications include Level 4 management training (further HE qualifications such as a PGCE would be recognised), Designated Safeguarding Lead training, CEYS Safeguarding training, Food Hygiene Level 2, Paediatric First Aid and Fire Awareness, but full training will be provided for the right applicant. The hours are 12:00–19:30, Monday to Thursday, term time only. Salary is negotiable depending on experience.\nTo apply, please submit your CV and covering letter to Philippa Healey at p.healey@jcgfoundation.com."
+  },
+  {
+   "jobId": "150839",
+   "title": "School Nurse Assistant",
+   "employer": "Family Nursing and Home Care",
+   "category": "Education & Childcare",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150839",
+   "description": "The School Nurse Assistant works under the direction and supervision of registered School Nurses, contributing to universal health promotion, health screening, early intervention and agreed programmes of care. You will support children, young people and families to make informed choices about health and wellbeing, promote positive health outcomes and help reduce health inequalities.\nYou will have RQF Level 3 in Health and Social Care (or equivalent recognised qualification) with a minimum two years' relevant experience in health, social care or supporting children and families and an understanding of children's health, development and wellbeing. Own transport essential.\nFor an informal discussion about this exciting role speak to Linzi Gilmour, School Nurse Team Lead on 01534 497635\nTo apply online go to https://www.fnhc.org.je/careers/school-nurse-assistant/"
+  },
+  {
+   "jobId": "150838",
+   "title": "Seasonal Food & Beverage Assistant",
+   "employer": "L'Horizon Hotel and Spa",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "£13.82 p/h",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150838",
+   "description": "Seasonal Food and Beverage Assistant – L’Horizon Beach Hotel and Spa\nLocation: St Brelade, Jersey, JE3 8EF\nSalary: £13.82 per hour + service charge + excellent staff benefits\nJob Type: Full-time | Seasonal | 5 days out of 7\nContracts available from May - September 2027.\nAs a Food and Beverage Assistant, you will help create an exceptional impression from the moment our guests dine with us, delivering service that reflects true luxury and sophistication. With impeccable attention to detail, you’ll present our dining areas to the highest standards, serve premium food and beverages with confidence and warmth, and ensure every table is perfectly set. You’ll support the smooth running of our restaurants, bars, and lounges, from preparing curated drink selections to maintaining an elegant and welcoming atmosphere throughout each service."
+  },
+  {
+   "jobId": "150837",
+   "title": "Business Advisory Trainee - 2027 Intake",
+   "employer": "Grant Thornton Limited",
+   "category": "Apprentices & Trainees",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150837",
+   "description": "Start your career with us and help deliver a high-quality service to a wide client portfolio.\nYou will prepare financial statements and management accounts, undertake bookkeeping, support client relationships and identify business opportunities.\nWe are looking for a team player with strong communication, organisation and analytical skills, attention to detail and confidence using Microsoft 365.\nYou should be able to manage deadlines, solve routine problems and maintain high ethical and\nprofessional standards.\nNo relevant experience is required. We take a flexible approach to entry requirements, considering your strengths and motivation. Typical requirements are 112 UCAS points for school leavers or a degree at 2:1 or above, or equivalent. A fully-funded professional qualification, including paid study leave, expert tuition, and all course fees covered."
+  },
+  {
+   "jobId": "150836",
+   "title": "Tax Trainee - 2027 Intake",
+   "employer": "Grant Thornton Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150836",
+   "description": "Are you a school leaver or graduate ready to start your career in tax?\nJoin a varied and rewarding role where you'll work with clients from exciting start-ups to established organisations. You'll help businesses navigate tax legislation, manage risk, spot opportunities and stay compliant, while gaining valuable experience and building trusted relationships.\nWhat you'll do\n• Analyse client information and prepare accurate supporting schedules\n• Research tax rules and support technical decisions\n• Build strong client relationships and understand their businesses\n• Develop your knowledge and contribute to business growth\nWhat you'll bring: Curiosity, strong organisation and attention to detail, plus analytical thinking and confident communication. You'll be proactive, keen to learn and ready to develop your skills as you take the first steps in your career."
+  },
+  {
+   "jobId": "150833",
+   "title": "Audit Trainee - 2027 Intake",
+   "employer": "Grant Thornton Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150833",
+   "description": "Start your career in accountancy with us.\nWhether you're a school leaver, graduate or looking for a career change, build a rewarding future in audit. You'll support audit planning and delivery, learn about clients, prepare financial statements and gain valuable client-facing experience.\nWe're looking for curious, organised and analytical people with strong communication skills, attention to detail and a proactive approach. Academic requirements are flexible and considered alongside your strengths and motivation.\nWhat you'll get:\n• A fully funded professional qualification, including paid study leave, tuition and course fees\n• Access to leading AI and digital tools\n• Meaningful client experience\n• Early exposure to senior leaders and new initiatives\nWe look forward to hearing from you!"
+  },
+  {
+   "jobId": "150832",
+   "title": "Floor Layer",
+   "employer": "Seventy One Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150832",
+   "description": "Due to continued expansion and an exciting pipeline of projects, we are now recruiting for an experienced Floor Layer to join our commercial fit out team. At Seventy One you will work alongside other tradespeople as part of a team committed to hitting deadlines and providing quality goods and services to our customers. This role requires a candidate with a minimum of 10 years experience across the various types of flooring available. If you would like to join our team, please send us your CV"
+  },
+  {
+   "jobId": "150831",
+   "title": "Plasterer",
+   "employer": "Seventy One Limited",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150831",
+   "description": "Due to continued expansion and an exciting pipeline of projects, we are now recruiting for a Plasterer to join our commercial fit out team. At Seventy One you will work alongside other tradespeople as part of a team committed to hitting deadlines and providing quality goods and services to our customers. If you would like to join our team, please send us your CV."
+  },
+  {
+   "jobId": "150830",
+   "title": "Electricians",
+   "employer": "Voltegrity Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150830",
+   "description": "We are looking for experienced, qualified electricians or competent improvers to join a small, friendly team.\nThere is the flexibility within the role to work on sites or undertake jobbing, depending on experience and preference.\nA successful candidate will:\n- must be entitled or entitled to work\n- be fully qualified or a competent improver\n- be confident working both on their own and as part of a team\n- hold a valid driving licence\n- have knowledge of local health and safety regulations\nThe following are desirable, but not required:\n- hold their testing and inspecting certificate\n- have completed their 18th edition\n- have experience running their own sites\n- knowledge/qualifications on renewable energy systems\nWhat we offer:\n- competitive pay\n- opportunity to work in a small, friendly team\n- a varied workload where no two days will be the same"
+  },
+  {
+   "jobId": "150829",
+   "title": "Recovery & Reorganisation Trainee - 2027 Intake",
+   "employer": "Grant Thornton Limited",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150829",
+   "description": "Join our Recovery and Reorganisation team as an Associate and gain hands-on experience from day one, working on a varied portfolio of cases alongside experienced professionals who will support your development every step of the way.\nYou’ll help deliver insolvency and restructuring engagements, support client onboarding, maintain case records, carry out research and assist with day-to-day case administration. Along the way, you’ll build valuable experience in client interactions, stakeholder management and company secretarial processes.\nWe’re looking for someone who is organised, curious and eager to learn, with strong attention to\ndetail and a proactive approach.\nIn return, we offer a fully funded professional qualification, paid study leave, access to leading AI tools and excellent opportunities for career growth.\nWe look forward to hearing from you!"
+  },
+  {
+   "jobId": "150828",
+   "title": "Senior Client Accountant",
+   "employer": "CSC",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150828",
+   "description": "Senior Client Accountant\nLocation: Jersey | Type: Permanent\nJoin an experienced accounting team supporting companies, trusts, pension plans, employee benefit trusts and partnerships. Prepare annual accounts under recognised GAAPs and review accounts and bookkeeping completed by colleagues in India. Prepare workpapers, Jersey company tax returns and audit support; liaise with clients, administration teams and external advisers; monitor deadlines and deliverables; assist with management and compliance reports; and maintain accurate client records and time entries.\nYou’ll bring: Strong, current IFRS/UK GAAP knowledge; the ability to work independently and take initiative; excellent communication and Microsoft Office skills. ACA, ACCA or equivalent and experience in private wealth, corporate services or executive compensation are desirable."
+  },
+  {
+   "jobId": "150827",
+   "title": "Brunch Cafe Assistant",
+   "employer": "Hank Marvin",
+   "category": "Hospitality & Catering",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2027-01-01",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150827",
+   "description": "We’re looking for\noutgoing, motivated full-time or part-time team members to join us.\nWe’d love to hear from someone with a genuine passion for great coffee, good food and brilliant\ncustomer service. Bonus points if you’re someone who likes to get involved, bring new ideas to the\ntable, get creative with social media and really get to know our customers.\nThis is a fast paced, hands on hospitality role covering all aspects, including setting up, serving customers, cleaning, ordering and taking payments. Previous hospitality experience in a similar role is essential.\nCompetitive wage + tips and great staff food. Own transport preferred with parking on site, but also\non a good bus route.\nOpening hours: Weds–Fri: 9am–3pm/Sat–Sun: 9am–4pm\nApplicants must be on island, have hospitality experience, and not require a visa/accommodation."
+  },
   {
    "jobId": "150835",
    "title": "Bike Mechanic (Part-time)",
@@ -1113,7 +1353,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-16",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150715",
-   "description": "We are looking for a reliable, hardworking and\ndetail-oriented Full-Time Room Attendant to join our housekeeping team. Duties include cleaning\nand preparing guest rooms, making beds, changing linens, dusting, vacuuming, cleaning\nbathrooms, replenishing guest amenities and maintaining high standards of cleanliness. The role\nalso involves assisting with laundry duties, including washing, drying, ironing, folding and\norganising bed linen, towels and other items. The successful candidate should have good attention\nto detail, time management skills and a positive attitude. Previous housekeeping or laundry\nexperience is preferred but not essential. Full-time position with accommodation and meals\nprovided."
+   "description": ""
   },
   {
    "jobId": "150713",
@@ -1161,7 +1401,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-13",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150705",
-   "description": "** Please make sure you have the correct Right to Work Permissions **\n** This role is 5 days of out 7, working mainly 5.30am - 1.30pm **\nYou already know MandS for amazing food and uncompromising quality, but we need to keep on surprising our customers with all the ways we can support them in store – could this be you?\nYou’ll have a positive attitude, always working towards making welcome recommendations and improving sales.\nThere are lots of ways you can discover your potential at MandS. You just must put your all into every moment, for every customer."
+   "description": ""
   },
   {
    "jobId": "150698",
@@ -1281,7 +1521,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-10",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150674",
-   "description": "This is a rare opportunity to lead an exciting new charity retail concept for Durrell in the heart of St Helier, creating a vibrant high-street destination where retail, conservation and supporter engagement come together.\nAs Manager, you will take day-to-day leadership of the shop from opening, leading and developing a team of employees and volunteers, taking ownership of commercial performance and creating an outstanding customer and supporter experience.\nMore than a charity shop, the space will provide a gateway to Durrell's wider work, connecting new audiences through membership, animal adoptions, fundraising, volunteering and conservation storytelling.\nFor the right person, this is an opportunity to shape and grow a commercially successful, community-focused operation that generates unrestricted income and lasting support for wildlife conservation."
+   "description": ""
   },
   {
    "jobId": "150672",
@@ -1437,7 +1677,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150646",
-   "description": "Enjoy meeting people and working as part of a team? We’re looking for friendly, reliable people to join us behind the bar at our local Jersey pub. You’ll help make everyone feel welcome, from regulars popping in for a pint to first-time visitors.\nThe role entails\no Welcoming customers, taking orders and serving drinks.\no Handling cash and card payments.\no Opening and closing duties, cleaning, getting the bar ready for service and tidying up at the end of the shift.\no Keeping the bar clean and stocked.\nWe’re looking for someone reliable and approachable who stays calm, professional, and efficient when the bar gets busy. If you’ve worked in a pub, café, or another customer-facing role, we’d love to hear about it—though experience isn’t essential, and full training will be provided."
+   "description": ""
   },
   {
    "jobId": "150644",
@@ -1557,7 +1797,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150619",
-   "description": "Wild and Co. Construction Ltd is seeking an experienced and reliable Carpenter to join our growing team. We undertake a variety of residential and commercial projects, including new builds, extensions, refurbishments and bespoke carpentry and joinery.\nThe successful candidate must be competent in first and second fix carpentry, able to interpret construction drawings and capable of working independently and as part of a team. A high standard of workmanship, attention to detail, good timekeeping and a positive attitude are essential.\nApplicants should have relevant industry experience, a strong understanding of site health and safety and take pride in delivering quality work.\nCompetitive rates of pay based on experience and ability, with opportunities for professional development."
+   "description": ""
   },
   {
    "jobId": "150611",
@@ -1593,7 +1833,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150593",
-   "description": "Role Summary\nAs a Manager within the Real Assets Team in Jersey, you will report to a Director and take responsibility for the administration and relationship management of a portfolio of real asset structures, ensuring a consistently high standard of client service.\nYou will lead and develop a team, oversee complex transactions and manage the operational and financial performance of your portfolio. Working closely with Directors, clients and professional advisers, you will ensure that services are delivered efficiently and in accordance with contractual, regulatory and statutory requirements.\nThe Role and Key Responsibilities\nTake ownership of a portfolio of real asset structures, acting as a senior point of contact for clients and managing key relationships;\nLead, supervise and develop the administration team, setting clear expectations, allocating"
+   "description": ""
   },
   {
    "jobId": "150591",
@@ -1605,7 +1845,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-03",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150591",
-   "description": "Experienced Maintenance gardeners Required to join a busy team.\nApplicants should have a general knowledge of gardening, must be physically fit, hold a Full Driving Licence, and be able to speak and understand English.\n20 Days Holiday Per Annum - Pro Rata and Paid Public Bank Holidays\nOvertime will be required with prior notice given\nEntitled and Registered Positions available"
+   "description": ""
   },
   {
    "jobId": "150484",
