@@ -1,11 +1,11 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T16:30:10.160450+00:00",
+ "lastUpdated": "2027-01-01T22:38:21.752406+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "7.1°C",
-  "issued": "16:25",
+  "temp": "5.2°C",
+  "issued": "21:00",
   "date": "01 January 2027"
  },
  "days": [
@@ -19,13 +19,13 @@
    "rainProbEvening": "80",
    "windDescription": "West gale F8 to severe gale F9 with gusts to 70mph, perhaps briefly storm F10 with gusts to 80mph, veering northwest later.",
    "windDirection": "NW",
-   "windSpeedMPH": "22",
-   "windSpeed": "F5",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
    "dayToolTip": "Fair periods and showers",
    "iconMorningToolTip": "Stormy",
    "iconAfternoonToolTip": "Cloudy",
    "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Today",
+   "dayName": "Tonight",
    "maxTemp": "10°C",
    "minTemp": "4°C",
    "uvIndex": "1",
@@ -35,14 +35,14 @@
    "visibility": ""
   },
   {
-   "summary": "Sunny spells, but the odd shower of rain or hail likely.",
-   "morningDescripiton": "Sunny spells, but the odd shower of rain or hail likely.",
-   "afternoonDescripiton": "Sunny spells, but the odd shower of rain or hail likely.",
+   "summary": "Sunny spells, but the odd rain or hail shower, perhaps with thunder.",
+   "morningDescripiton": "Sunny spells, but the odd rain or hail shower, perhaps with thunder.",
+   "afternoonDescripiton": "Sunny spells, but the odd rain or hail shower, perhaps with thunder.",
    "nightDescripiton": "Rain or hail showers in the evening. Mainly clear from midnight.",
-   "rainProbMorning": "60",
-   "rainProbAfternoon": "60",
+   "rainProbMorning": "70",
+   "rainProbAfternoon": "75",
    "rainProbEvening": "70",
-   "windDescription": "Northwest moderate F4 and gusty with showers.",
+   "windDescription": "Northwest moderate F4 to fresh F5, but gusts to 40mph possible with showers.",
    "windDirection": "NW",
    "windSpeedMPH": "15",
    "windSpeed": "F4",
@@ -295,13 +295,13 @@
  "warnings": [
   {
    "type": "Channel Islands Shipping Area Wind",
-   "colour": "Orange",
-   "issued": "Issued at 14:46 UTC Friday 01 January 2027",
-   "message": "Storm now moderated but warning of NW gale F8 with gusts to 55kt continuing.",
+   "colour": "Yellow",
+   "issued": "Issued at 19:06 UTC Friday 01 January 2027",
+   "message": "Gale now moderated but warning of NW wind F6 with gusts to 40kt continuing.",
    "impacts": [
-    "Disruption to travel is likely.",
+    "Disruption to sea travel is possible.",
     "Damage to moored boats is possible in exposed locations.",
-    "Check the latest weather forecast and advice from authorities."
+    "Check the latest weather forecast."
    ]
   }
  ]
