@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T23:33:58.947933+00:00",
+ "lastUpdated": "2027-01-01T06:49:19.562962+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -20,7 +20,7 @@
   },
   {
    "source": "Government of Jersey",
-   "count": 14
+   "count": 13
   },
   {
    "source": "Jersey Water",
@@ -72,6 +72,16 @@
   }
  ],
  "items": [
+  {
+   "title": "CHARITABLE & COMMUNITY SUPPORT GRANTS – Applications now open",
+   "summary": "Each year, parishioners agree on a total sum to be allocated for charitable donations at…",
+   "link": "https://stsaviour.je/charitable-community-support-grants-applications-now-open/",
+   "source": "Parishes",
+   "published": "2027-01-01T00:15:00+00:00",
+   "image": "",
+   "parish": "St Saviour",
+   "local": true
+  },
   {
    "title": "Red wind warning as islands prepare for Storm Eric",
    "summary": "Winds are forecast to reach storm force 10 on Friday, with islanders urged to be prepared.",
@@ -138,28 +148,12 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/06/Img38406240-scaled.jpg?fit=1024%2C689&ssl=1"
   },
   {
-   "title": "CHARITY CHRISTMAS WISHES: JSPCA",
-   "summary": "From celebrating milestones to overcoming challenges, Jersey’s charities have had another busy year supporting the island community. Each year, Express shines a spotlight on the local charitable sector through our Charity Christmas Wishes series. We asked charities to reflect on ",
-   "link": "https://www.bailiwickexpress.com/news/charity-christmas-wishes-jspca/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T13:41:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/charity-christmas-wishes-1700-x-1000-px-2-1.png"
-  },
-  {
    "title": "St Helier Constable: Victoria Marine Lake ‘deserves a properly considered future’",
    "summary": "RESTORING the Victoria Marine Lake could provide Islanders with “valuable opportunities for swimming, recreation and wellbeing”, the St Helier Constable has said as ministers decide what to do with the 129-year-old structure. Inna Gardiner also told the JEP that she would continu",
    "link": "https://jerseyeveningpost.com/news/2026/12/31/marine-lake-a-much-loved-facility-says-st-helier-constable/",
    "source": "Jersey Evening Post",
    "published": "2026-12-31T12:49:24+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/5830173-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "POLITICAL WISHES: Deputy Louise Doublet",
-   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
-   "link": "https://www.bailiwickexpress.com/news/political-wishes-deputy-louise-doublet/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T12:10:41+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/louise-doublet-xmas.jpg"
   },
   {
    "title": "Potential severe weather forecast for New Years Day",
@@ -198,14 +192,6 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Sp27-Web-Bluff-Creek.jpg?fit=1024%2C640&ssl=1"
   },
   {
-   "title": "JERSEY WRAPPED: The 10 news stories you couldn’t stop reading in 2026",
-   "summary": "Forget Spotify Wrapped – what does your news-reading history say about you? If the past 12 months are anything to go by, Islanders have a soft spot for zoo animals, a healthy appetite for royal gossip and an insatiable curiosity about what goes on in the Royal Court. From a sloth",
-   "link": "https://www.bailiwickexpress.com/news/jersey-wrapped-the-10-news-stories-you-couldnt-stop-reading-in-2026/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T10:31:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/2026-Class-Wrapped-Presentation-in-Colorful-Gradient-Illustration-Style-1.png"
-  },
-  {
    "title": "60 year old in hospital on Christmas Eve after collision with bike",
    "summary": "Jersey Police are seeking witnesses to a collision between a pedestrian and a motor or push bike on Christmas Eve.",
    "link": "https://www.channel103.com/news/jersey/60-year-old-in-hospital-on-christmas-eve-after-collision-with-bike/",
@@ -230,36 +216,12 @@
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/sojp-2.jpg?fit=1024%2C683&ssl=1"
   },
   {
-   "title": "Sip, sip, hooray! Four local cocktails to welcome 2027",
-   "summary": "Fancy shaking things up this New Year’s Eve? Whether you’re hosting a party, enjoying a cosy night in or simply looking for something a little more exciting than a glass of bubbly to toast the arrival of 2027, why not try your hand at being a bartender for the evening? From a war",
-   "link": "https://www.bailiwickexpress.com/news/sip-sip-hooray-four-local-cocktails-to-welcome-2027/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T09:17:19+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/nye-cocktails.jpg"
-  },
-  {
    "title": "Islanders recognised in New Year Honours",
    "summary": "A FORMER Chief Minister, a long-serving honorary police officer, a musician and a leading figure in Jersey’s fight against Asian hornets have been recognised in the New Year Honours List. Senator Ian Gorst has been made a CBE for political and public service to Jersey, having spe",
    "link": "https://jerseyeveningpost.com/news/2026/12/31/islanders-recognised-in-new-year-honours/",
    "source": "Jersey Evening Post",
    "published": "2026-12-31T08:59:14+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/honours-scaled.jpg?fit=1024%2C768&ssl=1"
-  },
-  {
-   "title": "REVEALED: The four Islanders recognised in the New Year Honours List",
-   "summary": "From more than four decades of honorary policing to pioneering efforts to tackle the Asian hornet invasion, four Islanders have received royal recognition for their contributions to Jersey. Senator Ian Gorst – CBE Former Chief Minister Ian Gorst has been awarded a CBE for politic",
-   "link": "https://www.bailiwickexpress.com/news/revealed-the-four-islanders-recognised-in-the-new-year-honours-list/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T08:58:17+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/christie-covers-2-54.png"
-  },
-  {
-   "title": "Pedestrian taken to hospital after Christmas Eve collision",
-   "summary": "Police are appealing for information after a pedestrian was hit by a bike or motorbike on Christmas Eve. The incident took place at around 4.35pm on Thursday 24 December at the junction of Windsor Road and Garden Lane in St Helier. The male pedestrian in his 60s and the person po",
-   "link": "https://www.bailiwickexpress.com/news/pedestrian-taken-to-hospital-after-christmas-eve-collision/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-31T08:39:55+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/06/5758254-1.jpg"
   },
   {
    "title": "Islanders encouraged to buy ADHD Jersey’s first Christmas single to support charity",
@@ -512,6 +474,54 @@
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/08/Victoria-Marine-Lake-scaled.jpg"
   },
   {
+   "title": "Fireworks consultation to launch in new year",
+   "summary": "Islanders are set to be asked for their views on fireworks as part of a consultation launching in the new year. The consultation, which will be launched by the Home Affairs Minister on Monday 4 January, was announced by Jersey Fire and Rescue as it issued safety advice ahead of N",
+   "link": "https://www.bailiwickexpress.com/news/fireworks-consultation-to-launch-in-new-year/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-29T06:48:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2022/11/Fireworks_Lib_Day_2021.jpg"
+  },
+  {
+   "title": "Lifeboat crew called out in 45-knot winds on Boxing Day",
+   "summary": "Volunteer lifeboat crew members put their Boxing Day celebrations on hold after reports that four people may have been cut off by the incoming tide off Jersey’s south coast. The St Helier all-weather lifeboat was launched in winds gusting at 45 knots – around 52mph – to provide b",
+   "link": "https://www.bailiwickexpress.com/news/lifeboat-crew-called-out-in-45-knot-winds-on-boxing-day/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-28T19:59:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/943670135_1669490144665778_899639728845600602_n.jpeg"
+  },
+  {
+   "title": "CHARITY CHRISTMAS WISHES: Jersey Hospice Care",
+   "summary": "From celebrating milestones to overcoming challenges, Jersey’s charities have had another busy year supporting the island community. Each year, Express shines a spotlight on the local charitable sector through our Charity Christmas Wishes series. We asked charities to reflect on ",
+   "link": "https://www.bailiwickexpress.com/news/charity-christmas-wishes-jersey-hospice-care/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-28T19:22:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/charity-christmas-wishes-1700-x-1000-px.png"
+  },
+  {
+   "title": "POLITICAL CHRISTMAS WISHES: Deputy Samantha Gleave",
+   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
+   "link": "https://www.bailiwickexpress.com/news/political-christmas-wishes-samantha-gleave/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-28T18:44:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/gleave-xmas-wishes.jpg"
+  },
+  {
+   "title": "Police appeal for witnesses to Boxing Day animal welfare incident",
+   "summary": "Police are appealing for witnesses following an animal welfare incident at La Collette Flats on Boxing Day. The States of Jersey Police issued an appeal on social media on Saturday but have not disclosed the exact nature of the incident. The force subsequently disabled comments o",
+   "link": "https://www.bailiwickexpress.com/news/police-appeal-for-witnesses-to-boxing-day-animal-welfare-incident/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-28T18:36:52+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/06/5758254-1.jpg"
+  },
+  {
+   "title": "FOCUS: From Neverland to Bigfoot… A Jersey director with plenty more stories to tell",
+   "summary": "A giant crocodile, extraordinary costumes and a meadow of oversized flowers – for lifelong theatre lover Charlie Flynn, bringing Wendy & Peter Pan to the Jersey Arts Centre stage this Christmas was a chance to let his imagination run wild. Mr Flynn’s journey into theatre began at",
+   "link": "https://www.bailiwickexpress.com/news/focus-from-neverland-to-bigfoot-a-jersey-director-with-plenty-more-stories-to-tell/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-28T18:20:19+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Antonia-Covers-71.jpg"
+  },
+  {
    "title": "A Christmas message from the Connétable of St Helier – Watch",
    "summary": "The festive season is a time for hope, kindness and togetherness. This is my first…",
    "link": "https://sthelier.je/a-christmas-message-from-the-connetable-of-st-helier-watch/",
@@ -692,22 +702,6 @@
    "image": "",
    "parish": "St Clement",
    "local": true
-  },
-  {
-   "title": "Mental health support for Islanders this Christmas",
-   "summary": "Islanders who may be struggling with their mental health over the festive period are being reminded of the support they can access online, by telephone and in person",
-   "link": "https://www.gov.je/News/2026/Pages/ChristmasMentalHealthSupport.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-22T00:00:00+00:00",
-   "image": ""
-  },
-  {
-   "title": "Work to begin on new Dewberry House",
-   "summary": "Preliminary work has begun this week on Jersey’s new purpose-built Dewberry House marking an important milestone in the development of support for Islanders affected by crime, abuse and sexual violence moving to a purpose-built location",
-   "link": "https://www.gov.je/News/2026/Pages/NewDewberryHouse.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-22T00:00:00+00:00",
-   "image": ""
   }
  ]
 }
