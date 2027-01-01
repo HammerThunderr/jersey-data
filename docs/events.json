@@ -1,9 +1,9 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T20:37:18.388323+00:00",
+ "lastUpdated": "2027-01-01T13:49:37.946537+00:00",
  "source": "Visit Jersey (jersey.com)",
  "sourceUrl": "https://www.jersey.com/things-to-do/events/listings/",
- "totalCount": 88,
+ "totalCount": 83,
  "events": [
   {
    "id": "76390",
@@ -2002,71 +2002,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1793175152/Listings/Jersey%20Development%20Company/71387147664_jersey-on-ice_app_1278x407.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/jersey-on-ice/"
-  },
-  {
-   "id": "66393",
-   "slug": "the-ultimate-festive-menu-guide",
-   "title": "The Ultimate Festive Menu Guide",
-   "summary": "Celebrate the season in style with the Ultimate Festive Menu Guide — your one-stop destination to discover the island’s most delicious Christmas dining experiences. From cosy pub roasts and elegant fine dining to ocean-view lunches and festive afternoon teas, explore a sparkling selection of menus crafted to make your celebrations unforgettable.",
-   "categories": [
-    "Food & drink",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-27",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-28",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-29",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-30",
-     "start": "",
-     "end": ""
-    },
-    {
-     "date": "2026-12-31",
-     "start": "",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "venue": "Islandwide",
-   "address": "",
-   "parish": null,
-   "lat": null,
-   "lng": null,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://www.jersey.com/holidays/winter/christmas-in-jersey/",
-   "organiser": "Restaurants, Bars, Pubs & More",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Outdoor",
-    "Family friendly",
-    "Couples",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1790670182/Listings/124365124369_christmas.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/the-ultimate-festive-menu-guide/"
   },
   {
    "id": "72688",
@@ -11520,71 +11455,6 @@
    "url": "https://www.jersey.com/things-to-do/events/listings/seeing-the-light-exhibition/"
   },
   {
-   "id": "13304",
-   "slug": "winter-domes-at-grand-jersey",
-   "title": "Winter Domes at Grand Jersey",
-   "summary": "Our enchanting Winter Domes return to Grand Jersey Hotel & Spa from 27th November to 31st December 2026.",
-   "categories": [
-    "Arts & cultural",
-    "Food & drink",
-    "Seasonal",
-    "Outdoor"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "start": "12:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2026-12-27",
-     "start": "12:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2026-12-28",
-     "start": "12:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2026-12-29",
-     "start": "12:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2026-12-30",
-     "start": "12:00",
-     "end": "22:00"
-    },
-    {
-     "date": "2026-12-31",
-     "start": "12:00",
-     "end": "22:00"
-    }
-   ],
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "venue": "Grand Jersey Hotel & Spa",
-   "address": "The Esplanade, JE2 3QA",
-   "parish": "St Helier",
-   "lat": 49.1874397,
-   "lng": -2.1159943,
-   "priceFrom": 100.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://www.handpickedhotels.co.uk/grand-jersey/events/winter-domes?srsltid=AU7gw4WrqLCU5dwGMf27nDxccHMpSTC7MHHwcBBYyuZpR4A7mZBFD5Fn",
-   "organiser": "Grand Jersey Hotel",
-   "phone": "+44 (0) 1534 722301",
-   "bus": [],
-   "facilities": [
-    "Outdoor",
-    "Couples",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1792589612/Listings/Grand%20Jersey%20Hotel%20Spa/2068520667_01-07-grand-hotel-pods-101-resized-3.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/winter-domes-at-grand-jersey/"
-  },
-  {
    "id": "76021",
    "slug": "jack-and-the-beanstalk-2",
    "title": "Jack and the Beanstalk",
@@ -11792,83 +11662,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788946061/Listings/Jersey%20Bulls%20Football%20Club/3608236055_jersey-bulls-v-vcd-athletic.jpg",
    "url": "https://www.jersey.com/things-to-do/events/listings/jersey-bulls-fc-home-games/"
-  },
-  {
-   "id": "65854",
-   "slug": "live-music-at-the-sundown",
-   "title": "Live Music at The Sundown",
-   "summary": "Tucked away in the heart of St. Helier, The Sundown is Jersey’s newest destination for live music, crafted cocktails, and locally inspired dining. The venue brings together a vibrant mix of sounds and flavours, offering guests everything from smooth jazz and soulful blues to upbeat funk and contemporary covers, all performed by talented musicians.",
-   "categories": [
-    "Music",
-    "Spectator"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "The Sundown",
-   "address": "4 Wharf Street, JE2 3NR",
-   "parish": "St Helier",
-   "lat": 49.1832156,
-   "lng": -2.1080921,
-   "priceFrom": 0.0,
-   "priceTo": null,
-   "booking": false,
-   "website": "https://thesundown.co.uk/",
-   "organiser": "The Sundown",
-   "phone": "",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Couples",
-    "Catering",
-    "Wheelchair access"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1794307982/Listings/The%20Sundown/122677148604_the-sundown.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/live-music-at-the-sundown/"
-  },
-  {
-   "id": "78838",
-   "slug": "new-years-eve-masquerade-ball",
-   "title": "New Year's Eve Masquerade Ball",
-   "summary": "Step into the New Year in true style at The Royal Yacht with an unforgettable masquerade celebration.",
-   "categories": [
-    "Food & drink",
-    "Music",
-    "Seasonal"
-   ],
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "19:00",
-     "end": ""
-    }
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "venue": "The Royal Yacht Hotel & Spa",
-   "address": "The Weighbridge, JE2 3NF",
-   "parish": "St Helier",
-   "lat": 49.182513,
-   "lng": -2.107736,
-   "priceFrom": 128.0,
-   "priceTo": null,
-   "booking": true,
-   "website": "https://theroyalyacht.com/new-years-eve/",
-   "organiser": "",
-   "phone": "+44 (0) 1534 720511",
-   "bus": [],
-   "facilities": [
-    "Indoor",
-    "Couples"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1788437704/Listings/The%20Royal%20Yacht%20Hotel%20Spa/144518144519_the-royal-yacht-featured-listing-page.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-eve-masquerade-ball/"
   },
   {
    "id": "78357",
@@ -13728,45 +13521,6 @@
    ],
    "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1785415591/Listings/141767142305_story.png",
    "url": "https://www.jersey.com/things-to-do/events/listings/wace-the-norman-conquests/"
-  },
-  {
-   "id": "79836",
-   "slug": "new-years-day-party",
-   "title": "New Years Day Party",
-   "summary": "New Year, New Day, New Party!! Yes another great party with live music and great food awaits you in the Dockyard Restaurant! 🎉🪩",
-   "categories": [
-    "Food & drink",
-    "Music"
-   ],
-   "dates": [
-    {
-     "date": "2027-01-01",
-     "start": "17:00",
-     "end": "01:00"
-    }
-   ],
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "venue": "Dockyard Restaurant",
-   "address": "Marina Metro Hotel, JE2 4UL",
-   "parish": "St Helier",
-   "lat": 49.1766241,
-   "lng": -2.1036289,
-   "priceFrom": 45.0,
-   "priceTo": 110.0,
-   "booking": true,
-   "website": "https://marinametrojersey",
-   "organiser": "Marina Metro Hotel x Dockyard Restaurant",
-   "phone": "+44 (0) 7700 720100",
-   "bus": [
-    "1"
-   ],
-   "facilities": [
-    "Indoor",
-    "Catering"
-   ],
-   "image": "https://cdn.jersey.com/image/upload/c_fill,w_800,h_450,q_auto,f_auto/v1796980070/Listings/Marina%20Metro%20Hotel/150279150259_bar.jpg",
-   "url": "https://www.jersey.com/things-to-do/events/listings/new-years-day-party/"
   },
   {
    "id": "41593",
