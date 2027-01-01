@@ -1,39 +1,14 @@
 {
  "success": true,
- "lastUpdated": "2026-12-31T18:33:39.190571+00:00",
+ "lastUpdated": "2027-01-01T00:11:56.701149+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "7.9°C",
-  "issued": "17:30",
+  "temp": "7°C",
+  "issued": "21:25",
   "date": "31 December 2026"
  },
  "days": [
-  {
-   "summary": "Bright or sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
-   "morningDescripiton": "Bright or sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
-   "afternoonDescripiton": "Sunny spells and blustery showers, occasionally heavy with hail and risk of thunder.",
-   "nightDescripiton": "Rather cloudy with occasional showers, perhaps heavy with a risk of hail. Rain after midnight, becoming heavier and persistent around dawn.",
-   "rainProbMorning": "100",
-   "rainProbAfternoon": "100",
-   "rainProbEvening": "100",
-   "windDescription": "West to northwest fresh F5, occasionally strong F6 with gusts to 45mph.",
-   "windDirection": "W",
-   "windSpeedMPH": "28",
-   "windSpeed": "F6",
-   "dayToolTip": "Sunshine and heavy shower",
-   "iconMorningToolTip": "Sunshine and showers",
-   "iconAfternoonToolTip": "Sunshine and showers",
-   "iconEveningToolTip": "Cloudy with showers",
-   "dayName": "Tonight",
-   "maxTemp": "9°C",
-   "minTemp": "7°C",
-   "uvIndex": "1",
-   "sunRise": "08:03",
-   "sunSet": "16:20",
-   "frost": "",
-   "visibility": ""
-  },
   {
    "summary": "Cloudy with heavy rain, soon clearing to squally showers.",
    "morningDescripiton": "Cloudy with heavy rain, soon clearing to squally showers.",
@@ -50,7 +25,7 @@
    "iconMorningToolTip": "Very windy",
    "iconAfternoonToolTip": "Very windy",
    "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Fri 1 Jan",
+   "dayName": "Today",
    "maxTemp": "10°C",
    "minTemp": "4°C",
    "uvIndex": "1",
@@ -158,30 +133,34 @@
    "sunSet": "16:25",
    "frost": "",
    "visibility": ""
+  },
+  {
+   "summary": "Rain at times",
+   "morningDescripiton": "Mainly cloudy with rain possible.",
+   "afternoonDescripiton": "Mainly cloudy with rain possible.",
+   "nightDescripiton": "Mainly cloudy with rain likely.",
+   "rainProbMorning": "40",
+   "rainProbAfternoon": "50",
+   "rainProbEvening": "60",
+   "windDescription": "",
+   "windDirection": "WSW",
+   "windSpeedMPH": "15",
+   "windSpeed": "F4",
+   "dayToolTip": "Rain at times",
+   "iconMorningToolTip": "Cloudy",
+   "iconAfternoonToolTip": "Cloudy with showers",
+   "iconEveningToolTip": "Cloudy with showers",
+   "dayName": "Wed 6 Jan",
+   "maxTemp": "12°C",
+   "minTemp": "8°C",
+   "uvIndex": "1",
+   "sunRise": "08:03",
+   "sunSet": "16:26",
+   "frost": "",
+   "visibility": ""
   }
  ],
  "tides": [
-  {
-   "date": "2026-12-31",
-   "label": "Thursday 31 December",
-   "tides": [
-    {
-     "time": "05:59",
-     "height": 3.2,
-     "type": "LW"
-    },
-    {
-     "time": "11:38",
-     "height": 9.1,
-     "type": "HW"
-    },
-    {
-     "time": "18:29",
-     "height": 3.3,
-     "type": "LW"
-    }
-   ]
-  },
   {
    "date": "2027-01-01",
    "label": "Friday 01 January",
@@ -285,14 +264,40 @@
      "type": "LW"
     }
    ]
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Tuesday 05 January",
+   "tides": [
+    {
+     "time": "04:35",
+     "height": 9.0,
+     "type": "HW"
+    },
+    {
+     "time": "11:13",
+     "height": 3.3,
+     "type": "LW"
+    },
+    {
+     "time": "17:01",
+     "height": 8.9,
+     "type": "HW"
+    },
+    {
+     "time": "23:34",
+     "height": 3.2,
+     "type": "LW"
+    }
+   ]
   }
  ],
  "warnings": [
   {
    "type": "Channel Islands Shipping Area Wind",
    "colour": "Red",
-   "issued": "Issued at 14:29 UTC Thursday 31 December 2026",
-   "message": "W to NW wind F7 with gusts to 45kt backing SW severe gale F9 with gusts to 65kt later.",
+   "issued": "Issued at 23:34 UTC Thursday 31 December 2026",
+   "message": "W to NW wind F7 with gusts to 45kt backing SW gale F8 with gusts to 50kt soon veering W to NW storm F10 with gusts to 65kt later.",
    "impacts": [
     "Disruption is expected. Avoid outside activity.",
     "Damage to moored boats is likely in exposed locations.",
