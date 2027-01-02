@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2027-01-02T13:39:27.895849+00:00",
+ "lastUpdated": "2027-01-02T19:26:10.292694+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -72,6 +72,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Pitman makes Jersey Bulls debut in goalless draw",
+   "summary": "Brett Pitman is unable to break the deadlock as Jersey Bulls draw 0-0 at Ashford Town in Isthmian League South Central.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mmgyr3jryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-02T15:43:52+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9224/live/e20b9400-06ba-11f2-bcdd-2d50b06c43b3.jpg"
+  },
   {
    "title": "Data gaps hamper plans to widen free school meals eligibility",
    "summary": "PLANS to extend free school meals to children from single-parent families and households excluded from Income Support because they own their homes have hit a stumbling block after it emerged that the government does not hold enough information to assess how much the move would co",
@@ -393,14 +401,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa04/live/d0a5c5d0-044b-11f2-843a-090f7c71d401.jpg"
   },
   {
-   "title": "'Severe weather' possible as Storm Eric approaches",
-   "summary": "Strong winds could reach up to 80mph, with disruption to travel expected.",
-   "link": "https://www.bbc.co.uk/news/articles/cq700z326g21o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-30T15:57:40+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaf8/live/7169c880-0466-11f2-bf77-69cfcc2b6d8b.jpg"
-  },
-  {
    "title": "♻️♻️REMINDER OF CHANGES TO YOUR 2027 REFUSE & RECYCLING SERVICES♻️♻️",
    "summary": "From 1 January 2027, the regular collection day for the following roads will change from…",
    "link": "https://stsaviour.je/%e2%99%bb%ef%b8%8f%e2%99%bb%ef%b8%8freminder-of-changes-to-your-2027-refuse-recycling-services%e2%99%bb%ef%b8%8f%e2%99%bb%ef%b8%8f/",
@@ -603,36 +603,6 @@
    "source": "Channel 103",
    "published": "2026-12-24T07:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/6b2ae4a5c5555a03e4e.jpg"
-  },
-  {
-   "title": "One-day essential roadworks planned for Commercial Street",
-   "summary": "Motorists, residents and businesses are being advised of a temporary road closure on Commercial Street,…",
-   "link": "https://sthelier.je/one-day-essential-roadworks-planned-for-commercial-street/",
-   "source": "Parishes",
-   "published": "2026-12-23T15:25:31+00:00",
-   "image": "https://sthelier.je/wp-content/uploads/sites/14/2026/12/Essential-Roadworks-1-1024x663.png",
-   "parish": "St Helier",
-   "local": true
-  },
-  {
-   "title": "2027 Annual Rates Returns",
-   "summary": "The annual returns for 2027 have now been sent to all owners of land, houses, buildings and other…",
-   "link": "https://stsaviour.je/2027-annual-rates-returns/",
-   "source": "Parishes",
-   "published": "2026-12-23T14:47:52+00:00",
-   "image": "",
-   "parish": "St Saviour",
-   "local": true
-  },
-  {
-   "title": "St Aubin Methodist Church newsletter January 2027",
-   "summary": "",
-   "link": "https://stbrelade.je/st-aubin-methodist-church-newsletter-january-2027/",
-   "source": "Parishes",
-   "published": "2026-12-23T14:47:51+00:00",
-   "image": "",
-   "parish": "St Brelade",
-   "local": true
   }
  ]
 }
