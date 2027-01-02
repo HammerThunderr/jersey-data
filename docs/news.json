@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2027-01-02T06:05:07.547397+00:00",
+ "lastUpdated": "2027-01-02T13:39:27.895849+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -73,6 +73,70 @@
  ],
  "items": [
   {
+   "title": "Data gaps hamper plans to widen free school meals eligibility",
+   "summary": "PLANS to extend free school meals to children from single-parent families and households excluded from Income Support because they own their homes have hit a stumbling block after it emerged that the government does not hold enough information to assess how much the move would co",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/data-gaps-hamper-plans-to-widen-free-school-meals-eligibility/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T13:02:59+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2024/12/Img39529408-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Islanders head west in 3,000-mile Atlantic race",
+   "summary": "TWO Islanders have started their third week at sea as they compete in a gruelling trans-Atlantic rowing race. Scott Dingle, who was a pupil at De La Salle College, and former JCG student Jenna Volpert are part of separate three-person teams within the fleet of 40 boats taking par",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/islanders-head-west-in-3000-mile-atlantic-race/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T12:49:17+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-121321.png?fit=1024%2C706&ssl=1"
+  },
+  {
+   "title": "Gorey boat owners submit letter of support for plans to enable Thai eatery’s return",
+   "summary": "PLANS lodged by Ports of Jersey to help a “very popular” Thai eatery operate from Gorey Pier again have been welcomed by the Gorey Boat Owners Association. GBOA chair Barry Faudemer said that the association had submitted a letter of support backing Ports’ planning application fo",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/gorey-boat-owners-submit-letter-of-support-for-plans-to-enable-thai-eaterys-return/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T12:43:57+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/06/ROBBIEDARKPHOTO-6911-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "International honour for Islander in New Year list",
+   "summary": "AN ISLANDER has been recognised in the New Year Honours List for her many years of international humanitarian work. Genette Dagtoglou, who has been made an MBE for services to Education and Healthcare in Myanmar (formerly Burma), said she has been “shocked and surprised” to recei",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/international-honour-for-islander-in-new-year-list/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T12:13:49+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2027/01/42703213-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Former gorilla house could be given new lease of life under zoo plans",
+   "summary": "JERSEY Zoo’s former gorilla house could be given a new lease of life as an enclosure for other animals, complete with a rooftop viewing terrace accessible to visitors via a pedestrian bridge. The building, which housed the zoo’s gorillas for 45 years, had been earmarked for demol",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/former-gorilla-house-could-be-given-new-lease-of-life-under-zoo-plans/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T09:46:22+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/04/Gorilla-House-Credit-Robbie-Dark-Photo5-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "‘Bomber’ raises thousands in completing month-long marathon challenge",
+   "summary": "A JERSEY charity has hailed the “outstanding” commitment of a runner who completed a half marathon every day in December. Brenton “Bomber” Lee finished his 31st and final run at lunchtime on Thursday to complete a month of fundraising for the Jersey Heart Support Group. Mr Lee ch",
+   "link": "https://jerseyeveningpost.com/news/2027/01/02/bomber-raises-thousands-in-completing-month-long-marathon-challenge/",
+   "source": "Jersey Evening Post",
+   "published": "2027-01-02T09:27:53+00:00",
+   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2027/01/bomb-run-scaled.jpg?fit=1024%2C683&ssl=1"
+  },
+  {
+   "title": "Charity gives advice on loneliness over new year",
+   "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
+   "link": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-02T07:27:09+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c925/live/d98f9af0-0526-11f2-99bc-6bc8f8b395ce.jpg"
+  },
+  {
+   "title": "Drone operators reminded of rules and regulations",
+   "summary": "Officials say aircraft operators need to be mindful of restricted areas and \"territorial seagulls\".",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gge8y23z2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-02T07:26:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b2/live/5a439100-d7a1-11f1-b441-2b33b063138f.png"
+  },
+  {
    "title": "Reservoirs to remain closed this weekend following Storm Eric",
    "summary": "Queen’s Valley and Val de la Mare reservoir sites will remain closed over the weekend following Storm Eric. The decision has been taken for public and employee safety, with our essential operational teams focussed on ensuring our water supply operations continue to run smoothly. ",
    "link": "https://www.jerseywater.je/reservoirs-to-remain-closed-this-weekend-following-storm-eric/",
@@ -96,6 +160,22 @@
    "source": "Jersey Evening Post",
    "published": "2027-01-01T12:48:48+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-09.35.43-scaled.png?fit=1024%2C406&ssl=1"
+  },
+  {
+   "title": "Jersey’s blind dog community to gather for second social stroll",
+   "summary": "Owners of blind and partially sighted dogs are being invited to get together this weekend for a walk with their four-legged friends. Following the success of Jersey’s first unofficial blind dog walk, a second gathering will take place at Jardin d’Olivet on Sunday 3 January, start",
+   "link": "https://www.bailiwickexpress.com/news/jerseys-blind-dog-community-to-gather-for-second-social-stroll/",
+   "source": "Bailiwick Express",
+   "published": "2027-01-01T12:35:14+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/01/shutterstock_1795754392-scaled.jpg"
+  },
+  {
+   "title": "Jersey-themed version of Krillion trivia game launched by local teenager",
+   "summary": "An 18-year-old has put a Jersey twist on a viral online trivia game played by millions of people around the world. Former Victoria College student Rufus Smith has launched ‘Jerillion’ – a local version of the popular daily game Krillion – which challenges Islanders to put their k",
+   "link": "https://www.bailiwickexpress.com/news/jersey-themed-version-of-krillion-trivia-game-launched-by-local-teenager/",
+   "source": "Bailiwick Express",
+   "published": "2027-01-01T09:30:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-15.10.48.png"
   },
   {
    "title": "Volunteers to collect Christmas trees for charity",
@@ -225,22 +305,6 @@
    "local": true
   },
   {
-   "title": "Fire service issues safety warning ahead of New Year’s Eve celebrations",
-   "summary": "ISLANDERS planning to welcome in the new year with fireworks are being urged to take precautions to ensure their celebrations do not end in injury. Jersey Fire and Rescue has issued safety advice ahead of tonight, reminding Islanders to buy fireworks from reputable sellers and ch",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/fire-service-issues-safety-warning-ahead-of-new-years-eve-celebrations/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T11:49:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2022/06/2JKWYAKGTFGBHJBI5KT6SP7S5Q-scaled.jpg?fit=1024%2C682&ssl=1"
-  },
-  {
-   "title": "Island director to bring Bigfoot to Jersey stage",
-   "summary": "A JERSEY director who credits community theatre with transforming him from a shy teenager into an aspiring theatre-maker is working to launch his own company – and is set to bring a one-man show about Bigfoot to the Island next month. Charlie Flynn, who recently directed Jersey A",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/island-director-to-bring-bigfoot-to-jersey-stage/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T11:25:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Sp27-Web-Bluff-Creek.jpg?fit=1024%2C640&ssl=1"
-  },
-  {
    "title": "JERSEY WRAPPED: The 10 news stories you couldn’t stop reading in 2026",
    "summary": "Forget Spotify Wrapped – what does your news-reading history say about you? If the past 12 months are anything to go by, Islanders have a soft spot for zoo animals, a healthy appetite for royal gossip and an insatiable curiosity about what goes on in the Royal Court. From a sloth",
    "link": "https://www.bailiwickexpress.com/news/jersey-wrapped-the-10-news-stories-you-couldnt-stop-reading-in-2026/",
@@ -257,36 +321,12 @@
    "image": "https://mmo.aiircdn.com/277/6b36262dcd8c3af512d.jpg"
   },
   {
-   "title": "Standard care home living costs to rise by more than £1,000 a year",
-   "summary": "THE standard contribution towards living costs for care home residents in Jersey is set to rise by more than £1,000 a year under changes to the Island’s Long-Term Care scheme which come into effect tomorrow. The standard weekly contribution towards board and lodgings will increas",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/standard-care-home-living-costs-to-rise-by-more-than-1000-a-year/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T09:27:54+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2023/04/Img35624978.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "title": "Police appeal for information after man hit by bike or motorbike on Christmas Eve",
-   "summary": "A MAN in his 60s was taken to hospital on Christmas Eve after being hit by a bike or motorbike. States police are appealing for information about the incident, which took place at around 4.35pm on Thursday 24 December at the junction of Windsor Road and Garden Lane in St Helier. ",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/police-appeal-for-information-after-man-hit-by-bike-or-motorbike-on-christmas-eve/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T09:22:59+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/sojp-2.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
    "title": "Sip, sip, hooray! Four local cocktails to welcome 2027",
    "summary": "Fancy shaking things up this New Year’s Eve? Whether you’re hosting a party, enjoying a cosy night in or simply looking for something a little more exciting than a glass of bubbly to toast the arrival of 2027, why not try your hand at being a bartender for the evening? From a war",
    "link": "https://www.bailiwickexpress.com/news/sip-sip-hooray-four-local-cocktails-to-welcome-2027/",
    "source": "Bailiwick Express",
    "published": "2026-12-31T09:17:19+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/nye-cocktails.jpg"
-  },
-  {
-   "title": "Islanders recognised in New Year Honours",
-   "summary": "A FORMER Chief Minister, a long-serving honorary police officer, a musician and a leading figure in Jersey’s fight against Asian hornets have been recognised in the New Year Honours List. Senator Ian Gorst has been made a CBE for political and public service to Jersey, having spe",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/islanders-recognised-in-new-year-honours/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T08:59:14+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/honours-scaled.jpg?fit=1024%2C768&ssl=1"
   },
   {
    "title": "REVEALED: The four Islanders recognised in the New Year Honours List",
@@ -303,14 +343,6 @@
    "source": "Bailiwick Express",
    "published": "2026-12-31T08:39:55+00:00",
    "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/06/5758254-1.jpg"
-  },
-  {
-   "title": "Islanders encouraged to buy ADHD Jersey’s first Christmas single to support charity",
-   "summary": "ISLANDERS with ADHD have turned the chaos of Christmas into a festive single celebrating the “joy, humour and creativity” of living with the condition. ADHD Jersey’s community choir has released its first festive single, titled Where’s the Scissors?, which is described as “a Chri",
-   "link": "https://jerseyeveningpost.com/news/2026/12/31/islanders-encouraged-to-buy-adhd-jerseys-first-christmas-single-to-support-charity/",
-   "source": "Jersey Evening Post",
-   "published": "2026-12-31T08:16:00+00:00",
-   "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/shutterstock_2727158409-scaled.jpg?fit=1024%2C683&ssl=1"
   },
   {
    "title": "Jersey's hornet hunter among four islanders on New Year Honours list",
@@ -395,14 +427,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa43/live/2456e930-045a-11f2-b858-7d969661e661.jpg"
   },
   {
-   "title": "Adult obesity has risen in past decade - survey",
-   "summary": "Over half of respondents were overweight, according to their BMI.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-30T15:18:40+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2655/live/8dada0f0-045e-11f2-b858-7d969661e661.jpg"
-  },
-  {
    "title": "ADVICE: How pet owners can keep their animals safe during New Year’s fireworks",
    "summary": "With Islanders preparing to celebrate New Year’s Eve, the JSPCA has shared advice on how pet owners can help keep their animals safe and calm during fireworks displays. While fireworks can be enjoyable for people, the loud bangs, bright flashes and unpredictable noises can be ext",
    "link": "https://www.bailiwickexpress.com/news/advice-how-pet-owners-can-keep-their-animals-safe-during-new-years-fireworks/",
@@ -441,14 +465,6 @@
    "source": "Channel 103",
    "published": "2026-12-30T08:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/67c0494db979f.jpg"
-  },
-  {
-   "title": "Survivors share memories of Jersey's occupation",
-   "summary": "Occupation survivors use documents and objects to share memories of living under military rule.",
-   "link": "https://www.bbc.co.uk/news/articles/cwdd18jv1ddjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-30T06:41:51+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a0/live/0bfdf570-0434-11f2-867a-3f6d23f2a099.jpg"
   },
   {
    "title": "CHARITY CHRISTMAS WISHES: The Royal British Legion Jersey",
@@ -521,22 +537,6 @@
    "source": "Channel 103",
    "published": "2026-12-29T09:37:31+00:00",
    "image": "https://mm.aiircdn.com/508/5d8caf84e3821.jpg"
-  },
-  {
-   "title": "POLITICAL CHRISTMAS WISHES: Deputy Victoria Li",
-   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
-   "link": "https://www.bailiwickexpress.com/news/political-christmas-wishes-deputy-victoria-li/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T09:30:51+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/li-xmas-wishes.jpg"
-  },
-  {
-   "title": "No funding pledge for Victoria Marine Lake despite 1,000-strong petition",
-   "summary": "The Infrastructure Minister has refused to commit funding to restore Victoria Marine Lake – despite more than 1,000 Islanders backing calls for the historic bathing pool to be repaired. Deputy Jonathan Renouf said that any decision on the future of the 128-year-old pool would hav",
-   "link": "https://www.bailiwickexpress.com/news/no-funding-pledge-for-victoria-marine-lake-despite-1000-strong-petition/",
-   "source": "Bailiwick Express",
-   "published": "2026-12-29T07:31:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/08/Victoria-Marine-Lake-scaled.jpg"
   },
   {
    "title": "A Christmas message from the Connétable of St Helier – Watch",
@@ -633,30 +633,6 @@
    "image": "",
    "parish": "St Brelade",
    "local": true
-  },
-  {
-   "title": "Dozen holiday cottages planned for Milano Bars site",
-   "summary": "Plans have been revealed for 12 self-catering cottages on the site of the former Milano Bars at L'Etacq.",
-   "link": "https://www.channel103.com/news/jersey/dozen-holiday-cottages-planned-for-milano-bars-site/",
-   "source": "Channel 103",
-   "published": "2026-12-23T12:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b2ba15060e2945f4e1.jpg"
-  },
-  {
-   "title": "Work begins on new Dewberry House",
-   "summary": "Work has started this week on Jersey's new Dewberry House.",
-   "link": "https://www.channel103.com/news/jersey/work-begins-on-new-dewberry-house/",
-   "source": "Channel 103",
-   "published": "2026-12-23T09:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/6b2ae1973379c9226ed.jpg"
-  },
-  {
-   "title": "'Exceptionally mild' Channel Islands Christmas",
-   "summary": "Christmas 2026 in the Channel Islands is set to be milder than average.",
-   "link": "https://www.channel103.com/news/guernsey/exceptionally-mild-channel-islands-christmas/",
-   "source": "Channel 103",
-   "published": "2026-12-23T07:00:00+00:00",
-   "image": "https://mmo.aiircdn.com/277/623dde8e17711.jpg"
   }
  ]
 }
