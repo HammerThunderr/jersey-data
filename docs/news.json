@@ -1,6 +1,6 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T23:34:39.541094+00:00",
+ "lastUpdated": "2027-01-02T06:05:07.547397+00:00",
  "sources": [
   {
    "source": "BBC News",
@@ -96,22 +96,6 @@
    "source": "Jersey Evening Post",
    "published": "2027-01-01T12:48:48+00:00",
    "image": "https://i0.wp.com/jerseyeveningpost.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-09.35.43-scaled.png?fit=1024%2C406&ssl=1"
-  },
-  {
-   "title": "Jersey’s blind dog community to gather for second social stroll",
-   "summary": "Owners of blind and partially sighted dogs are being invited to get together this weekend for a walk with their four-legged friends. Following the success of Jersey’s first unofficial blind dog walk, a second gathering will take place at Jardin d’Olivet on Sunday 3 January, start",
-   "link": "https://www.bailiwickexpress.com/news/jerseys-blind-dog-community-to-gather-for-second-social-stroll/",
-   "source": "Bailiwick Express",
-   "published": "2027-01-01T12:35:14+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/01/shutterstock_1795754392-scaled.jpg"
-  },
-  {
-   "title": "Jersey-themed version of Krillion trivia game launched by local teenager",
-   "summary": "An 18-year-old has put a Jersey twist on a viral online trivia game played by millions of people around the world. Former Victoria College student Rufus Smith has launched ‘Jerillion’ – a local version of the popular daily game Krillion – which challenges Islanders to put their k",
-   "link": "https://www.bailiwickexpress.com/news/jersey-themed-version-of-krillion-trivia-game-launched-by-local-teenager/",
-   "source": "Bailiwick Express",
-   "published": "2027-01-01T09:30:00+00:00",
-   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-15.10.48.png"
   },
   {
    "title": "Volunteers to collect Christmas trees for charity",
@@ -539,6 +523,22 @@
    "image": "https://mm.aiircdn.com/508/5d8caf84e3821.jpg"
   },
   {
+   "title": "POLITICAL CHRISTMAS WISHES: Deputy Victoria Li",
+   "summary": "As 2026 draws to a close, Express has invited Jersey’s politicians to reflect on the past 12 months and share their hopes for the year ahead. In our festive Political Christmas Wishes series, we asked States Members to share a personal or political highlight from 2026 – or a less",
+   "link": "https://www.bailiwickexpress.com/news/political-christmas-wishes-deputy-victoria-li/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-29T09:30:51+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2026/12/li-xmas-wishes.jpg"
+  },
+  {
+   "title": "No funding pledge for Victoria Marine Lake despite 1,000-strong petition",
+   "summary": "The Infrastructure Minister has refused to commit funding to restore Victoria Marine Lake – despite more than 1,000 Islanders backing calls for the historic bathing pool to be repaired. Deputy Jonathan Renouf said that any decision on the future of the 128-year-old pool would hav",
+   "link": "https://www.bailiwickexpress.com/news/no-funding-pledge-for-victoria-marine-lake-despite-1000-strong-petition/",
+   "source": "Bailiwick Express",
+   "published": "2026-12-29T07:31:00+00:00",
+   "image": "https://www.bailiwickexpress.com/wp-content/uploads/2025/08/Victoria-Marine-Lake-scaled.jpg"
+  },
+  {
    "title": "A Christmas message from the Connétable of St Helier – Watch",
    "summary": "The festive season is a time for hope, kindness and togetherness. This is my first…",
    "link": "https://sthelier.je/a-christmas-message-from-the-connetable-of-st-helier-watch/",
@@ -657,14 +657,6 @@
    "source": "Channel 103",
    "published": "2026-12-23T07:00:00+00:00",
    "image": "https://mmo.aiircdn.com/277/623dde8e17711.jpg"
-  },
-  {
-   "title": "Fire and Rescue Service colleagues take on “Fire and Ice” Challenge",
-   "summary": "In February 2027, a team of ten firefighters, supported by additional personnel on-island, will be attempting a winter ascent of Mount Toubkal, the highest mountain in North Africa",
-   "link": "https://www.gov.je/News/2026/Pages/FireAndIceChallenge.aspx",
-   "source": "Government of Jersey",
-   "published": "2026-12-23T00:00:00+00:00",
-   "image": ""
   }
  ]
 }
