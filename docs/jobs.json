@@ -1,24 +1,23 @@
 {
  "success": true,
- "lastUpdated": "2027-01-02T12:21:25.369072+00:00",
+ "lastUpdated": "2027-01-02T19:30:16.622674+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 168,
+ "totalCount": 159,
  "categories": {
   "Agriculture & Fisheries": 5,
-  "Apprentices & Trainees": 4,
-  "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 31,
-  "Building & Construction": 21,
+  "Apprentices & Trainees": 3,
+  "Banking, Finance Legal & Insurance": 29,
+  "Building & Construction": 20,
   "Domestic & Security": 6,
   "Education & Childcare": 7,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
-  "Health & Social Care": 28,
-  "Hospitality & Catering": 29,
+  "Health & Social Care": 26,
+  "Hospitality & Catering": 28,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 4,
-  "Retail, Sales, Warehouse & Fulfilment": 11,
+  "Retail, Sales, Warehouse & Fulfilment": 10,
   "Secretarial & Administrative": 2,
   "Transport, Driving & Deliveries": 1
  },
@@ -1080,18 +1079,6 @@
    "description": "This cross-functional role covers the shop floor, photo kiosks and photo production area. The role holder delivers excellent customer service, contributes to sales and produces high-quality photo products and technical services, moving confidently between these areas and adapting to customer demand and operational priorities.\nSkills and Qualifications\n- Desirable: Previous experience in retail or customer service\n- Desirable: Previous experience with Adobe Photoshop, photo editing and photographic processing\n- Essential: Strong communication and interpersonal skills\n- Essential: Confident in using digital technology, willing to learn, and ready to take part in training and adapt quickly to new processes and equipment\n- Essential: Able to remain calm, organised, and decisive in a fast-paced environment\n- Essential: Good attention to detail, time management, and the ability to prioritise"
   },
   {
-   "jobId": "150771",
-   "title": "Occupational Health Physician",
-   "employer": "WorkHealth(Channel Islands) Limited",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150771",
-   "description": ""
-  },
-  {
    "jobId": "150770",
    "title": "Customer Experience Delivery Partner",
    "employer": "Jersey Electricity PLC",
@@ -1104,18 +1091,6 @@
    "description": "Jersey Electricity is looking for an enthusiastic, confident and customer focused individual who can engage and influence others, challenge current approaches and help drive positive change. The Customer Experience Delivery Partner plays a key role in crafting and improving how customers interact with Jersey Electricity.\nKey Requirements:\nExperience in customer experience, customer insight, service improvement, change or project delivery, typically gained over three to five years.\nStrong customer journey mapping, facilitation, problem-solving and continuous improvement skills.\nExperience using customer feedback and data to shape recommendations and deliver improvements.\nExperience presenting to and influencing senior leaders, facilitating workshops and constructively challenging decisions."
   },
   {
-   "jobId": "150769",
-   "title": "Delivery Driver & Warehouse Assistant",
-   "employer": "MyPad",
-   "category": "Retail, Sales, Warehouse & Fulfilment",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150769",
-   "description": ""
-  },
-  {
    "jobId": "150767",
    "title": "Chiropractic Assistant",
    "employer": "Human Health Limited",
@@ -1126,18 +1101,6 @@
    "posted": "2026-12-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150767",
    "description": "The CA ensures every client feels known, welcomed and confidently guided through each stage of their Human Health journey.\nThe role protects the quality of the client experience, diary capacity, continuity of care and appropriate practice revenue by combining excellent live clinic support with disciplined rebooking, cancellation recovery, recall, reactivation and follow-through.\nCAs are expected to take ownership, anticipate what needs to be done and ensure agreed actions are completed rather than waiting to be asked.\nFull job description available upon request. The role is 12 hours a week, split across two shifts and a Thursday team meeting.\nTo apply, send your CV and cover letter to kelly@humanhealth.je"
-  },
-  {
-   "jobId": "150766",
-   "title": "Sous Chef",
-   "employer": "CafeJac - Arts Centre",
-   "category": "Hospitality & Catering",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-19",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150766",
-   "description": ""
   },
   {
    "jobId": "150763",
@@ -1776,54 +1739,6 @@
    "description": "The successful candidate will be responsible for a wide range of plumbing and heating duties, including:\nCarrying out domestic and commercial plumbing installations, maintenance and repairs.\nInstalling, maintaining and repairing hot and cold water systems.\nInstalling and maintaining central heating systems, including radiators, pipework, valves and associated equipment.\nWorking on domestic and commercial heating installations.\nInstalling, servicing and maintaining unvented hot water cylinders.\nInstalling, maintaining and fault-finding on pumps, booster sets and pressurised water systems.\nWorking on oil-fired heating systems, including installation, servicing and maintenance where appropriately qualified.\nDiagnosing plumbing and heating faults and identifying effective solutions."
   },
   {
-   "jobId": "150636",
-   "title": "Aluminium Window & Door Fabricator – Jersey",
-   "employer": "Glass Tec Jersey",
-   "category": "Apprentices & Trainees",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150636",
-   "description": ""
-  },
-  {
-   "jobId": "150635",
-   "title": "CAD Designer - windows, doors, curtain walls",
-   "employer": "Glass Tec Jersey",
-   "category": "Architecture & Design",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-06",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150635",
-   "description": ""
-  },
-  {
-   "jobId": "150634",
-   "title": "Window Fitter - Service Engineer",
-   "employer": "Glass Tec Jersey",
-   "category": "Building & Construction",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150634",
-   "description": ""
-  },
-  {
-   "jobId": "150631",
-   "title": "Support Worker - Mental Health team",
-   "employer": "The Care Hub Jersey Ltd",
-   "category": "Health & Social Care",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-05",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150631",
-   "description": ""
-  },
-  {
    "jobId": "150629",
    "title": "Head Gardener & Groundskeeper",
    "employer": "Hotel de France",
@@ -1834,30 +1749,6 @@
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150629",
    "description": "Hotel de France is seeking a reliable, experienced and hard-working Head Gardener and Groundskeeper.\nThis hands-on role involves the upkeep, development and presentation of our gardens and grounds. Duties include seasonal planting, weeding, pruning, lawn care, hedge cutting, clearing debris and general exterior maintenance. You will be responsible for operating and maintaining gardening machinery and tools, including daily fuel, fluid and safety checks.\nYou must have good knowledge of plants and gardening practices, a good standard of English and strong communication, customer service and time management skills. You must be self-motivated, flexible and able to work independently and as part of a team.\nA minimum of 2 years' experience in a similar role and establishment and a driving licence are required.\nOverseas applicants will not be considered."
-  },
-  {
-   "jobId": "150611",
-   "title": "Director - Digital Risk Officer",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150611",
-   "description": ""
-  },
-  {
-   "jobId": "150607",
-   "title": "Senior Manager - Private Client",
-   "employer": "JTC",
-   "category": "Banking, Finance Legal & Insurance",
-   "contract": "Permanent, Full time",
-   "hours": "Full time",
-   "salary": "Negotiable",
-   "posted": "2026-12-04",
-   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150607",
-   "description": ""
   },
   {
    "jobId": "150484",
