@@ -1,10 +1,26 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T21:22:49.615621+00:00",
+ "lastUpdated": "2027-01-02T12:21:31.411188+00:00",
  "source": "careers.gov.je",
  "sourceUrl": "https://careers.gov.je",
  "totalCount": 63,
  "jobs": [
+  {
+   "id": "1379691955",
+   "title": "Permanent - Team Leader / Senior Learning Support Assistant",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2027-01-02",
+   "url": "https://careers.gov.je/job/Permanent-Team-Leader-Senior-Learning-Support-Assistant/1379691955/"
+  },
+  {
+   "id": "1379691855",
+   "title": "Fixed Term - Team Leader / Senior Learning Support Assistant",
+   "department": "Children, Young People, Edu & Skills",
+   "area": "Grainville School",
+   "posted": "2027-01-02",
+   "url": "https://careers.gov.je/job/Fixed-Term-Team-Leader-Senior-Learning-Support-Assistant/1379691855/"
+  },
   {
    "id": "1382750455",
    "title": "Deputy Chief of Staff",
@@ -492,22 +508,6 @@
    "area": "Employment, Social Security and Housing",
    "posted": "2026-12-05",
    "url": "https://careers.gov.je/job/St-Helier-Customer-Service-Advisor-Income-Support-JE/1168841355/"
-  },
-  {
-   "id": "1379691955",
-   "title": "Permanent - Team Leader / Senior Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Grainville School",
-   "posted": "2026-12-04",
-   "url": "https://careers.gov.je/job/Permanent-Team-Leader-Senior-Learning-Support-Assistant/1379691955/"
-  },
-  {
-   "id": "1379691855",
-   "title": "Fixed Term - Team Leader / Senior Learning Support Assistant",
-   "department": "Children, Young People, Edu & Skills",
-   "area": "Grainville School",
-   "posted": "2026-12-04",
-   "url": "https://careers.gov.je/job/Fixed-Term-Team-Leader-Senior-Learning-Support-Assistant/1379691855/"
   }
  ]
 }

@@ -1,21 +1,21 @@
 {
  "success": true,
- "lastUpdated": "2027-01-01T21:22:41.477237+00:00",
+ "lastUpdated": "2027-01-02T12:21:25.369072+00:00",
  "source": "gov.je Jobs in Jersey (private sector)",
  "sourceUrl": "https://www.gov.je/Working/JobCareerAdvice/Pages/Jobs.aspx",
- "totalCount": 160,
+ "totalCount": 168,
  "categories": {
   "Agriculture & Fisheries": 5,
-  "Apprentices & Trainees": 3,
+  "Apprentices & Trainees": 4,
   "Architecture & Design": 1,
-  "Banking, Finance Legal & Insurance": 30,
-  "Building & Construction": 19,
+  "Banking, Finance Legal & Insurance": 31,
+  "Building & Construction": 21,
   "Domestic & Security": 6,
   "Education & Childcare": 7,
   "Engineering, Manufacturing & Motor Trades": 7,
   "Hair, Beauty & Fitness": 2,
-  "Health & Social Care": 26,
-  "Hospitality & Catering": 27,
+  "Health & Social Care": 28,
+  "Hospitality & Catering": 29,
   "IT & Communication": 9,
   "Marketing, Advertising & Media": 4,
   "Retail, Sales, Warehouse & Fulfilment": 11,
@@ -23,6 +23,102 @@
   "Transport, Driving & Deliveries": 1
  },
  "jobs": [
+  {
+   "jobId": "150856",
+   "title": "Female Health Care Support Worker -Complex Needs",
+   "employer": "My Home Care Ltd",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£21.00 p/h",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150856",
+   "description": "We are looking for a dedicated Female Health Care Support Worker to work consistently with the same client, 6 days a week from 9:30am to 3:30pm. There may be flexibility around hours for the right candidate. Experience supporting clients with complex needs is required.\nMy Home Care Ltd is a small, independently run home care agency, seeking experienced Healthcare Support Workers who can deliver safe, person-centred support. Providing holistic care that promotes wellbeing, safety, and independence in their own home.\nCompetitive pay up to £21.00 per hour for the right candidate\nPre-made yearly roster for predictable scheduling\nFull-time, permanent positions\nMileage allowance\nSick pay\nDouble pay for Bank Holidays\nSupportive leadership\nImportant Note\nPlease note that we are not accepting overseas applications at this time."
+  },
+  {
+   "jobId": "150855",
+   "title": "Apprentice Upholsterer",
+   "employer": "Tony Morris Upholstery Ltd.",
+   "category": "Apprentices & Trainees",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150855",
+   "description": "Tony Morris Upholstery is looking for an enthusiastic and motivated individual to join our established upholstery business as an apprentice.\nThis is an excellent opportunity to learn a skilled trade in a workshop with over 100 years of combined experience. You will receive hands-on training, developing upholstery skills whilst working on a wide variety of domestic and commercial jobs.\nThe ideal candidate will be:\n* Enthusiastic and eager to learn.\n* Interested in practical, hands-on work.\n* Reliable, punctual and hardworking.\n* Physically capable of safely lifting and moving heavy furniture, with assistance where required.\n* Able to follow instructions and work as part of a team.\n* Keen to develop a long-term career in a skilled trade.\nNo previous upholstery experience is required, as training will be provided."
+  },
+  {
+   "jobId": "150854",
+   "title": "F&B Assistant",
+   "employer": "L'Horizon Hotel and Spa",
+   "category": "Hospitality & Catering",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "£13.82 p/h",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150854",
+   "description": "Food and Beverage Assistant– L’Horizon Beach Hotel and Spa (Live-In)\nLocation: St Brelades Bay, Jersey, JE3 8EF\nSalary: £13.82 per hour + service charge + excellent colleague benefits\nJob Type: Full-time | Permanent | 5 days out of 7\nAs a Food and Beverage Assistant, you will help create an exceptional guest experience by ensuring our dining areas, bars, and service spaces are presented and maintained to the highest standards. With meticulous attention to detail, you will support the smooth delivery of food and drink service, ensure tables are beautifully set, service stations are fully stocked, and food and beverage offerings are presented with care and consistency. A true team player, you will work confidently alongside colleagues on the floor, providing excellent service. Live-In Accommodation is available for £88 per week including all meals and bills."
+  },
+  {
+   "jobId": "150853",
+   "title": "Commis Chef",
+   "employer": "Merton Hotel",
+   "category": "Hospitality & Catering",
+   "contract": "Seasonal, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150853",
+   "description": "As a Commis Chef you’ll be right in the heart of the hotel, so we want you to take pride in everything you’ll be doing to support the Head Chef and keep things running like clockwork.\nThis role provides an excellent opportunity to develop your culinary skills in a creative and supportive environment. You will work closely with our skilled chefs to prepare and execute all dishes to a high standard. You’ll also assist in the smooth running of the kitchen with direction from more senior members of the kitchen brigade making sure you provide outstanding food experiences for our guests and customers. You will need to support your kitchen to make sure it is fully compliant with health and safety and food hygiene regulations\nIf you want to work as part of our kitchen family and bring your talent to the table, apply now!"
+  },
+  {
+   "jobId": "150852",
+   "title": "Finance Transformation Lead",
+   "employer": "Durrell Wildlife Conservation Trust",
+   "category": "Banking, Finance Legal & Insurance",
+   "contract": ", Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150852",
+   "description": "Please note this role is open to part and full time applications.\nA 12 month fixed-term contract to lead the improvement of financial systems and operations through digital transformation, automation and streamlined processes. Oversee system integrations and payment channels to ensure accurate, reliable transaction flows and effective financial controls.\nWork collaboratively across departments and with external providers to improve data quality and reporting, supporting efficient and controlled finance operations."
+  },
+  {
+   "jobId": "150851",
+   "title": "Carpenter Improver",
+   "employer": "J Baudains Carpenters & Builders Limited",
+   "category": "Building & Construction",
+   "contract": "Negotiable, Negotiable",
+   "hours": "",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150851",
+   "description": "We are looking for a Carpenter Improver to join our friendly team.\nGood rate of pay dependent on experience.\nDriving Licence required.\nMust be a Jersey resident."
+  },
+  {
+   "jobId": "150850",
+   "title": "Quality and Performance Development Practitioner",
+   "employer": "Family Nursing and Home Care",
+   "category": "Health & Social Care",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150850",
+   "description": "One role. So many opportunities!\nPassionate about great care? Curious about what makes it even better?\nJoin FNHC's friendly Governance, Quality and Safety Team and discover a different side of community healthcare!\nWorking across our diverse services, you'll support innovation, patient safety, quality improvement and learning, helping shape how care is delivered across Jersey.\nWe're looking for an enthusiastic registered nurse, midwife or HCPC-registered AHP who enjoys variety, embraces new challenges and loves working with people.\nAt FNHC, our staff matter. We value your ideas, encourage professional development and offer a supportive environment where you can thrive.\nNever worked in governance before? Don't let that stop you!\nBring your experience, curiosity and enthusiasm.\nFor more information and to apply online go to https://www.fnhc.org.je/careers"
+  },
+  {
+   "jobId": "150849",
+   "title": "Carpenter",
+   "employer": "Wild & Co Construction Ltd",
+   "category": "Building & Construction",
+   "contract": "Permanent, Full time",
+   "hours": "Full time",
+   "salary": "Negotiable",
+   "posted": "2027-01-02",
+   "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150849",
+   "description": "Wild and Co. Construction Ltd is looking for a skilled and reliable Carpenter to join our growing team. We undertake a variety of residential construction projects across Jersey, including new builds, extensions and high-end refurbishments.\nThe successful candidate must have experience in first and second fix carpentry, excellent attention to detail and the ability to work independently and as part of a team.\nApplicants should be hardworking, punctual, professional and take pride in delivering high-quality workmanship. The ability to read construction drawings, problem-solve and maintain a safe and tidy working environment is essential.\nThis is a great opportunity to join an ambitious construction company that values quality, teamwork and professional development."
+  },
   {
    "jobId": "150848",
    "title": "High Pressure Jetting & CCTV Drainage Operative",
@@ -993,7 +1089,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150771",
-   "description": "Opportunity to deliver high-quality occupational health support to organisations and employees across the Channel Islands.\nThe role:\n• management referrals and complex case management;\n• health surveillance programmes;\n• safety-critical medicals and fitness-for-work assessments;\n• pre-employment and employment health checks;\n• workplace health promotion and wellbeing initiatives;\n• clear, practical advice to employers and employees;\n• have previous occupational health experience across our core services;\n• have sound clinical judgement; and\n• have strong report-writing.\nPhysician applicants must hold full registration with the General Medical Council and a current licence to practise. For a specialist-level appointment, applicants must also be included on the GMC Specialist Register in Occupational Medicine and hold MFOM, or an equivalent recognised specialist"
+   "description": ""
   },
   {
    "jobId": "150770",
@@ -1017,7 +1113,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150769",
-   "description": "We're looking for a hardworking, reliable and experienced Delivery Driver and Warehouse Assistant to join our small warehouse team at MyPad.\nWe're offering a fantastic package for the right candidate, including:\n- Top rates of pay\n- Paid holidays\n- Paid overtime\n- Permanent employment\n- Guaranteed 5 days a week\nThe role involves delivering and assembling furniture in customers' homes, alongside general warehouse duties.\nPrevious experience and a full, valid driving licence are essential. You must also be physically fit, as the role involves heavy lifting.\nIf you're reliable, hardworking and take pride in what you do, we'd love to hear from you!\nPlease send your application to lauren.clark@mypadci.com"
+   "description": ""
   },
   {
    "jobId": "150767",
@@ -1041,7 +1137,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-19",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150766",
-   "description": "Experienced Sous Chef Vacancy\nWe're looking for a strong, experienced and motivated chef who can hit the ground running, confidently lead a busy service and thrive under pressure. Someone hardworking, reliable and organised, with a real passion for food, high standards and the ability to bring the best out of a team.\nIn return, we offer competitive pay, a good share of tips, a friendly and supportive working environment where everyone pulls together, a great team atmosphere and a fantastic 70% discount on our food and drinks. If you're an experienced chef looking for a great team and your next challenge, we'd love to hear from you and welcome you to Café Jac!\nPlease drop us an Email with your CV to admin@cafejac.co.uk if you'd like to know more.\nPrevious solid employment references will be required prior to an interview.\nCome and join the Café Jac team!"
+   "description": ""
   },
   {
    "jobId": "150763",
@@ -1689,7 +1785,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150636",
-   "description": "Join our workshop team manufacturing high-quality aluminium windows, doors and glazing systems for prestigious residential and commercial projects. Working with Schüco and Reynaers systems, you will produce bespoke products to the highest standards.\nEnjoy island living with beautiful beaches, outdoor activities, short commutes and an excellent work-life balance.\nResponsibilities\n• Fabricate aluminium windows, doors and glazing systems\n• Operate saws, routers, crimpers and CNC machinery\n• Assemble frames and fit hardware, gaskets and locking systems\n• Read technical drawings and cutting lists\n• Carry out quality inspections and maintain workshop standards\nRequirements\n• Aluminium fabrication experience\n• Ability to read technical drawings\n• Strong attention to detail, reliability and teamwork\n• Knowledge of Schüco or Reynaers systems preferred"
+   "description": ""
   },
   {
    "jobId": "150635",
@@ -1701,7 +1797,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-06",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150635",
-   "description": "About the Role\nWe are seeking an experienced CAD Designer to join our technical team, delivering commercial and high-end residential aluminium glazing projects. Working with Schüco and Reynaers systems, you will develop designs from concept through to fabrication and installation.\nWhy Jersey?\nCombine a rewarding career with an exceptional island lifestyle. Jersey offers beaches, coastal walks, watersports, short commutes, a welcoming community, and excellent work-life balance, while working on the island’s prestigious construction projects.\nKey Responsibilities\n• Produce AutoCAD drawings, elevations and interface details.\n• Process projects in Orgadata LogiKal.\n• Design compliant window, door, sliding and curtain walling systems.\n• Liaise with architects, contractors, clients and site teams.\n• Ensure compliance with technical and regulatory requirements."
+   "description": ""
   },
   {
    "jobId": "150634",
@@ -1713,7 +1809,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150634",
-   "description": "About the role\nWe are looking for a skilled, reliable Aluminium Window and Door Fitter to join our installation team, working across a diverse range of commercial and high-end residential projects. Fitting premier aluminium systems—including Schüco, Reynaers, and Smart—you will deliver precision installations to the highest standards of craftsmanship and customer care.\nThis role offers more than just a job. Jersey combines excellent earning potential with an enviable island lifestyle, featuring beautiful coastlines, world-class outdoor recreation, a strong sense of community, and the opportunity to be home from work in minutes rather than hours. If you're seeking a fresh challenge in an outstanding location, we'd love to hear from you."
+   "description": ""
   },
   {
    "jobId": "150631",
@@ -1725,7 +1821,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-05",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150631",
-   "description": "Female Support Worker – Mental Health Community Team\nDays and Sleep-in Nights\nJoin our Mental Health Community Team supporting young adults to overcome challenges, build independence and reach their full potential.\nWe're looking for experienced, resilient female support workers who stay calm under pressure and bring a patient, non-judgemental approach.\nWhat we offer:\nGreat pay\nRolling rota planned 6–12 months ahead\n5 weeks' paid holiday\nPension\nHealthcare cashback scheme\nFully funded specialist training\nPaid travel and mileage\n24-hour nurse support\nWellbeing events and a friendly team\nAnd much more!\nA rewarding role where you see the difference you make everyday\nFemale applicants only due to the personal nature of the role (genuine occupational requirement)."
+   "description": ""
   },
   {
    "jobId": "150629",
@@ -1749,7 +1845,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150611",
-   "description": "The Digital Risk Officer will establish and lead JTC’s digital risk capability, providing independent, second-line oversight of the technology, data and Artificial Intelligence (AI) risks arising from the Group’s Genesis Strategy and wider digital transformation agenda. The role provides independent assurance and challenge alongside their programmes, not in place of them, so that innovation and technology-enabled change are delivered at pace and within a robust risk and control framework appropriate to JTC’s regulated, multi-jurisdictional operating environment.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3037?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150607",
@@ -1761,7 +1857,7 @@
    "salary": "Negotiable",
    "posted": "2026-12-04",
    "url": "https://www.gov.je/Working/JobCareerAdvice/Pages/JobDetails.aspx?JobID=150607",
-   "description": "Oversee the effective management of a team/division, ensuring a professional and comprehensive administration service is provided to existing and prospective clients and in line with strategic objectives set by the Group Board.\nFor further information and to apply please visit: https://jtcgroup.csod.com/ux/ats/careersite/4/home/requisition/3140?c=jtcgroup"
+   "description": ""
   },
   {
    "jobId": "150484",
