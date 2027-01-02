@@ -1,32 +1,32 @@
 {
  "success": true,
- "lastUpdated": "2027-01-02T11:14:27.731332+00:00",
+ "lastUpdated": "2027-01-02T18:06:05.330786+00:00",
  "source": "Jersey Met (Government of Jersey)",
  "sourceUrl": "https://www.gov.je/weather/",
  "now": {
-  "temp": "8.4°C",
-  "issued": "09:00",
+  "temp": "6.4°C",
+  "issued": "17:30",
   "date": "02 January 2027"
  },
  "days": [
   {
    "summary": "Sunny spells and occasional rain or hail showers, perhaps heavy and thundery.",
    "morningDescripiton": "Sunny spells and occasional rain or hail showers, perhaps heavy and thundery.",
-   "afternoonDescripiton": "Sunny spells and occasional rain or hail showers, perhaps heavy and thundery.",
-   "nightDescripiton": "Occasional rain or hail showers until midnight, then mainly clear with a risk of icy surfaces in places later.",
-   "rainProbMorning": "80",
-   "rainProbAfternoon": "85",
-   "rainProbEvening": "70",
+   "afternoonDescripiton": "Sunny spells but the odd shower of rain or hail likely, perhaps with thunder.",
+   "nightDescripiton": "Occasional showers until midnight, some heavy with hail. Then clear spells increasing, with a risk of icy surfaces later.",
+   "rainProbMorning": "65",
+   "rainProbAfternoon": "70",
+   "rainProbEvening": "80",
    "windDescription": "Northwest light F3 to moderate F4, perhaps occasionally fresh F5, gusts of 40mph possible with showers.",
-   "windDirection": "NW",
-   "windSpeedMPH": "15",
-   "windSpeed": "F4",
-   "dayToolTip": "Sunshine and heavy shower",
+   "windDirection": "NNW",
+   "windSpeedMPH": "10",
+   "windSpeed": "F3",
+   "dayToolTip": "Fair periods and heavy showers",
    "iconMorningToolTip": "Sunshine and showers",
    "iconAfternoonToolTip": "Sunshine and showers",
    "iconEveningToolTip": "Fair periods and showers",
-   "dayName": "Today",
-   "maxTemp": "9°C",
+   "dayName": "Tonight",
+   "maxTemp": "7°C",
    "minTemp": "1°C",
    "uvIndex": "1",
    "sunRise": "08:03",
@@ -35,14 +35,14 @@
    "visibility": ""
   },
   {
-   "summary": "Mainly sunny with a risk of icy patches at first, becoming cloudy, perhaps with showers towards midday.",
-   "morningDescripiton": "Mainly sunny with a risk of icy patches at first, becoming cloudy, perhaps with showers towards midday.",
-   "afternoonDescripiton": "Mainly cloudy with showers developing, likely heavy with a risk of hail at times.",
-   "nightDescripiton": "Cloudy with showers, perhaps heavy with hail at first, clear spells developing by midnight.",
+   "summary": "Mainly sunny, but a risk of icy surfaces at first. Becoming cloudy towards midday, perhaps with showers.",
+   "morningDescripiton": "Mainly sunny, but a risk of icy surfaces at first. Becoming cloudy towards midday, perhaps with showers.",
+   "afternoonDescripiton": "Mainly cloudy with heavy showers developing. A risk of hail at times.",
+   "nightDescripiton": "Cloudy with showers, perhaps heavy with hail at first, clear spells by midnight.",
    "rainProbMorning": "35",
    "rainProbAfternoon": "95",
    "rainProbEvening": "70",
-   "windDescription": "West light F2 or 3, backing west to southwest moderate F4.",
+   "windDescription": "West light F2 or 3, backing southwest moderate F4.",
    "windDirection": "WSW",
    "windSpeedMPH": "10",
    "windSpeed": "F3",
@@ -306,7 +306,7 @@
    "message": "",
    "impacts": [
     "A risk of injury from slips and falls.",
-    "Travel may be affected, espeically on hills and slopes."
+    "Travel may be affected, especially on hills and slopes."
    ]
   }
  ]
